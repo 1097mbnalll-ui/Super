@@ -5839,6 +5839,8 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
     try { trackLink(); } catch(e){}
     try { payReturn(); } catch(e){}
     try { staffRestore(); } catch(e){}
+    // فهرس البحث يتجهز والجوال فاضي (كان يتبنى مع أول حرف ويعلّق نص ثانية على الجوالات المتوسطة، ٢٩ نوفمبر ٢٠٢٦)
+    try { (window.requestIdleCallback || function(f){ return setTimeout(f, 3000); })(function(){ try { searchProducts("ا"); } catch(e){} }, { timeout: 6000 }); } catch(e){}
   }).catch(function(){ dataReady = true; if (EMBED) refresh(); });
   if (window.claude && claude.use) {
     claude.use("user").then(function(u){ return u ? u.canEdit() : false; }).then(function(ok){
