@@ -3615,12 +3615,14 @@ async function posOrderRows(env, since) {
   return hit.concat(older);
 }
 
+// D1 يقبل ١٠٠ قيمة بالكثير في الاستعلام الواحد: نقسم الأرقام دفعات (لما الطلبات تعدّت ١٠٠ صارت صفحة الطلبات ترجع server، المالك ٢٩ نوفمبر ٢٠٢٦)
+async function inChunks(env,sql,ids,soft){const out=[];for(let i=0;i<ids.length;i+=90){const part=ids.slice(i,i+90);let q=env.DB.prepare(sql.replace('(?)','('+part.map(()=>'?').join(',')+')')).bind(...part).all();if(soft)q=q.catch(()=>({results:[]}));out.push(...(((await q).results)||[]));}return out;}
 async function enrichOperations(env,orders){
   if(!orders.length)return orders;
-  const ids=orders.map(o=>Number(o.no.replace('#',''))-1000), marks=ids.map(()=>'?').join(',');
-  const prep=(await env.DB.prepare('SELECT no,stage,checks,who,updated FROM prep_orders WHERE no IN ('+marks+')').bind(...ids).all()).results||[],splits=(await env.DB.prepare('SELECT * FROM payment_splits WHERE no IN ('+marks+')').bind(...ids).all()).results||[];
+  const ids=orders.map(o=>Number(o.no.replace('#',''))-1000);
+  const prep=await inChunks(env,'SELECT no,stage,checks,who,updated FROM prep_orders WHERE no IN (?)',ids),splits=await inChunks(env,'SELECT * FROM payment_splits WHERE no IN (?)',ids);
   const pm=new Map(prep.map(x=>[x.no,x.stage])),pi=new Map(prep.map(x=>[x.no,x])),sm=new Map(splits.map(x=>[x.no,x]));
-  const dcs=(await env.DB.prepare('SELECT no,code,skip,dist,warn,at FROM dchecks WHERE no IN ('+marks+')').bind(...ids).all().catch(()=>({results:[]}))).results||[],dm=new Map(dcs.map(x=>[x.no,{code:!!x.code,skip:x.skip||'',dist:x.dist,warn:!!x.warn,at:x.at}]));
+  const dcs=await inChunks(env,'SELECT no,code,skip,dist,warn,at FROM dchecks WHERE no IN (?)',ids,true),dm=new Map(dcs.map(x=>[x.no,{code:!!x.code,skip:x.skip||'',dist:x.dist,warn:!!x.warn,at:x.at}]));
   orders=orders.map(o=>{const n=Number(o.no.replace('#',''))-1000,x=dm.get(n);return x?{...o,dchk:x}:o;});
   return orders.map(o=>{const n=Number(o.no.replace('#',''))-1000;const px=pi.get(n),ck=px?Object.values(safeJson(px.checks||'{}')):[];return {...o,prepStage:pm.get(n)||'waiting',prepBy:px?px.who:'',prepAt:px?px.updated:0,prepPicked:ck.filter(v=>v==='picked').length,prepMissing:ck.filter(v=>v==='missing').length,payment:sm.get(n)||null};});
 }
