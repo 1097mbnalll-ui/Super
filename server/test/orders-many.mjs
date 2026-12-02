@@ -45,3 +45,16 @@ test('admin orders works with more than 100 orders (D1 bind limit)', async () =>
   assert.equal(r.ok, true, JSON.stringify(r).slice(0, 200));
   assert.equal(r.orders.length, 150);
 });
+// المجهز يعدّل سعر منتج: الإجمالي يتغير، والتعديل ينحفظ دايم في الطلب ويحتاج سبب (المالك ٢ ديسمبر ٢٠٢٦)
+test('prep-edit changes price, keeps a permanent record, needs a reason', async () => {
+  const owner = { pin: '2468' };
+  const p = catalog.products.find((x) => x.stock !== false && x.price > 3 && !x.packs);
+  const o = await call('/order', { items: { [p.id]: 2 }, phone: '0551110099', lat: 24.84, lng: 46.83 });
+  assert.equal(o.ok, true, JSON.stringify(o));
+  assert.equal((await call('/admin/prep-edit', { ...owner, no: o.orderNo, key: 0, price: p.price + 1 })).code, 'reason');
+  const r = await call('/admin/prep-edit', { ...owner, no: o.orderNo, key: 0, price: p.price + 1, reason: 'سعر الرف' });
+  assert.equal(r.ok, true, JSON.stringify(r));
+  assert.equal(r.order.pedits.length, 1); assert.equal(r.order.pedits[0].to.price, p.price + 1);
+  const list = await call('/admin/orders', { ...owner, limit: 500 }); const got = list.orders.find((x) => x.no === o.orderNo);
+  assert.equal(got.pedits.length, 1); assert.ok(Math.abs(got.total - (o.total + 2)) < 0.01, got.total + ' vs ' + o.total);
+});

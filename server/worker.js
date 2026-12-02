@@ -1074,6 +1074,39 @@ export default {
       later(afterOrder(env, data, rec, orderNo, before));
       return reply(200, { ok: true, order: { ...rec, no: orderNo, status: "new", created: Date.now(), updated: Date.now() } });
     }
+    // المجهز يعدّل سعر أو كمية منتج في الطلب، والتعديل ينحفظ دايم في الطلب (pedits) وتنبّه الإدارة (المالك ٢ ديسمبر ٢٠٢٦)
+    if (path === "/admin/prep-edit") {
+      if (!env.DB) return reply(500, { ok: false, code: "config", missing: "DB" });
+      await ensureSchema(env);
+      const n = Number(String(body.no || "").replace(/\D/g, "")) - 1000, k = Math.floor(Number(body.key));
+      const row = n > 0 ? await env.DB.prepare("SELECT status, data FROM orders WHERE no = ?").bind(n).first() : null;
+      if (!row) return reply(404, { ok: false, code: "not_found" });
+      if (!["new", "accepted"].includes(row.status)) return reply(400, { ok: false, code: "closed" });
+      const rec = safeJson(row.data) || {}, L = rec.lines || [], line = L[k];
+      if (!line) return reply(400, { ok: false, code: "bad_line" });
+      const price = body.price == null || body.price === "" ? Number(line.price) : round2(Number(body.price)), qty = body.qty == null || body.qty === "" ? Number(line.qty) : Number(body.qty);
+      const reason = String(body.reason || "").replace(/\s+/g, " ").trim().slice(0, 140);
+      if (!(price >= 0 && price < 100000) || !(qty > 0 && qty <= 500)) return reply(400, { ok: false, code: "bad_line" });
+      if (!reason) return reply(400, { ok: false, code: "reason" });
+      if (price === Number(line.price) && qty === Number(line.qty)) return reply(400, { ok: false, code: "same" });
+      let data; try { data = await loadData(env); } catch { return reply(502, { ok: false, code: "data" }); }
+      const lines = L.map((l, i) => { const t = i === k ? { qty, price } : { qty: l.qty, price: l.price }; return l.custom || /^c:/.test(String(l.id)) ? { custom: true, name: l.name, unit: l.unit, ...t } : { id: l.id, name: l.name, ...t }; });
+      const who = staff(body);
+      let r; try { r = await editOrder(env, data, { no: body.no, lines, fee: rec.fee, free: rec.free || "" }, who); } catch { return reply(502, { ok: false, code: "db" }); }
+      if (r.error) return reply(400, { ok: false, code: r.error });
+      const ch = { at: Date.now(), who, name: line.name, unit: line.unit || "", from: { price: Number(line.price), qty: Number(line.qty) }, to: { price, qty }, reason, before: Number(rec.total || 0), after: r.order.total };
+      const cur = await env.DB.prepare("SELECT data FROM orders WHERE no = ?").bind(n).first(), nd = safeJson(cur && cur.data) || {};
+      nd.pedits = (nd.pedits || []).concat([ch]).slice(-30);
+      await env.DB.batch([env.DB.prepare("UPDATE orders SET data = ? WHERE no = ?").bind(JSON.stringify(nd), n), logStmt(env, who, "prep_edit", "#" + (1000 + n), ch)]);
+      later((async () => {
+        const parts = []; if (ch.from.price !== price) parts.push("السعر " + ch.from.price + " ← " + price); if (ch.from.qty !== qty) parts.push("الكمية " + ch.from.qty + " ← " + qty);
+        const title = "✏️ المجهز عدّل الطلب #" + (1000 + n), text = line.name + ": " + parts.join(" · ") + " · السبب: " + reason + " · الإجمالي " + ch.before + " ← " + ch.after;
+        await notifyRole(env, "admin", null, { title, body: text.slice(0, 160), url: "./", tag: "pe" + n + "_" + ch.at }).catch(() => {});
+        const chat = env.TELEGRAM_BOT_TOKEN && env.LOCKS ? await env.LOCKS.get("tg_chat") : null;
+        if (chat) await tgSend(env, chat, "✏️ <b>" + esc(title) + "</b>\n" + esc(text) + "\n" + esc(who)).catch(() => {});
+      })());
+      return reply(200, { ok: true, order: { ...r.order, pedits: nd.pedits } });
+    }
     if (path === "/admin/order-edit") {
       if (!env.DB) return reply(500, { ok: false, code: "config", missing: "DB" });
       let data;
@@ -3312,7 +3345,7 @@ function publicStaff(u) { return { id: u.id, username: u.username, name: u.name,
 function staffMay(role, path, body) {
   if (path === '/admin/staff' || path === '/admin/staff-save' || path === '/admin/team-save' || path === '/admin/apns-key' || path === '/admin/opex' || path === '/admin/opex-save' || path === '/admin/offers-advice') return false;
   if(role==='cashier')return ['/pos/login','/pos/delivery-orders','/pos/delivery-receipt','/pos/delivery-issue','/login','/admin/pos-orders','/admin/pos-receipt','/admin/pos-issue','/admin/settlement-requests','/admin/settlement-confirm','/admin/payment','/admin/day-report'].includes(path);
-  if (role === 'preparer') return ['/login','/admin/prep','/admin/prep-save','/admin/prep-sub','/push/sub'].includes(path);
+  if (role === 'preparer') return ['/login','/admin/prep','/admin/prep-save','/admin/prep-sub','/admin/prep-edit','/push/sub'].includes(path);
   if (role === 'manager') return !(path === '/save' && (body.newPin || body.newDriverPin));
   // المشرف (المالك ١٩ نوفمبر ٢٠٢٦): متابعة الطلبات والتواصل مع العملاء بس. لا أسعار ولا حفظ ولا كاش ولا أرباح ولا حسابات
   // قارئ المكتب (المالك ٢٥ نوفمبر ٢٠٢٦): حساب لمراقب «مكتب متاجر أحد». يقرأ بس، ما يعدّل أي شي، ويشوف التكاليف عشان ينبه على البيع بخسارة
@@ -3544,7 +3577,7 @@ async function operationsRoute(env,path,body,who,role,later=(p)=>p){
     const rows=(await P("SELECT o.no,o.status,o.created,o.updated AS order_updated,o.data,p.stage,p.checks,p.updated,p.who,p.version FROM orders o LEFT JOIN prep_orders p ON p.no=o.no WHERE o.status IN ('new','accepted') ORDER BY o.created").all()).results||[];
     const nos=rows.map(r=>r.no),offs=nos.length?((await P('SELECT id,no,line_id,to_id,state,created,answered FROM sub_offers WHERE no IN ('+nos.map(()=>'?').join(',')+') ORDER BY id',...nos).all()).results||[]):[],om={};for(const x of offs)(om[x.no]||=[]).push({id:x.id,line:x.line_id,to:x.to_id,state:x.state,at:x.answered||x.created});
     const lm=(await prepSettings(env)).lateMin;
-    return {ok:true,lateMin:lm,orders:rows.map(r=>{const d=safeJson(r.data);return {no:'#'+(1000+r.no),status:r.status,created:r.created,orderUpdated:r.order_updated,stage:r.stage||'waiting',checks:safeJson(r.checks||'{}'),version:r.version||0,who:r.who||'',updated:r.updated,lines:(d.lines||[]).map((l,i)=>({key:String(i),id:l.id,name:l.name,unit:l.unit,qty:l.qty,price:round2(Number(l.price)||0),sum:round2((Number(l.price)||0)*(Number(l.qty)||0))})),phone:d.phone||'',total:round2(Number(d.total)||0),fee:round2(Number(d.fee)||0),pay:d.pay||'',note:d.note||'',free:d.free||'',sub:d.sub||'call',subs:om[r.no]||[]};})};
+    return {ok:true,lateMin:lm,orders:rows.map(r=>{const d=safeJson(r.data);return {no:'#'+(1000+r.no),status:r.status,created:r.created,orderUpdated:r.order_updated,stage:r.stage||'waiting',checks:safeJson(r.checks||'{}'),version:r.version||0,who:r.who||'',updated:r.updated,lines:(d.lines||[]).map((l,i)=>({key:String(i),id:l.id,name:l.name,unit:l.unit,qty:l.qty,price:round2(Number(l.price)||0),sum:round2((Number(l.price)||0)*(Number(l.qty)||0))})),phone:d.phone||'',pedits:d.pedits||[],total:round2(Number(d.total)||0),fee:round2(Number(d.fee)||0),pay:d.pay||'',note:d.note||'',free:d.free||'',sub:d.sub||'call',subs:om[r.no]||[]};})};
   }
   // أوقات الطلبات: كم أخذ التجهيز، وكم انتظر لين المندوب استلمه وطلع، وكم أخذ التوصيل (المالك والمدير)
   if(path==='/admin/order-times'){
