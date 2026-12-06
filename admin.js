@@ -1504,6 +1504,16 @@
   /* ---------- orders list ---------- */
   var SRC = { phone: "اتصال", whatsapp: "واتساب", store: "من المحل" };
   var VIA = { ios_app: "📱 تطبيق الآيفون", android_app: "📱 تطبيق الأندرويد", site_iphone: "🌐 الموقع (آيفون)", site_android: "🌐 الموقع (أندرويد)", site_pc: "🌐 الموقع (كمبيوتر)" };
+  // وين الطلب الحين (المالك ٦ ديسمبر ٢٠٢٦): عند المجهز / بانتظار المندوب / مع المندوب
+  function whereOf(o){
+    if (o.src === "pos" || ["delivered","canceled","sold"].indexOf(o.status) > -1) return null;
+    var mins = function(t){ var m = Math.max(0, Math.round((Date.now() - t) / 60000)); return m < 1 ? "الحين" : "من " + num(m) + " د"; };
+    if (o.status === "onway") return { k: "drv", t: "🛵 مع المندوب · في الطريق" + (o.drvName ? " · " + o.drvName : "") };
+    if (o.status === "accepted") return { k: "drv", t: "🛵 مع المندوب" + (o.drvName ? " · " + o.drvName : "") };
+    if (o.prepStage === "ready") return { k: "wait", t: "⏳ بانتظار المندوب" + (o.prepAt ? " · " + mins(o.prepAt) : "") };
+    return { k: "prep", t: "🧺 عند المجهز" + (o.prepStage === "preparing" ? " · يتجهز (" + num(o.prepPicked || 0) + ")" : " · ما بدأ") };
+  }
+  function whereChip(o){ var w = whereOf(o); return w ? '<em class="where ' + w.k + '">' + esc(w.t) + '</em>' : ''; }
   function viaChip(o){ return o.via && VIA[o.via] ? '<em class="src via' + (/_app$/.test(o.via) ? ' app' : '') + '">' + VIA[o.via] + '</em>' : ''; }
   function renderOList(force){
     var box = $("aOList"); if (!box) return;
@@ -1518,7 +1528,7 @@
     if (oState.err) { box.innerHTML = head + '<div class="card"><p class="status err">' + (oState.err === "not_found" ? "حدّث كود الخادم في Cloudflare (الدليل، القسم ٨)." : "ما قدرنا نجيب الطلبات (" + esc(oState.err) + ").") + '</p></div>'; bindOTools(); return; }
     var l = oFiltered(), sum = l.reduce(function(a, o){ return o.status === "canceled" ? a : a + o.total; }, 0);
     box.innerHTML = head + '<div class="card"><div class="sec-head" style="margin:0"><b>' + num(l.length) + ' طلب</b><span class="hint">' + mny(sum) + ' ر.س (بدون الملغي)</span></div>' +
-      (l.length ? '<div class="olist2">' + l.slice(0, oState.show || 200).map(function(o){ return '<button type="button" class="orow2" data-oopen="' + esc(o.no) + '"><b dir="ltr">' + esc(o.no) + '</b><span class="t">' + oTime(o.created) + '</span><span class="w">' + (o.src === "pos" ? '<em class="src store">' + esc(o.cashier || "المحل") + '</em>' : o.source ? '<em class="src ' + o.source + '">' + SRC[o.source] + '</em>' : viaChip(o)) + (o.pedits && o.pedits.length ? '<em class="src pe">✏️ تعدّل</em>' : '') + (o.drvName ? '<em class="drvchip">' + ic("truck") + esc(o.drvName) + '</em>' : '') + (o.src === "pos" ? num(o.count) + ' قطعة' : esc(o.name || "زبون")) + (o.phone ? ' · <span dir="ltr">' + esc(o.phone) + '</span>' : '') + (o.free ? ' · 🥬 بالكتابة' : '') + '</span><span class="m">' + num(o.total) + ' ر.س · ' + collectionLabel(o) + '</span><span class="spill ' + o.status + '">' + OST[o.status] + '</span>' + (lateOrderIds[o.no] ? '<span class="status err">متأخر · ' + num(lateOrderIds[o.no].waitingMinutes) + ' دقيقة</span>' : '') + '</button>'; }).join("") + '</div>' : '<p class="empty">ما فيه طلبات بهذا الفلتر.</p>') +
+      (l.length ? '<div class="olist2">' + l.slice(0, oState.show || 200).map(function(o){ return '<button type="button" class="orow2" data-oopen="' + esc(o.no) + '"><b dir="ltr">' + esc(o.no) + '</b><span class="t">' + oTime(o.created) + '</span><span class="w">' + whereChip(o) + (o.src === "pos" ? '<em class="src store">' + esc(o.cashier || "المحل") + '</em>' : o.source ? '<em class="src ' + o.source + '">' + SRC[o.source] + '</em>' : viaChip(o)) + (o.pedits && o.pedits.length ? '<em class="src pe">✏️ تعدّل</em>' : '') + (o.drvName ? '<em class="drvchip">' + ic("truck") + esc(o.drvName) + '</em>' : '') + (o.src === "pos" ? num(o.count) + ' قطعة' : esc(o.name || "زبون")) + (o.phone ? ' · <span dir="ltr">' + esc(o.phone) + '</span>' : '') + (o.free ? ' · 🥬 بالكتابة' : '') + '</span><span class="m">' + num(o.total) + ' ر.س · ' + collectionLabel(o) + '</span><span class="spill ' + o.status + '">' + OST[o.status] + '</span>' + (lateOrderIds[o.no] ? '<span class="status err">متأخر · ' + num(lateOrderIds[o.no].waitingMinutes) + ' دقيقة</span>' : '') + '</button>'; }).join("") + '</div>' : '<p class="empty">ما فيه طلبات بهذا الفلتر.</p>') +
       (l.length > (oState.show || 200) || oState.more ? '<button class="btn btn-ghost" type="button" id="oMore" style="justify-self:center;margin-top:10px">اعرض طلبات أقدم</button>' : '') + '</div>';
     bindOTools();
   }
@@ -1562,6 +1572,7 @@
     var w = document.createElement("div");
     w.innerHTML = '<div class="sheet" id="oSheet"><div class="panel" role="dialog" aria-modal="true" aria-labelledby="oTitle"><div class="panel-head"><h2 id="oTitle" dir="ltr">' + esc(o.no) + '</h2><span class="spill ' + o.status + '">' + OST[o.status] + '</span><button class="btn btn-ghost" type="button" data-oclose>إغلاق</button></div>' +
       (o.src === "pos" ? '<p class="hint">' + oTime(o.created) + ' · بيعة في المحل · الكاشير: ' + esc(o.cashier || "") + ' · ' + (o.pay === "card" ? "شبكة" : "كاش" + (o.paid ? ' (دفع ' + num(o.paid) + '، الباقي ' + num(o.change || 0) + ')' : '')) + (o.discount ? ' · خصم ' + num(o.discount) : '') + '</p>' :
+      (whereOf(o) ? '<p class="where-big ' + whereOf(o).k + '">' + esc(whereOf(o).t) + '</p>' : '') +
       peditsHTML(o.pedits) +
       '<p class="hint">' + oTime(o.created) + (o.via && VIA[o.via] ? ' · طلب من ' + VIA[o.via] : '') + ' · ' + collectionLabel(o) + (o.pay === "online" ? (o.paid && Math.round(o.total * 100) !== Number(o.paid.amount || 0) ? ' · <b style="color:#B3261E">الإجمالي تغيّر عن المدفوع، راجع الفرق</b>' : '') + '</p>' : ' عند الاستلام</p>')) +
       (o.src !== "pos" && ["new", "accepted", "onway"].indexOf(o.status) > -1 && staffCache ? '<label class="o-assign">المندوب<select data-oassign="' + esc(o.no) + '"><option value="">' + (o.status === "new" ? 'لأول مندوب يمسكه' : 'بدون (يرجع للكل)') + '</option>' + staffCache.filter(function(x){ return x.role === "driver" && (x.active || x.id === o.drv); }).map(function(x){ return '<option value="' + esc(x.id) + '"' + (o.drv === x.id ? ' selected' : '') + '>' + esc(x.name) + '</option>'; }).join("") + '</select></label>' : (o.drvName ? '<p class="hint">المندوب: <b>' + esc(o.drvName) + '</b></p>' : '')) +
