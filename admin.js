@@ -1338,7 +1338,7 @@
         .catch(function(e){ b.disabled = false; m.className = "status err"; m.textContent = e && e.code === "not_found" ? "حدّث كود الخادم في Cloudflare أول (الدليل، القسم ٨)." : pushErrText(e); }); });
     $("pushTest").addEventListener("click", function(){ var m = $("pushMsgA"); m.className = "status"; m.textContent = "جاري الإرسال…";
       api("/push/test", { pin: adminPin }).then(function(j){ m.className = j.ok && j.sent ? "status" : "status err"; m.textContent = j.ok ? (j.sent ? "انرسل لـ " + j.sent + " جهاز." : "ما فيه جهاز إدارة مفعّل الإشعارات. اضغط «فعّل» أول.") : "ما انرسل (" + (j.code || "?") + ")."; }); });
-    pushStat(); promoPushUI(box);
+    pushStat(); promoPushUI(box); promoSchedUI(box);
   }
   /* ---------- إشعار للزبائن (العروض وغيرها) بعبارات جاهزة (طلب المالك ١٣ نوفمبر ٢٠٢٦) ---------- */
   // عبارات جاهزة تجذب (طلب المالك ١٤ نوفمبر ٢٠٢٦): قصيرة، بلهجتنا، وفيها أرقام حقيقية من المتجر (أقوى خصم، اسم المنتج وسعره، عرض المجموعة)
@@ -1431,6 +1431,45 @@
         title: "🔥 " + short(g.name || "عرض") + ": أي " + num(g.n) + " بـ " + num(g.price), body: "اخلطها مثل ما تبي، أي " + num(g.n) + " بـ " + num(g.price) + " ر.س بس. شوف العرض الحين." }); });
     out.sort(function(a, b){ return b.pct - a.pct; });
     return out.slice(0, 40);
+  }
+  // جدول إشعارات العروض اليومي (المالك ١٣ ديسمبر ٢٠٢٦): أوقات ثابتة، والرسالة تتغير كل يوم من القائمة
+  function promoSchedUI(box){
+    var wrap = document.createElement("div"); wrap.id = "promoSched"; wrap.style.marginTop = "22px";
+    wrap.innerHTML = '<h2>جدول الإشعارات اليومي</h2><p class="hint">الخادم يرسل لزبائنك إشعار تلقائي في الأوقات اللي تحددها، وكل يوم برسالة مختلفة من القائمة (ما تتكرر الرسالة يومين ورا بعض). ما يرسل والمتجر مقفل، ويدخل في الحد اليومي (٤ إرسالات). كل سطر: <b>العنوان | النص | وجهته</b> (وجهته: فاضي = الرئيسية، أو offers = العروض).</p><p class="status" id="psLoad">جاري التحميل…</p><div id="psBody" hidden></div>';
+    box.appendChild(wrap);
+    var st = null;
+    var segSel = function(v){ return PP_SEGS.map(function(g){ return '<option value="' + g[0] + '"' + (g[0] === v ? ' selected' : '') + '>' + esc(g[1]) + '</option>'; }).join(""); };
+    var line = function(m){ return [m.t, m.b, m.go || ""].join(" | "); };
+    var paint = function(j){
+      st = j.sched; var today = {}; (j.today || []).forEach(function(x){ today[x.id] = x; });
+      $("psLoad").hidden = true; var bd = $("psBody"); bd.hidden = false;
+      bd.innerHTML = '<div class="fields" style="max-width:460px"><label class="chk wide"><input type="checkbox" id="psOn"' + (st.on ? ' checked' : '') + '>شغّل الجدول التلقائي</label></div>' +
+        st.slots.map(function(s){ var t = today[s.id] || {};
+          return '<div class="card" data-ps="' + esc(s.id) + '" style="margin-top:12px;padding:14px"><div class="fields" style="max-width:460px"><label>وقت الإرسال (توقيت الرياض)<input type="time" data-f="at" value="' + esc(s.at) + '"></label><label>لمين؟<select data-f="seg">' + segSel(s.seg) + '</select></label>' +
+          '<label>الرسائل (' + num(s.msgs.length) + ')، كل سطر رسالة<textarea data-f="msgs" rows="8" style="font-size:13px">' + esc(s.msgs.map(line).join("\n")) + '</textarea></label></div>' +
+          '<p class="hint" style="margin:8px 0">رسالة اليوم: <b>' + esc(t.msg ? t.msg.t : "—") + '</b>' + (t.sentAt ? ' · <span style="color:var(--ok,#1b7f3b)">انرسلت ' + new Date(t.sentAt).toLocaleTimeString("ar-SA", { hour: "2-digit", minute: "2-digit" }) + (t.sent != null ? " (وصلت " + num(t.sent) + ")" : "") + '</span>' : '') + '</p>' +
+          '<div class="actions"><button type="button" class="btn btn-soft" data-pst="' + esc(s.id) + '">جرّب رسالة اليوم على جوالي</button></div></div>'; }).join("") +
+        '<div class="actions" style="margin-top:12px"><button type="button" class="btn btn-brand" id="psSave">احفظ الجدول</button></div><p class="status" id="psMsg" style="white-space:pre-line"></p>';
+    };
+    var read = function(){
+      var slots = Array.prototype.map.call(document.querySelectorAll("#psBody [data-ps]"), function(c){
+        var msgs = c.querySelector('[data-f="msgs"]').value.split("\n").map(function(l){ var q = l.split("|").map(function(x){ return x.trim(); }); return q[0] && q[1] ? { t: q[0], b: q[1], go: q[2] || "" } : null; }).filter(Boolean);
+        return { id: c.getAttribute("data-ps"), at: c.querySelector('[data-f="at"]').value, seg: c.querySelector('[data-f="seg"]').value, msgs: msgs }; });
+      return { on: $("psOn").checked, slots: slots };
+    };
+    var load = function(extra){ return api("/admin/promo-sched", Object.assign({ pin: adminPin }, extra || {})).then(function(j){
+      if (!j.ok) { $("psLoad").hidden = false; $("psLoad").className = "status err"; $("psLoad").textContent = j.code === "not_found" ? "الجدول يحتاج تحديث كود الخادم في Cloudflare." : j.code === "no_messages" ? "كل خانة لازم فيها رسالة وحدة على الأقل." : "ما قدرنا نحمّل الجدول."; return j; }
+      return j; }); };
+    load().then(function(j){ if (j.ok) paint(j); });
+    wrap.addEventListener("click", function(e){
+      var t = e.target.closest("[data-pst]"), M = $("psMsg");
+      if (t) { var id = t.getAttribute("data-pst"); if (M) { M.className = "status"; M.textContent = "جاري الإرسال…"; }
+        return load({ test: id }).then(function(j){ if (!M) return; if (!j.ok) { M.className = "status err"; M.textContent = "تعذّر الإرسال."; return; }
+          M.className = "status"; M.textContent = j.sent ? "وصلتك «" + j.msg.t + "» على " + num(j.sent) + " جهاز." : "ما فيه جهاز إدارة مفعّل الإشعارات. فعّلها من فوق وجرّب."; }); }
+      if (e.target.id === "psSave") { var M2 = $("psMsg"); M2.className = "status"; M2.textContent = "جاري الحفظ…";
+        load({ save: read() }).then(function(j){ if (!j.ok) { M2.className = "status err"; M2.textContent = $("psLoad").textContent; $("psLoad").hidden = true; return; }
+          paint(j); $("psMsg").className = "status"; $("psMsg").textContent = j.sched.on ? "انحفظ، والجدول شغّال." : "انحفظ، والجدول مطفي."; }); }
+    });
   }
   function promoPushUI(box){
     var wrap = document.createElement("div"); wrap.id = "promoPush"; wrap.style.marginTop = "18px";
@@ -2023,6 +2062,7 @@
     claim: function(i, r){ return 'مسك الطلب <b dir="ltr">' + esc(r) + '</b>'; },
     assign: function(i, r){ return 'حوّل الطلب <b dir="ltr">' + esc(r) + '</b>' + (i.from ? ' من ' + esc(i.from) : '') + (i.to ? ' إلى <b>' + esc(i.to) + '</b>' : ' (بدون مندوب)'); },
     driver_settlement: function(i, r){ return 'أكّد استلام <b>' + num((i.actual || 0) / 100) + ' ر.س</b> كاش من المندوب ليوم <span dir="ltr">' + esc(r) + '</span>' + (i.difference ? ' · <b class="down">فرق ' + num(i.difference / 100) + ' ر.س</b>' : ''); },
+    promo_sched: function(i){ return (i.on ? 'شغّل' : 'أطفى') + ' جدول الإشعارات اليومي (' + (i.slots || []).join('، ') + ')'; },
     promo_push: function(i, r){ return 'أرسل إشعار للزبائن «' + esc(r) + '» لـ ' + num(i.total || 0) + ' جهاز'; },
     cart_remind_set: function(i){ return (i.on ? 'شغّل' : 'أوقف') + ' تذكير السلة التلقائي' + (i.on && i.hours ? ' (بعد ' + num(i.hours) + ' ساعة)' : ''); },
     cart_remind: function(i){ return 'تذكير السلة: انرسل لـ ' + num(i.sent || 0) + ' جهاز'; },

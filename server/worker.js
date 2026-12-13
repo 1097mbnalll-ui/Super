@@ -24,6 +24,8 @@ export default {
   // تقرير آخر اليوم: يشتغل من Cron Trigger في Cloudflare
   async scheduled(event, env, ctx) {
     if (!env.DB) return;
+    // كرون الإشعارات (كل ١٥ دقيقة): جدول إشعارات العروض اليومي. أي كرون ثاني = تقرير آخر اليوم
+    if (event && event.cron === PROMO_CRON) { ctx.waitUntil(promoSchedCheck(env, Number(event.scheduledTime) || Date.now()).catch(() => {})); return; }
     ctx.waitUntil(dailyReport(env).catch(() => {}));
   },
   async fetch(request, env, ctx) {
@@ -863,7 +865,7 @@ export default {
       return reply(200, { ok: true, orders, now, thresholds: { new: 10, accepted: 30, onway: 45 } });
     }
 
-    if (['/admin/promo-push','/admin/promo-segs','/admin/pos-orders','/admin/pos-receipt','/admin/pos-issue','/admin/pos-settings', '/admin/settlement-requests', '/admin/settlement-confirm', '/admin/payment', '/admin/day-close', '/admin/day-report', '/admin/prep', '/admin/prep-save', '/admin/prep-sub', '/admin/prep-mode', '/admin/order-times', '/admin/wallet', '/admin/promos', '/admin/promo-save', '/admin/wallet-credit', '/admin/wallet-account', '/admin/cashback'].includes(path)) {
+    if (['/admin/promo-push','/admin/promo-segs','/admin/promo-sched','/admin/pos-orders','/admin/pos-receipt','/admin/pos-issue','/admin/pos-settings', '/admin/settlement-requests', '/admin/settlement-confirm', '/admin/payment', '/admin/day-close', '/admin/day-report', '/admin/prep', '/admin/prep-save', '/admin/prep-sub', '/admin/prep-mode', '/admin/order-times', '/admin/wallet', '/admin/promos', '/admin/promo-save', '/admin/wallet-credit', '/admin/wallet-account', '/admin/cashback'].includes(path)) {
       if (!env.DB) return reply(503, { ok: false, code: 'config', missing: 'DB' });
       await ensureSchema(env);
       const result = await operationsRoute(env, path, body, principal ? staff(body) : staff(body), principal?.role || 'owner', later);
@@ -2580,6 +2582,118 @@ async function segCounts(env, days, now = Date.now()) {
   const out = {}; for (const g of PROMO_SEGS) out[g] = (r && r["n_" + g]) || 0;
   return out;
 }
+// ===== جدول إشعارات العروض اليومي (المالك ١٣ ديسمبر ٢٠٢٦): أوقات ثابتة، ورسالة تتنوّع كل يوم =====
+// الإعداد في app_settings (promo_sched، JSON)، مطفي افتراضياً. الكرون كل ١٥ دقيقة (PROMO_CRON) يفحص: وقت الخانة جا؟ وما انرسلت اليوم؟
+// الإرسال يمر على نفس سجل العمليات (promo_push) فيدخل في الحد اليومي (٤ إرسالات) مع إرسال المالك اليدوي.
+const PROMO_CRON = "*/15 * * * *";
+const PROMO_SCHED_GRACE_MIN = 60;   // لو الكرون تأخر، نرسل لين ساعة بعد الموعد وبعدها نتخطى (ما نرسل إشعار متأخر)
+const PROMO_DAILY_MAX = 4;
+const PROMO_SCHED_DEFAULT = {
+  on: false,
+  slots: [
+    { id: "s1", at: "11:30", seg: "all", msgs: [
+      { t: "وش غداك اليوم؟ 🍽️", b: "دجاج ولحوم طازجة وخبز حار، اطلب الحين ويوصلك لين بابك.", go: "" },
+      { t: "الخبز الحار وصل 🥖", b: "صامولي وتوست طازج من المخبز، اطلبه قبل لا يخلص.", go: "" },
+      { t: "الغدا علينا 🍗", b: "فروج وأرز وكل مقاضي الغدا بمكان واحد، وتتابع المندوب على الخريطة.", go: "" },
+      { t: "ناقصك شي للغدا؟ 🛒", b: "صلصات وبهارات وزيت وكل اللي تحتاجه، اطلبه من جوالك بدقيقة.", go: "" },
+      { t: "عروض اليوم نزلت 🔥", b: "شوف خصومات اليوم قبل لا تخلص الكمية.", go: "offers" },
+      { t: "لا تطبخ وانت تعبان 😅", b: "اطلب مقاضيك الحين، والمندوب يجيك للباب.", go: "" },
+      { t: "ألبان وجبن طازجة 🧀", b: "حليب ولبن وجبن وزبادي بأسعار المحل، وتوصلك باردة.", go: "" },
+    ] },
+    { id: "s2", at: "15:00", seg: "all", msgs: [
+      { t: "عصرية حلوة ☕", b: "قهوة وشاي وبسكويت وحلويات، اطلب وخلّ المندوب يوصّل.", go: "" },
+      { t: "سناكس الجلسة 🍿", b: "شيبس وفشار ومكسرات ومشروبات باردة، كل اللي يكمّل الجلسة.", go: "" },
+      { t: "جوعان العصر؟ 😋", b: "عندنا ساندويتشات ومخبوزات وحلويات، اطلبها الحين.", go: "" },
+      { t: "عروض العصرية 🔥", b: "خصومات على الحلويات والمشروبات، شوفها قبل لا تخلص.", go: "offers" },
+      { t: "مشروباتك الباردة ❄️", b: "عصيرات وغازيات ومويه بأسعار المحل، وتوصلك لين البيت.", go: "" },
+      { t: "اطلب وانت مرتاح 🛋️", b: "من جوالك بدقيقة، بدون اتصال وبدون انتظار على الخط.", go: "" },
+      { t: "شاي وحلا 🍰", b: "كيك وبسكويت وشوكولاتة تكمّل ضيافتك اليوم.", go: "" },
+    ] },
+    { id: "s3", at: "18:45", seg: "all", msgs: [
+      { t: "عشاك علينا 🌙", b: "مقاضي العشاء من الخبز للجبن للفول، اطلبها الحين.", go: "" },
+      { t: "مقاضي البيت 🏠", b: "لا تنزل من البيت، اطلب كل اللي ناقصك ويوصلك المندوب.", go: "" },
+      { t: "عروض المساء 🔥", b: "خصومات الليلة على منتجات مختارة، شوفها قبل لا تخلص.", go: "offers" },
+      { t: "وصلنا جديد 🆕", b: "منتجات جديدة نزلت اليوم، أول من يجرّبها.", go: "" },
+      { t: "ما نسيت شي؟ 🤔", b: "سلّتك أسرع من الاتصال، اطلب ناقصك من التطبيق.", go: "" },
+      { t: "سهرة حلوة 🍫", b: "شوكولاتة ومكسرات وعصيرات للسهرة، يوصلك كل شي.", go: "" },
+      { t: "توصيل لين بابك 🛵", b: "اطلب الحين وتابع المندوب على الخريطة لين يوصلك.", go: "" },
+    ] },
+  ],
+};
+function promoSchedClean(x) {
+  const out = { on: !!(x && x.on), slots: [] };
+  for (const s of ((x && x.slots) || []).slice(0, 4)) {
+    const m = /^([01]?\d|2[0-3]):([0-5]\d)$/.exec(String((s && s.at) || "").trim());
+    if (!m) continue;
+    const msgs = [];
+    for (const g of ((s && s.msgs) || []).slice(0, 30)) {
+      const t = String((g && g.t) || "").trim().slice(0, 60), b = String((g && g.b) || "").trim().slice(0, 180);
+      if (t && b) msgs.push({ t, b, go: String((g && g.go) || "").replace(/[^\w:.\-]/g, "").slice(0, 60) });
+    }
+    const id = String((s && s.id) || "").replace(/[^\w\-]/g, "").slice(0, 12) || "s" + (out.slots.length + 1);
+    out.slots.push({ id, at: String(Number(m[1])).padStart(2, "0") + ":" + m[2], seg: PROMO_SEGS.includes(s && s.seg) ? s.seg : "all", msgs });
+  }
+  return out;
+}
+async function promoSchedGet(env) {
+  try {
+    const r = await env.DB.prepare("SELECT v FROM app_settings WHERE k = 'promo_sched'").first();
+    if (r && r.v) { const c = promoSchedClean(JSON.parse(r.v)); if (c.slots.length) return c; }
+  } catch {}
+  return promoSchedClean(PROMO_SCHED_DEFAULT);
+}
+// رسالة الخانة اليوم: تدور على القائمة بحسب رقم اليوم، فما تتكرر رسالتين ورا بعض (لو القائمة أكثر من وحدة)
+function promoSchedPick(slot, slotIdx, now) {
+  const m = slot.msgs || []; if (!m.length) return null;
+  const dayNum = Math.floor((now + 3 * 3600e3) / 864e5);
+  return m[(dayNum + slotIdx * 3) % m.length];
+}
+// يرسل لكل مشتركي الشريحة دفعات (PROMO_BATCH) لين تخلص. يرجع {sent, total}
+async function promoSendAll(env, msg, seg, now) {
+  const P = (s, ...a) => env.DB.prepare(s).bind(...a);
+  const sq = segSql(seg, now, 14);
+  const total = ((await P("SELECT COUNT(*) n FROM subs s LEFT JOIN devices d ON d.dev = s.dev WHERE s.role = 'promo' AND " + sq.w, ...sq.a).first()) || {}).n || 0;
+  let offset = 0, sent = 0;
+  for (let i = 0; i < 60 && total; i++) {
+    const rows = (await P("SELECT s.rowid AS rid, s.endpoint, s.p256dh, s.auth FROM subs s LEFT JOIN devices d ON d.dev = s.dev WHERE s.role = 'promo' AND s.rowid > ? AND " + sq.w + " ORDER BY s.rowid LIMIT ?", offset, ...sq.a, PROMO_BATCH).all()).results || [];
+    if (!rows.length) break;
+    sent += await pushTo(env, rows.map((r) => ({ endpoint: r.endpoint, keys: { p256dh: r.p256dh, auth: r.auth } })), msg);
+    offset = rows[rows.length - 1].rid;
+    if (rows.length < PROMO_BATCH) break;
+  }
+  return { sent, total };
+}
+async function promoSchedCheck(env, now = Date.now()) {
+  if (!env.DB) return 0;
+  await ensureSchema(env);
+  const st = await promoSchedGet(env);
+  if (!st.on) return 0;
+  const nowMin = Math.floor(((now + 3 * 3600e3) % 864e5) / 60000), day = riyadhDateAt(now);
+  let data = null, fired = 0;
+  for (let i = 0; i < st.slots.length; i++) {
+    const s = st.slots[i], [hh, mm] = s.at.split(":").map(Number), at = hh * 60 + mm;
+    if (nowMin < at || nowMin >= at + PROMO_SCHED_GRACE_MIN) continue;
+    const msg0 = promoSchedPick(s, i, now); if (!msg0) continue;
+    if (!data) { try { data = await loadData(env); } catch { return fired; } }
+    const S = (data && data.store) || {};
+    if ((S.closed && !(S.app && S.app.closedOnly)) || !openNow(S, now)) continue;   // المتجر مقفل: ما نرسل عروض
+    const dayStart = now - ((now + 3 * 3600e3) % 864e5);
+    const done = ((await env.DB.prepare("SELECT COUNT(*) n FROM alog WHERE act = 'promo_push' AND at >= ?").bind(dayStart).first()) || {}).n || 0;
+    if (done >= PROMO_DAILY_MAX) continue;
+    // نحجز الخانة قبل الإرسال (لو كرونين بنفس اللحظة، واحد بس يرسل)
+    const claim = await env.DB.prepare("INSERT OR IGNORE INTO promo_sched_log (day, slot, at, sent) VALUES (?, ?, ?, 0)").bind(day, s.id, now).run();
+    if (!claim.meta || !claim.meta.changes) continue;
+    const msg = { title: msg0.t, body: msg0.b, url: msg0.go ? "./?go=" + msg0.go : "./", tag: "promo" };
+    const r = await promoSendAll(env, msg, s.seg, now);
+    await env.DB.batch([
+      env.DB.prepare("UPDATE promo_sched_log SET sent = ? WHERE day = ? AND slot = ?").bind(r.sent, day, s.id),
+      logStmt(env, "الجدول", "promo_push", msg.title, { total: r.total, body: msg.body, go: msg0.go, seg: s.seg, auto: true, slot: s.id }),
+    ]);
+    fired++;
+  }
+  if (Math.random() < 0.05) await env.DB.prepare("DELETE FROM promo_sched_log WHERE at < ?").bind(now - 40 * 864e5).run().catch(() => {});
+  return fired;
+}
 // تذكير السلة التلقائي: الإعداد في app_settings (مطفي افتراضياً)، والتأخير بالساعات (افتراضي ٣)
 async function cartRemindSettings(env) {
   try {
@@ -3382,6 +3496,7 @@ async function ensureOperations(env) {
     "CREATE TABLE IF NOT EXISTS order_times(no INTEGER PRIMARY KEY,ready INTEGER,accepted INTEGER,onway INTEGER,delivered INTEGER)",
     "CREATE TABLE IF NOT EXISTS app_settings(k TEXT PRIMARY KEY,v TEXT NOT NULL)",
     "CREATE TABLE IF NOT EXISTS late_alerts(no INTEGER PRIMARY KEY,at INTEGER NOT NULL)",
+    "CREATE TABLE IF NOT EXISTS promo_sched_log(day TEXT NOT NULL,slot TEXT NOT NULL,at INTEGER NOT NULL,sent INTEGER NOT NULL DEFAULT 0,PRIMARY KEY(day,slot))",
     "CREATE TABLE IF NOT EXISTS collection_changes(id INTEGER PRIMARY KEY AUTOINCREMENT,request_id TEXT UNIQUE NOT NULL,no INTEGER NOT NULL,at INTEGER NOT NULL,who TEXT NOT NULL,note TEXT NOT NULL,before_json TEXT NOT NULL,after_json TEXT NOT NULL)",
     "CREATE TABLE IF NOT EXISTS day_closures(day TEXT PRIMARY KEY,at INTEGER NOT NULL,who TEXT NOT NULL,expected INTEGER NOT NULL,actual INTEGER NOT NULL,cash_total INTEGER NOT NULL,card_total INTEGER NOT NULL,wallet_total INTEGER NOT NULL,sales INTEGER NOT NULL,orders INTEGER NOT NULL,note TEXT NOT NULL)",
     "CREATE TABLE IF NOT EXISTS prep_orders(no INTEGER PRIMARY KEY,stage TEXT NOT NULL CHECK(stage IN ('preparing','ready')),checks TEXT NOT NULL,updated INTEGER NOT NULL,who TEXT NOT NULL,version INTEGER NOT NULL)",
@@ -3536,6 +3651,25 @@ async function operationsRoute(env,path,body,who,role,later=(p)=>p){
     return {ok:true,sent,tried:list.length,total,seg,next:more?last:null};
   }
   // عدد المشتركين بكل شريحة + إعداد تذكير السلة التلقائي (remind: {on, hours})
+  // جدول إشعارات العروض اليومي: قراءة/حفظ (المالك والمدير)، و{test:"<خانة>"} يجرّب رسالة اليوم على أجهزة الإدارة بس
+  if(path==='/admin/promo-sched'){
+    if(!['owner','admin','manager'].includes(role))return fail('forbidden',403);
+    if(body.save&&typeof body.save==='object'){
+      const c=promoSchedClean(body.save);
+      if(!c.slots.length)return fail('bad_request');
+      if(c.on&&c.slots.some(s=>!s.msgs.length))return fail('no_messages');
+      await env.DB.batch([P("INSERT INTO app_settings(k,v) VALUES('promo_sched',?) ON CONFLICT(k) DO UPDATE SET v=excluded.v",JSON.stringify(c)),logStmt(env,who,'promo_sched','',{on:c.on,slots:c.slots.map(s=>s.at+' ('+s.msgs.length+')')})]);
+    }
+    const st=await promoSchedGet(env);
+    if(body.test){
+      const i=st.slots.findIndex(s=>s.id===String(body.test)),m=i>=0?promoSchedPick(st.slots[i],i,Date.now()):null;
+      if(!m)return fail('bad_request');
+      return {ok:true,test:true,msg:m,sent:await notifyRole(env,'admin',null,{title:m.t,body:m.b,url:m.go?'./?go='+m.go:'./',tag:'promo'})};
+    }
+    const now=Date.now(),day=riyadhDateAt(now);
+    const log=((await P("SELECT slot,at,sent FROM promo_sched_log WHERE day=?",day).all()).results)||[];
+    return {ok:true,sched:st,today:st.slots.map((s,i)=>{const m=promoSchedPick(s,i,now),l=log.find(x=>x.slot===s.id);return {id:s.id,at:s.at,msg:m,sentAt:l?l.at:null,sent:l?l.sent:null};}),cron:PROMO_CRON};
+  }
   if(path==='/admin/promo-segs'){
     if(!['owner','admin','manager'].includes(role))return fail('forbidden',403);
     if(body.remind&&typeof body.remind==='object'){
