@@ -44,6 +44,7 @@ const TYPES = { html: 'text/html', json: 'application/json', js: 'text/javascrip
     out[ids[i]] = file + '?v=' + crypto.createHash('sha1').update(buf).digest('hex').slice(0, 8);
   }
   const dp = path.join(ROOT, 'data.json'), d = JSON.parse(fs.readFileSync(dp, 'utf8'));
+  if (d.store.pinBan && d.store.pinBan.id && d.store.pinBan.img) out[d.store.pinBan.id] = d.store.pinBan.img; // البنر الثابت صورته جاهزة (مو من الدوّار)
   d.store.app = d.store.app || {}; d.store.app.banImg = out;
   fs.writeFileSync(dp, JSON.stringify(d));
   console.log(JSON.stringify(out));
