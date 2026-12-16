@@ -63,7 +63,7 @@ await tick(at('2026-12-15', '11:32'));
 ok(sent() === 3 && calls[0].aps.alert.title !== first, 'بكرة نفس الخانة برسالة ثانية: «' + first + '» ← «' + calls[0].aps.alert.title + '»');
 // ٧ أيام: ما تتكرر الرسالة بنفس الخانة
 const seen = new Set();
-for (let d = 16; d <= 22; d++) { calls.length = 0; await tick(at('2026-12-' + d, '11:31')); if (calls[0]) seen.add(calls[0].aps.alert.title); }
+for (let d = 16; d <= 22; d++) { calls.length = 0; sq.exec("DELETE FROM alog WHERE act='promo_push'"); /* السجل بوقت الجهاز الحقيقي: بدون مسحه يشتغل الحد اليومي على الأيام المحاكاة */ await tick(at('2026-12-' + d, '11:31')); if (calls[0]) seen.add(calls[0].aps.alert.title); }
 ok(seen.size === 7, '٧ أيام = ٧ رسائل مختلفة في الخانة الأولى: ' + seen.size);
 // تأخر الكرون أكثر من ساعة: نتخطى (ما نرسل إشعار متأخر)
 calls.length = 0; await tick(at('2026-12-23', '12:40'));
