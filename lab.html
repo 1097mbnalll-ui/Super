@@ -1,0 +1,28 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>صفحة التجربة · متاجر أحد</title>
+<link rel="icon" href="icon-512.png"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@500;700;800&display=swap" media="print" onload="this.media='all'">
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;min-height:100vh;background:#0F4D3F;color:#14312A;font:500 17px/1.6 Tajawal,Tahoma,sans-serif}
+main{max-width:520px;margin:0 auto;padding:max(28px,env(safe-area-inset-top)) 16px 40px}header{display:flex;align-items:center;gap:12px;color:#fff;margin-bottom:20px}header img{width:52px;height:52px;border-radius:50%;background:#FBF4E6}h1{margin:0;font:400 30px/1.1 Lalezar,Tahoma,sans-serif}header p{margin:4px 0 0;font-size:15px;line-height:1.4;color:#CFE5DC}
+.c{background:#FFFDF7;border-radius:18px;padding:18px;margin-bottom:14px}h2{margin:0;font:400 25px/1.2 Lalezar,Tahoma,sans-serif}.c p{margin:6px 0 0}
+label{display:block;font-weight:700}input{display:block;width:100%;height:54px;margin-top:6px;border:2px solid #B9C9C1;border-radius:12px;background:#fff;color:#14312A;font:700 22px/1 Tajawal,sans-serif;text-align:center;letter-spacing:4px}
+button,.b{display:block;width:100%;margin-top:14px;min-height:54px;padding:14px;border:0;border-radius:12px;background:#0F4D3F;color:#fff;font:800 18px/1.4 Tajawal,Tahoma,sans-serif;text-align:center;text-decoration:none;cursor:pointer}.b{background:#FFD23F;color:#14312A}button:disabled{opacity:.6}:focus-visible{outline:3px solid #E46A12;outline-offset:2px}
+.f img{display:block;width:100%;height:230px;object-fit:cover;object-position:top;border-radius:12px;margin-bottom:14px}.n{font-size:15px;line-height:1.6;color:#CFE5DC;margin:0 4px}#out{background:none;border:2px solid #4F8B7B}#err{color:#A32B12;font-weight:700}
+</style></head><body><main><header><img src="logo-cut.webp" alt=""><div><h1>صفحة التجربة</h1><p>الميزات الجديدة قبل ما تنزل للزباين</p></div></header>
+<form class="c" id="login" hidden><label for="pin">كلمة السر حقتك<input id="pin" type="password" inputmode="numeric" maxlength="12" autocomplete="current-password" required></label><button id="go">دخول</button><p id="err" role="alert"></p></form>
+<section id="in" hidden><div id="list"></div><p class="n">جرّبها على راحتك، والزباين ما يشوفونها. انتبه: لو أرسلت طلب وأنت تجرّب ينزل طلب حقيقي للمحل. إذا عجبتك قل لي «انشرها للكل».</p><button id="out">إنهاء التجربة على هذا الجهاز</button></section></main>
+<script>
+(function(){var $=function(i){return document.getElementById(i)},K="ohod-lab",D=fetch("data.json",{cache:"no-cache"}).then(function(r){return r.json()});
+function get(){try{return localStorage.getItem(K)==="1"}catch(e){return false}}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+function show(){var on=get();$("login").hidden=on;$("in").hidden=!on;if(!on){$("pin").focus();return}
+ D.then(function(d){var L=d.store.labs||[],b=$("list");b.textContent="";if(!L.length){var c=el("div","c");c.append(el("h2","","ما فيه شي تحت التجربة"),el("p","","أول ما تنزل ميزة جديدة تطلع لك هنا."));b.append(c)}
+  L.forEach(function(x){var c=el("div","c f");if(x.img){var i=el("img");i.src=x.img;i.alt="";c.append(i)}c.append(el("h2","",x.name),el("p","",x.note||""));var a=el("a","b","جرّبها الحين");a.href="./";c.append(a);b.append(c)})
+ }).catch(function(){$("list").textContent="";var c=el("div","c");c.append(el("p","","ما قدرنا نحمّل الميزات. تأكد من النت وحدّث الصفحة."));$("list").append(c)})}
+$("login").onsubmit=function(e){e.preventDefault();var b=$("go");b.disabled=true;$("err").textContent="";
+ var v=$("pin").value.trim().replace(/[٠-٩]/g,function(c){return c.charCodeAt(0)-1632});
+ D.then(function(d){return fetch(d.store.api+"/enter",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({pin:v})})}).then(function(r){return r.json().then(function(j){j.st=r.status;return j})}).then(function(j){b.disabled=false;
+  var r=j.ok&&j.go==="admin";
+  if(r){$("pin").value="";try{localStorage.setItem(K,"1")}catch(x){}if(!get()){$("err").textContent="المتصفح مانع الحفظ. افتح الصفحة من نافذة عادية مو خاصة.";return}show()}
+  else $("err").textContent=j.ok?"هالصفحة للمالك بس.":j.st===429?"محاولات كثيرة. انتظر شوي وجرّب.":j.st===401?"كلمة السر غلط.":"صار خطأ. جرّب بعد شوي."}).catch(function(){b.disabled=false;$("err").textContent="ما وصلنا للخادم. تأكد من النت."})};
+$("out").onclick=function(){try{localStorage.removeItem(K)}catch(e){}show()};show()})();
+</script></body></html>

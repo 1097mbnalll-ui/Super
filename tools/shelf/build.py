@@ -87,7 +87,7 @@ if __name__ == '__main__':
     for f in os.listdir(os.path.join(ROOT, 'sh')):
         if f not in want: os.remove(os.path.join(ROOT, 'sh', f))
     with Pool() as p: p.map(cut, jobs, chunksize=6)
-    old = d['store'].get('shelf') or {}; d['store']['shelf'] = {'until': old.get('until') or CFG['until'], 'aisles': aisles}
+    old = d['store'].get('shelf') or {}; d['store']['shelf'] = {**({'until': old['until']} if old.get('until') else {}), 'aisles': aisles}
     lay = d['store'].setdefault('layout', [])
     if not any(x['id'] == 'shelf' for x in lay): lay.insert(0, {'id': 'shelf', 'on': True})
     open(DATA, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, separators=(',', ':')))

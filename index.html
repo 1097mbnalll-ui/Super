@@ -1177,6 +1177,7 @@ body[data-screen="home"],body[data-screen="cats"],body[data-screen="search"]{bac
 .kq-cats.krow{gap:8px}.kq-cats.krow .kq-cat{flex:0 0 58px;font-size:10.5px;gap:4px;line-height:1.25}.kq-cats.krow .kq-cat .tile{border-radius:14px}
 html.zs body{zoom:.86}
 /* رفوف المحل */
+.labbar{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:12px;padding:9px 14px;border-radius:12px;background:#14312A;color:#fff;text-decoration:none;font-size:14px;line-height:1.4}.labbar b{color:#FFD23F}
 .rfc{display:block;width:100%;padding:0;border:0;border-radius:20px;overflow:hidden;background:#0F4D3F;box-shadow:0 10px 22px rgba(10,40,32,.24);text-align:start;font-family:Tajawal,Tahoma,sans-serif;cursor:pointer;margin:12px 0 16px}
 .rfc-h{display:flex;align-items:center;gap:10px;padding:13px 16px 12px;color:#fff}.rfc-h>span:first-child{flex:1;min-width:0}.rfc-h b{display:block;font:400 26px/1 Lalezar,Tahoma,sans-serif}.rfc-h small{display:block;font-size:14px;font-weight:700;line-height:1.25;color:#CFE5DC;margin-top:5px}
 .rfc-g{flex:none;height:42px;padding:0 14px;border-radius:12px;background:#FFD23F;color:#14312A;font-weight:800;font-size:16px;display:flex;align-items:center;gap:4px}.rfc-g svg.i{width:18px;height:18px}
@@ -2302,7 +2303,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
     updateCheckoutTotals();
   }
   setInterval(function(){ if (OFFER && !offerLive()) offerDrop(); else if (offerLive()) offerUi(); }, 60000);
-  function evAdd(kind, id){ var m = EV[kind]; m[id] = (m[id] || 0) + 1; if (kind === "c" && (screen === "shelf" || (screen === "product" && stack[stack.length - 1] === "shelf"))) { m._shelf = (m._shelf || 0) + 1; shMark(id); } }
+  function evAdd(kind, id){ var m = EV[kind]; m[id] = (m[id] || 0) + 1; if (kind === "c" && !inTrial("shelf") && (screen === "shelf" || (screen === "product" && stack[stack.length - 1] === "shelf"))) { m._shelf = (m._shelf || 0) + 1; shMark(id); } }
   document.addEventListener("visibilitychange", function(){ if (document.hidden) evFlush(); });
   window.addEventListener("pagehide", evFlush);
   setInterval(function(){ if (EV.s.length || Object.keys(EV.v).length > 20) evFlush(); }, 120000);
@@ -3411,8 +3412,14 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
      العدّ في st_view بمعرّفات: _shelf (فتحات وإضافات للسلة) و_shelf_o (طلبات فيها شي منها). */
   var SHN = 27, SHI = 0, SHY = {}, SHCOLD = { drinks: 1, dairy: 1, juice: 1, cheese: 1 };
   var SHSHORT = { drinks: ["المشروبات", "Drinks"], dairy: ["الألبان", "Dairy"], snacks: ["البطاطس", "Snacks"], pantry: ["الغذائية", "Pantry"], biscuits: ["البسكويت", "Biscuits"], sweets: ["الحلويات", "Sweets"], juice: ["العصائر", "Juice"], cheese: ["الأجبان", "Cheese"] };
+  /* ---------- «صفحة التجربة» (المالك ٢١ ديسمبر ٢٠٢٦): الميزة الجديدة تنزل مخفية، وتطلع للي دخل lab.html برقمه السري بس (ohod-lab بجهازه).
+     store.labs = [{id, name, note, go}]: اللي فيها = تحت التجربة. النشر للكل = شيلها من القائمة. القفل بالواجهة، فلا تحط فيها شي سري. */
+  function labOn(){ try { return !EMBED && localStorage.getItem("ohod-lab") === "1"; } catch(e){ return false; } }
+  function inTrial(id){ return (S.labs || []).some(function(x){ return x && x.id === id; }); }
+  function labBar(){ return labOn() && (S.labs || []).length ? '<div class="wrap"><a class="labbar" href="lab.html"><b>وضع التجربة</b><span>أنت بس تشوف الميزات الجديدة</span></a></div>' : ''; }
   function shAisles(){
-    var H = S.shelf; if (EMBED || !H || H.off || !Array.isArray(H.aisles) || (H.until && Date.now() > Date.parse(H.until))) return [];
+    if (inTrial("shelf") && !labOn()) return [];
+    var H = S.shelf; if (EMBED || !H || H.off || !Array.isArray(H.aisles) || (H.until && !inTrial("shelf") && Date.now() > Date.parse(H.until))) return [];
     return H.aisles.map(function(a){ var l = (a.ids || []).map(byId).filter(function(p){ return p && avail(p) && !soonP(p) && Number(p.price) > 0; }); return { c: catOf(a.id), l: l.slice(0, Math.min(SHN, l.length - l.length % 3)) }; })
       .filter(function(a){ return a.c && a.l.length >= 9; });
   }
@@ -3421,7 +3428,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
     var A = shAisles(); if (A.length < 4) return "";
     var l = ["drinks", "snacks", "sweets", "dairy"].map(function(id){ var a = A.filter(function(x){ return x.c.id === id; })[0]; return a && a.l.filter(function(p){ return !/مياه|ماء/.test(p.name); })[0]; }).filter(Boolean);
     if (l.length < 4) l = A.slice(0, 4).map(function(a){ return a.l[0]; });
-    return '<div class="wrap"><button type="button" class="rfc" data-nav="shelf"><span class="rfc-h"><span><b>' + tr("رفوف المحل", "Store shelves") + '</b><small>' + tr("تمشّى بين الأكثر مبيعاً في كل قسم", "Walk through the best sellers") + '</small></span><span class="rfc-g">' + tr("ادخل", "Enter") + ic("fwd") + '</span></span>' +
+    return (inTrial("shelf") ? labBar() : "") + '<div class="wrap"><button type="button" class="rfc" data-nav="shelf"><span class="rfc-h"><span><b>' + tr("رفوف المحل", "Store shelves") + '</b><small>' + tr("تمشّى بين الأكثر مبيعاً في كل قسم", "Walk through the best sellers") + '</small></span><span class="rfc-g">' + tr("ادخل", "Enter") + ic("fwd") + '</span></span>' +
       '<span class="rfc-r p">' + l.map(function(p){ return '<span class="rfi">' + shImg(p) + '</span>'; }).join("") + '</span><span class="rfc-r t">' + l.map(function(p){ return '<span><span class="rfc-t' + (onSale(p) ? ' of' : '') + '">' + num(p.price) + ' ر.س' + (onSale(p) ? '<s>' + num(p.old) + '</s>' : '') + '</span></span>'; }).join("") + '</span></button></div>';
   }
   function shTag(p){
@@ -4300,7 +4307,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
     if (stack.length !== ystack.length) ystack = stack.map(function(){ return 0; });
     if (s === "checkout" && !totals().any) s = "cart";
     if (s === "checkout") EV.co = 1;
-    if (s === "shelf" && !back && from !== "shelf") { SHI = 0; SHY = {}; evAdd("v", "_shelf"); }
+    if (s === "shelf" && !back && from !== "shelf") { SHI = 0; SHY = {}; if (!inTrial("shelf")) evAdd("v", "_shelf"); }
     var go3 = function(){ screen = s; render(); window.scrollTo(0, NATIVE && back ? y : 0); };
     var tabs = { home: 1, cats: 1, cart: 1, more: 1 };
     if (NATIVE && s !== from && document.startViewTransition) {
