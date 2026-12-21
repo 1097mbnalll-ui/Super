@@ -22,7 +22,7 @@ import json,os,sys
 d=json.load(open('data.json'));miss=[p['id'] for p in d['products'] if isinstance(p.get('img'),str) and p['img'].startswith('p/') and not os.path.exists(p['img'])]
 if miss: print('    مفقودة:',len(miss),miss[:5]); sys.exit(1)
 PY
-for f in tools/daily/*.py tools/photos/process.py; do python3 -m py_compile "$f" 2>/dev/null || bad "بايثون خربان: $f"; done; ok "سكربتات بايثون تنترجم"
+for f in tools/daily/*.py tools/photos/process.py tools/shelf/build.py; do python3 -m py_compile "$f" 2>/dev/null || bad "بايثون خربان: $f"; done; ok "سكربتات بايثون تنترجم"
 
 echo "## ٢) الأمان"
 if git grep -nIE '(ghp_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,}|sk-[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----[A-Za-z0-9+/=]{40,}|xox[bp]-[0-9A-Za-z-]{20,}|AIza[0-9A-Za-z_-]{35})' -- . ':!*.webp' ':!*.png' ':!*.jpg' >"$OUT/sec"; then bad "فيه مفتاح أو سر في المستودع (عام!)"; head -5 "$OUT/sec" | sed 's/^/    /'; else ok "ما فيه مفاتيح أو أسرار في المستودع"; fi

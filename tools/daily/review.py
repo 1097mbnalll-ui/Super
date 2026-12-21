@@ -1,7 +1,7 @@
 """مراجعة «التحديث اليومي» الشاملة (قرار المالك ١٣ نوفمبر ٢٠٢٦): تقرير بالعربي عن حالة data.json.
 الاستخدام: python3 tools/daily/review.py data.json
 ما يغيّر شي، يقرأ بس. الأرقام تنعرض للمالك، وأي تعديل يحتاج موافقته و«نزّله»."""
-import sys, json, os, re
+import sys, json, os, re, datetime
 from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -58,6 +58,15 @@ for pid, v in shelf.items():
     if not p.get('stock'): warn.append(f"عرض رف ومنتجه نافد: {p['name']}")
 big = [p for p in sale if (float(p['old']) - float(p['price'])) / float(p['old']) > 0.5]
 if big: warn.append(f'{len(big)} خصم فوق ٥٠٪ (تأكد إنه صحيح): ' + '، '.join(f"{p['name']} {p['old']}→{p['price']}" for p in big[:5]))
+
+# ٤) رفوف المحل (store.shelf): كل ممر ما يقل عن ٢٥ منتج متوفر بصورته
+sh = d['store'].get('shelf')
+if sh and not sh.get('off') and datetime.datetime.now(datetime.timezone.utc) < datetime.datetime.fromisoformat(sh['until']):
+    root = os.path.dirname(os.path.abspath(sys.argv[1]))
+    for a in sh['aisles']:
+        ok = [i for i in a['ids'] if by.get(i) and by[i].get('stock') and os.path.exists(os.path.join(root, 'sh', i + '.webp'))]
+        if len(ok) < 25: warn.append(f"رفوف المحل: ممر {a['id']} فيه {len(ok)} منتج بس (الحد ٢٥)، شغّل tools/shelf/build.py")
+    say(f"- رفوف المحل: {len(sh['aisles'])} ممرات، تنتهي {sh['until'][:10]}")
 
 print('\n'.join(out))
 print('## تنبيهات' + ('' if warn else '\n- ما فيه تنبيهات ✓'))
