@@ -139,6 +139,7 @@ export default {
       // قفل تطبيق الآيفون لين الإطلاق الرسمي (المالك ١٨ نوفمبر ٢٠٢٦، store.app.launch.at): نسخة 1.2 أصلية وما يوصلها قفل الموقع، فالخادم يرفض طلباتها لين الموعد. الموقع شغّال عادي
       { const L = data && data.store && data.store.app && data.store.app.launch, at = L && L.at ? Date.parse(L.at) : 0;
         if (at && Date.now() < at && /^(capacitor|ionic):\/\/|^https?:\/\/localhost(:\d+)?$/.test(origin)) return reply(403, { ok: false, code: "closed", msg: String(L.msg || "") }); }
+      if (toOf(body.to) === false) return reply(400, { ok: false, code: "bad_to" });
       const priced = priceOrder(data, body);
       if (priced.error) return reply(400, { ok: false, code: priced.error, id: priced.id, max: priced.max, min: priced.min });
       // منطقة التوصيل: لو المحل حدد أقصى مسافة
@@ -569,7 +570,7 @@ export default {
         const rs = { results: await driverOrderRows(env, since) };
         const team = await staffList(env, "driver");
         const nm = staffNames(team);
-        const orders = await enrichOperations(env, (rs.results || []).map((r) => { const d = JSON.parse(r.data), needCode = DELIVERY_CODE && !!d.dc; delete d.dc; return { ...d, needCode, no: "#" + (1000 + r.no), created: r.created, updated: r.updated, status: r.status, drv: r.drv || "", drvName: r.drv ? nm[r.drv] || "" : "" }; }));
+        const orders = await enrichOperations(env, (rs.results || []).map((r) => { const d = JSON.parse(r.data), needCode = DELIVERY_CODE && !!d.dc; delete d.dc; if (d.to) { d.buyer = { name: d.name || "", phone: d.phone || "" }; d.name = d.to.name; d.phone = d.to.phone; delete d.to; } return { ...d, needCode, no: "#" + (1000 + r.no), created: r.created, updated: r.updated, status: r.status, drv: r.drv || "", drvName: r.drv ? nm[r.drv] || "" : "" }; }));
         const offs = (await env.DB.prepare("SELECT id, no, line_id, to_id, state, created FROM sub_offers WHERE created > ? ORDER BY id").bind(since).all()).results || [];
         const subMap = {}; for (const o of offs) (subMap["#" + (1000 + o.no)] ||= []).push({ id: o.id, line: o.line_id, to: o.to_id, state: o.state, at: o.created });
         for (const o of orders) if (subMap[o.no]) o.subs = subMap[o.no];
@@ -1389,8 +1390,16 @@ function viaOf(origin, ua, hint) {
   if (/^(capacitor|ionic):\/\//.test(origin) || /^https?:\/\/localhost(:\d+)?$/.test(origin) || hint === "app") return android ? "android_app" : "ios_app";
   return ios ? "site_iphone" : android ? "site_android" : "site_pc";
 }
+// «اطلب لأهلك»: اللي بيستلم الطلب (اسم وجوال ورسالة). null = ما فيه، false = ناقص أو غلط
+function toOf(x) {
+  if (x == null) return null;
+  const clean = (v, n) => String(v || "").replace(/[<>\u0000-\u0009\u000b-\u001f]/g, "").trim().slice(0, n), name = clean(x.name, 40), phone = normPhone(x.phone);
+  return name && phone ? { name, phone, msg: clean(x.msg, 120) } : false;
+}
 function orderRecord(o, body) {
+  const to = toOf(body.to);
   return {
+    ...(to ? { to } : {}),
     lines: o.lines.map((l) => ({ id: l.p.id, name: l.p.name, unit: l.p.unit, qty: l.qty, price: l.price, regularPrice: Math.max(Number(l.price), Number(l.p.price)||0, Number(l.p.old)||0), tag: l.tag || "", ...(l.p.per ? { per: l.p.per } : {}) })),
     subtotal: o.subtotal, fee: o.fee, ...(o.gift > 0 ? { gift: o.gift } : {}), ...(o.promo ? { promo: o.promo, promoAmt: o.promoAmt, promoRule: o.promoRule } : {}), total: o.total, count: o.count, phone: o.phone,
     name: String(body.name || "").slice(0, 60), details: String(body.details || "").slice(0, 200), note: noteOf(body, o.free),
@@ -1441,7 +1450,7 @@ async function dbInsertOrder(env, rec, need, now, force, log, opt = {}) {
 // تفاصيل الزبون (الجوال والعنوان) تنمسح بعد المدة، والطلب نفسه وأرقامه تبقى دايم
 async function cleanupOld(env, keepDays) {
   const keep = Math.min(730, Math.max(7, Math.floor(Number(keepDays) || 90)));
-  await env.DB.prepare("UPDATE orders SET phone = '', anon = 1, data = json_set(json_remove(data, '$.name', '$.details', '$.note', '$.lat', '$.lng', '$.map'), '$.phone', '') WHERE anon = 0 AND created < ? AND status IN ('delivered','canceled')")
+  await env.DB.prepare("UPDATE orders SET phone = '', anon = 1, data = json_set(json_remove(data, '$.name', '$.details', '$.note', '$.lat', '$.lng', '$.map', '$.to'), '$.phone', '') WHERE anon = 0 AND created < ? AND status IN ('delivered','canceled')")
     .bind(Date.now() - keep * 864e5).run();
 }
 async function changeStatus(env, n, st, now = Date.now(), who = "", actor = null) {
@@ -1870,6 +1879,7 @@ function orderText(data, o, body, orderNo) {
     "",
     `📞 الجوال: ${esc(o.phone)}`,
     body.name ? `الاسم: ${esc(String(body.name).slice(0, 60))}` : null,
+    toOf(body.to) ? `🎁 يوصل لـ: ${esc(toOf(body.to).name)} · ${esc(toOf(body.to).phone)}${toOf(body.to).msg ? `\nرسالة مع الطلب: «${esc(toOf(body.to).msg)}»` : ""}` : null,
     `📍 الموقع: ${mapsUrl(body.lat, body.lng)}`,
     body.details ? `🏠 تفاصيل البيت: ${esc(String(body.details).slice(0, 200))}` : null,
     note ? `📝 ملاحظات: ${esc(note)}` : null,
@@ -2030,7 +2040,7 @@ async function saveToGitHub(env, file, text, message, baseVersion) {
 
 function asciiDigits(value) { return String(value??'').replace(/[٠-٩۰-۹]/g,c=>String(c.charCodeAt(0)-(c<='٩'?0x660:0x6f0))); }
 async function checkoutFingerprint(body) {
-  return dataVersion({items:body.items||{},phone:normPhone(body.phone),pay:body.pay==='card'?'card':'cash',name:String(body.name||''),details:String(body.details||''),note:String(body.note||''),sub:body.sub||'call',promo:normCode(body.promo),lat:Number(body.lat),lng:Number(body.lng),wallet:moneyCents(body.walletAmount||0),...(freeText(body.free)?{free:freeText(body.free)}:{})});
+  return dataVersion({items:body.items||{},phone:normPhone(body.phone),pay:body.pay==='card'?'card':'cash',name:String(body.name||''),details:String(body.details||''),note:String(body.note||''),sub:body.sub||'call',promo:normCode(body.promo),lat:Number(body.lat),lng:Number(body.lng),wallet:moneyCents(body.walletAmount||0),...(freeText(body.free)?{free:freeText(body.free)}:{}),...(toOf(body.to)?{to:toOf(body.to)}:{})});
 }
 async function checkoutResult(env, checkout) {
   const old=await env.DB.prepare('SELECT k.fingerprint,o.no,o.total FROM checkout_keys k JOIN orders o ON o.no=k.no WHERE k.request_id=?').bind(checkout.id).first();
@@ -3775,7 +3785,7 @@ async function operationsRoute(env,path,body,who,role,later=(p)=>p){
     const rows=(await P("SELECT o.no,o.status,o.created,o.updated AS order_updated,o.data,p.stage,p.checks,p.updated,p.who,p.version FROM orders o LEFT JOIN prep_orders p ON p.no=o.no WHERE o.status IN ('new','accepted') ORDER BY o.created").all()).results||[];
     const nos=rows.map(r=>r.no),offs=nos.length?((await P('SELECT id,no,line_id,to_id,state,created,answered FROM sub_offers WHERE no IN ('+nos.map(()=>'?').join(',')+') ORDER BY id',...nos).all()).results||[]):[],om={};for(const x of offs)(om[x.no]||=[]).push({id:x.id,line:x.line_id,to:x.to_id,state:x.state,at:x.answered||x.created});
     const lm=(await prepSettings(env)).lateMin;
-    return {ok:true,lateMin:lm,orders:rows.map(r=>{const d=safeJson(r.data);return {no:'#'+(1000+r.no),status:r.status,created:r.created,orderUpdated:r.order_updated,stage:r.stage||'waiting',checks:safeJson(r.checks||'{}'),version:r.version||0,who:r.who||'',updated:r.updated,lines:(d.lines||[]).map((l,i)=>({key:String(i),id:l.id,name:l.name,unit:l.unit,qty:l.qty,price:round2(Number(l.price)||0),sum:round2((Number(l.price)||0)*(Number(l.qty)||0))})),phone:d.phone||'',pedits:d.pedits||[],total:round2(Number(d.total)||0),fee:round2(Number(d.fee)||0),pay:d.pay||'',note:d.note||'',free:d.free||'',sub:d.sub||'call',subs:om[r.no]||[]};})};
+    return {ok:true,lateMin:lm,orders:rows.map(r=>{const d=safeJson(r.data);return {no:'#'+(1000+r.no),status:r.status,created:r.created,orderUpdated:r.order_updated,stage:r.stage||'waiting',checks:safeJson(r.checks||'{}'),version:r.version||0,who:r.who||'',updated:r.updated,lines:(d.lines||[]).map((l,i)=>({key:String(i),id:l.id,name:l.name,unit:l.unit,qty:l.qty,price:round2(Number(l.price)||0),sum:round2((Number(l.price)||0)*(Number(l.qty)||0))})),phone:d.phone||'',...(d.to&&d.to.msg?{to:{msg:d.to.msg,by:d.name||''}}:{}),pedits:d.pedits||[],total:round2(Number(d.total)||0),fee:round2(Number(d.fee)||0),pay:d.pay||'',note:d.note||'',free:d.free||'',sub:d.sub||'call',subs:om[r.no]||[]};})};
   }
   // أوقات الطلبات: كم أخذ التجهيز، وكم انتظر لين المندوب استلمه وطلع، وكم أخذ التوصيل (المالك والمدير)
   if(path==='/admin/order-times'){
