@@ -145,12 +145,12 @@ s.was{font-family:var(--body);font-weight:400;font-size:12px;color:var(--muted)}
 .nav button i{width:4px;height:4px;border-radius:50%}
 .nav button[aria-current="page"] i{background:transparent}
 .nav .count{position:absolute;top:0;left:calc(50% - 22px);min-width:18px;height:18px;border-radius:9px;background:var(--pink);color:#fff;font-size:10.5px;display:grid;place-items:center;padding:0 4px}
-.cartbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(80px + var(--sa-bottom));z-index:19;width:min(480px,calc(100% - 40px));height:52px;border-radius:26px;background:var(--teal);color:#fff;border:0;display:flex;align-items:center;justify-content:space-between;padding:0 8px 0 18px;box-shadow:0 10px 24px rgba(14,159,123,.35);cursor:pointer;font-family:var(--body)}
+.cartbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(88px + var(--sa-bottom));z-index:19;width:min(480px,calc(100% - 40px));height:52px;border-radius:26px;background:var(--teal);color:#fff;border:0;display:flex;align-items:center;justify-content:space-between;padding:0 8px 0 18px;box-shadow:0 10px 24px rgba(14,159,123,.35);cursor:pointer;font-family:var(--body)}
 .cartbar .l{display:flex;align-items:center;gap:10px;text-align:right}
 .cartbar .n{width:36px;height:36px;border-radius:50%;background:#fff;color:var(--teal-deep);display:grid;place-items:center;font-family:var(--display);font-weight:700}
 .cartbar b{font-family:var(--display);font-size:12.5px;display:block}
 .cartbar span{font-size:10px;color:#D8F3EA}
-.cartbar .tot{font-family:var(--display);font-weight:700;font-size:14px}
+.cartbar .tot{font-family:var(--display);font-weight:700;font-size:14px;color:#fff;display:grid;justify-items:center;line-height:1.25}.cartbar .tot .sarw{font-size:inherit;color:inherit}.cartbar .tot small{font-size:9.5px;font-weight:500;color:#fff}
 
 /* sub screens */
 .topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px}
@@ -197,13 +197,15 @@ s.was{font-family:var(--body);font-weight:400;font-size:12px;color:var(--muted)}
 .line .nm span{font-size:10.5px;color:var(--muted)}
 .line.off{opacity:.55}
 .ltag{display:inline-block;font-size:10px;font-weight:700;padding:1px 6px;border-radius:6px;margin-inline-start:6px;vertical-align:middle}
-.ltag.day{background:var(--sale);color:#fff}
+.ltag.day,.line .nm .ltag.day{background:var(--sale);color:#fff}
 .ltag.deal{background:var(--orange);color:var(--orange-ink)}
 .line .stepper{background:var(--ground);color:var(--ink)}
 .line .stepper button{background:var(--surface);color:var(--ink)}
+#emptyCart.ask{width:auto;padding:0 12px;background:var(--sale)!important;color:#fff!important;font:700 12px var(--display);white-space:nowrap}
 .darkbar{border-radius:18px;background:var(--ink);color:#fff;padding:11px 13px;display:grid;gap:10px}
 .darkbar .r{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:11.5px;font-weight:700}
-.darkbar .r span:last-child{font-size:10px;color:#8FB0A7;font-weight:400}
+.darkbar .r>span:last-child{font-size:10px;color:#8FB0A7;font-weight:400}
+.stafflink{border:0;background:none;color:var(--muted);font:inherit;font-size:12px;text-decoration:underline;padding:8px 12px;cursor:pointer}
 .darkbar .meter{background:rgba(255,255,255,.12)}
 .totals{display:grid;gap:8px}
 .totals div{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-2)}
@@ -1775,7 +1777,14 @@ body[data-screen="cart"] .empty b{color:#9AA3AC;font-weight:600;font-size:16px}
   .nav button{display:flex;align-items:center;gap:8px;padding:9px 18px;font-size:13.5px;border-radius:14px}
   .nav button i{display:none}
   .nav .count{top:2px;left:auto;inset-inline-start:30px}
-  .cartbar{top:22px;bottom:auto;left:auto;right:auto;transform:none;inset-inline-end:max(40px,calc((100vw - 1180px) / 2 + 40px));width:300px;height:48px;z-index:21}
+  .cartbar{bottom:24px;width:380px}
+  body:has(>#app>.cartbar){padding-bottom:110px}
+  .kq-nav button .count{top:-7px;left:auto;inset-inline-start:-10px}
+  /* اللي يمر تحت الشريط العلوي ما يطلع من فوقه وجوانبه */
+  html:not(.is-embed) body:not([data-screen="admin"]):not([data-screen="driver"]):not(.is-embed)::before{content:"";position:fixed;inset:0 0 auto;height:84px;background:var(--ground);z-index:11;pointer-events:none}
+  /* الماوس ما يسحب الصفوف: شريط تمرير رفيع */
+  .kq-cats.krow,.rail,.kq-chips .row,.kq-recent{scrollbar-width:thin;scrollbar-color:#D9CFC4 transparent}
+  .kq-cats.krow::-webkit-scrollbar{display:block;height:8px}
   .calm-top{border-radius:0 0 32px 32px;max-width:1180px;margin:0 auto}
   .calm-top .hdr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:center;gap:20px;padding-block:18px 6px}
   .calm-top .hdr .trackbar{grid-column:1/-1}
@@ -2065,7 +2074,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
   }
   function onSale(p){ return p.old && p.old > p.price; }
   // خانة التوصيل في الإجمالي: الرسوم، أو «مجاني» والسعر المشطوب قبله لو محدد
-  function feeCell(t){ return t.fee ? rial(t.fee) : (t.feeWas ? '<s class="was">' + num(t.feeWas) + '</s> ' : '') + '<b class="free">' + tr("مجاني", "Free") + '</b>'; }
+  function feeCell(t){ return !t.any ? '—' : t.fee ? rial(t.fee) : (t.feeWas ? '<s class="was">' + num(t.feeWas) + '</s> ' : '') + '<b class="free">' + tr("مجاني", "Free") + '</b>'; }
   // «هدية اعتذار» (١٢ نوفمبر ٢٠٢٦): خصم ٥ ريال لو المنتجات ٣٠ وفوق والزبون كتبها في الملاحظات، لين نهاية ١٥ نوفمبر. الخادم يطبقها مرة وحدة لكل جوال
   var GIFT = { amount: 5, min: 30, until: Date.UTC(2026, 10, 15, 21, 0) };
   function giftOf(s){ return /هدي[ةه]\s*(?:ال)?اعتذار/.test(String(form.note || "")) && Date.now() < GIFT.until && s >= GIFT.min ? GIFT.amount : 0; }
@@ -2390,7 +2399,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
   function freeCardHTML(){
     // «ما لقيت غرضك؟» (الافتتاح التجريبي): أي غرض مو موجود بالموقع يكتبه الزبون وينضاف للسلة كطلب بالكتابة
     if (!freeList && !freeEdit) return EMBED ? "" : '<button type="button" class="line fa-new" data-freenew><span class="plate" style="background:#EAF6EF;font-size:24px;display:grid;place-items:center">✍️</span><span class="nm"><b>' + tr("ما لقيت غرضك؟ اكتبه", "Can't find it? Write it") + '</b><span>' + tr("أي غرض مو موجود بالموقع، بالوزن أو العدد، ونجيبه لك", "Any item not listed, by weight or count") + '</span></span></button>';
-    return '<div class="line fa-line"><span class="plate" style="background:#EAF6EF;font-size:26px;display:grid;place-items:center">🥬</span><span class="nm"><b>' + tr("طلب بالكتابة", "Your written list") + '<span class="ltag day">' + tr("يتحدد سعره عند التجهيز", "Priced when prepared") + '</span></b>' +
+    return '<div class="line fa-line"><span class="plate" style="background:#EAF6EF;font-size:26px;display:grid;place-items:center">✍️</span><span class="nm"><b>' + tr("طلب بالكتابة", "Your written list") + '<span class="ltag day">' + tr("يتحدد سعره عند التجهيز", "Priced when prepared") + '</span></b>' +
       (freeEdit ? '<textarea id="cfText" rows="4" maxlength="' + FREE_MAX + '">' + esc(freeList) + '</textarea>' : '<span class="fa-text">' + esc(freeList) + '</span>') +
       '<span class="fa-acts">' + (freeEdit ? '<button type="button" class="btn btn-teal" data-freesave>' + tr("احفظ", "Save") + '</button>' : '<button type="button" class="btn btn-soft" data-freeedit>' + tr("عدّل", "Edit") + '</button>') +
       '<button type="button" class="btn btn-soft" data-freedel style="color:var(--sale)">' + tr("شيل", "Remove") + '</button></span></span></div>';
@@ -2596,13 +2605,14 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
   function multiEach(m){ return tr("الحبة بـ " + num(Math.round(m.price / m.n * 100) / 100), num(Math.round(m.price / m.n * 100) / 100) + " each"); }
   // منتج «قريباً» (منتج جديد بدون سعر، أو في قسم قريباً): ينشاف بدون سعر ولا إضافة
   function soonP(p){ return !!p && !avail(p) && (!!p.soon || catSoon(catOf(p.cat))); }
+  function nbu(t){ return String(t || "").replace(/(\d) (?=(?:مل|لتر|جم|كجم|حبة|ml|g|kg|L)(?:\s|$))/g, "$1\u00A0"); }
   function card(p, kind){
     var dd = daily(), isDaily = kind === "t", isDeal = kind === "d", mo = !kind && avail(p) ? multiOf(p) : null;
     var price = isDeal ? Number(DEAL.price || 0.95) : isDaily ? dd.price : p.price;
     var was = isDeal || isDaily ? p.price : (onSale(p) ? p.old : 0);
     var c = catOf(p.cat), inCart = cart[(kind ? kind + ":" : "") + p.id] || 0;
     if (soonP(p)) return '<article class="kq-card soonp" data-open="' + p.id + '"><div class="kq-img">' + (hasPic(p.img) ? imgTag(p.img, nm(p)) : phTag(p)) + '<span class="kq-badge soon">' + tr("قريباً", "Soon") + '</span></div>' +
-      '<div class="kq-price"><span class="kq-now soon">' + tr("قريباً", "Coming soon") + '</span></div><b class="kq-name">' + esc(nm(p)) + '</b></article>';
+      '<div class="kq-price"><span class="kq-now soon">' + tr("قريباً", "Coming soon") + '</span></div><b class="kq-name">' + esc(nbu(nm(p))) + '</b></article>';
     var badge = !avail(p) ? '<span class="kq-badge out">' + tr("نفد", "Sold out") + '</span>' :
       isDeal ? '<span class="kq-badge deal">' + ic("lock") + tr("بـ ", "") + num(price) + tr(" ر.س", " SAR") + '</span>' :
       isDaily ? '<span class="kq-badge">' + ic("flame") + tr("عرض اليوم", "Deal of the day") + '</span>' :
@@ -2617,19 +2627,19 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
       (avail(p) ? '<span class="ctl"><button class="add wide" type="button" data-gpick="' + esc(gq.id) + '" data-gpre="' + p.id + '">' + ic("plus") + tr("أضف", "Add") + '</button></span>' : '') + '</div>' +
       '<div class="kq-price must"><span class="kq-now sale">' + esc(grpLine(gq)) + '</span></div><span class="kq-was">' + tr("كانت " + (gq.w1 || "الحبة") + " بـ ", "Was ") + '<s>' + num(p.price) + '</s></span>' +
       (grpSave(gq) > 0 ? '<span class="kq-save">🔥 ' + tr("توفّر ", "Save ") + num(grpSave(gq)) + tr(" ر.س", " SAR") + '</span>' : '') +
-      '<b class="kq-name">' + esc(nm(p)) + '</b>' + (inCart ? '<span class="kq-size">' + num(inCart) + tr(" بالسلة", " in cart") + '</span>' : '') + '</article>';
+      '<b class="kq-name">' + esc(nbu(nm(p))) + '</b>' + (inCart ? '<span class="kq-size">' + num(inCart) + tr(" بالسلة", " in cart") + '</span>' : '') + '</article>';
     var mu = mo && mustOf(p);
     if (mu) return '<article class="kq-card must' + (avail(p) ? '' : ' out') + '" data-open="' + p.id + '"><div class="kq-img">' + pic + '<span class="kq-badge must">' + num(mu.n) + tr(" بـ ", " for ") + num(mu.price) + '</span>' + low + favBtn(p) + control(p, "") + '</div>' +
       '<div class="kq-price must"><span class="kq-now sale">' + esc(mustLine(p, mu)) + '</span></div><span class="kq-was">' + tr("كانت " + mustW(p, mu).one + " بـ ", "Was ") + '<s>' + num(p.price) + '</s></span>' +
       (mustSave(p, mu) > 0 ? '<span class="kq-save">🔥 ' + tr("توفّر ", "Save ") + num(mustSave(p, mu)) + tr(" ر.س", " SAR") + '</span>' : '') +
-      '<b class="kq-name">' + esc(nm(p)) + '</b>' + (inCart ? '<span class="kq-size">' + num(inCart) + tr(" بالسلة", " in cart") + '</span>' : '') + '</article>';
+      '<b class="kq-name">' + esc(nbu(nm(p))) + '</b>' + (inCart ? '<span class="kq-size">' + num(inCart) + tr(" بالسلة", " in cart") + '</span>' : '') + '</article>';
     return '<article class="kq-card' + (avail(p) ? '' : ' out') + '" data-open="' + p.id + '"><div class="kq-img">' + pic + badge + low + favBtn(p) + control(p, kind || "") + '</div>' +
       (mo ? '<div class="kq-price"><span class="kq-now sale">' + num(mo.price) + ' <small>' + tr("ر.س", "SAR") + '</small></span><s>' + num(Math.round(mo.n * p.price * 100) / 100) + '</s><span class="kq-cnt">' + tr("العدد", "Qty") + ' <b>' + num(mo.n) + '</b></span>' : '<div class="kq-price"><span class="kq-now' + (was ? ' sale' : '') + '">' + num(price) + ' <small>' + (p.w && !p.base ? tr("ر.س / كيلو", "SAR / kg") : tr("ر.س", "SAR")) + '</small></span>' + (was ? '<s>' + num(was) + '</s>' : '')) + (inCart ? '<span class="kq-qty">' + inCart + tr(" بالسلة", " in cart") + '</span>' : '') + '</div>' +
       (mo ? '<span class="kq-save">🔥 ' + tr("وفّر ", "Save ") + num(Math.round((mo.n * p.price - mo.price) * 100) / 100) + tr(" ر.س بالعرض", " SAR with the offer") + '</span>' : '') +
-      (p.brand && LANG !== "en" ? '<span class="kq-brand">' + esc(p.brand) + ' ›</span>' : '') + '<b class="kq-name">' + esc(nm(p)) + '</b><span class="kq-size">' + esc(mo && packSize(p) ? packSize(p) + " × " + mo.n : un(p)) + (function(){ var L = Array.isArray(p.packs) ? p.packs.filter(function(x, i){ return !/^عرض/.test(String(x.u || "")) && !(mo && mo.i === i); }) : []; if (!L.length) return ''; var W = L.map(function(x){ return String(x.u || "").split(" "); }), b0 = String(un(p) || "").split(" ")[0], f0 = W[0][0];
+      (p.brand && LANG !== "en" ? '<span class="kq-brand">' + esc(p.brand) + ' ›</span>' : '') + '<b class="kq-name">' + esc(nbu(nm(p))) + '</b><span class="kq-size">' + esc(mo && packSize(p) ? packSize(p) + " × " + mo.n : un(p)) + (function(){ var L = Array.isArray(p.packs) ? p.packs.filter(function(x, i){ return !/^عرض/.test(String(x.u || "")) && !(mo && mo.i === i); }) : []; if (!L.length) return ''; var W = L.map(function(x){ return String(x.u || "").split(" "); }), b0 = String(un(p) || "").split(" ")[0], f0 = W[0][0];
         // «كيس صغير · وسط · كبير»: الكلمة المشتركة مرة وحدة
-        if (W[0].length > 1 && W.every(function(w){ return w.length > 1 && w[0] === f0; })) return ' · ' + esc(f0 === b0 ? "" : f0 + " ") + W.map(function(w){ return esc(w.slice(1).join(" ")); }).join(" · ").replace(/^/, "");
-        return ' · ' + W.map(function(w){ return esc(w[0]); }).join(" · "); })() + '</span></article>';
+        if (W[0].length > 1 && W.every(function(w){ return w.length > 1 && w[0] === f0; })) return ' · ' + (/^(كرتون|كرتونة|شدّة|شدة)$/.test(f0) ? tr("وفيه ", "also ") : "") + esc(f0 === b0 ? "" : f0 + " ") + W.map(function(w){ return esc(w.slice(1).join(" ")); }).join(" · ").replace(/^/, "");
+        return /^(كرتون|كرتونة|شدّة|شدة)$/.test(f0) ? ' · ' + tr("وفيه ", "also ") + W.map(function(w){ return esc(w[0]); }).join(" · ") : ' · ' + W.map(function(w){ return esc(w[0]); }).join(" · "); })() + '</span></article>';
   }
 
   /* ---------- screens ---------- */
@@ -2780,7 +2790,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
     var it = function(id, label, icon){ var on = screen === id || (id === "cats" && screen === "cat") || (id === "more" && (screen === "fav" || screen === "addrs"));
       return '<button type="button" data-nav="' + id + '"' + (on ? ' aria-current="page"' : '') + '><span class="ico">' + ic(icon) + (id === "cart" && t.any ? '<span class="count">' + t.any + '</span>' : '') + '</span>' + label + '</button>'; };
     var bar = (t.any && (screen === "home" || screen === "cat" || screen === "cats" || screen === "search")) ?
-      '<button class="cartbar" type="button" data-nav="cart"><span class="l"><span class="n">' + t.any + '</span><span><b>' + tr("عرض السلة", "View cart") + '</b><span>' + (S.freeOver ? (t.fee ? tr('باقي ', 'Add ') + rial(S.freeOver - t.s) + tr(' وتوصيلك مجاني', ' more for free delivery') : tr('توصيلك مجاني', 'Free delivery unlocked')) : esc(sv("eta") || "")) + '</span></span></span><span class="tot">' + rial(t.all) + '</span></button>' : '';
+      '<button class="cartbar" type="button" data-nav="cart"><span class="l"><span class="n">' + t.any + '</span><span><b>' + tr("عرض السلة", "View cart") + '</b><span>' + (S.freeOver ? (t.s < S.freeOver ? tr('باقي ', 'Add ') + rial(S.freeOver - t.s) + tr(' وتوصيلك مجاني', ' more for free delivery') : tr('توصيلك مجاني', 'Free delivery unlocked')) : esc(sv("eta") || "")) + '</span></span></span><span class="tot">' + rial(t.all) + (t.fee ? '<small>' + tr("شامل التوصيل", "incl. delivery") + '</small>' : '') + '</span></button>' : '';
     return bar + '<nav class="nav kq-nav" aria-label="' + tr("التنقل", "Navigation") + '">' + it("home", tr("الرئيسية", "Home"), "home") + it("cats", tr("الأقسام", "Categories"), "grid") +
       '<button type="button" class="kq-mid" data-chip="offers" aria-label="' + tr("العروض", "Offers") + '">' + ic("tag") + '</button>' +
       it("cart", tr("السلة", "Cart"), "cart") + it("more", tr("حسابي", "Account"), "user") + '</nav>';
@@ -3425,7 +3435,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
     if (EMBED && !EMBED_SCREEN) return '<div class="embed">' + EMBED_BLOCKS.map(function(id){ return SEC[id] || ""; }).join("") + '</div>';
     // «كيف تطلب» (المالك ١٥ نوفمبر ٢٠٢٦: «الزبائن يقولون ما عرفنا كيف نطلب»): ٣ خطوات وزر «اكتب طلبك بنفسك» لاللي ما يبي يدوّر
     SEC.howto = EMBED || (S.howto && S.howto.off) ? "" : '<div class="wrap"><div class="howto"><b>' + tr("اطلب بـ ٣ خطوات", "Order in 3 steps") + '</b>' +
-      '<ol><li><i>١</i>' + tr("اختر أغراضك واضغط ＋", "Pick items, tap ＋") + '</li><li><i>٢</i>' + tr("افتح السلة", "Open the cart") + '</li><li><i>٣</i>' + tr("اكتب جوالك وموقعك واطلب", "Add phone & location, order") + '</li></ol>' +
+      '<ol><li><i>' + tr("١", "1") + '</i>' + tr("اختر أغراضك واضغط ＋", "Pick items, tap ＋") + '</li><li><i>' + tr("٢", "2") + '</i>' + tr("افتح السلة", "Open the cart") + '</li><li><i>' + tr("٣", "3") + '</i>' + tr("اكتب جوالك وموقعك واطلب", "Add phone & location, order") + '</li></ol>' +
       '<p>' + tr("الدفع كاش أو شبكة عند الاستلام · بدون تسجيل", "Pay cash or card on delivery · no sign-up") + '</p>' +
       '<div class="howto-b"><button type="button" class="btn btn-teal" data-freewrite>✍️ ' + tr("اكتب طلبك بنفسك", "Just write your order") + '</button><button type="button" class="btn btn-soft" data-nav="cats">' + tr("تصفّح الأقسام", "Browse aisles") + '</button></div></div></div>';
     // بنر ثابت (store.pinBan = {id, img, alt}): صورة واحدة ما تتبدّل، تحت البنرات (المالك ١٩ نوفمبر ٢٠٢٦: «تم افتتاح التطبيق · افتتاح تجريبي»)
@@ -3738,7 +3748,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
       return;
     }
     var findP = function(term){ var tl = term.toLowerCase(); for (var i = 0; i < D.products.length; i++) { var p = D.products[i]; if ([p.name, p.name_en].some(function(s){ return s && String(s).toLowerCase().indexOf(tl) > -1; })) return p; } return null; };
-    var sug = D.products.filter(function(p){ return avail(p); }).slice(0, 8).map(function(p){ return nm(p); });
+    var sgS = {}, sug = D.products.slice(0, 60).filter(function(p){ var k = String(p.name).split(" ").slice(0, 2).join(" "); if (!avail(p) || sgS[k]) return false; return sgS[k] = 1; }).slice(0, 8).map(function(p){ return nm(p); });
     var offers = D.products.filter(function(p){ return avail(p) && isOffer(p); }).sort(shelfSort);
     box.innerHTML = (recent.length ? '<div class="kq-sec"><h2>' + tr("عمليات البحث الأخيرة", "Recent searches") + '</h2><button type="button" id="clrR" class="clr">' + tr("مسح الكل", "Clear all") + '</button></div><div class="kq-recent">' +
         recent.map(function(r){ var p = findP(r); return '<button class="kq-rchip" type="button" data-term="' + esc(r) + '">' + (p ? imgTag(p.img, "") : '') + esc(r) + '</button>'; }).join("") + '</div>' : '') +
@@ -3755,7 +3765,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
     // «باقي X وتوصيلك مجاني»: منتجات تكمّل المبلغ (سعرها قريب من الباقي)
     var gap = S.freeOver && t.fee ? Math.round((S.freeOver - t.s) * 100) / 100 : 0, fillL = [];
     if (gap > 0 && gap <= 25) fillL = fillFor(gap);
-    if (S.freeOver) h += '<div class="darkbar"><div class="r"><span style="display:flex;gap:8px;align-items:center">' + ic("truck") + (t.fee ? tr('باقي ', 'Add ') + rial(S.freeOver - t.s) + tr(' وتوصيلك مجاني', ' more for free delivery') : tr('توصيلك مجاني', 'Free delivery unlocked')) + '</span><span>' + num(t.s) + ' / ' + num(S.freeOver) + '</span></div><div class="meter"><i style="width:' + Math.min(100, t.s / S.freeOver * 100) + '%"></i></div></div>';
+    if (S.freeOver) h += '<div class="darkbar"><div class="r"><span style="display:flex;gap:8px;align-items:center">' + ic("truck") + (t.s < S.freeOver ? tr('باقي ', 'Add ') + rial(S.freeOver - t.s) + tr(' وتوصيلك مجاني', ' more for free delivery') : tr('توصيلك مجاني', 'Free delivery unlocked')) + '</span><span>' + num(t.s) + ' / ' + num(S.freeOver) + '</span></div><div class="meter"><i style="width:' + Math.min(100, t.s / S.freeOver * 100) + '%"></i></div></div>';
     if (dealOn() && dealsList().length) h += '<div class="box lockbox' + (t.unlocked ? ' on' : '') + '"><span class="ic">' + ic(t.unlocked ? "unlock" : "lock") + '</span><span class="t"><div><b>' + (t.unlocked ? tr('عروض ', '') + num(DEAL.price) + tr(' ر.س مفتوحة لك', ' SAR offers unlocked') : tr('باقي ', 'Add ') + rial(t.left) + tr(' وتفتح عروض ', ' more to unlock items for ') + num(DEAL.price) + tr(' ر.س', ' SAR')) + '</b></div>' + (t.unlocked ? '' : '<div class="meter"><i style="width:' + Math.min(100, t.base / Number(DEAL.min || 1) * 100) + '%"></i></div>') + '</span></div>';
     var bseen = {};
     h += '<div class="lines">' + freeCardHTML() + Object.keys(cart).map(function(k){ var L = lineOf(k); if (!L) return "";
@@ -3780,7 +3790,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
         .sort(function(a, b){ return shelfScore(b) - shelfScore(a); }).slice(0, 10); }
     if (forgot.length) h += '<div class="kq-sec" style="margin-top:4px"><h2>' + ic("spark") + fTitle + '</h2></div><div class="rail cart-rail">' + forgot.map(function(p){ return card(p); }).join("") + '</div>';
     h += tr('<div class="box totals"><div><span>المنتجات</span><span>', '<div class="box totals"><div><span>Items</span><span>') + rial(t.s) + tr('</span></div><div><span>التوصيل</span><span>', '</span></div><div><span>Delivery</span><span>') + feeCell(t) + '</span></div>' + giftRow(t) + savedRow(t) + tr('<div class="grand"><b>الإجمالي</b><span class="price">', '<div class="grand"><b>Total</b><span class="price">') + num(t.all) + tr(' <small>ر.س</small></span></div></div></div></div>', ' <small>SAR</small></span></div></div></div></div>');
-    if (t.fl) h += '<p class="fa-note">🥬 ' + tr("سعر الأغراض المكتوبة يتحدد عند التجهيز ويُضاف للإجمالي.", "Your written items are priced when prepared and added to the total.") + '</p>';
+    if (t.fl) h += '<p class="fa-note">✍️ ' + tr("سعر الأغراض المكتوبة يتحدد عند التجهيز ويُضاف للإجمالي.", "Your written items are priced when prepared and added to the total.") + '</p>';
     var minO = minOrderNow(), short = minO && t.s < minO && !t.fl;
     if (isClosed()) h = h.replace('<div class="lines">', '<div class="alert">' + tr("المحل مقفل الحين، وما نستقبل طلبات. ", "The store is closed and not taking orders right now. ") + esc(closedMsgNow()) + '</div><div class="lines">');
     else if (short) h = h.replace('<div class="lines">', '<div class="alert soft">' + tr("أقل مبلغ للطلب ", "Minimum order is ") + rial(minO) + tr("، باقي لك ", ", add ") + rial(minO - t.s) + tr("", " more") + '</div><div class="lines">');
@@ -3996,9 +4006,9 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
         (PUSH_PREF && pushOn() ? '<span class="on">' + ic("check") + '</span>' : '<button class="btn btn-teal" type="button" id="pushPref">' + tr("فعّل", "Turn on") + '</button>') + '</div>' : '') +
       (apiUrl() && pushCan() && !EMBED ? '<div class="box pushbox" style="margin-top:12px"><span class="ic">' + ic("tag") + '</span><span class="t"><b>' + tr("إشعارات العروض", "Offer alerts") + '</b><span>' + (PROMO_ON ? tr("مفعّلة. بنبلغك لما ننزّل عروض جديدة.", "On. We will tell you about new offers.") : tr("بلّغني لما تنزل عروض جديدة (مرات قليلة، بدون إزعاج).", "Tell me about new offers (a few times, no spam).")) + '</span><span class="pushmsg" id="promoMsg" hidden></span></span>' +
         (PROMO_ON ? '<button class="btn btn-soft" type="button" id="promoOff">' + tr("إيقاف", "Turn off") + '</button>' : '<button class="btn btn-teal" type="button" id="promoOn">' + tr("فعّل", "Turn on") + '</button>') + '</div>' : '') +
-      (NATIVE ? "" : tr('<div class="box" style="margin-top:12px;display:grid;gap:8px"><b style="font-family:var(--display)">الدخول</b><p class="hint">للإدارة والموظفين والمناديب: كل واحد يدخل بكلمة السر حقته، ويفتح له قسمه.</p><button class="btn btn-orange" type="button" id="toAdmin" style="justify-self:start">', '<div class="box" style="margin-top:12px;display:grid;gap:8px"><b style="font-family:var(--display)">Sign in</b><p class="hint">For the owner, staff and drivers: everyone signs in with their own password.</p><button class="btn btn-orange" type="button" id="toAdmin" style="justify-self:start">') + ic("lock") + tr('الدخول</button></div>', 'Sign in</button></div>')) +
+      '<div class="box" style="margin-top:12px"><b>' + tr("محفظتي والكاش باك", "Wallet & cashback") + '</b><p class="hint">' + tr("رصيدك وسجل حركاتك. تفعيل الدخول من الإدارة بعد التحقق من رقمك.", "Your balance and history. The store enables access after verifying your number.") + '</p><button class="btn btn-soft" type="button" data-walletcustomer>' + tr("افتح المحفظة", "Open wallet") + '</button></div>' +
       '<p class="hint" style="margin-top:14px;text-align:center"><a href="privacy.html" style="color:inherit;text-decoration:underline">' + tr("سياسة الخصوصية", "Privacy policy") + '</a> · <a href="returns.html" style="color:inherit;text-decoration:underline">' + tr("الاستبدال والاسترجاع", "Returns & refunds") + '</a></p>' +
-      '<div class="box" style="margin-top:12px"><b>محفظتي والكاش باك</b><p class="hint">رصيدك وسجل حركاتك. تفعيل الدخول من الإدارة بعد التحقق من رقمك.</p><button class="btn btn-soft" type="button" data-walletcustomer>افتح المحفظة</button></div>' +
+      (NATIVE ? "" : '<p style="text-align:center;margin-top:6px"><button type="button" id="toAdmin" class="stafflink">' + tr("دخول الموظفين", "Staff sign-in") + '</button></p>') +
       tr('<p class="credit">صور بعض الخضار والفواكه من مجموعة Fruits-360 لـ Mihai Oltean (رخصة MIT). الخريطة © مساهمو OpenStreetMap.</p></div>', '<p class="credit">Some fruit and vegetable photos are from the Fruits-360 collection by Mihai Oltean (MIT license). Map © OpenStreetMap contributors.</p></div>');
   }
 
@@ -4037,7 +4047,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
       navigator.serviceWorker.ready.then(function(r){ return r.pushManager.getSubscription(); }).then(function(sub){ return sub ? fetchJSON(apiUrl() + "/push/promo", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ sub: sub.toJSON(), off: true }) }) : null; }).then(done, done); });
     if ($("pushPref")) $("pushPref").addEventListener("click", function(){ var b = this, m = $("pushPrefMsg"); b.disabled = true;
       pushSub().then(function(){ b.disabled = false; render(); }).catch(function(e){ b.disabled = false; m.hidden = false; m.textContent = pushErrText(e); }); });
-    if ($("emptyCart")) $("emptyCart").addEventListener("click", function(){ if (this.dataset.c !== "1") { this.dataset.c = "1"; this.style.background = "var(--sale)"; this.style.color = "#fff"; return; } cart = {}; setFree(""); freeEdit = false; saveCart(); render(); });
+    if ($("emptyCart")) $("emptyCart").addEventListener("click", function(){ if (this.dataset.c !== "1") { var eb = this, old = eb.innerHTML; eb.dataset.c = "1"; eb.classList.add("ask"); eb.textContent = tr("متأكد؟ اضغط مرة ثانية", "Sure? Tap again"); setTimeout(function(){ if (eb.isConnected) { eb.dataset.c = ""; eb.classList.remove("ask"); eb.innerHTML = old; } }, 4000); return; } cart = {}; setFree(""); freeEdit = false; saveCart(); render(); });
   }
   function bindSent(){
     var o = lastOrder; if (!o) return;
