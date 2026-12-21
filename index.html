@@ -1176,6 +1176,9 @@ body[data-screen="home"],body[data-screen="cats"],body[data-screen="search"]{bac
 .khero .kq-dots i{background:rgba(255,255,255,.45)}.khero .kq-dots i.on{background:#fff}
 .kq-cats.krow{gap:8px}.kq-cats.krow .kq-cat{flex:0 0 58px;font-size:10.5px;gap:4px;line-height:1.25}.kq-cats.krow .kq-cat .tile{border-radius:14px}
 html.zs body{zoom:.86}
+/* سلة العائلة */
+.fam{background:#0F4D3F;color:#fff;border-radius:20px;padding:16px;display:grid;gap:8px}.fam>b{font-size:18px;line-height:1.3}.fam p{margin:0;font-size:15px;line-height:1.5;color:#D5E8E0}.fam .btn{min-height:46px;background:#FFD23F;color:#14312A;justify-content:center}.fam .btn.g{background:#1F6A58;color:#fff}.fam-b{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;margin-top:2px}.fam-m{display:flex;flex-wrap:wrap;gap:6px}.fam-m span{background:#1A6150;border-radius:12px;padding:6px 11px;font-size:13px;line-height:1.35;color:#D5E8E0}.fam-m b{display:block;font-size:15px;color:#fff}
+.fam-x{border:0;background:none;font:inherit;font-size:14px;color:inherit;text-decoration:underline;min-height:44px;cursor:pointer;justify-self:center}.ltag.fam-t{background:#DDF0E8;color:#0F4D3F}.fam-p{display:grid;gap:12px;margin-top:16px;padding-bottom:96px}.fam-p h2{margin:6px 0 0;font-size:18px}.fam-q{min-width:44px;text-align:center;font-size:17px}
 /* رفوف المحل */
 .labbar{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:12px;padding:9px 14px;border-radius:12px;background:#14312A;color:#fff;text-decoration:none;font-size:14px;line-height:1.4}.labbar b{color:#FFD23F}
 .rfc{display:block;width:100%;padding:0;border:0;border-radius:20px;overflow:hidden;background:#0F4D3F;box-shadow:0 10px 22px rgba(10,40,32,.24);text-align:start;font-family:Tajawal,Tahoma,sans-serif;cursor:pointer;margin:12px 0 16px}
@@ -2405,7 +2408,8 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
   // شاشة كاملة من الموقع داخل التطبيق (screen=home|cats|cat|product|search|cart|checkout|more): أي تعديل على الموقع يطلع في التطبيق بدون تحديث
   var EMBED_SCREEN = qp("screen");
   if (EMBED) { try { cart = window.__APP_CART__ || JSON.parse(qp("cart") || "{}") || {}; } catch(e) { cart = {}; } }
-  function saveCart(){ if (EMBED) { if (EMBED_SCREEN || EMBED_PAGE) toApp({ t: "cart.sync", cart: cart }); return; } try { localStorage.setItem("ohod-cart", JSON.stringify(cart)); } catch(e){} cartPingCheck(); hitCartSoon(); }
+  var FAM = null; try { FAM = EMBED ? null : JSON.parse(localStorage.getItem("ohod-fam") || "null"); if (FAM && (!FAM.id || !FAM.members)) FAM = null; } catch(e){ FAM = null; }
+  function saveCart(){ if (EMBED) { if (EMBED_SCREEN || EMBED_PAGE) toApp({ t: "cart.sync", cart: cart }); return; } try { localStorage.setItem("ohod-cart", JSON.stringify(cart)); } catch(e){} cartPingCheck(); hitCartSoon(); famSoon(); }
   // جهاز الزبون المجهول (شرائح إشعارات العروض، ١٤ نوفمبر ٢٠٢٦): رقم عشوائي d-… بدون اسم ولا جوال، ينرسل مع الاشتراك والطلب ونبضة السلة.
   // داخل التطبيق (embed) ياخذ رقم جهاز التطبيق من الرابط (dev=…) عشان يكون نفس الجهاز
   var DEV_ID = null;
@@ -3417,6 +3421,92 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
   function labOn(){ try { return !EMBED && localStorage.getItem("ohod-lab") === "1"; } catch(e){ return false; } }
   function inTrial(id){ return (S.labs || []).some(function(x){ return x && x.id === id; }); }
   function labBar(){ return labOn() && (S.labs || []).length ? '<div class="wrap"><a class="labbar" href="lab.html"><b>وضع التجربة</b><span>أنت بس تشوف الميزات الجديدة</span></a></div>' : ''; }
+  /* ---------- «سلة العائلة» (٢١ ديسمبر ٢٠٢٦): صاحب السلة يرسل رابط، وكل جوال يعدّل أغراضه هو بس (cart المحلية) وتنرسل كاملة لـ /family.
+     جوال صاحب السلة يضيف أغراض الباقين لسلته بالفرق (FAM.abs = وش انضاف من كل واحد)، فالأسعار والعروض والطلب كلها بنفس كود السلة العادي.
+     العضو سلته القديمة تنحفظ (FAM.own) وترجع له لما يخلص. */
+  var famT = 0, famBusy = false, famAgain = false, famSig = "", famTick = 0;
+  function famSave(){ try { if (FAM) localStorage.setItem("ohod-fam", JSON.stringify(FAM)); else localStorage.removeItem("ohod-fam"); } catch(e){} }
+  function famOn(){ return !EMBED && !APP && !!apiUrl() && (inTrial("family") ? labOn() : !!S.family); }
+  function famMember(){ return !!FAM && !FAM.owner; }
+  function famBy(){ var o = FAM && (FAM.members || []).filter(function(x){ return x.owner; })[0]; return o ? o.name : ""; }
+  function famItems(){ var o = {}; Object.keys(cart).forEach(function(k){ var L = lineOf(k); if (!L || L.p.print || !(cart[k] > 0)) return; var b = k.split(":").pop(); o[b] = Math.round(((o[b] || 0) + cart[k]) * 1000) / 1000; }); return o; }
+  function famCount(it){ return Object.keys(it || {}).length; }
+  function famApi(act, extra){ return api("/family", Object.assign({ act: act, dev: devId(), id: FAM && FAM.id }, extra || {})); }
+  function famSoon(){ if (!FAM) return; clearTimeout(famT); famT = setTimeout(famSync, 700); }
+  function famSync(){
+    if (!FAM || !dataReady) return; if (famBusy) { famAgain = true; return; }
+    var id = FAM.id; famBusy = true;
+    famApi("sync", { items: famItems() }).then(function(j){ famBusy = false; if (!FAM || FAM.id !== id) return;
+      if (j && (j.code === "not_found" || (j.ok && (j.join || j.state !== "open")))) return famEnd(j.state === "ordered" ? "ordered" : "closed");
+      if (j && j.ok) famApply(j); if (famAgain) { famAgain = false; famSoon(); }
+    }).catch(function(){ famBusy = false; famAgain = false; });
+  }
+  function famApply(j){
+    var news = [], ch = false; FAM.members = j.members; FAM.me = j.me;
+    if (FAM.owner) { var A = FAM.abs || (FAM.abs = {}), seen = {};
+      j.members.forEach(function(x){ if (x.owner) return; seen[x.m] = 1; if (famPull(x.m, x.items)) { ch = true; news.push(x.name); } });
+      Object.keys(A).forEach(function(m){ if (!seen[m]) { famPull(m, {}); delete A[m]; ch = true; } });
+      if (ch) saveCart(); }
+    famSave(); var sig = JSON.stringify(j.members); if (sig === famSig && !ch) return; famSig = sig;
+    if (news.length) sToast(tr("تحدّثت أغراض ", "Updated: ") + news.join(tr(" و", ", ")));
+    if (mode === "store" && /^(home|cart)$/.test(screen) && !document.querySelector(".sheet")) refresh();
+  }
+  // يطبّق الفرق بس: اللي صاحب السلة شاله أو نقّصه بيده ما يرجع، واللي ما انضاف بسبب الحد يحاول مرة ثانية
+  function famPull(m, it){ var a = FAM.abs[m] || (FAM.abs[m] = {}), ch = false, all = Object.assign({}, a, it);
+    Object.keys(all).forEach(function(k){ var want = Number(it[k]) || 0, had = a[k] || 0, d = Math.round((want - had) * 1000) / 1000, L = lineOf(k); if (!d) return;
+      if (d > 0) { if (!L || !avail(L.p)) return; while (d > 0 && !canAddProduct(L.p.id, d)) d = Math.floor(d - 0.001); if (d <= 0) return; cart[k] = Math.round(((cart[k] || 0) + d) * 1000) / 1000; }
+      else { var c = Number(cart[k]) || 0, n = Math.round(Math.max(c + d, Math.min(want, c)) * 1000) / 1000; if (n > 0) cart[k] = n; else delete cart[k]; }
+      a[k] = Math.round((had + d) * 1000) / 1000; if (!a[k]) delete a[k]; ch = true; }); return ch; }
+  function famWho(k){ if (!FAM || !FAM.owner) return ""; var w = []; (FAM.members || []).forEach(function(x){ var q = !x.owner && FAM.abs && FAM.abs[x.m] && FAM.abs[x.m][k]; if (q) w.push(esc(x.name) + " " + num(q)); }); return w.length ? '<span class="ltag fam-t">' + w.join(tr("، ", ", ")) + '</span>' : ''; }
+  function famEnd(why){ var mem = famMember(), by = famBy(), own = mem ? FAM.own : null; clearTimeout(famT); FAM = null; famSig = ""; famSave(); if (mem) { cart = own || {}; saveCart(); }
+    if (mem) sToast(why === "ordered" ? tr("انطلب! ", "Ordered! ") + by + tr(" أرسل الطلب", " placed the order") : why === "closed" ? tr("انقفلت سلة ", "Cart closed: ") + by : tr("طلعت من السلة", "You left the cart"));
+    else if (why === "closed") sToast(tr("انتهت سلة العائلة، والأغراض باقية في سلتك", "Family cart ended. Items stay in your cart"));
+    if (mode === "store" && /^(home|cart|checkout)$/.test(screen) && (mem || screen !== "checkout")) refresh(); }
+  function famOrdered(){ if (!FAM || !FAM.owner) return; famApi("done").catch(function(){}); FAM = null; famSig = ""; famSave(); }
+  function famLink(){ return location.origin + location.pathname + "?fam=" + FAM.id; }
+  function famMsg(){ return tr("بطلب للبيت من متاجر أحد 🛒\nافتح الرابط وضيف اللي تبغاه، ويوصل لسلتي على طول:\n", "Ordering for home from Matajer Ohod 🛒\nOpen the link and add what you want:\n") + famLink(); }
+  function famChips(){ return '<div class="fam-m">' + (FAM.members || []).map(function(x){ var it = x.owner && FAM.owner ? null : x.items; return '<span><b>' + esc(x.name) + '</b>' + (x.m === FAM.me ? tr("أنت", "You") : x.owner ? tr("صاحب السلة", "Owner") : famCount(it) ? tr("الأصناف: ", "Items: ") + num(famCount(it)) : tr("دخل وما أضاف للحين", "Joined")) + '</span>'; }).join("") + '</div>'; }
+  function famCardHTML(){
+    if (!FAM) return famOn() ? '<div class="fam"><b>' + tr("اطلبوا مع بعض", "Order together") + '</b><p>' + tr("أرسل رابط لأهل البيت، وكل واحد يضيف أغراضه من جواله لسلتك.", "Send a link and everyone adds from their own phone.") + '</p><button type="button" class="btn" data-fam="start">' + tr("ابدأ سلة العائلة", "Start a family cart") + '</button></div>' : '';
+    return '<div class="fam on"><b>' + tr("سلة العائلة", "Family cart") + '</b>' + (FAM.members.length < 2 ? '<p>' + tr("أرسل الرابط، وأول ما يضيفون تطلع أغراضهم هنا.", "Send the link. Their items show up here.") + '</p>' : famChips()) +
+      '<div class="fam-b"><button type="button" class="btn" data-fam="wa">' + tr("أرسل بالواتساب", "Send on WhatsApp") + '</button><button type="button" class="btn g" data-fam="copy">' + tr("انسخ الرابط", "Copy link") + '</button></div><button type="button" class="fam-x" data-fam="close">' + tr("إنهاء سلة العائلة", "End family cart") + '</button></div>'; }
+  function famBarHTML(){ if (!FAM || EMBED) return ''; var n = famCount(cart);
+    return '<button class="trackbar" type="button" data-nav="cart"><span class="ic">' + ic("cart") + '</span><span class="t"><b>' + (FAM.owner ? tr("سلة العائلة شغّالة", "Family cart is on") : tr("تضيف في سلة ", "Adding to the cart of ") + esc(famBy())) + '</b><span>' + (FAM.owner ? tr("المشاركين: ", "People: ") + num(FAM.members.length) : n ? tr("أصنافك: ", "Your items: ") + num(n) + tr(" · توصل له على طول", " · sent instantly") : tr("اختر أغراضك وتوصل له على طول", "Pick items, they are sent instantly")) + '</span></span>' + ic("fwd") + '</button>'; }
+  function famCartHTML(){ var by = esc(famBy()), ks = Object.keys(cart).filter(function(k){ return lineOf(k); });
+    var row = function(k, q, ed){ var L = lineOf(k); if (!L) return ''; var p = L.p; return '<div class="line"><span class="plate" style="background:' + tint(p.cat) + '">' + imgTag(p.img, "") + '</span><span class="nm"><b>' + esc(nm(p)) + '</b><span>' + esc(un(p)) + '</span></span>' + (ed ? '<span class="stepper"><button type="button" data-act="dec" data-id="' + esc(k) + '" aria-label="' + tr("نقص", "Decrease") + '">' + ic("minus") + '</button>' + qb(p, k, q) + '<button type="button" data-act="inc" data-id="' + esc(k) + '" aria-label="' + tr("زيادة", "Increase") + '">' + ic("plus") + '</button></span>' : '<b class="fam-q">' + num(q) + (isW(p) ? tr(" كغ", " kg") : '') + '</b>') + '</div>'; };
+    var o = (FAM.members || []).filter(function(x){ return x.owner; })[0], all = o ? Object.keys(o.items) : [];
+    return '<div class="wrap"><div class="topbar"><button class="sq" type="button" data-nav="back" aria-label="' + tr("رجوع", "Back") + '">' + ic("back") + '</button><h1>' + tr("سلة ", "Cart of ") + by + '</h1><span class="sq" style="visibility:hidden"></span></div><div class="fam-p">' +
+      '<div class="fam on"><b>' + tr("أغراضك توصل على طول", "Your items are sent instantly") + '</b><p>' + by + tr(" يراجع السلة ويكمّل الطلب والدفع. أنت عليك تختار بس.", " reviews and pays. You just pick.") + '</p></div><h2>' + tr("اللي أضفته أنت", "Added by you") + '</h2>' + (ks.length ? '<div class="lines">' + ks.map(function(k){ return row(k, cart[k], 1); }).join("") + '</div>' : '<p class="hint">' + tr("ما أضفت شي للحين.", "Nothing yet.") + '</p>') +
+      (all.length ? '<h2>' + tr("السلة كاملة", "Whole cart") + '</h2><div class="lines">' + all.map(function(k){ return row(k, o.items[k], 0); }).join("") + '</div>' : '') + '<button type="button" class="fam-x" data-fam="leave">' + tr("اطلع من السلة وشيل أغراضي", "Leave and remove my items") + '</button></div>' +
+      '<div class="bottomcta"><button class="btn btn-teal" type="button" data-nav="home">' + (ks.length ? tr("أضف أغراض ثانية", "Add more") : tr("اختر أغراضك", "Pick items")) + '</button></div></div>'; }
+  function famSheet(title, sub, cta, val, go){ var w = document.createElement("div");
+    w.innerHTML = '<div class="sheet" id="famSheet" role="dialog" aria-modal="true" aria-labelledby="famH"><form class="panel" autocomplete="off"><div class="panel-head"><h2 id="famH">' + esc(title) + '</h2><button class="btn btn-ghost" type="button" id="famNo">' + tr("إغلاق", "Close") + '</button></div><p class="hint" style="margin:0">' + esc(sub) + '</p><label class="fld" for="famName"><span>' + tr("اسمك", "Your name") + '</span><input id="famName" type="text" maxlength="20" required value="' + esc(val || "") + '"></label><button class="btn btn-teal" type="submit">' + esc(cta) + '</button><span class="status err" id="famErr" role="alert"></span></form></div>';
+    document.body.appendChild(w.firstChild); var s = $("famSheet"), f = s.querySelector("form"); $("famNo").onclick = function(){ s.remove(); }; $("famName").focus();
+    f.onsubmit = function(e){ e.preventDefault(); var n = $("famName").value.trim(), b = f.querySelector("[type=submit]"); if (!n) return; b.disabled = true; $("famErr").textContent = "";
+      go(n).then(function(j){ if (!s.isConnected) return; if (j && j.ok) { s.remove(); return; } throw j; }).catch(function(j){ b.disabled = false; if ($("famErr")) $("famErr").textContent = j && j.code === "full" ? tr("السلة فيها ٨ أشخاص، وهذا الحد.", "This cart is full.") : j && j.code === "slow_down" ? tr("محاولات كثيرة. جرّب بعد شوي.", "Too many tries. Try later.") : tr("ما ضبط الاتصال. جرّب مرة ثانية.", "Connection problem. Try again."); }); }; }
+  function famClick(a){
+    if (a === "start") return famSheet(tr("سلة العائلة", "Family cart"), tr("اكتب اسمك عشان أهل البيت يعرفون سلة مين. الرابط يشتغل ٢٤ ساعة.", "So your family knows whose cart it is. The link works for 24 hours."), tr("سوّ الرابط", "Create link"), form.name, function(n){ return famApi("new", { name: n, items: famItems() }).then(function(j){ if (j.ok) { FAM = { id: j.id, owner: true, me: j.me, members: j.members, abs: {} }; famSave(); refresh(); } return j; }); });
+    if (!FAM) return;
+    if (a === "wa") { window.open("https://wa.me/?text=" + encodeURIComponent(famMsg()), "_blank", "noopener"); return; }
+    if (a === "copy") { var l = famLink(), bad = function(){ window.prompt(tr("انسخ الرابط:", "Copy the link:"), l); }; try { navigator.clipboard.writeText(l).then(function(){ sToast(tr("انتسخ الرابط", "Link copied")); }, bad); } catch(e){ bad(); } return; }
+    if (a === "close" && confirm(tr("تنهي سلة العائلة؟ الأغراض تبقى في سلتك، والرابط يوقف.", "End the family cart? Items stay, the link stops."))) { famApi("close").catch(function(){}); famEnd("closed"); }
+    if (a === "leave" && confirm(tr("تطلع من السلة؟ أغراضك تنشال منها.", "Leave? Your items will be removed."))) { famApi("leave").catch(function(){}); famEnd("left"); } }
+  document.addEventListener("click", function(e){ var t = e.target.closest && e.target.closest("[data-fam]"); if (t) famClick(t.dataset.fam); });
+  function famJoin(id){
+    if (FAM && FAM.id === id) { go("store"); show("cart"); famSync(); return; }
+    if (FAM && FAM.owner) { sToast(tr("عندك سلة عائلة شغّالة. أنهها أول ثم افتح الرابط.", "End your own family cart first.")); return; }
+    if (FAM) { famApi("leave").catch(function(){}); famEnd("left"); }
+    api("/family", { act: "sync", dev: devId(), id: id }).then(function(j){
+      if (!j.ok || (!j.join && j.state !== "open")) { sToast(j.state === "ordered" ? tr("هالسلة انطلبت خلاص", "This cart was already ordered") : tr("الرابط انتهى. اطلب رابط جديد.", "This link has ended.")); return; }
+      var enter = function(r){ FAM = { id: id, owner: !!r.owner, me: r.me, members: r.members, abs: {}, own: r.owner ? null : cart };
+        // نفس الجهاز رجع بدون ذاكرته: أغراضه ترجع من الخادم
+        var me = r.members.filter(function(x){ return x.m === r.me; })[0]; if (!r.owner) cart = Object.assign({}, me && me.items); else r.members.forEach(function(x){ if (!x.owner) FAM.abs[x.m] = Object.assign({}, x.items); });
+        famSave(); saveCart(); refresh(); };
+      if (!j.join) return enter(j);
+      famSheet(tr("سلة ", "Cart of ") + j.by, j.by + tr(" يجهّز طلب البيت. اكتب اسمك وضيف اللي تبغاه، وهو يكمّل الطلب.", " is ordering for home. Add what you want."), tr("ادخل وضيف أغراضي", "Join and add"), form.name, function(n){ return api("/family", { act: "sync", dev: devId(), id: id, name: n, items: {} }).then(function(r){ if (r.ok) enter(r); return r; }); });
+    }).catch(function(){ sToast(tr("ما ضبط الاتصال. افتح الرابط مرة ثانية.", "Connection problem. Open the link again.")); }); }
+  setInterval(function(){ if (!FAM || document.hidden || mode !== "store") return; famTick++; if (screen === "cart" || famTick % 4 === 0) famSync(); }, 5000);
+  document.addEventListener("visibilitychange", function(){ if (FAM && !document.hidden) famSync(); });
   function shAisles(){
     if (inTrial("shelf") && !labOn()) return [];
     var H = S.shelf; if (EMBED || !H || H.off || !Array.isArray(H.aisles) || (H.until && !inTrial("shelf") && Date.now() > Date.parse(H.until))) return [];
@@ -3466,7 +3556,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
   // الطلب انرسل: لو فيه منتج انضاف من الرفوف وما زال بالسلة ينحسب مرة وحدة
   function shOrdered(keys){ var l = shMarks(); if (!l.length) return; if (l.some(function(id){ return keys.some(function(k){ return k.split("~")[0] === id; }); })) evAdd("v", "_shelf_o"); try { localStorage.removeItem("ohod-shk"); } catch(e){} }
   function homeHTML(){
-    var h = '<div class="kq-head"><div class="wrap">' +
+    var h = '<div class="kq-head"><div class="wrap">' + famBarHTML() +
       (activeOrder() ? '<button class="trackbar" type="button" data-nav="sent"><span class="ic">' + ic("truck") + '</span><span class="t"><b>' + tr("طلبك ", "Order ") + esc(lastOrder.no) + ' · ' + ({ "new": lastOrder.prep === "ready" ? tr("جاهز وينتظر المندوب", "Ready, waiting for the driver") : lastOrder.prep === "preparing" ? tr("جاري تجهيزه", "Being prepared") : tr("ننتظر نأكده", "Waiting for confirmation"), accepted: tr("انقبل وجاري التجهيز", "Accepted, being prepared"), onway: tr("المندوب في الطريق", "Driver on the way") }[lastOrder.status] || "") + '</b><span>' + (lastOrder.status === "onway" && lastOrder.dc ? tr("رمز الاستلام: ", "Delivery code: ") + '<b dir="ltr" class="dcs">' + esc(lastOrder.dc) + '</b> · ' : '') + tr("اضغط لمتابعة الطلب", "Tap to track your order") + '</span>' + (lastOrder.subs && lastOrder.subs.length ? '<em class="trk-sub">' + tr("فيه بديل ينتظر موافقتك", "A replacement needs your answer") + '</em>' : '') + '</span>' + ic("fwd") + '</button>' :
         rateDue() ? '<div class="ratebar"><button class="trackbar" type="button" data-nav="sent"><span class="ic">★</span><span class="t"><b>' + tr("وصلك طلبك ", "How was order ") + esc(lastOrder.no) + tr("؟ قيّم تجربتك", "? Rate it") + '</b><span>' + tr("ثواني وتساعدنا نصير أحسن", "Takes seconds and helps us improve") + '</span></span>' + ic("fwd") + '</button><button type="button" class="ratebar-x" data-rateskip aria-label="' + tr("إخفاء", "Hide") + '">×</button></div>' : '') +
       (isClosed() ? closedBarHTML() : '') +
@@ -3849,11 +3939,12 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
     if ($("clrR")) $("clrR").addEventListener("click", function(){ recent = []; try { localStorage.setItem("ohod-recent", "[]"); } catch(e){} renderSearch(); });
   }
   function cartHTML(){
+    if (famMember()) return famCartHTML();
     var t = totals();
     var head = tr('<div class="wrap"><div class="topbar"><button class="sq" type="button" data-nav="back" aria-label="رجوع">', '<div class="wrap"><div class="topbar"><button class="sq" type="button" data-nav="back" aria-label="Back">') + ic("back") + tr('</button><h1>سلتك', '</button><h1>Your cart') + (t.n ? ' <span style="font-size:14px;color:var(--muted);font-weight:500">(' + t.n + ')</span>' : '') + '</h1>' +
       (t.n || t.dn || t.fl ? tr('<button class="sq" type="button" id="emptyCart" aria-label="إفراغ السلة" style="color:var(--sale)">', '<button class="sq" type="button" id="emptyCart" aria-label="Empty cart" style="color:var(--sale)">') + ic("trash") + '</button>' : '<span class="sq" style="visibility:hidden"></span>') + '</div>';
-    if (!Object.keys(cart).length && !freeList && !freeEdit) return head + (EMBED ? '' : '<div class="wrap" style="margin-top:14px"><div class="lines">' + freeCardHTML() + '</div></div>') + '<div class="empty"><span class="big">' + ic("cart") + '</span><b>' + tr('السلة فارغة', 'Your cart is empty') + '</b><button class="btn btn-teal kq-browse" type="button" data-nav="home">' + ic("cart") + tr('تصفّح المنتجات', 'Browse products') + '</button></div></div>';
-    var h = head + '<div style="display:grid;gap:12px;margin-top:16px">';
+    if (!Object.keys(cart).length && !freeList && !freeEdit) return head + (EMBED ? '' : '<div class="wrap" style="margin-top:14px">' + famCardHTML() + '<div class="lines">' + freeCardHTML() + '</div></div>') + '<div class="empty"><span class="big">' + ic("cart") + '</span><b>' + tr('السلة فارغة', 'Your cart is empty') + '</b><button class="btn btn-teal kq-browse" type="button" data-nav="home">' + ic("cart") + tr('تصفّح المنتجات', 'Browse products') + '</button></div></div>';
+    var h = head + '<div style="display:grid;gap:12px;margin-top:16px">' + famCardHTML();
     // «باقي X وتوصيلك مجاني»: منتجات تكمّل المبلغ (سعرها قريب من الباقي)
     var gap = S.freeOver && t.fee ? Math.round((S.freeOver - t.s) * 100) / 100 : 0, fillL = [];
     if (gap > 0 && gap <= 25) fillL = fillFor(gap);
@@ -3871,7 +3962,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
       var aoL = autoOffer(k);
       var tag = L.kind === "d" ? tr('<span class="ltag deal">عرض ', '<span class="ltag deal">') + num(L.price) + '</span>' : L.kind === "t" ? tr('<span class="ltag day">عرض اليوم</span>', '<span class="ltag day">Deal of the day</span>') :
         aoL ? (aoL.miss && !aoL.b ? '<span class="ltag miss">' + tr('زود ' + num(aoL.miss) + ' وتحصل على عرض ' + num(aoL.mo.n) + ' بـ ' + num(aoL.mo.price), 'Add ' + aoL.miss + ' for ' + aoL.mo.n + ' at ' + num(aoL.mo.price)) + '</span>' : '<span class="ltag ok">' + tr('✓ عرض ' + num(aoL.mo.n) + ' بـ ' + num(aoL.mo.price) + ' انطبق', '✓ Offer applied') + '</span>') : '';
-      return '<div class="line' + (off ? ' off' : '') + '"><span class="plate" style="background:' + tint(p.cat) + '">' + imgTag(p.img, "") + '</span><span class="nm"><b>' + esc(nm(p)) + tag + '</b><span>' + esc(un(p)) + '</span><span class="price' + (L.kind !== "r" ? ' sale' : '') + '" style="font-size:14px">' + (off ? tr('مقفول', 'Locked') : aoL && aoL.b ? rial(aoL.total) + ' <s style="color:var(--muted);font-weight:400;font-size:12px">' + rial(aoL.regular) + '</s>' : rial(L.price * cart[k])) + '</span></span>' +
+      return '<div class="line' + (off ? ' off' : '') + '"><span class="plate" style="background:' + tint(p.cat) + '">' + imgTag(p.img, "") + '</span><span class="nm"><b>' + esc(nm(p)) + tag + famWho(k) + '</b><span>' + esc(un(p)) + '</span><span class="price' + (L.kind !== "r" ? ' sale' : '') + '" style="font-size:14px">' + (off ? tr('مقفول', 'Locked') : aoL && aoL.b ? rial(aoL.total) + ' <s style="color:var(--muted);font-weight:400;font-size:12px">' + rial(aoL.regular) + '</s>' : rial(L.price * cart[k])) + '</span></span>' +
         '<span class="stepper"><button type="button" data-act="dec" data-id="' + k + tr('" aria-label="نقص">', '" aria-label="Decrease">') + ic("minus") + '</button>' + qb(p, k, cart[k]) + '<button type="button" data-act="inc" data-id="' + k + tr('" aria-label="زيادة"', '" aria-label="Increase"') + (full || off ? ' disabled' : '') + '>' + ic("plus") + '</button></span></div>'; }).join("") + '</div>';
     if (fillL.length) h += '<div class="kq-sec" style="margin-top:4px"><h2>' + ic("truck") + fillTitle(fillL, gap) + '</h2></div><div class="rail cart-rail">' + fillL.map(function(p){ return card(p); }).join("") + '</div>';
     // «ممكن نسيت؟»: منتج تشتريه عادة (طلبته مرتين أو أكثر) وما هو بالسلة. الزبون الجديد يشوف «أضف قبل لا تطلب» (أشياء صغيرة مطلوبة)
@@ -4105,6 +4196,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
   }
 
   function render(){
+    if (screen === "checkout" && famMember()) screen = "cart";
     timers.forEach(clearInterval); timers = [];
     // داخل التطبيق: ما نعرض البيانات القديمة المدمجة بالصفحة، ننتظر ملف البيانات الجديد (التطبيق يعرض شاشته لين نجهز)
     if (!EMBED && !dataReady && !(D.products && D.products.length) && /^(home|cat|search)$/.test(screen)) { app.innerHTML = '<div class="wrap" style="padding-top:18px"><div class="skel" style="height:56px;border-radius:18px"></div><div class="skel" style="height:' + (Number(S.banH) || 190) + 'px;border-radius:24px;margin-top:14px"></div><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px">' + '<div class="skel" style="height:150px;border-radius:16px"></div>'.repeat(6) + '</div></div>' + navBar(); return; }
@@ -4467,7 +4559,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
       var pp = pend && pend.ref === ref ? pend : {};
       if (pp.items) recordHist(pp.items);
       lastOrder = { no: j.orderNo, total: j.total, phone: pp.phone || "", pay: "online", paidOnline: true, at: Date.now(), status: "new", track: !!j.track, free: pp.free || "", printText: pp.pnote || "", lat: pp.lat, lng: pp.lng }; saveLast();
-      shOrdered(Object.keys(pp.items || {}));
+      shOrdered(Object.keys(pp.items || {})); famOrdered();
       if (pp.cart && JSON.stringify(cart) === pp.cart) { cart = {}; saveCart(); }
       if (pp.free && freeList === pp.free) setFree("");
       stack = []; screen = "sent"; render();
@@ -4506,7 +4598,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
         // الدفع الإلكتروني: الخادم حفظ الطلب ورجّع رقم الدفع، والطلب ينسجل بعد ما يندفع
         if (j.ok && j.pay && j.payRef) { saveCheckoutAttempt(null); openPay(j, { phone: phone, items: items, free: payload.free || "", pnote: pnote, lat: payload.lat, lng: payload.lng, sentCart: sentCart }); return; }
         if (j.ok) {
-          if (!j.repeated) { recordHist(items); shOrdered(Object.keys(items)); }
+          if (!j.repeated) { recordHist(items); shOrdered(Object.keys(items)); famOrdered(); }
           lastOrder = { no: j.orderNo, dc: j.dc || "", total: j.total, phone: phone, pay: payload.pay, at: Date.now(), status: "new", track: !!j.track, free: payload.free || "", printText: pnote, lat: payload.lat, lng: payload.lng, walletCents:Math.round(usedWallet*100) }; saveLast(); rememberAddr();
           if (j.track && PUSH_PREF && pushOn()) orderPush(null);
           if(!j.repeated)Object.keys(items).forEach(function(k){ var L3 = lineOf(k); if (L3 && LIVE[L3.p.id] != null) LIVE[L3.p.id] = Math.max(0, LIVE[L3.p.id] - items[k]); });
@@ -5145,7 +5237,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
   // الرمز مؤقت (٨ ساعات) والخادم يتحقق منه مع كل نداء ويقدر يلغيه. رقم الإدارة ما ينحفظ أبداً.
   function staffKeep(j){ try { if (j && j.token && j.user && j.user.role) localStorage.setItem("ohod-ssn", JSON.stringify({ go: "staff", token: j.token, expires: j.expires, user: j.user })); else localStorage.removeItem("ohod-ssn"); } catch(e){} }
   function staffRestore(){
-    if (EMBED || APP || mode !== "store" || adminPin || location.hash || /[?&](?:t|go|app)=/.test(location.search)) return;
+    if (EMBED || APP || mode !== "store" || adminPin || location.hash || /[?&](?:t|go|app|fam)=/.test(location.search)) return;
     var j = null; try { j = JSON.parse(localStorage.getItem("ohod-ssn") || "null"); } catch(e){}
     if (!j || !j.token || !j.user || !(Number(j.expires) > Date.now() + 60000)) { try { localStorage.removeItem("ohod-ssn"); } catch(e){} return; }
     staffAuth = j; adminPin = "staff-session"; aTab = "over"; canEdit = true; go("admin");
@@ -5895,7 +5987,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
   // ما يطلع داخل التطبيق (embed) ولا مع الروابط المباشرة (#… أو ?go=) ولا للزبون اللي طلب أو زار قبل. سؤال الإشعارات ينتظر لين يقفل
   function introWanted(){
     try { if (localStorage.getItem("ohod-intro") || localStorage.getItem("ohod-pushask") || lastOrder || Object.keys(HIST).length || Object.keys(cart).length) return false; } catch(e){ return false; }
-    return !EMBED && !OWNERQ && !APP && !/[?&](?:app=(?:driver|pos|owner)|go=|t=|embed=)/.test(location.search) && !location.hash && mode === "store" && screen === "home" && !document.querySelector(".sheet");
+    return !EMBED && !OWNERQ && !APP && !/[?&](?:app=(?:driver|pos|owner)|go=|t=|fam=|embed=)/.test(location.search) && !location.hash && mode === "store" && screen === "home" && !document.querySelector(".sheet");
   }
   function openIntro(){
     if (!introWanted()) return;
@@ -5991,6 +6083,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
     if (nd && nd.store && nd.products && nd.imgs) { var hadApi = !!apiUrl(); applyData(nd); if (!hadApi) loadStock(); if (mode === "store" && screen !== "checkout") refresh(); }
     try { launchLock(); } catch(e){}
     // رابط من إشعار (?go=offers أو o:<قسم>): يفتح العروض أو القسم مرة وحدة
+    try { var fm = (location.search.match(/[?&]fam=([\w-]{20})/) || [])[1]; if (fm && !EMBED && mode === "store" && (S.family || inTrial("family"))) { history.replaceState(null, "", location.pathname); famJoin(fm); } else if (FAM) famSync(); } catch(e){}
     try { var gp = (location.search.match(/[?&]go=([^&]+)/) || [])[1]; if (gp && !EMBED && mode === "store") { gp = decodeURIComponent(gp); history.replaceState(null, "", location.pathname + location.hash);
       if (gp === "offers") { chip = "offers"; show("home"); } else if (gp === "cart") { show("cart"); } else if (gp === "shelf") { if (shAisles().length) show("shelf"); } else if (/^[oc]:/.test(gp) && catOf(gp.slice(2))) { openCat = gp.slice(2); openSub = ""; show("cat"); }
       else if (/^p:/.test(gp) && byId(gp.slice(2))) { openProd = gp.slice(2); pdQty = stepOf(byId(openProd)); pdPack = -1; show("product"); } } } catch(e){}

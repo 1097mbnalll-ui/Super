@@ -415,6 +415,11 @@ export default {
       return reply(200, { ok: true });
     }
 
+    // «سلة العائلة» (٢١ ديسمبر ٢٠٢٦): رابط سري، كل جهاز يحفظ أغراضه هو بس. بدون جوال ولا عنوان ولا أرقام أجهزة في الرد
+    if (path === "/family") {
+      if (!env.DB) return reply(503, { ok: false, code: "unavailable" });
+      return familyCart(env, body, ip, reply);
+    }
     // «الرئيسية الذكية» (١٤ نوفمبر ٢٠٢٦): سجل مشتريات الجهاز المجهول من الخادم (عشان يشتغل في التطبيق والموقع بنفس الشكل).
     // يرجع أرقام المنتجات والأعداد بس: كم طلب فيه المنتج، آخر مرة، والمدة المعتادة بين الطلبات. بدون اسم ولا جوال ولا عنوان
     if (path === "/mine") {
@@ -1342,6 +1347,8 @@ async function ensureSchema(env) {
   // كل فتحة للموقع بوقتها (للساعات: أي ساعة فيها كم زائر، ومتى دخل كل واحد). ينمسح بعد ١٢٠ يوم
   extra.push(env.DB.prepare("CREATE TABLE IF NOT EXISTS vlog (at INTEGER NOT NULL, dev TEXT NOT NULL, src TEXT NOT NULL DEFAULT '', kind TEXT NOT NULL DEFAULT '')"));
   extra.push(env.DB.prepare("CREATE INDEX IF NOT EXISTS vlog_at ON vlog (at)"));
+  extra.push(env.DB.prepare("CREATE TABLE IF NOT EXISTS fam_carts (id TEXT PRIMARY KEY, dev TEXT NOT NULL, until INTEGER NOT NULL, state TEXT NOT NULL)"));
+  extra.push(env.DB.prepare("CREATE TABLE IF NOT EXISTS fam_members (cart TEXT NOT NULL, m INTEGER NOT NULL, dev TEXT NOT NULL, name TEXT NOT NULL, items TEXT NOT NULL, at INTEGER NOT NULL, PRIMARY KEY (cart, dev))"));
   // عروض الرجعة (١٧ نوفمبر ٢٠٢٦): المنتجات اللي شافها الجهاز (v) واللي في سلته (c)، وأكواد خصم شخصية مربوطة بالجهاز
   extra.push(env.DB.prepare("CREATE TABLE IF NOT EXISTS vprod (dev TEXT NOT NULL, id TEXT NOT NULL, kind TEXT NOT NULL, at INTEGER NOT NULL, n INTEGER NOT NULL DEFAULT 1, PRIMARY KEY (dev, id, kind))"));
   extra.push(env.DB.prepare("CREATE TABLE IF NOT EXISTS app_settings(k TEXT PRIMARY KEY,v TEXT NOT NULL)"));
@@ -2532,6 +2539,63 @@ async function saveSub(env, sub0, role, ref, dev0) {
 }
 // ---- جهاز الزبون المجهول وشرائح إشعارات العروض (قرار المالك ١٤ نوفمبر ٢٠٢٦) ----
 // كل جهاز (الموقع والتطبيق) يسوي رقم عشوائي d-xxxxxxxxxxxxxxxxxxxx أول مرة، وينرسل مع الاشتراك والطلب ونبضة السلة. بدون اسم ولا جوال
+const FAM_MS = 24 * 36e5, FAM_MAX = 8, FAM_ITEMS = 80;
+function famItems(x) {
+  const out = {};
+  if (!x || typeof x !== "object" || Array.isArray(x)) return out;
+  for (const k of Object.keys(x).slice(0, FAM_ITEMS)) {
+    const q = Math.round(Number(x[k]) * 1000) / 1000;
+    if (/^[\w-]{1,40}(~\d)?$/.test(k) && q > 0 && q <= 99) out[k] = q;
+  }
+  return out;
+}
+async function familyCart(env, body, ip, reply) {
+  const dev = normDev(body.dev), act = String(body.act || ""), now = Date.now();
+  const name = String(body.name || "").replace(/[<>\u0000-\u001f\u200b-\u200f\u202a-\u202e\u2066-\u2069]/g, "").trim().slice(0, 20);
+  if (!dev || !["new", "sync", "leave", "done", "close"].includes(act)) return reply(400, { ok: false, code: "bad_request" });
+  await ensureSchema(env);
+  const db = env.DB, add = (id) => db.prepare("INSERT INTO fam_members (cart, m, dev, name, items, at) SELECT ?1, (SELECT COALESCE(MAX(m), -1) + 1 FROM fam_members WHERE cart = ?1), ?2, ?3, ?4, ?5 WHERE (SELECT COUNT(*) FROM fam_members WHERE cart = ?1) < ?6 ON CONFLICT(cart, dev) DO NOTHING")
+    .bind(id, dev, name, JSON.stringify(famItems(body.items)), now, FAM_MAX);
+  let id = String(body.id || "");
+  if (act === "new") {
+    if (!name) return reply(400, { ok: false, code: "need_name" });
+    if (await rateHit(env, "famnew:" + ip, 15, 3600)) return reply(429, { ok: false, code: "slow_down" });
+    id = b64u(crypto.getRandomValues(new Uint8Array(15)));
+    await db.batch([
+      db.prepare("DELETE FROM fam_members WHERE cart IN (SELECT id FROM fam_carts WHERE until < ?)").bind(now - 864e5),
+      db.prepare("DELETE FROM fam_carts WHERE until < ?").bind(now - 864e5),
+      db.prepare("INSERT INTO fam_carts (id, dev, until, state) VALUES (?, ?, ?, 'open')").bind(id, dev, now + FAM_MS), add(id)]);
+  } else {
+    if (!/^[\w-]{20}$/.test(id)) return reply(404, { ok: false, code: "not_found" });
+    // البيت كله على نفس عنوان الإنترنت: الحد واسع عشان ما يوقف العائلة
+    if (await rateHit(env, "fam:" + ip, 1500, 600)) return reply(429, { ok: false, code: "slow_down" });
+  }
+  const c = await db.prepare("SELECT dev, until, state FROM fam_carts WHERE id = ?").bind(id).first();
+  if (!c) return reply(404, { ok: false, code: "not_found" });
+  let state = c.state === "open" && c.until < now ? "closed" : c.state;
+  if (act === "done" || act === "close") {
+    if (c.dev !== dev) return reply(403, { ok: false, code: "forbidden" });
+    if (state === "open") { state = act === "done" ? "ordered" : "closed"; await db.prepare("UPDATE fam_carts SET state = ? WHERE id = ? AND state = 'open'").bind(state, id).run(); }
+  } else if (act === "leave") {
+    if (c.dev !== dev) await db.prepare("DELETE FROM fam_members WHERE cart = ? AND dev = ?").bind(id, dev).run();
+    return reply(200, { ok: true });
+  }
+  const read = async () => (await db.prepare("SELECT m, dev, name, items, at FROM fam_members WHERE cart = ? ORDER BY m").bind(id).all()).results || [];
+  let rows = await read(), mine = rows.find((r) => r.dev === dev);
+  if (act === "sync" && state === "open") {
+    if (!mine) {
+      const owner = rows.find((r) => r.dev === c.dev);
+      if (!name) return reply(200, { ok: true, join: true, by: owner ? owner.name : "", until: c.until });
+      await add(id).run(); rows = await read(); mine = rows.find((r) => r.dev === dev);
+      if (!mine) return reply(409, { ok: false, code: "full" });
+    } else if (body.items) {
+      const js = JSON.stringify(famItems(body.items));
+      if (js !== mine.items) { await db.prepare("UPDATE fam_members SET items = ?, at = ? WHERE cart = ? AND dev = ?").bind(js, now, id, dev).run(); mine.items = js; mine.at = now; }
+    }
+  }
+  if (!mine) return reply(200, { ok: true, state, members: [] });
+  return reply(200, { ok: true, id, state, until: c.until, me: mine.m, owner: c.dev === dev, members: rows.map((r) => ({ m: r.m, name: r.name, owner: r.dev === c.dev, items: JSON.parse(r.items) })) });
+}
 function normDev(x) { const d = String(x || ""); return /^d-[A-Za-z0-9_-]{20}$/.test(d) ? d : null; }
 // عدّ طلبات الجهاز من سجل الطلبات نفسه (الملغي ما ينحسب): يقرأ طلبات هالجهاز بس بالفهرس orders_dev
 // سجل الجهاز للرئيسية الذكية: آخر ٦٠ طلب (غير ملغي) خلال ١٢٠ يوم، بالفهرس orders_dev. الكرتون (<id>~<خيار>) ينحسب على المنتج الأساسي
