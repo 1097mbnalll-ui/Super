@@ -1,0 +1,762 @@
+[
+  {
+    "id": "x6281057001118",
+    "bc": "6281057001118",
+    "name": "نادك زبادي كامل الدسم",
+    "unit": "170 جم",
+    "rk": 436,
+    "sub": "laban",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6937d512e98c141d175ce56d.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/f65651c2-cc8e-489e-a2e5-7e0e03ae5f2a-750.43327556326x1000-4dtXLK5Qa7l0uEDOgAgNaoOhYFmCbYQ08qKMFNxd.png",
+      "https://cdn.salla.sa/dPKDdg/cb317f44-f9f3-4d1e-b076-2f58cf4e7225-667.05882352941x1000-l0HyEyuIY68YMjF4noQ4hLM7eg6poc3PyRmAzTSt.jpg"
+    ]
+  },
+  {
+    "id": "x6281007046466",
+    "bc": "6281007046466",
+    "name": "زبادي بنكهة الفروالة المراعي",
+    "unit": "150 جم",
+    "rk": 343,
+    "sub": "laban",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68deb0bee02071aa8759e25b.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/e97fc205-00d9-4fa6-b25c-b9c82620be10-961.53846153846x1000-97YsOIuKi9UuybdogieR4V8DAE4sdiyOcUqJJtpK.jpg",
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/2744353d-dd08-409c-baa0-04193b9d1ccc.webp"
+    ]
+  },
+  {
+    "id": "x6281007034067",
+    "bc": "6281007034067",
+    "name": "المراعي لبن كامل الدسم",
+    "unit": "2.85 لتر",
+    "rk": 339,
+    "sub": "laban",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6aaba22ee8aa43d490fdfd01.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/6b83f0a6-c1ba-492c-bc13-b3f33a1a4ac7-1000x1000-WfEuUcBGnGOMCUJVJ3UTJBD6eh1mT8XGGTiqc6ak.jpg",
+      "https://cdn.salla.sa/dPKDdg/d7bd79b5-1e6c-4654-8385-d755000026ba-667.05882352941x1000-fKCb7DrqZ1LwzLyplUNbiuFDKtnaXSNTuck8ueOX.jpg"
+    ]
+  },
+  {
+    "id": "x62810487",
+    "bc": "62810487",
+    "name": "المراعي قشطة طازجة كاملة ازرق",
+    "unit": "100 جم",
+    "rk": 270,
+    "sub": "cream",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68deb0b2e02071aa8759daa7.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/products/mKCCAEOr2lsgIB32LzeQNZ7mTAiKUEekB9vqagPx.png",
+      "https://cdn.salla.sa/BErKw/c9pZP1iSxsYxo6mTEFqcyjOZCp3mcLhpXCVslQEp.jpg"
+    ]
+  },
+  {
+    "id": "x6281007027380",
+    "bc": "6281007027380",
+    "name": "زبادي المراعي",
+    "unit": "2 كجم",
+    "rk": 269,
+    "sub": "laban",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/7de1a6ab-2271-4278-92da-e916beb71651-750x1000-B4wpT2MNUib4tDkO2UMJNfipQYUvVgS3GufYdIAf.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/5Gi9YupABqSoDGzTqmYCI7EDTovKMn1QNnMA2rja.jpg",
+      "https://img.zid.store/img/fit=scale-down,width=770,height=770/https://media.zid.store/50d13184-be00-4c6c-8483-1da53c713b8b/641d956e-e567-4257-b03e-0fb7c72de570.jpg"
+    ]
+  },
+  {
+    "id": "x6281000279052",
+    "bc": "6281000279052",
+    "name": "طبيق بيض حقول بلاستيك",
+    "unit": "طبق",
+    "rk": 251,
+    "sub": "eggs",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/w43uBY2Htsohy0WvV3JNlxeVkyeRdh45Au6D1sif.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281057012244",
+    "bc": "6281057012244",
+    "name": "نادك حليب كامل الدسم",
+    "unit": "2.85 لتر",
+    "rk": 250,
+    "sub": "milk",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/eb0237ef-1a43-40fe-a890-dede7328b7e4-750.20610057708x1000-SMl011vzHdCqLlbDmLNIUheDwPD7gdBV9jLLMter.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/873fe5c2-08e4-4f61-8710-6c301bf4b2b7-1000x1000-SUXJz3FOPnBWkBTvyZB5k1p1sN65rkwSqFcA7nzh.jpg",
+      "https://cdn.salla.sa/AzAbWD/51iJqhxbeSrl08YDZYcF5ubLBGqZVcZ5KR0aedqy.png"
+    ]
+  },
+  {
+    "id": "x6281057030040",
+    "bc": "6281057030040",
+    "name": "نادك زبادي كامل الدسم",
+    "unit": "2 كجم",
+    "rk": 207,
+    "sub": "laban",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/9e15a4cf-cc1c-426a-aeb2-763d9581054b-1000x1000-MLnyc3nHrOMnB1X6tYPUnrvg8SXNcWxTWR41Td8x.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/aeeb43d3-2a8d-4b2b-9087-cd19077a9d6c-667.05882352941x1000-4ecvDa6WhRmPEjPV9NKXAjkt6TPxS5CIsE70dCH8.jpg",
+      "https://cdn.salla.sa/GYNEpb/29b9809f-aea3-46aa-b570-1f1ee0bbb5ac-500x500-K1meAyX8nK2neUxFaIObzvzaaD1m8WCPYFvrcmdA.png"
+    ]
+  },
+  {
+    "id": "x6281062351765",
+    "bc": "6281062351765",
+    "name": "الوطنية بيض",
+    "unit": "طبق",
+    "rk": 199,
+    "sub": "eggs",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6866ab92d35f4cb212119c94.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/qsdeadqB2q1Ct333WhFeu0MtT7Js3mTArNqUOuLP.png",
+      "https://images.matjrah.online/1404/image/catalog/1676202598-E2AdPCzWYAAeqEE-550x550w.jpg"
+    ]
+  },
+  {
+    "id": "x6281007120500",
+    "bc": "6281007120500",
+    "name": "المراعي حليب قليل الدسم",
+    "unit": "2 لتر",
+    "rk": 189,
+    "sub": "milk",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/9d201154-45e3-4ad1-ac76-496c4105e983-1000x1000-Khsd4klNidxCaSBheWCVXsrtpbfINXGh7uNN9Ll3.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/a3e72a71-d667-4c30-8a9b-5353a43659bf-667.05882352941x1000-mnUlccHbyU2pjbtTIPHB9azB4eFW8V8OKLxQVwt1.jpg",
+      "https://cdn.salla.sa/jROPm/uUIRn9QGJx7PaObAWHh5llqN9rL0l8aoqBziZwts.jpg"
+    ]
+  },
+  {
+    "id": "x6291106850789",
+    "bc": "6291106850789",
+    "name": "قشطة راسخ",
+    "unit": "170 جم",
+    "rk": 183,
+    "sub": "cream",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/XeYvmn/bfbe1c50-7555-4c46-bbb5-8b9e1420c794-1000x1000-Ni5uqOWIJTF3y41iybbIKddFEAz3sLntGqAjxh5X.jpg",
+    "fallback_urls": [
+      "https://waw.sa/sites/default/files/styles/height380/public/2023/03/09/1678388639185349129-6291106850789.jpg?itok=va_jWVp5"
+    ]
+  },
+  {
+    "id": "x6281100112952",
+    "bc": "6281100112952",
+    "name": "قشطة لينا",
+    "unit": "170 جم",
+    "rk": 178,
+    "sub": "cream",
+    "white_packaging": false,
+    "primary_url": "https://wadifatma.com.sa/ar/media/com_hikashop/upload/dsc_6025_368089465.jpg",
+    "fallback_urls": [
+      "https://storeseco.com/_next/image?url=https%3A%2F%2Fapp-api.storeseco.com%2Fstorage%2Fproducts%2F6281100112952.webp&w=3840&q=75",
+      "https://buyzo.co/admin/Resources/Images/Others/79-10272-img_-727bb856-66b4-41bc-b180-0379239bff38.webp"
+    ]
+  },
+  {
+    "id": "x6281057002658",
+    "bc": "6281057002658",
+    "name": "نادك حليب كامل الدسم",
+    "unit": "800 مل",
+    "rk": 113,
+    "sub": "milk",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69a55fedbf9c55b759d3f95d.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://img.ananinja.com/media/ninja-catalog-42/sa_creations/supplier/6281057002658.png",
+      "https://cdn.salla.sa/jROPm/d5e65b0c-ce59-4f75-bd9e-f353b5bc2853-1000x1000-anDmSfyNk0EA50cMXjaLh4g8N6dVeIokhAWVeW02.jpg"
+    ]
+  },
+  {
+    "id": "x6281057030019",
+    "bc": "6281057030019",
+    "name": "نادك زبادي كامل الدسم",
+    "unit": "400 جم",
+    "rk": 103,
+    "sub": "laban",
+    "white_packaging": true,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/sa_creations/supplier/6281057030019.png?w=1080",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/57af884a-c8a7-405c-b27e-38a8750661bf-946.74556213018x1000-iWq37mjyvhIBDNghRVKQWRbYPUrYjqYlAHYMjxhi.png",
+      "https://cdn.salla.sa/XRVjV/5806690f-55cb-4b89-9869-0196561fb6e6-1000x1000-4KgUtkyniAkBRctPfaO3FUvqyFxfTTTgcBdntvLA.png"
+    ]
+  },
+  {
+    "id": "x6281022120370",
+    "bc": "6281022120370",
+    "name": "الصافي حليب كامل الدسم",
+    "unit": "180 مل",
+    "rk": 93,
+    "sub": "milk",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ac13c54b14ee68c27fcfab7.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://mudha.net/wp-content/uploads/2024/08/Cob5Ea1UGaagLdNRDY30ocopczX0juNuKPKYepBE-e1728916875805.jpg"
+    ]
+  },
+  {
+    "id": "x6281057007011",
+    "bc": "6281057007011",
+    "name": "نادك حليب فراولة 125 مل",
+    "unit": "125 مل",
+    "rk": 93,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ac7d57c360bb9d3dedf6117.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/5a61c08d-ff7e-4df6-82f0-2faa8fdba318-1000x982.14285714286-TSZlKqcyRKdGvgkW1iv1rv2CywLz0cHoIKsGCfLE.png",
+      "https://cdn.salla.sa/Rwzaq/098d296b-e589-49fa-af17-5b8740b70cc7-790x1000-vtNnlB4MkFjDc4vFRTR0yMm22K4Hk97robzhX5eH.jpg"
+    ]
+  },
+  {
+    "id": "x6281039174113",
+    "bc": "6281039174113",
+    "name": "السعودية حليب بالفانيلا",
+    "unit": "125 مل",
+    "rk": 93,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bcacd5758be5c484eee5.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvXnEg/6e2b97ec-7b28-4cf9-a466-9ee0c0fe519c-1000x1000-ChpNM8kS079Sinb7HRm67qQjqjiWCBytUjg7Zb56.jpg",
+      "https://cdn.salla.sa/BrBYGy/d0f402b8-7214-443f-a6fe-7ae9376add05-1000x750-uC4OTAHurMKzG0VhltNsKX4pxQlT87Cj87xOIlwF.jpg"
+    ]
+  },
+  {
+    "id": "x6281039172911",
+    "bc": "6281039172911",
+    "name": "السعودية حليب دبل شوكولاتة 125 مل",
+    "unit": "125 مل",
+    "rk": 93,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a84296e178702b2c96ef71a.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281039174410",
+    "bc": "6281039174410",
+    "name": "السعودية حليب بالفانيلا 200 مل",
+    "unit": "200 مل",
+    "rk": 93,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/b0ef529c-e833-4500-9911-30779726d584-741x1000-OPg8wQnrfa4oByy2o4f3DqIDBad5eB46kIPaEyHj.jpg",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=770,height=770/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/d8de770d-987e-4a0b-9595-3f337ab7b390.webp",
+      "https://cdn.salla.sa/BrBYGy/e6f75621-e6ac-4da4-a195-f8e11f918373-1000x750-sIgWRCMmMlGnyHdxDMRirZjw5CZoGmOLW4R1xV4H.jpg"
+    ]
+  },
+  {
+    "id": "x6281007038959",
+    "bc": "6281007038959",
+    "name": "المراعي حليب فانيليا",
+    "unit": "150 مل",
+    "rk": 93,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69a012271a0148fcd5256571.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/6d2a7551-ad49-4a76-9120-54515cd006d7-1000x1000-9T1WzHILlJ3OESBsHLK3hSAclcFUAo6SWkKyNRwu.webp",
+      "https://cdn.salla.sa/wpzly/SPDJHHIQcut1M7hVswgX1k8uTQMlLl5bPqemD85S.png"
+    ]
+  },
+  {
+    "id": "x6281007038980",
+    "bc": "6281007038980",
+    "name": "المراعي حليب نجوم موز",
+    "unit": "150 مل",
+    "rk": 93,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69a01261bb0d09983d4c7ae5.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://media.zid.store/d13f3a05-06d3-4203-9c9e-c7d422f9f0e4/2de2c923-1e23-41d5-aa1f-d18027c258f8.png",
+      "https://cdn.salla.sa/wpzly/OsSbxFT87tfKVkvapcEnPaSc5yiU7PgSjrhnwHMX.jpg"
+    ]
+  },
+  {
+    "id": "x6281026121366",
+    "bc": "6281026121366",
+    "name": "الربيع حليب كامل الدسم",
+    "unit": "125 مل",
+    "rk": 93,
+    "sub": "milk",
+    "white_packaging": true,
+    "primary_url": "https://img.fattuta.com/p/FS55D79E9E79/1d53de3411_640.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/79b0b024-fbed-4a53-bc6f-c1dd6ab4037b-488.63636363636x500-fPXwOJ278nD6EqAuIuwqaUUPG8DzV69eoc3DjM7L.jpg",
+      "https://cdn.salla.sa/Rwzaq/8d0d613f-39c5-48f5-af58-8537c8440486-570x1000-Eh0Hcn9ZyNNDiooGsc6X9AHrghm6Ijgtk9F0W4uV.jpg"
+    ]
+  },
+  {
+    "id": "x6281026121403",
+    "bc": "6281026121403",
+    "name": "الربيع حليب شوكولاتة",
+    "unit": "125 مل",
+    "rk": 93,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bc12d5758be5c484c0b3.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/4c62116d-5ca7-4e31-ad61-cdb8fa7c0af9-990.99099099099x1000-kc3FaT6PtJukDBYPXPJiwA2JfzQPiGDQqOtDHipn.jpg",
+      "https://cdn.salla.sa/Rwzaq/d48144b8-84b7-44c0-a035-0f2e6c203b30-1000x764-SE4of0jXcccNomgftfhOUjQ37L8pIbNXG2usGHYe.jpg"
+    ]
+  },
+  {
+    "id": "x6281026121441",
+    "bc": "6281026121441",
+    "name": "الربيع حليب فراولة",
+    "unit": "125 مل",
+    "rk": 93,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPNRyP/tJeb04AEjEnq4yudfdRbMcTBrSihLh3MLg1H5w4L.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/7dce0280-f465-49c6-80fb-c4cb1d9b56fe-983.125x1000-9LFsC0NW0g8cogTrRmHFXQsn3rgGwjI12vdMuzqS.jpg",
+      "https://alghoneim.com/Content/Images/20251026133511558_6281026121441.jpg"
+    ]
+  },
+  {
+    "id": "x6281039162011",
+    "bc": "6281039162011",
+    "name": "السعودية حليب بالتمر",
+    "unit": "200 مل",
+    "rk": 93,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPNRyP/ElYXDmUgwShyyBwA8Tm40B2LIPF45AknJYM8Ageh.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/7972c543-c338-42ca-8e44-a076b0aa460c-923.92392392392x1000-vB5Pg9lt8t82YNrp8V7FrFOFoBehLPKacVpSNVbJ.jpg",
+      "https://mudha.net/wp-content/uploads/2023/04/gXIc0ajoGkoTmwuggO343QGRcU1kVZxXR8HQ56H0-1.jpg"
+    ]
+  },
+  {
+    "id": "x6281039163216",
+    "bc": "6281039163216",
+    "name": "السعودية حليب شوكولاتة",
+    "unit": "200 مل",
+    "rk": 93,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/689e00338fefcf4041dcb7c4.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/MwIiqyhx4kz89VYG9fpd1D5vyMROKSt3J1zsMQV9.jpg",
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/bb308f95-2daa-48df-b084-2fd545fd875d.webp"
+    ]
+  },
+  {
+    "id": "x6281039163414",
+    "bc": "6281039163414",
+    "name": "السعودية حليب فراولة",
+    "unit": "200 مل",
+    "rk": 93,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/67f4d2a26154a7f9767443d9.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/66789947-9371-494e-b00f-4cf064a6ab5e-1000x1000-s10djIoFQlkBR9SNbPf3bKEQFLAd3wT64dMXEUFd.png",
+      "https://cdn.salla.sa/dPKDdg/fd382664-ac16-49e0-81dd-ab36983bf8a4-667.05882352941x1000-QpNiqY3wa1hepnR5Ib1XoHvzjM46htoakK6lE1DE.jpg"
+    ]
+  },
+  {
+    "id": "x6281039175318",
+    "bc": "6281039175318",
+    "name": "السعودية حليب الشوكولاتة بالكراميل",
+    "unit": "200 مل",
+    "rk": 93,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/9e20cce2-3dfc-49e7-ad20-f4777ee68421-1000x1000-jXZEKBOaSE2wVUuD78gi748vyN1zkeg4tk4kG9y7.png",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/99a55d55-d0ae-447f-bca2-d42792cc7e38.jpg",
+      "https://cdn.salla.sa/Rwzaq/b109445d-3f15-457f-b698-aa1f3c14b71b-1000x666-fBUTM5bG1GWxgTLg7lq7EDvHKosP3hkKOY4Utr8F.jpg"
+    ]
+  },
+  {
+    "id": "x6281057000067",
+    "bc": "6281057000067",
+    "name": "نادك حليب كامل الدسم",
+    "unit": "200 مل",
+    "rk": 93,
+    "sub": "milk",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69a55f86bf9c55b759d3f934.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/f98970a1-f35b-4356-82a7-10926df54826.png",
+      "https://cdn.salla.sa/dPKDdg/1b0a6bd5-08ca-473f-bf08-783cfde243bf-500x500-hAmL5JCU1EE3YsUN6ax3GlEqSfULD7KKlf7eKbEc.webp"
+    ]
+  },
+  {
+    "id": "x6281057001064",
+    "bc": "6281057001064",
+    "name": "نادك حليب قليل الدسم",
+    "unit": "200 مل",
+    "rk": 93,
+    "sub": "milk",
+    "white_packaging": true,
+    "primary_url": "https://media.zid.store/cdn-cgi/image/fit=scale-down,width=1000,height=1000/https://media.zid.store/969aaff4-b667-4f28-be4e-713e1977b550/d5bb9e06-2b15-43ef-978f-c803cd3e6178.jpg",
+    "fallback_urls": [
+      "https://masterpoint.tajer.es/image.php?quality=90&width=1920&height=1080&image=files%2Fimages%2FItem%2Fimage_kcheug6t.png"
+    ]
+  },
+  {
+    "id": "x6281057007035",
+    "bc": "6281057007035",
+    "name": "نادك حليب فانيليا",
+    "unit": "125 مل",
+    "rk": 93,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69a55e3fc7df185247cfc5fb.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/95d82915-852f-45c5-a09c-3f0c106a8aca-1000x981.39534883721-jPWDS6tv88xbDFipa6CbDu89HD1KePtmE8z88QeK.png",
+      "https://cdn.salla.sa/Rwzaq/e5a89df6-6439-4e05-b26f-b48b95641942-1000x1000-KZMZwxdQAzvQ9c8aa9iEsZSyepVQzurBoE7TKpAm.jpg"
+    ]
+  },
+  {
+    "id": "x6287042121007",
+    "bc": "6287042121007",
+    "name": "نادك حليب نوق بالشوكولاتة",
+    "unit": "125 مل",
+    "rk": 93,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://img.fattuta.com/p/FS7E411C3885/c0cc6ec0bb_640.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281022134087",
+    "bc": "6281022134087",
+    "name": "الصافي يوبروحليب بروتين فانيليا",
+    "unit": "250 مل",
+    "rk": 93,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPNRyP/tLaIPOFgBXg7ghtqEGoU4dXw1HYVjtlBZYRA5l92.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281062510506",
+    "bc": "6281062510506",
+    "name": "الوطنية حليب ماعز",
+    "unit": "1 لتر",
+    "rk": 92,
+    "sub": "milk",
+    "white_packaging": true,
+    "primary_url": "https://images.matjrah.online/1404/image/catalog/1759398786-1700260736-29-1100x1100-1100x1100.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281007038614",
+    "bc": "6281007038614",
+    "name": "حليب المراعي مجفف",
+    "unit": "900 جم",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69426245a6585482ce640bce.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/xwZpe/792893d8-95d0-4a6e-8851-e02aef75b41d-1000x1000-dXVneLMW8ISXj16nlZLQFuTWbLhJmPapxIoAeDAP.jpg",
+      "https://cdn.salla.sa/onBjjB/wfuvxl7mbe94U6yJWYUQBFiImGc1omKmd6HmdB4J.jpg"
+    ]
+  },
+  {
+    "id": "x6281057015078",
+    "bc": "6281057015078",
+    "name": "نادك حليب بروتين فانيليا",
+    "unit": "350 مل",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6988773f523c807168c6265c.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281057016389",
+    "bc": "6281057016389",
+    "name": "نادك حليب بالشوكولاتة بلو",
+    "unit": "185 مل",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/4rwkWScKYbF1XmW21BMVVkOvNMcl4CKtuC7Tpdi6.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/a73e55f0-aa4b-4e88-a87f-5c2390311a9d-583.59375x1000-fxU8coqwZ40s1PuQfcfYYNV6GvyVqWkMYXaGYFv9.jpg"
+    ]
+  },
+  {
+    "id": "x6281007073110",
+    "bc": "6281007073110",
+    "name": "المراعي حليب البروتين شوكولاتة",
+    "unit": "400 مل",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68e63e19dd10097785ca0c2d.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/78983db3-154a-4da0-b9ba-4e203bcf0bce-1000x1000-pDx1uDR1hPT823nxasJbptRW7VBcOSUkLlnnUIe2.jpg",
+      "https://img.zid.store/img/fit=scale-down,width=770,height=770/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/2b65d11e-4538-4c77-ac57-5355797c6bb3.jpg"
+    ]
+  },
+  {
+    "id": "x6281007073301",
+    "bc": "6281007073301",
+    "name": "المراعي حليب غني وكريمي",
+    "unit": "2 لتر",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/1ae8c7f4-1a9a-4523-9979-9d8de4b4df42-1000x1000-5JBN0TZcUpMZYyQRImy243nGlWCiG33nEjGwFl0t.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/900bb963-cf56-4c4f-a339-01dafc013b54-684.33179723502x1000-YyaFj79PtjFE4uqbicYiSl1jWc1zemtzBBxQN6R5.jpg",
+      "https://img.zid.store/img/fit=scale-down,width=770,height=770/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/6b019864-00fb-4594-b008-8f1e00ec0111.png"
+    ]
+  },
+  {
+    "id": "x6281057016365",
+    "bc": "6281057016365",
+    "name": "نادك حليب بالفراولة بلو",
+    "unit": "185 مل",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68a18f6d726e97ab0fd13f8f.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281007070058",
+    "bc": "6281007070058",
+    "name": "المراعي حليب كامل الدسم",
+    "unit": "1.4 لتر",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6900a5aae011ef57b6a0b730.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPNRyP/KFHpbl7ooXIVtjsKzk8E2s8NbyloH34gOLYSmcHU.png",
+      "https://cdn.salla.sa/gVeqd/81d0f93f-e656-448b-a3f8-e288e4c749cb-1000x1000-83W9hagvpP2L1ZNY8PZ9OIHaQg4KFsmKnnnrB7vc.jpg"
+    ]
+  },
+  {
+    "id": "x6281026121007",
+    "bc": "6281026121007",
+    "name": "الربيع حليب",
+    "unit": "185 مل",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/wpzly/978f6e8c-2844-4c6e-9090-933b86d88048-1000x1000-nE2xGbam02HeL8jmULo2ZxQslw2Q0QXwxNUYlUoL.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPNRyP/w2BeCtcF7rjFova5aTAdC86W4iBFmilh0dW58OXB.png",
+      "https://cdn.salla.sa/Rwzaq/f2add557-ea51-4dbd-971e-437cb107b0b1-856x1000-J9w1EwJIhfzDoPCGG0VngLwWNTfi4DfRcbVV2iJ0.jpg"
+    ]
+  },
+  {
+    "id": "x6281057016341",
+    "bc": "6281057016341",
+    "name": "نادك حليب كامل الدسم طويل الأجل بلو",
+    "unit": "185 مل",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68a18f70726e97ab0fd140dc.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281026121182",
+    "bc": "6281026121182",
+    "name": "الربيع حليب بالشوكولاتة",
+    "unit": "185 مل",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69638f529c348ff5b1ecd325.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/1BskPyIgXwIhJrWUEBznNyCuJIPDLapJiKwcW4vv.jpg"
+    ]
+  },
+  {
+    "id": "x6281022120349",
+    "bc": "6281022120349",
+    "name": "الصافي حليب كامل الدسم",
+    "unit": "1.5 لتر",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bb92d5758be5c4849b6e.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://mudha.net/wp-content/uploads/2024/08/6281022120349.jpg",
+      "https://media.zid.store/cdn-cgi/image/fit=scale-down,width=770,height=770/https://media.zid.store/969aaff4-b667-4f28-be4e-713e1977b550/8f69f215-b647-473b-937f-a3fa39ddcce2.jpg"
+    ]
+  },
+  {
+    "id": "x6281022120363",
+    "bc": "6281022120363",
+    "name": "الصافي حليب كامل الدسم",
+    "unit": "360 مل",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/696367f13d0809ff893f1e5b.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/QdydVV/a6ff3312-2c30-429a-bf2f-69d1caa99f8b-1000x1000-je9y6gDWWO3HlrHwEBVvUJR7W9y04pCKFhimlaEj.png",
+      "https://mudha.net/wp-content/uploads/2024/08/6281022120363.jpg"
+    ]
+  },
+  {
+    "id": "x6281022120417",
+    "bc": "6281022120417",
+    "name": "الصافي حليب كامل الدسم",
+    "unit": "850 مل",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ad4bfd930fa8afde45756b1.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/biZFR7WyjzGUmc2n4gapBiCzVuh7h6h67rvqSoUk.jpg",
+      "https://mudha.net/wp-content/uploads/2024/08/6281022120417.jpg"
+    ]
+  },
+  {
+    "id": "x6281022120431",
+    "bc": "6281022120431",
+    "name": "الصافي حليب كامل الدسم",
+    "unit": "2.9 لتر",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/78d96900-6a3b-406a-baaa-d4fe53c53abc-1000x1000-1QOkJDEjsppdUrbwvMbq9Yu8etPmtSS8Qg7QTmCC.png",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/6a71bcbad5758be5c484f508.jpg?width=1440&quality=75&webp=true",
+      "https://img.fattuta.com/p/FS9B9983CF51/a1dd7913ef_640.webp"
+    ]
+  },
+  {
+    "id": "x6281022120967",
+    "bc": "6281022120967",
+    "name": "الصافي حليب كامل الدسم",
+    "unit": "1.2 لتر",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/c1db1200-c87d-420f-bb4a-a5c19f65c115-1000x1000-4xiDRxBT8H6MInIJCca0TnNaAe9bjlVCGoVGg3hm.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/NXa0iGJyTuQmolpsrnLi4HvKjDAvkfD5H1ZpMn3a.jpg",
+      "https://img.fattuta.com/p/FSC25803D1EE/0f2016ffed_640.webp"
+    ]
+  },
+  {
+    "id": "x6281022125344",
+    "bc": "6281022125344",
+    "name": "الصافي حليب قليل الدسم",
+    "unit": "1.5 لتر",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/NQpPOwIwyR7INtDphMtREiFWYeihhkjVzjjMo3Ro.jpg",
+    "fallback_urls": [
+      "https://mudha.net/wp-content/uploads/2024/08/98450437-c560-4508-a480-ec3f3f191dcb.webp"
+    ]
+  },
+  {
+    "id": "x6281022134063",
+    "bc": "6281022134063",
+    "name": "الصافي يوبرو حليب بروتين بالمانشا",
+    "unit": "300 مل",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/15e1ecfc-d9e9-4954-a1d9-74f797e27fea-1000x1000-TIAjmwajkU9F2tlHCsYTdON0aIHzpDu115HFgIRB.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/c5cb6ce9-a502-4e51-baed-df7e5b617f41-500x500-uZYl4E88aCc6940Q6LaaLPwog96fML7IxNOnwiY1.jpg"
+    ]
+  },
+  {
+    "id": "x6281022180411",
+    "bc": "6281022180411",
+    "name": "الصافي حليب طويل الاجل قليل الدسم",
+    "unit": "1 لتر",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69de478ea113029a172eaadd.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/834e08d4-7144-447a-8927-968be2cf1bde-1000x1000-Tvuk8R6dwCJ18dueYyAJCklQkJtB0SC8snN1HtlN.jpg",
+      "https://cdn.salla.sa/jROPm/7X6DBC4G6kMpfkmm0V855MSZ8FVIv7pLSsY0fH2P.jpg"
+    ]
+  },
+  {
+    "id": "x6281039101218",
+    "bc": "6281039101218",
+    "name": "السعودية حليب خالي الدسم",
+    "unit": "1 لتر",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68e63e57dd10097785ca133c.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/4ea91c77-58e2-4870-8a91-3cdba27189ae-828.9156626506x1000-cdSkXlaDVKXIYT9iHvBbbVz9PgDZAW1CT5kiBBGm.jpg",
+      "https://cdn.salla.sa/dPKDdg/cc13b18f-6f21-436a-b170-cddcc1e9562d-666.2580447441x1000-MGvXZ1XwEu3yy49qcqMFPQ4QORlciKzui4EApQRl.jpg"
+    ]
+  },
+  {
+    "id": "x6281039105810",
+    "bc": "6281039105810",
+    "name": "السعودية حليب مدعم للاطفال بالعسل",
+    "unit": "200 جم",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/k367V3VquJO5rC2bJ51MYnFewnxepSdCX87rRcm1.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281039160918",
+    "bc": "6281039160918",
+    "name": "حليب السعودية شوكولاتة",
+    "unit": "1 لتر",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://calories-mall.com/web/image/product.template/214906/image_1024?unique=f61e0cc",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281039371215",
+    "bc": "6281039371215",
+    "name": "السعودية حليب بودره",
+    "unit": "1800 جم",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/CMksnOY6DahdWpGAoaNSBRvpDLIOGkBTIkuEVmQx.jpg",
+    "fallback_urls": [
+      "https://storeseco.com/_next/image?url=https%3A%2F%2Fapp-api.storeseco.com%2Fstorage%2Fproducts%2F6281039371215.jpg&w=3840&q=75"
+    ]
+  },
+  {
+    "id": "x6281057002672",
+    "bc": "6281057002672",
+    "name": "نادك حليب قليل الدسم",
+    "unit": "1.75 لتر",
+    "rk": 85,
+    "sub": "milk",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ac622e9662420fa61b00ca9.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/1c042cca-203a-4d9e-93d0-440f5b37bb6f-750x1000-xFV74E0dmiwNaC7JTSlJ694tJWN4w7MeAzqZ4u19.png",
+      "https://cdn.salla.sa/jROPm/398a3647-05fe-4699-b471-100c2c973396-620.3125x1000-Uzir4Si6xEBjVfBvljeXubkmCBi6GzjsFQsqoxsk.jpg"
+    ]
+  }
+]
