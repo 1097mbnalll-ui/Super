@@ -37,6 +37,7 @@ def read_rows(path):
                 head = {str(c).strip(): i for i, c in enumerate(r) if c}
             continue
         if not r or not r[head['اسم الصنف']]: continue
+        if hasattr(r[head['رقم الصنف']], 'year'): continue   # رقم خربه الإكسل لتاريخ: كان يركب بالاسم على منتج ثاني (٢٣ ديسمبر ٢٠٢٦)
         g = lambda k: r[head[k]] if k in head and head[k] < len(r) else None
         price = g('السعر') if g('السعر') is not None else g('سعر البيع')
         # ملف ١٥ نوفمبر ٢٠٢٦: عمود السعر باسم الفرع («400-متاجر أحد - فرع الرمال2»)
