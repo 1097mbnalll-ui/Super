@@ -55,6 +55,8 @@ struct Extras: Sendable {
     var recipes: [Recipe] = []
     var tiles: [ServiceTile] = []
     var pages: [ExtraPage] = []
+    /// بنرات التطبيق من الإدارة (store.app.bans = [{id,t,img,go,off?}]): صورة كاملة ووجهة. النسخ قبل 1.3 تتجاهلها
+    var banners: [ServiceTile] = []
 
     static func parse(_ s: [String: Any], english en: Bool) -> Extras {
         func str(_ v: Any?) -> String { CatalogParser.str(v) ?? "" }
@@ -86,6 +88,11 @@ struct Extras: Sendable {
                 guard !id.isEmpty, !title.isEmpty, !go.isEmpty, on(x["app"]) else { return nil }
                 return ServiceTile(id: id, title: title, sub: str(x["s"]), image: AppConfig.asset(CatalogParser.str(x["img"])), go: go)
             }
+        }
+        out.banners = objects((s["app"] as? [String: Any])?["bans"]).compactMap { b in
+            let id = str(b["id"])
+            guard !id.isEmpty, !on(b["off"]), let image = AppConfig.asset(CatalogParser.str(b["img"])) else { return nil }
+            return ServiceTile(id: id, title: str(b["t"]), sub: "", image: image, go: str(b["go"]))
         }
         out.pages = objects(s["pages"]).compactMap { p in
             let id = str(p["id"])

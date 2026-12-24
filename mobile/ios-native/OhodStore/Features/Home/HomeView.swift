@@ -536,7 +536,14 @@ struct BannerCarousel: View {
         for i in list.indices where !store.isOff("banImg") {
             if let u = store.banImg[list[i].id], let url = AppConfig.asset(u) { list[i].picture = url; list[i].showText = false }
         }
-        return list
+        // بنرات التطبيق من الإدارة أول شي. وجهتها مطفية أو محذوفة = ما تطلع
+        var own: [HomeBanner] = []
+        for b in store.extras.banners {
+            let r = catalog.route(go: b.go)
+            if r == nil, !b.go.isEmpty { continue }
+            own.append(HomeBanner(id: b.id, kicker: "", title: b.title, subtitle: "", button: "", style: .light, images: [], route: r, picture: b.image, showText: false))
+        }
+        return own + list
     }
 }
 
