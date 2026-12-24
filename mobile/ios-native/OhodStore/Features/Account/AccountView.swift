@@ -154,6 +154,14 @@ struct AccountView: View {
                     .font(.ui(size: 11)).foregroundStyle(Theme.muted.opacity(0.7))
                     .frame(maxWidth: .infinity)
                     .padding(.top, 12)
+                // في TestFlight بس: يشوف المالك شكل تنبيه التحديث
+                if AppUpdate.isTestBuild {
+                    HStack(spacing: 10) {
+                        Button("جرّب تنبيه التحديث") { NotificationCenter.default.post(name: .ohodGo, object: "preview:update") }
+                        Button("جرّب الإجباري") { NotificationCenter.default.post(name: .ohodGo, object: "preview:force") }
+                    }
+                    .buttonStyle(.bordered).font(.ui(size: 13.5)).frame(maxWidth: .infinity).padding(.top, 6)
+                }
             }
             .padding(16)
         }

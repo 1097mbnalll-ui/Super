@@ -10,6 +10,8 @@ struct AppUpdate: Hashable, Sendable {
     let image: URL?
     let items: [Item]
     let days: Double
+    /// إجباري: نافذة بالنص ما تتقفل لين يحدّث (المالك ٢٥ ديسمبر ٢٠٢٦)
+    var force = false
     /// بنر المحل العادي (للي حدّث)
     let regularBanner: String?
 
@@ -27,8 +29,25 @@ struct AppUpdate: Hashable, Sendable {
         }
         let ban = s("ban")
         return AppUpdate(version: v, title: s("t").isEmpty ? "نزل تحديث جديد" : s("t"), sub: s("s"), image: AppConfig.asset(CatalogParser.str(d["img"])),
-                         items: items, days: max(1, CatalogParser.num(d["days"]) ?? 3), regularBanner: ban.isEmpty ? nil : ban)
+                         items: items, days: max(1, CatalogParser.num(d["days"]) ?? 3), force: (CatalogParser.num(d["force"]) ?? 0) != 0, regularBanner: ban.isEmpty ? nil : ban)
     }
+
+    enum StoreCheck { case ready, notYet, unknown }
+    /// هل النسخة نزلت فعلاً في App Store؟ حماية: لو انكتب رقم غلط بالإدارة ما يتقفل التطبيق على أحد
+    func storeCheck() async -> StoreCheck {
+        guard let u = URL(string: "https://itunes.apple.com/lookup?bundleId=sa.ohod.store&country=sa&t=\(Int(Date().timeIntervalSince1970 / 600))") else { return .unknown }
+        var r = URLRequest(url: u, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 8)
+        r.httpMethod = "GET"
+        guard let (d, _) = try? await URLSession.shared.data(for: r),
+              let j = try? JSONSerialization.jsonObject(with: d) as? [String: Any],
+              let live = ((j["results"] as? [Any])?.first as? [String: Any])?["version"] as? String else { return .unknown }
+        return live.compare(version, options: .numeric) == .orderedAscending ? .notYet : .ready
+    }
+
+    /// نسخة TestFlight: تجربة شكل التنبيه من «حسابي» (زرين تحت رقم الإصدار)
+    static var isTestBuild: Bool { Bundle.main.appStoreReceiptURL?.lastPathComponent == "sandboxReceipt" }
+    static let sample = AppUpdate(version: "0", title: "نزل تحديث جديد", sub: "فيه ميزات جديدة تنتظرك. حدّث التطبيق وجرّبها.",
+                                  image: AppConfig.asset("ban/art-bag.webp"), items: [], days: 3, regularBanner: nil)
 
     var isCurrent: Bool { Self.current.compare(version, options: .numeric) != .orderedAscending }
     private var key: String { "update.shown." + version }
@@ -87,5 +106,38 @@ struct UpdateSheet: View {
             .padding(.vertical, 10)
         }
         .accessibilityElement(children: .combine)
+    }
+}
+
+/// التحديث الإجباري: نافذة بالنص فوق كل التطبيق، بدون «لاحقاً» ولا إغلاق
+struct ForceUpdateView: View {
+    let update: AppUpdate
+    /// للتجربة بس (TestFlight): الضغط على الزر يقفلها
+    var onPreviewDone: (() -> Void)? = nil
+    @Environment(\.openURL) private var openURL
+
+    var body: some View {
+        ZStack {
+            Color.black.opacity(0.55).ignoresSafeArea()
+            VStack(spacing: 0) {
+                if let u = update.image {
+                    RemoteImage(url: u, maxPixel: 800, contentMode: .fit, blendWhite: false).frame(height: 170).padding(.top, 24)
+                }
+                Text(tv: update.title).font(.kufi(23, .bold)).foregroundStyle(Theme.ink).multilineTextAlignment(.center).padding(.top, 12)
+                Text("نسختك قديمة. حدّث التطبيق عشان تكمّل طلباتك.")
+                    .font(.ui(size: 15.5)).foregroundStyle(Theme.muted).multilineTextAlignment(.center).lineSpacing(4).padding(.top, 6)
+                Button {
+                    if let onPreviewDone { onPreviewDone() } else { openURL(AppUpdate.appStore) }
+                } label: { Text("حدّث الحين").frame(maxWidth: .infinity) }
+                    .buttonStyle(PrimaryButtonStyle())
+                    .padding(.top, 20).padding(.bottom, 22)
+            }
+            .padding(.horizontal, 22)
+            .frame(maxWidth: 340)
+            .background(.white, in: RoundedRectangle(cornerRadius: 28, style: .continuous))
+            .padding(.horizontal, 26)
+        }
+        .accessibilityElement(children: .contain)
+        .accessibilityAddTraits(.isModal)
     }
 }

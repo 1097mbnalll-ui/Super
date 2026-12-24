@@ -46,6 +46,10 @@ struct RootView: View {
     @State private var showIntro = false
     @State private var introChecked = false
     @State private var showUpdate = false
+    /// تحديث إجباري تأكدنا إنه نزل في App Store
+    @State private var mustUpdate = false
+    @State private var previewForce = false
+    @State private var previewUpdate = false
     private struct PendingSub: Identifiable { let offer: SubOffer; let order: SavedOrder; var id: Int { offer.id } }
     private var pendingSub: PendingSub? {
         for o in orders.orders where o.isActive { if let s = (orders.subs[o.no] ?? []).first(where: { !seenSubs.contains($0.id) }) { return PendingSub(offer: s, order: o) } }
@@ -102,7 +106,7 @@ struct RootView: View {
             await askToUpdate()
         }
         .sheet(isPresented: $showUpdate) {
-            if let u = catalog.store.update { UpdateSheet(update: u).presentationDetents([.fraction(u.items.isEmpty ? 0.62 : 0.82), .large]).presentationDragIndicator(.visible) }
+            if let u = catalog.store.update ?? (previewUpdate ? AppUpdate.sample : nil) { UpdateSheet(update: u).presentationDetents([.fraction(u.items.isEmpty ? 0.62 : 0.82), .large]).presentationDragIndicator(.visible) }
         }
         // قرار المالك ١٤ نوفمبر ٢٠٢٦: أول فتحة يطلع سؤال آبل مباشرة، ولو وافق نرسل له كل الإشعارات (الطلب والعروض)
         .task {
@@ -129,6 +133,7 @@ struct RootView: View {
                 Task {
                     await catalog.refreshIfStale()
                     await orders.refresh(catalog: catalog)
+                    await checkForced()
                 }
             }
         }
@@ -167,7 +172,7 @@ struct RootView: View {
             .presentationDetents([.medium, .large])
         }
         // عرض الرجعة (من الخادم مع /hit): يطلع مرة وحدة، والكود ينطبق في السلة. يطفى من الإدارة بـ store.app.off = ["nudge"]
-        .sheet(isPresented: Binding(get: { OfferCenter.shared.showSheet && !showIntro && !catalog.store.launchLocked && !catalog.store.isOff("nudge") && OfferCenter.shared.live != nil },
+        .sheet(isPresented: Binding(get: { OfferCenter.shared.showSheet && !showIntro && !mustUpdate && !catalog.store.launchLocked && !catalog.store.isOff("nudge") && OfferCenter.shared.live != nil },
                                     set: { OfferCenter.shared.showSheet = $0 })) {
             if let o = OfferCenter.shared.live {
                 ReturnOfferSheet(offer: o) { tab = .cart }.presentationDetents([.medium, .large])
@@ -181,6 +186,12 @@ struct RootView: View {
         .fullScreenCover(item: $previewPlaced) { order in
             OrderPlacedView(order: order, onTrack: { previewPlaced = nil }, onShop: { previewPlaced = nil })
         }
+        // التحديث الإجباري. اللي عنده طلب شغّال نخليه يتابع طلبه لين يوصل
+        .overlay {
+            if previewForce { ForceUpdateView(update: catalog.store.update ?? AppUpdate.sample) { previewForce = false } }
+            else if mustUpdate, orders.current == nil, let u = catalog.store.update, u.force { ForceUpdateView(update: u) }
+        }
+        .onChange(of: catalog.dataVersion) { _, _ in Task { await checkForced() } }
         // قفل الإطلاق: شاشة وحدة فوق كل شي لين الموعد (store.app.launch)
         .overlay { if let at = catalog.store.launchAt { LaunchLockView(at: at, msg: catalog.store.launchMsg, sub: catalog.store.launchSub) } }
     }
@@ -196,14 +207,25 @@ struct RootView: View {
     /// وجهة إشعار العروض: العروض أو قسم معيّن
     /// تنبيه النسخة الجديدة: مرة، وبعد «لاحقاً» يرجع بعد كم يوم. ما يزاحم التعريف ولا طلب شغّال ولا نافذة ثانية
     private func askToUpdate() async {
+        await checkForced()
+        if mustUpdate { return }
         guard let u = catalog.store.update, u.due, orders.current == nil, UserDefaults.standard.bool(forKey: "push.asked") else { return }
+        if await u.storeCheck() == .notYet { return }
         try? await Task.sleep(for: .seconds(1.2))
         guard !showIntro, !catalog.store.launchLocked, pendingSub == nil, !OfferCenter.shared.showSheet, tab == .home, homePath.isEmpty else { return }
         u.markShown()
         showUpdate = true
     }
 
+    private func checkForced() async {
+        guard let u = catalog.store.update, u.force else { mustUpdate = false; return }
+        if mustUpdate { return }
+        if await u.storeCheck() == .ready { mustUpdate = true }
+    }
+
     private func openGo(_ go: String) {
+        if go == "preview:update" { previewUpdate = true; showUpdate = true; return }
+        if go == "preview:force" { previewForce = true; return }
         UserDefaults.standard.removeObject(forKey: "push.go")
         if go == "offers" { tab = .offers }
         else if go == "cart" { tab = .cart }   // تذكير السلة «🛒 سلتك تنتظرك»
