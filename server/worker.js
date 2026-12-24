@@ -2420,7 +2420,7 @@ async function recordHits(env, dev, list, staff, kind) {
 // الزيارات بالساعة: يوم معيّن (day) أو آخر N يوم، ولو اختار ساعة (h) يرجع كل زيارة فيها بوقتها
 // «أداء الميزات» (المالك ٢٤ ديسمبر ٢٠٢٦): كل ميزة جديدة: كم جهاز شافها، فتحها، استخدمها، وكم طلب بعدها.
 // fday: سطر لكل جهاز بكل يوم لكل ميزة لكل خطوة (0 شاف، 1 فتح، 2 بدأ يستخدم، 3 كمّل). بدون اسم ولا جوال. أجهزة الموظفين مستثناة في التقرير
-const FEAT_IDS = ["house", "gift", "family", "again", "due", "moment", "season", "myoffers"];
+const FEAT_IDS = ["house", "gift", "family", "cook", "again", "due", "moment", "season", "myoffers"];
 async function readFeatures(env, days) {
   await ensureSchema(env); await ensureOperations(env);
   days = Math.min(120, Math.max(1, Math.floor(days)));

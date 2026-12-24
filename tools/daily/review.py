@@ -59,6 +59,11 @@ for pid, v in shelf.items():
 big = [p for p in sale if (float(p['old']) - float(p['price'])) / float(p['old']) > 0.5]
 if big: warn.append(f'{len(big)} خصم فوق ٥٠٪ (تأكد إنه صحيح): ' + '، '.join(f"{p['name']} {p['old']}→{p['price']}" for p in big[:5]))
 
+# ٤) «طبختك جاهزة»: مكوّن خلص من كل أنواعه
+for k in S.get('cook') or []:
+    gone = [i['n'] for i in k['items'] if not any((by.get(x[0]) or {}).get('stock') for x in i['ids'])]
+    if gone: warn.append(f"طبخة «{k['name']}» ناقصها: " + '، '.join(gone))
+
 print('\n'.join(out))
 print('## تنبيهات' + ('' if warn else '\n- ما فيه تنبيهات ✓'))
 for w in warn: print('- ⚠️ ' + w)
