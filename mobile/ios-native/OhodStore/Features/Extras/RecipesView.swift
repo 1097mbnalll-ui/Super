@@ -129,14 +129,9 @@ struct RecipeView: View {
     }
 
     @ViewBuilder private func ingredients(_ lines: [RecipeLine]) -> some View {
-        note("عندك شي منها؟ اضغط عليه وينشال من الحساب.")
-        grid(lines.filter { !$0.item.home })
-        let home = lines.filter { $0.item.home && $0.product != nil }
-        if !home.isEmpty {
-            SectionHeader(title: "غالباً عندك بالبيت").padding(.top, 6)
-            note("ما حسبناها. ناقصك شي؟ اضغط عليه وينضاف.")
-            grid(home)
-        }
+        // كل المقادير في قائمة وحدة (قرار المالك): اللي «مو محسوب» يطلع بعلامة ＋
+        note("اضغط على أي غرض تضيفه أو تشيله.")
+        grid(lines.filter { !$0.item.home || $0.product != nil })
     }
 
     private func note(_ t: String) -> some View {
