@@ -57,7 +57,9 @@ jobs:
             -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/OhodStore.xcarchive" \
             -allowProvisioningUpdates -authenticationKeyPath "$KEY" -authenticationKeyID "$KID" -authenticationKeyIssuerID "$ISS" \
             DEVELOPMENT_TEAM="$TEAM" CODE_SIGN_STYLE=Automatic CURRENT_PROJECT_VERSION="$OHOD_BUILD_NUMBER" \
-            archive | tail -40
+            archive > "$RUNNER_TEMP/archive.log" 2>&1 || true
+          grep -E "error:|BUILD FAILED|ARCHIVE (FAILED|SUCCEEDED)" "$RUNNER_TEMP/archive.log" | sort -u | head -80 || true
+          tail -15 "$RUNNER_TEMP/archive.log"
           test -d "$RUNNER_TEMP/OhodStore.xcarchive"
       - name: Upload to TestFlight
         working-directory: mobile/ios-native
@@ -85,5 +87,5 @@ jobs:
         run: rm -f "$RUNNER_TEMP/AuthKey.p8"
       - name: Build number
         run: |
-          echo "رقم البناء: 1.1 ($OHOD_BUILD_NUMBER)"
-          echo "### رقم البناء: 1.1 ($OHOD_BUILD_NUMBER)" >> "$GITHUB_STEP_SUMMARY"
+          echo "رقم البناء: ($OHOD_BUILD_NUMBER)"
+          echo "### رقم البناء: ($OHOD_BUILD_NUMBER)" >> "$GITHUB_STEP_SUMMARY"
