@@ -37,4 +37,11 @@ ok((await rep(1)).feats.house.steps[0] === 1, 'اليوم بس');
 ok(r.on.sched === false && r.on.nudge === false, 'الميزات المطفية تطلع');
 ok(!/055111|الوالدة/.test(JSON.stringify(r)), 'التقرير بدون أرقام جوال ولا أسماء');
 ok((await call('/admin/features', { pin: '0000' })).ok !== true, 'بدون رقم الإدارة مرفوض');
+// الإضافات من الإدارة (وصفة k_، مربع x_) وفصل التطبيق عن الموقع
+const fa = (d, id, s) => call('/hit', { dev: d, q: [{ st: 0, o: 0, f: id, s, at: T, app: 'ios' }] }, 'capacitor://localhost');
+await f(B, 'k_kabsa', 1); await fa(dev('m'), 'k_kabsa', 1); await fa(dev('m'), 'k_kabsa', 3); await fa(dev('m'), 'x_new1', 0); await fa(dev('m'), 'x_new1', 1); await f(B, 'k_<b>', 1); await fa(dev('m'), 'cook', 0);
+T += M; await order(dev('m'), '0551112266', {}, 'capacitor://localhost'); r = await rep(1);
+ok(r.feats.k_kabsa.steps.join() === '2,2,1,1' && r.feats.k_kabsa.stepsApp.join() === '1,1,1,1' && r.feats.k_kabsa.orders === 1 && r.feats.k_kabsa.app === 1, 'وصفة: الكل ٢ ومن التطبيق ١، وطلب من التطبيق');
+ok(r.feats.x_new1.stepsApp[1] === 1 && r.feats.x_new1.orders === 1 && !r.feats['k_<b>'], 'مربع جديد ينقاس بدون تحديث الخادم، والمعرّف الغريب مرفوض');
+ok(r.feats.cook.stepsApp[0] === 1 && r.feats.house.stepsApp.join() === '0,0,0,0', 'الميزة الأساسية من التطبيق');
 console.log(fails ? fails + ' فشل' : 'كل الفحوص نجحت'); process.exit(fails ? 1 : 0);

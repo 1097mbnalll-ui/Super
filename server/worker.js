@@ -1353,6 +1353,8 @@ async function ensureSchema(env) {
   extra.push(env.DB.prepare("CREATE TABLE IF NOT EXISTS vlog (at INTEGER NOT NULL, dev TEXT NOT NULL, src TEXT NOT NULL DEFAULT '', kind TEXT NOT NULL DEFAULT '')"));
   extra.push(env.DB.prepare("CREATE INDEX IF NOT EXISTS vlog_at ON vlog (at)"));
   extra.push(env.DB.prepare("CREATE TABLE IF NOT EXISTS fday (day TEXT NOT NULL, f TEXT NOT NULL, dev TEXT NOT NULL, s INTEGER NOT NULL, at INTEGER NOT NULL, n INTEGER NOT NULL DEFAULT 1, PRIMARY KEY (day, f, dev, s))"));
+  const fcols = ((await env.DB.prepare("PRAGMA table_info(fday)").all()).results || []).map((r) => r.name);
+  if (!fcols.includes("app")) extra.push(env.DB.prepare("ALTER TABLE fday ADD COLUMN app INTEGER NOT NULL DEFAULT 0"));
   extra.push(env.DB.prepare("CREATE TABLE IF NOT EXISTS fam_carts (id TEXT PRIMARY KEY, dev TEXT NOT NULL, until INTEGER NOT NULL, state TEXT NOT NULL)"));
   extra.push(env.DB.prepare("CREATE TABLE IF NOT EXISTS fam_members (cart TEXT NOT NULL, m INTEGER NOT NULL, dev TEXT NOT NULL, name TEXT NOT NULL, items TEXT NOT NULL, at INTEGER NOT NULL, PRIMARY KEY (cart, dev))"));
   // عروض الرجعة (١٧ نوفمبر ٢٠٢٦): المنتجات اللي شافها الجهاز (v) واللي في سلته (c)، وأكواد خصم شخصية مربوطة بالجهاز
@@ -2386,7 +2388,7 @@ async function recordHits(env, dev, list, staff, kind) {
     let at = Math.floor(Number(h.at) || now); if (!(at > now - 3 * 864e5 && at < now + 5 * 60e3)) at = now;
     if (h.f != null) {   // استخدام ميزة: ما ينحسب زيارة
       const s = Number(h.s);
-      if (FEAT_IDS.includes(h.f) && Number.isInteger(s) && s >= 0 && s <= 3) st.push(env.DB.prepare("INSERT INTO fday (day, f, dev, s, at) VALUES (?, ?, ?, ?, ?) ON CONFLICT(day, f, dev, s) DO UPDATE SET n = n + 1").bind(riyadhDateAt(at), h.f, dev, s, at));
+      if ((FEAT_IDS.includes(h.f) || FEAT_DYN.test(h.f)) && Number.isInteger(s) && s >= 0 && s <= 3) st.push(env.DB.prepare("INSERT INTO fday (day, f, dev, s, at, app) VALUES (?, ?, ?, ?, ?, ?) ON CONFLICT(day, f, dev, s) DO UPDATE SET n = n + 1").bind(riyadhDateAt(at), h.f, dev, s, at, h.app === "ios" || h.app === "android" ? 1 : 0));
       continue;
     }
     const stage = Math.max(0, Math.min(3, Math.floor(Number(h.st) || 0))), open = stage === 0 && h.o !== 0 ? 1 : 0;
@@ -2421,13 +2423,15 @@ async function recordHits(env, dev, list, staff, kind) {
 // «أداء الميزات» (المالك ٢٤ ديسمبر ٢٠٢٦): كل ميزة جديدة: كم جهاز شافها، فتحها، استخدمها، وكم طلب بعدها.
 // fday: سطر لكل جهاز بكل يوم لكل ميزة لكل خطوة (0 شاف، 1 فتح، 2 بدأ يستخدم، 3 كمّل). بدون اسم ولا جوال. أجهزة الموظفين مستثناة في التقرير
 const FEAT_IDS = ["house", "gift", "family", "cook", "again", "due", "moment", "season", "myoffers"];
+// k_<وصفة> و x_<إضافة من الإدارة>: تنقاس بدون تحديث الخادم
+const FEAT_DYN = /^[kx]_[\w-]{1,30}$/;
 async function readFeatures(env, days) {
   await ensureSchema(env); await ensureOperations(env);
   days = Math.min(120, Math.max(1, Math.floor(days)));
   const now = Date.now(), from = riyadhDate(-(days - 1)), ms = Date.parse(from + "T00:00:00+03:00");
   const Q = (q, ...a) => env.DB.prepare(q).bind(...a).all().then((r) => r.results || []);
   const [ev, ordAll, staffRows, vis, start, adds, subs, rates, sugg, remind, pushes, sets, prom, pe] = await Promise.all([
-    Q("SELECT day, f, dev, s, at, n FROM fday WHERE day >= ? AND dev NOT IN (SELECT dev FROM staff_dev)", from),
+    Q("SELECT day, f, dev, s, at, n, app FROM fday WHERE day >= ? AND dev NOT IN (SELECT dev FROM staff_dev)", from),
     Q("SELECT no, dev, day, created, status, total, json_extract(data,'$.via') via, json_extract(data,'$.free') IS NOT NULL free, json_extract(data,'$.to') IS NOT NULL gift, json_extract(data,'$.cancel.by') cby, json_extract(data,'$.cancel.reason') why FROM orders WHERE created >= ? AND src NOT IN ('pos','phone','whatsapp','store')", ms - 8 * 864e5),
     Q("SELECT dev FROM staff_dev"),
     Q("SELECT CASE WHEN kind IN ('ios','android') THEN 'app' ELSE 'site' END k, COUNT(DISTINCT dev) n FROM vday WHERE day >= ? AND dev NOT IN (SELECT dev FROM staff_dev) GROUP BY 1", from),
@@ -2446,15 +2450,15 @@ async function readFeatures(env, days) {
   const isApp = (o) => /_app$/.test(o.via || ""), good = (o) => o.status !== "canceled", sum = (l) => round2(l.reduce((a, o) => a + Number(o.total || 0), 0));
   const pack = (l) => { const g = l.filter(good); return { orders: g.length, sales: sum(g), app: g.filter(isApp).length, canceled: l.length - g.length }; };
   const byDev = {}; for (const o of inR) if (o.dev && good(o)) (byDev[o.dev] ||= []).push(o);
-  const feats = {};
-  for (const f of FEAT_IDS) {
+  const feats = {}, dyn = [...new Set(ev.map((r) => r.f).filter((f) => FEAT_DYN.test(f)))].slice(0, 80);
+  for (const f of [...FEAT_IDS, ...dyn]) {
     const rows = ev.filter((r) => r.f === f), steps = [0, 1, 2, 3].map((s) => new Set(rows.filter((r) => r.s >= s).map((r) => r.dev)));
     // الطلب ينحسب للميزة لو الجهاز كمّل خطوتها الأخيرة وبعدها بـ٢٤ ساعة طلب
-    const nos = new Set(), got = []; for (const r of rows) if (r.s === 3) for (const o of byDev[r.dev] || []) if (o.created >= r.at - 6e4 && o.created < r.at + 864e5 && !nos.has(o.no)) { nos.add(o.no); got.push(o); }
+    const nos = new Set(), got = []; for (const r of rows) if (f.startsWith("x_") ? r.s >= 1 : r.s === 3) for (const o of byDev[r.dev] || []) if (o.created >= r.at - 6e4 && o.created < r.at + 864e5 && !nos.has(o.no)) { nos.add(o.no); got.push(o); }
     const use = {}; for (const r of rows) if (r.s >= 1) (use[r.dev] ||= new Set()).add(r.day);
     const only = [...steps[0]].filter((d) => !steps[1].has(d)), conv = (l) => l.filter((d) => byDev[d]).length;
     const daily = {}; for (const r of rows) { const d = (daily[r.day] ||= [new Set(), new Set(), new Set()]); d[0].add(r.dev); if (r.s >= 1) d[1].add(r.dev); if (r.s >= 3) d[2].add(r.dev); }
-    feats[f] = { steps: steps.map((x) => x.size), ...pack(got), again: Object.values(use).filter((x) => x.size > 1).length,
+    feats[f] = { steps: steps.map((x) => x.size), stepsApp: [0, 1, 2, 3].map((s) => new Set(rows.filter((r) => r.app && r.s >= s).map((r) => r.dev)).size), ...pack(got), again: Object.values(use).filter((x) => x.size > 1).length,
       usedN: steps[1].size, usedBuy: conv([...steps[1]]), skipN: only.length, skipBuy: conv(only),
       daily: Object.keys(daily).sort().map((d) => ({ day: d, seen: daily[d][0].size, used: daily[d][1].size, done: daily[d][2].size })) };
   }

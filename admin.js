@@ -24,7 +24,7 @@
     if (staffAuth && staffAuth.user.role === "preparer") { preparerShell(); return; }
     if (ordersOnly()) { ordersShell(); return; }
     draft = JSON.parse(JSON.stringify(D)); dirty = false;
-    var TABS = [["over","نظرة عامة","home"],["olist","الطلبات","cart"],["cust","استرجاع الزبائن","user"],["rates","التقييمات والاقتراحات","spark"],["sign","ورقة عرض للمحل","tag"],["visits","الزوار والتحويل","user"],["feats","أداء الميزات","spark"],["otimes","أوقات الطلبات","chart"],["bulk","رسالة جماعية","user"],["stats","التحليل","chart"],["prods","المنتجات","box"],["cats","الأقسام","grid"],["offers","العروض","tag"],["codes","أكواد الخصم","tag"],["costs","التكاليف ومستشار العروض","chart"],["layout","ترتيب الواجهة","layers"],["bans","البنرات و«لك»","spark"],["look","المظهر واللغة","palette"],["store","بيانات المحل","store"],["orders","المندوب والإشعارات","truck"],["log","سجل العمليات","layers"]];
+    var TABS = [["over","نظرة عامة","home"],["olist","الطلبات","cart"],["cust","استرجاع الزبائن","user"],["rates","التقييمات والاقتراحات","spark"],["sign","ورقة عرض للمحل","tag"],["visits","الزوار والتحويل","user"],["feats","أداء الميزات","spark"],["otimes","أوقات الطلبات","chart"],["bulk","رسالة جماعية","user"],["stats","التحليل","chart"],["prods","المنتجات","box"],["cats","الأقسام","grid"],["kit","الوصفات والميزات","spark"],["offers","العروض","tag"],["codes","أكواد الخصم","tag"],["costs","التكاليف ومستشار العروض","chart"],["layout","ترتيب الواجهة","layers"],["bans","البنرات و«لك»","spark"],["look","المظهر واللغة","palette"],["store","بيانات المحل","store"],["orders","المندوب والإشعارات","truck"],["log","سجل العمليات","layers"]];
     app.innerHTML = '<div class="adm">' +
       '<aside class="adm-side"><div class="adm-brand"><img class="logo" src="' + D.imgs.logo + '" alt=""><div><b>' + esc(D.store.name) + '</b><span>لوحة الإدارة</span></div></div>' +
       '<nav class="adm-nav" aria-label="أقسام الإدارة">' + TABS.map(function(x){ return '<button type="button" data-atab="' + x[0] + '"' + (x[0] === aTab ? ' aria-current="page"' : '') + '>' + ic(x[2]) + '<span>' + x[1] + '</span>' + (x[0] === "prods" ? '<em class="n">' + draft.products.length + '</em>' : x[0] === "cats" ? '<em class="n">' + draft.cats.length + '</em>' : '') + '</button>'; }).join("") + '</nav>' +
@@ -35,6 +35,7 @@
       '<section class="adm-panel" data-panel="stats" id="aStats"></section>' +
       '<section class="adm-panel" data-panel="visits" id="aVisits"></section>' +
       '<section class="adm-panel" data-panel="feats" id="aFeats"></section>' +
+      '<section class="adm-panel" data-panel="kit" id="aKit"></section>' +
       '<section class="adm-panel" data-panel="otimes" id="aOTimes"></section>' +
       '<section class="adm-panel" data-panel="bulk" id="aBulk"></section>' +
       '<section class="adm-panel" data-panel="olist" id="aOList"></section>' +
@@ -176,6 +177,7 @@
     if (id === "stats") renderStats();
     if (id === "visits") renderVisits();
     if (id === "feats") renderFeats();
+    if (id === "kit") renderKit();
     if (id === "otimes") renderOTimes();
     if (id === "bulk") renderBulk();
     if (id === "olist") { if (!staffCache && apiUrl()) loadStaff(function(){ if (aTab === "olist") renderOList(); }); renderOList(); }
@@ -895,14 +897,14 @@
   function gcData(data){
     var used = { logo: 1 };
     data.products.forEach(function(p){ used[p.img] = 1; }); data.cats.forEach(function(c){ used[c.img] = 1; });
-    (data.store.bans || []).forEach(function(b){ used[b.img] = 1; }); Object.keys(data.store.banEdit || {}).forEach(function(k){ used[data.store.banEdit[k].img] = 1; });
+    (data.store.bans || []).forEach(function(b){ used[b.img] = 1; }); Object.keys(data.store.banEdit || {}).forEach(function(k){ used[data.store.banEdit[k].img] = 1; }); kitImgs(data.store).forEach(function(k){ used[k] = 1; });
     Object.keys(data.imgs).forEach(function(k){ if (k !== "logo" && (!isPhoto(k) || !used[k])) delete data.imgs[k]; });
     return data;
   }
   function buildHtml(data){
     var used = { logo: 1 };
     data.products.forEach(function(p){ used[p.img] = 1; }); data.cats.forEach(function(c){ used[c.img] = 1; });
-    (data.store.bans || []).forEach(function(b){ used[b.img] = 1; }); Object.keys(data.store.banEdit || {}).forEach(function(k){ used[data.store.banEdit[k].img] = 1; });
+    (data.store.bans || []).forEach(function(b){ used[b.img] = 1; }); Object.keys(data.store.banEdit || {}).forEach(function(k){ used[data.store.banEdit[k].img] = 1; }); kitImgs(data.store).forEach(function(k){ used[k] = 1; });
     Object.keys(data.imgs).forEach(function(k){ if (k !== "logo" && (!isPhoto(k) || !used[k])) delete data.imgs[k]; });
     var json = JSON.stringify(data).replace(/</g, "\\u003c");
     var parts = KEEP.map(function(h){ return h === null ? '<script type="application/json" id="store-data" data-keep>' + json + '<\/script>' : h; });
@@ -1021,6 +1023,8 @@
     $("ppSel").innerHTML = pp.ids.length ? pp.ids.map(function(id, i){ var p = dById(id); return '<button type="button" class="chip on" data-pptog="' + id + '" aria-label="شيل ' + esc(p.name) + '"><i>' + (i + 1) + '</i>' + imgTag(p.img, "") + esc(p.name) + '<span aria-hidden="true">×</span></button>'; }).join("") : '<span class="hint">ما اخترت شي للحين. اضغط على المنتجات تحت.</span>';
     // مع آلاف المنتجات: أول ٦٠ نتيجة بس، والبحث يوصلك للباقي (يتجاهل الهمزات والتاء المربوطة، ويقبل الباركود)
     var words = normAr(q).split(/\s+/).filter(Boolean), hits = draft.products.filter(function(p){ if (p.id === pp.ex) return false; if (!words.length) return true; var h = normAr(p.name + " " + (p.name_en || "") + " " + (p.bc || "")); return words.every(function(w){ return h.indexOf(w) > -1; }); });
+    // اللي الكلمة أولها («رز») قبل اللي فيها («سنكرز»)، وبعدها الأكثر طلباً
+    if (words.length) hits = hits.map(function(p){ var h = " " + normAr(p.name); return [words.every(function(w){ return h.indexOf(" " + w) > -1; }) ? 1 : 0, Number(p.rk) || 0, p]; }).sort(function(a, b){ return b[0] - a[0] || b[1] - a[1]; }).map(function(x){ return x[2]; });
     $("ppGrid").innerHTML = hits.slice(0, 60).map(function(p){
       var on = pp.ids.indexOf(p.id) > -1; return '<button type="button" class="chip" data-pptog="' + p.id + '" aria-pressed="' + on + '">' + imgTag(p.img, "") + esc(p.name) + '</button>'; }).join("") + (hits.length > 60 ? '<span class="hint" style="flex-basis:100%">و' + num(hits.length - 60) + ' منتج ثاني. اكتب في البحث عشان تلقاه.</span>' : '');
   }
@@ -2436,7 +2440,7 @@
   var FT_LIST = [
     { id: "house", t: "قائمة مشترياتي", d: "22 ديسمبر", at: "2026-12-22", s: ["شافوها", "فتحوها", "حطّوا فيها منتج", "أضافوها للسلة"], fix: "جرّب ترفعها فوق في «ترتيب الصفحة الرئيسية»." },
     { id: "gift", t: "اطلب لبيتك", d: "22 ديسمبر", at: "2026-12-22", s: ["شافوها", "فتحوها", "كتبوا المستلم", "أرسلوا الطلب"], fix: "جرّب إشعار وقت الدوام: «أنت برّا؟ اطلب لبيتك»." },
-    { id: "cook", t: "وصفات أحد", d: "تحت التجربة", trial: "cook", s: ["شافوها", "فتحوا طبخة", "غيّروا المقادير", "أضافوها للسلة"], fix: "" },
+    { id: "cook", t: "وصفات أحد", d: "24 ديسمبر", at: "2026-12-24", s: ["شافوها", "فتحوا وصفة", "غيّروا المقادير", "أضافوها للسلة"], fix: "" },
     { id: "family", t: "سلة العائلة", d: "تحت التجربة", trial: "family", s: ["شافوها", "بدأوها", "أرسلوا الرابط", "طلبوا فيها"], fix: "" },
     { id: "again", t: "طلباتك المعتادة / الأكثر طلباً", d: "14 نوفمبر", s: ["شافوه", "ضغطوا عليه", "", "أضافوا منه"], fix: "" },
     { id: "due", t: "يمكن خلص عندك؟", d: "14 نوفمبر", s: ["شافوه", "ضغطوا عليه", "", "أضافوا منه"], fix: "" },
@@ -2456,10 +2460,19 @@
     return ["good", "شغّالة", "كمّلها " + num(c) + "، وجا بعدها " + num(f.orders) + " طلب."];
   }
   function ftBars(st, names){ var m = st[0] || 1; return '<div class="ft-f">' + names.map(function(n, i){ return n ? '<div><span>' + n + '</span><i><u style="width:' + (st[i] ? Math.max(3, Math.round(st[i] / m * 100)) : 0) + '%"></u></i><b>' + num(st[i]) + '</b></div>' : ''; }).join("") + '</div>'; }
+  // من وين جات الأرقام: التطبيق لحاله والموقع لحاله
+  function ftAppLine(f, names){ var a = f.stepsApp; if (!a || !a[0]) return '<p class="ft-p s">كل هالأرقام من الموقع. التطبيق ينحسب هنا لحاله لما تنزل نسخته الجديدة.</p>';
+    return '<table class="ft-t"><thead><tr><th></th><th class="n">التطبيق</th><th class="n">الموقع</th></tr></thead><tbody>' + names.map(function(n, i){ return n ? '<tr><td>' + n + '</td><td class="n">' + num(a[i]) + '</td><td class="n">' + num(f.steps[i] - a[i]) + '</td></tr>' : ''; }).join("") + '<tr><td>طلب بعدها</td><td class="n">' + num(f.app) + '</td><td class="n">' + num(f.orders - f.app) + '</td></tr></tbody></table>'; }
+  function ftDyn(F){
+    var K = (S.cook || []).map(function(d){ return [d.name, F["k_" + d.id]]; }).filter(function(x){ return x[1]; }).sort(function(a, b){ return b[1].steps[1] - a[1].steps[1]; });
+    var X = ((S.svc && S.svc.items) || []).filter(function(x){ return /^x_/.test(x.id); }).map(function(x){ return [x.t, F[x.id]]; }).filter(function(x){ return x[1]; });
+    var tb = function(t, hint, cols, rows){ return '<div class="card"><h2>' + t + '</h2><p class="hint">' + hint + '</p><table class="ft-t"><thead><tr><th></th>' + cols.map(function(c){ return '<th class="n">' + c + '</th>'; }).join("") + '</tr></thead><tbody>' + rows + '</tbody></table></div>'; };
+    return (K.length ? tb("كل وصفة لحالها", "كم جهاز فتحها، وكم أضاف مقاديرها للسلة، وكم طلب جا بعدها.", ["فتحوها", "أضافوها", "طلبات", "من التطبيق"], K.map(function(x){ var f = x[1]; return '<tr><td>' + esc(x[0]) + '</td><td class="n">' + num(f.steps[1]) + '</td><td class="n">' + num(f.steps[3]) + '</td><td class="n">' + num(f.orders) + '</td><td class="n">' + num((f.stepsApp || [])[1] || 0) + '</td></tr>'; }).join("")) : '') +
+      (X.length ? tb("إضافاتك", "المربعات اللي أضفتها من «الوصفات والميزات».", ["شافوها", "فتحوها", "طلبات", "من التطبيق"], X.map(function(x){ var f = x[1]; return '<tr><td>' + esc(x[0]) + '</td><td class="n">' + num(f.steps[0]) + '</td><td class="n">' + num(f.steps[1]) + '</td><td class="n">' + num(f.orders) + '</td><td class="n">' + num((f.stepsApp || [])[1] || 0) + '</td></tr>'; }).join("")) : ''); }
   function ftCard(x, f){
     var v = ftVerdict(x, f), cmp = f.usedN >= 10 && f.skipN >= 10, days = f.daily.slice(-14), mx = Math.max.apply(null, days.map(function(d){ return d.seen; }).concat([1]));
-    return '<details class="ft-c"><summary><span class="ft-n"><b>' + x.t + '</b><small>' + x.d + ' · الموقع بس</small></span><span class="ft-v ' + v[0] + '">' + v[1] + '</span><span class="ft-q">' + v[2] + '</span></summary>' +
-      (f.steps[0] ? ftBars(f.steps, x.s) + '<div class="ft-k"><div><b>' + num(f.orders) + '</b><span>طلب بعدها</span></div><div><b>' + mny(f.sales) + '</b><span>ر.س مبيعاتها</span></div><div><b>' + num(f.again) + '</b><span>رجعوا لها بيوم ثاني</span></div></div>' +
+    return '<details class="ft-c"><summary><span class="ft-n"><b>' + x.t + '</b><small>' + x.d + ' · ' + ((f.stepsApp || [])[0] ? 'الموقع والتطبيق' : 'الموقع بس') + '</small></span><span class="ft-v ' + v[0] + '">' + v[1] + '</span><span class="ft-q">' + v[2] + '</span></summary>' +
+      (f.steps[0] ? ftBars(f.steps, x.s) + ftAppLine(f, x.s) + '<div class="ft-k"><div><b>' + num(f.orders) + '</b><span>طلب بعدها</span></div><div><b>' + mny(f.sales) + '</b><span>ر.س مبيعاتها</span></div><div><b>' + num(f.again) + '</b><span>رجعوا لها بيوم ثاني</span></div></div>' +
         '<p class="ft-p">' + (cmp ? 'اللي استخدموها طلب منهم <b>' + ftP(visPct(f.usedBuy, f.usedN)) + '٪</b>، واللي شافوها وتركوها <b>' + ftP(visPct(f.skipBuy, f.skipN)) + '٪</b>. الفرق مؤشر مو دليل: الزبون الجاد يستخدم الميزات أكثر أصلاً.' : 'المقارنة بين اللي استخدمها واللي تركها تطلع لما يصير بكل جهة 10 أشخاص.') + '</p>' +
         '<div class="ft-d" role="img" aria-label="آخر ' + days.length + ' يوم">' + days.map(function(d){ return '<div><i style="height:' + Math.round(d.seen / mx * 54 + 2) + 'px"><u style="height:' + Math.round(d.used / Math.max(1, d.seen) * 100) + '%"></u></i><small>' + Number(d.day.slice(8)) + '</small></div>'; }).join("") + '</div><p class="ft-p s">كل عمود يوم: الفاتح شافوها، والغامق استخدموها.</p>'
         : '') + '</details>';
@@ -2500,7 +2513,7 @@
         '<div class="ft-chips" role="group" aria-label="المدة">' + [[7, "7 أيام"], [30, "30 يوم"], [90, "3 شهور"]].map(function(x){ return '<button type="button" data-ftd="' + x[0] + '" aria-pressed="' + (ftDays === x[0]) + '">' + x[1] + '</button>'; }).join("") + '</div>' +
         '<p class="hint">' + num(A.orders) + ' طلب بهالمدة: ' + num(A.app) + ' من التطبيق و' + num(site) + ' من الموقع. أجهزة الموظفين مستثناة.</p></div>' +
         (ins.length ? '<div class="card"><h2>وش تقول الأرقام</h2><ul class="ft-i">' + ins.join("") + '</ul></div>' : '') +
-        '<div class="card"><h2>ميزات الصفحة</h2><p class="hint">' + (j.since ? "بدأ القياس " + day(j.since) + ". اللي قبله ما انحسب." : "القياس يبدأ من أول زبون يفتح الموقع بعد التحديث.") + '</p>' + FT_LIST.map(function(x){ return ftCard(x, j.feats[x.id]); }).join("") + '</div>' +
+        '<div class="card"><h2>ميزات الصفحة</h2><p class="hint">' + (j.since ? "بدأ القياس " + day(j.since) + ". اللي قبله ما انحسب." : "القياس يبدأ من أول زبون يفتح الموقع بعد التحديث.") + '</p>' + FT_LIST.map(function(x){ return ftCard(x, j.feats[x.id]); }).join("") + '</div>' + ftDyn(j.feats) +
         '<div class="card"><h2>ميزات الطلب</h2><p class="hint">أرقام مؤكدة من الطلبات نفسها، في التطبيق والموقع.</p>' +
           ftSrv("ما لقيت غرضك؟", "الزبون يكتب اللي يبغاه", "التطبيق والموقع", num(R.free.orders), "طلب", mny(R.free.sales) + " ر.س مبيعات الطلبات اللي فيها منتج مكتوب.", '<p class="ft-p">من التطبيق ' + num(R.free.app) + '، ومن الموقع ' + num(R.free.orders - R.free.app) + '، وانلغى ' + num(R.free.canceled) + '. اللي يكتبونه دليل على منتجات ناقصة عندك.</p>') +
           ftSrv("نسيت شي؟", "إضافة بعد إرسال الطلب", "التطبيق والموقع", num(R.add.orders), "طلب", "من كل 100 طلب انضاف على " + ftP(visPct(R.add.orders, A.orders)) + ".", '<p class="ft-p">إجمالي الطلبات اللي انضاف عليها ' + mny(R.add.sales) + ' ر.س (الطلب كامل، مو الإضافة لحالها).</p>') +
@@ -2898,3 +2911,117 @@
     draft.drafts.splice(i, 1); var np = JSON.parse(JSON.stringify(x)); np.stock = true; draft.products.unshift(np);
     markDirty(); renderDrafts(); if (typeof renderAProds === "function") renderAProds(); });
   setTimeout(renderDrafts, 0);
+
+  /* ---------- «الوصفات والميزات» (المالك ٢٤ ديسمبر ٢٠٢٦: نضيف وصفات وحاجات جديدة بدون تحديث للتطبيق) ----------
+     كل شي هنا ينحفظ في data.json ويقراه الموقع والتطبيق:
+     store.cook الوصفات (off مخفية، img صورة مرفوعة) · store.featOff ميزات مطفية بالموقع · store.app.off مطفية بالتطبيق
+     store.svc = {t, order, items:[{id:"x_…", t, s, img, go, site, app}]} صف «خلّها على أحد» · store.pages صفحات جديدة */
+  var kitOpen = "", kitPick = "";
+  var KIT_F = [["cook", "وصفات أحد", "الزبون يختار وصفة ومقاديرها تنضاف للسلة"], ["house", "قائمة مشترياتي", "الزبون يحفظ أغراضه لطلباته الجاية"], ["gift", "اطلب لبيتك", "يطلب وهو برّا، والطلب يوصل بيته"]];
+  function kitImgs(st){ var o = []; (st.cook || []).forEach(function(d){ o.push(d.img); }); ((st.svc && st.svc.items) || []).forEach(function(x){ o.push(x.img); }); (st.pages || []).forEach(function(p){ (p.blocks || []).forEach(function(b){ o.push(b.img); }); }); return o.filter(Boolean); }
+  function kitSvc(){ var st = draft.store; if (!st.svc) st.svc = { t: "خلّها على أحد" }; if (!Array.isArray(st.svc.items)) st.svc.items = []; return st.svc; }
+  function kitOff(where, id, on){ var st = draft.store, o = where === "app" ? (st.app = st.app || {}) : st, k = where === "app" ? "off" : "featOff", L = (o[k] || []).filter(function(x){ return x !== id; }); if (!on) L.push(id); if (L.length) o[k] = L; else delete o[k]; }
+  function kitIsOn(where, id){ var L = where === "app" ? (draft.store.app || {}).off : draft.store.featOff; return (L || []).indexOf(id) < 0; }
+  function kitSrc(k){ return !k ? "" : isPath(k) ? k : draft.imgs[k] || ""; }
+  function kitDishSrc(d){ if (kitSrc(d.img)) return kitSrc(d.img); if (!/^r_/.test(d.id)) return "ban/dish-" + d.id + ".webp"; var it = (d.items || [])[0], p = it && dById((it.ids[0] || [])[0]); return p ? kitSrc(p.img) : ""; }
+  function kitW(it){ var p = dById((it.ids[0] || [])[0]); return !!(p && isW(p)); }
+  function kitQty(it){ var x = it.ids[0]; if (!x) return 1; var v = it.a * 4 / x[1]; return kitW(it) ? Math.max(0.25, Math.ceil(v * 4 - 0.2) / 4) : Math.max(1, Math.ceil(v - 0.12)); }
+  function kitTot(d){ return (d.items || []).reduce(function(a, it){ var p = dById((it.ids[0] || [])[0]); return a + (p && !it.home ? p.price * kitQty(it) : 0); }, 0); }
+  function kitBad(d){ var o = []; if (!String(d.name || "").trim()) o.push("اسمها"); if (!(d.items || []).some(function(it){ return !it.home && it.ids.some(function(x){ return dById(x[0]); }); })) o.push("المقادير"); if (!kitDishSrc(d) || (/^r_/.test(d.id) && !kitSrc(d.img))) o.push("الصورة"); if (!(d.steps || []).length) o.push("طريقة التحضير"); return o; }
+  function kitSw(attr, on, label){ return '<label class="kt-sw"><input type="checkbox" ' + attr + (on ? ' checked' : '') + '><i aria-hidden="true"></i><span>' + label + '</span></label>'; }
+  function kitMove(k, id, i, n){ return '<span class="kt-mv"><button type="button" class="btn btn-soft sm" data-k="up" data-t="' + k + '" data-id="' + id + '"' + (i ? '' : ' disabled') + ' aria-label="ارفعها">↑</button><button type="button" class="btn btn-soft sm" data-k="dn" data-t="' + k + '" data-id="' + id + '"' + (i < n - 1 ? '' : ' disabled') + ' aria-label="نزّلها">↓</button></span>'; }
+  function kitPhoto(src, target){ return '<button type="button" class="kt-ph" data-k="photo" data-p="' + target + '">' + (src ? '<img src="' + esc(src) + '" alt="">' : '') + '<span>' + (src ? "غيّر الصورة" : "ارفع صورة") + '</span></button>'; }
+  function kitGoSel(attr, v){ var o = [["", "ما يفتح شي"], ["offers", "العروض"], ["recipes", "وصفات أحد"], ["house", "قائمة مشترياتي"], ["gift", "اطلب لبيتك"]].concat((draft.store.pages || []).map(function(p){ return ["page:" + p.id, "صفحة: " + p.t]; }), draft.cats.map(function(c){ return ["cat:" + c.id, "قسم: " + c.name]; }));
+    if (/^prod:/.test(v || "")) { var p = dById(v.slice(5)); o.push([v, "منتج: " + (p ? p.name : "محذوف")]); }
+    return '<select ' + attr + '>' + o.map(function(x){ return '<option value="' + esc(x[0]) + '"' + (x[0] === (v || "") ? ' selected' : '') + '>' + esc(x[1]) + '</option>'; }).join("") + '<option value="@prod">منتج معيّن…</option></select>'; }
+  function kitRecipe(d, i, n){
+    var open = kitOpen === d.id, bad = kitBad(d), src = kitDishSrc(d);
+    var h = '<li class="kt-r"><div class="kt-top"><button type="button" class="kt-m" data-k="open" data-id="' + d.id + '" aria-expanded="' + open + '">' + (src ? '<img src="' + esc(src) + '" alt="">' : '<span class="kt-no"></span>') + '<span><b>' + esc(d.name || "وصفة بدون اسم") + '</b><small>' + (bad.length ? '<em>ناقصها: ' + bad.join("، ") + '</em>' : num((d.items || []).length) + " مقادير · " + mny(kitTot(d)) + " ر.س" + (d.min ? " · " + num(d.min) + " دقيقة" : "")) + '</small></span></button>' + kitSw('data-kc="on" data-id="' + d.id + '"', !d.off, d.off ? "مخفية" : "ظاهرة") + '</div>';
+    if (!open) return h + '</li>';
+    return h + '<div class="kt-ed">' + kitPhoto(src, "cook:" + d.id) +
+      '<div class="kt-2"><label class="kt-f">اسم الوصفة<input data-ki="name" data-id="' + d.id + '" value="' + esc(d.name || "") + '" placeholder="مثال: مندي دجاج"></label><label class="kt-f">الاسم بالإنجليزي (اختياري)<input dir="ltr" data-ki="en" data-id="' + d.id + '" value="' + esc(d.en || "") + '"></label><label class="kt-f">جاهزة خلال كم دقيقة<input type="number" min="0" inputmode="numeric" data-ki="min" data-id="' + d.id + '" value="' + (d.min || "") + '"></label></div>' +
+      '<h3>المقادير</h3><p class="hint">أول منتج هو اللي ينضاف للسلة، والباقي بدائل لو خلص. «عنده بالبيت» يعني ما تنحسب إلا لو ضغط عليها.</p><ul class="kt-its">' + (d.items || []).map(function(it, j){ var p = dById((it.ids[0] || [])[0]), w = kitW(it), at = ' data-id="' + d.id + '" data-j="' + j + '"';
+        return '<li><button type="button" class="kt-pp" data-k="prod"' + at + ' aria-label="اختر المنتج">' + (p ? imgTag(p.img, "") : '＋') + '</button><div><input aria-label="اسم المقدار" data-ki="iname"' + at + ' value="' + esc(it.n || "") + '" placeholder="مثال: دجاج"><small>' + (p ? esc(p.name) + " · " + mny(p.price) + " ر.س" + (it.ids.length > 1 ? " · و" + num(it.ids.length - 1) + " بديل" : "") : '<em>اختر المنتج</em>') + '</small><span class="kt-q"><button type="button" class="btn btn-soft sm" data-k="qd"' + at + ' aria-label="نقص">−</button><b>' + num(kitQty(it)) + (w ? " كيلو" : "") + '</b><button type="button" class="btn btn-soft sm" data-k="qu"' + at + ' aria-label="زيادة">＋</button><label><input type="checkbox" data-kc="home"' + at + (it.home ? ' checked' : '') + '> عنده بالبيت</label><button type="button" class="linkbtn kt-x" data-k="idel"' + at + '>شيله</button></span></div></li>'; }).join("") + '</ul>' +
+      '<button type="button" class="btn btn-soft" data-k="iadd" data-id="' + d.id + '">＋ أضف مقدار</button>' +
+      '<label class="kt-f">طريقة التحضير (كل خطوة بسطر)<textarea rows="6" data-ki="steps" data-id="' + d.id + '">' + esc((d.steps || []).join("\n")) + '</textarea></label>' +
+      '<div class="kt-foot">' + kitMove("cook", d.id, i, n) + '<button type="button" class="linkbtn kt-x" data-k="del" data-t="cook" data-id="' + d.id + '">احذف الوصفة</button></div></div></li>';
+  }
+  function kitTile(x, i, n){
+    return '<li class="kt-r"><div class="kt-ed kt-t">' + kitPhoto(kitSrc(x.img), "svc:" + x.id) + '<div class="kt-2"><label class="kt-f">الاسم<input data-ki="xt" data-id="' + x.id + '" value="' + esc(x.t || "") + '" placeholder="مثال: عروض الجمعة"></label><label class="kt-f">سطر توضيحي (اختياري)<input data-ki="xs" data-id="' + x.id + '" value="' + esc(x.s || "") + '"></label><label class="kt-f">لما ينضغط يفتح' + kitGoSel('data-kc="xgo" data-id="' + x.id + '"', x.go) + '</label></div>' +
+      '<div class="kt-foot">' + kitSw('data-kc="xsite" data-id="' + x.id + '"', x.site, "الموقع") + kitSw('data-kc="xapp" data-id="' + x.id + '"', x.app, "التطبيق") + kitMove("svc", x.id, i, n) + '<button type="button" class="linkbtn kt-x" data-k="del" data-t="svc" data-id="' + x.id + '">احذف</button></div></div></li>';
+  }
+  var KIT_B = { img: "صورة", text: "نص", prods: "منتجات", recipes: "الوصفات", btn: "زر" };
+  function kitPage(p, i, n){
+    var open = kitOpen === p.id, used = kitSvc().items.some(function(x){ return x.go === "page:" + p.id; });
+    var h = '<li class="kt-r"><div class="kt-top"><button type="button" class="kt-m" data-k="open" data-id="' + p.id + '" aria-expanded="' + open + '"><span><b>' + esc(p.t || "صفحة بدون عنوان") + '</b><small>' + num((p.blocks || []).length) + ' أجزاء' + (used ? "" : ' · <em>ما فيه مربع يفتحها</em>') + '</small></span></button></div>';
+    if (!open) return h + '</li>';
+    return h + '<div class="kt-ed"><label class="kt-f">عنوان الصفحة<input data-ki="pt" data-id="' + p.id + '" value="' + esc(p.t || "") + '"></label>' +
+      (p.blocks || []).map(function(b, j){ var at = ' data-id="' + p.id + '" data-j="' + j + '"', m = (p.blocks || []).length;
+        return '<div class="kt-b"><div class="kt-bh"><b>' + KIT_B[b.k] + '</b><span class="kt-mv"><button type="button" class="btn btn-soft sm" data-k="bup"' + at + (j ? '' : ' disabled') + ' aria-label="ارفعه">↑</button><button type="button" class="btn btn-soft sm" data-k="bdn"' + at + (j < m - 1 ? '' : ' disabled') + ' aria-label="نزّله">↓</button><button type="button" class="linkbtn kt-x" data-k="bdel"' + at + '>شيله</button></span></div>' +
+          (b.k === "img" ? kitPhoto(kitSrc(b.img), "page:" + p.id + ":" + j) : '') +
+          (b.k !== "img" && b.k !== "btn" ? '<label class="kt-f">العنوان<input data-ki="bh"' + at + ' value="' + esc(b.h || "") + '"></label>' : '') +
+          (b.k === "text" ? '<label class="kt-f">النص<textarea rows="3" data-ki="bt"' + at + '>' + esc(b.t || "") + '</textarea></label>' : '') + (b.k === "btn" ? '<label class="kt-f">كلام الزر<input data-ki="bt"' + at + ' value="' + esc(b.t || "") + '"></label>' : '') +
+          (b.k === "prods" ? '<div class="kt-foot">' + thumbs(b.ids) + '<button type="button" class="btn btn-soft sm" data-k="bprods"' + at + '>اختر المنتجات</button></div>' : '') +
+          (b.k === "img" || b.k === "btn" ? '<label class="kt-f">لما ينضغط يفتح' + kitGoSel('data-kc="bgo"' + at, b.go) + '</label>' : '') + '</div>'; }).join("") +
+      '<div class="kt-add"><span>أضف للصفحة:</span>' + Object.keys(KIT_B).map(function(k){ return '<button type="button" class="btn btn-soft sm" data-k="badd" data-b="' + k + '" data-id="' + p.id + '">＋ ' + KIT_B[k] + '</button>'; }).join("") + '</div>' +
+      '<div class="kt-foot"><button type="button" class="linkbtn kt-x" data-k="del" data-t="pages" data-id="' + p.id + '">احذف الصفحة</button></div></div></li>';
+  }
+  function renderKit(){
+    var box = $("aKit"); if (!box) return; var st = draft.store, C = st.cook || [], X = kitSvc().items, P = st.pages || [], T = (st.labs || []).filter(function(l){ return l && l.id; });
+    if (!$("ktCss")) { var s = document.createElement("style"); s.id = "ktCss"; s.textContent = [
+      "#aKit{padding-bottom:96px}#aKit h2{margin:0 0 4px}#aKit h3{margin:18px 0 2px;font-size:16px}#aKit em{color:#A3261B;font-style:normal}.kt-l{list-style:none;margin:12px 0 0;padding:0}.kt-r{border-top:1px solid var(--line);padding:10px 0}.kt-r:first-child{border-top:0}.kt-top{display:flex;align-items:center;gap:10px}",
+      ".kt-m{flex:1;min-width:0;display:flex;align-items:center;gap:12px;min-height:60px;background:none;border:0;padding:0;font:inherit;color:inherit;text-align:start;cursor:pointer}.kt-m>img,.kt-no{width:72px;height:60px;border-radius:12px;object-fit:cover;background:#F4F5F7;flex:none}.kt-m>span:last-child{display:grid;gap:2px;min-width:0}.kt-m b{font-size:16px}.kt-m small{color:#4A5560;font-size:13px;line-height:1.5}",
+      ".kt-sw{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:13.5px;font-weight:700;cursor:pointer;white-space:nowrap}.kt-sw input{position:absolute;opacity:0;width:1px;height:1px}.kt-sw i{width:44px;height:26px;border-radius:13px;background:#C9CED4;position:relative;transition:background .15s;flex:none}.kt-sw i::after{content:'';position:absolute;top:3px;inset-inline-start:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:inset-inline-start .15s}.kt-sw input:checked+i{background:#0E8A6A}.kt-sw input:checked+i::after{inset-inline-start:21px}.kt-sw input:focus-visible+i{outline:2px solid #17212B;outline-offset:2px}",
+      ".kt-ed{display:grid;gap:12px;padding:14px 0 6px}.kt-ed>.btn{justify-self:start}.kt-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.kt-f{display:grid;gap:5px;font-size:13.5px;font-weight:700}.kt-f input,.kt-f textarea,.kt-f select,.kt-its input:not([type=checkbox]){width:100%;min-height:46px;border:1px solid #C9CED4;border-radius:12px;background:#fff;color:inherit;font:inherit;font-weight:500;font-size:16px;padding:10px 12px}.kt-f textarea{line-height:1.7;resize:vertical}",
+      ".kt-ph{justify-self:start;position:relative;width:170px;height:140px;border:1px dashed #9AA3AD;border-radius:16px;background:#F4F5F7;padding:0;overflow:hidden;font:inherit;cursor:pointer;display:grid;place-items:center}.kt-ph img{width:100%;height:100%;object-fit:cover}.kt-ph span{font-weight:700;font-size:13.5px}.kt-ph img+span{position:absolute;inset-inline:0;bottom:0;background:#fff;padding:7px}",
+      ".kt-its{list-style:none;margin:0;padding:0;display:grid;gap:10px}.kt-its li{display:grid;grid-template-columns:68px minmax(0,1fr);gap:12px;border:1px solid var(--line);border-radius:14px;padding:10px}.kt-its small{display:block;font-size:13px;color:#4A5560;line-height:1.5;margin:5px 0}.kt-pp{width:68px;height:68px;border-radius:12px;border:1px solid var(--line);background:#fff;padding:4px;cursor:pointer;font-size:22px}.kt-pp img{width:100%;height:100%;object-fit:contain}.kt-q{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13.5px}.kt-q .btn{min-width:44px}.kt-q label{display:inline-flex;align-items:center;gap:6px;min-height:44px}.kt-q input{width:20px;height:20px}",
+      ".kt-x{color:#A3261B;min-height:44px}.kt-foot,.kt-add,.kt-mv{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.kt-mv .btn{min-width:44px;min-height:40px}.kt-foot .kt-x{margin-inline-start:auto}.kt-b{display:grid;gap:10px;border:1px solid var(--line);border-radius:14px;padding:12px}.kt-bh{display:flex;justify-content:space-between;align-items:center}",
+      ".kt-g{width:100%;border-collapse:collapse}.kt-g td,.kt-g th{padding:10px 0;border-top:1px solid var(--line);text-align:start;vertical-align:middle}.kt-g th{border:0;font-size:13px;color:#4A5560;padding-bottom:2px}.kt-g td:not(:first-child),.kt-g th:not(:first-child){width:64px;text-align:center}.kt-g .kt-sw span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.kt-g small{display:block;color:#4A5560;font-size:13px;line-height:1.5}"
+    ].join("\n"); document.head.appendChild(s); }
+    box.innerHTML = '<div class="card"><h2>تشغيل الميزات</h2><p class="hint">كل ميزة تتشغل وتنطفي لحالها في الموقع والتطبيق، بدون تحديث. ميزات التطبيق تبدأ تطلع من نسخته الجديدة.</p><table class="kt-g"><thead><tr><th></th><th>الموقع</th><th>التطبيق</th></tr></thead><tbody>' +
+        KIT_F.map(function(f){ return '<tr><td><b>' + f[1] + '</b><small>' + f[2] + '</small></td><td>' + kitSw('data-kc="fsite" data-id="' + f[0] + '"', kitIsOn("site", f[0]), f[1] + " في الموقع") + '</td><td>' + kitSw('data-kc="fapp" data-id="' + f[0] + '"', kitIsOn("app", f[0]), f[1] + " في التطبيق") + '</td></tr>'; }).join("") + '</tbody></table>' +
+        (T.length ? '<h3>تحت التجربة</h3><p class="hint">ما يشوفها إلا أنت من <a href="lab.html" target="_blank" rel="noopener">صفحة التجربة</a>.</p><ul class="kt-l">' + T.map(function(l){ return '<li class="kt-r"><div class="kt-top"><span style="flex:1"><b>' + esc(l.name) + '</b><br><small class="hint">' + esc(l.note || "") + '</small></span><button type="button" class="btn btn-soft sm" data-k="pub" data-id="' + esc(l.id) + '">نزّلها للكل</button></div></li>'; }).join("") + '</ul>' : '') + '</div>' +
+      '<div class="card"><h2>الوصفات</h2><p class="hint">اضغط على الوصفة تفتح تفاصيلها. الترتيب هنا هو ترتيبها عند الزبون.</p><ul class="kt-l">' + C.map(function(d, i){ return kitRecipe(d, i, C.length); }).join("") + '</ul><button type="button" class="btn btn-brand" data-k="add" data-t="cook">＋ أضف وصفة</button></div>' +
+      '<div class="card"><h2>صف «' + esc(kitSvc().t || "خلّها على أحد") + '»</h2><p class="hint">الصف اللي فيه وصفات أحد وقائمة مشترياتي واطلب لبيتك. أضف له مربعات جديدة تفتح قسم أو منتج أو صفحة.</p><label class="kt-f">عنوان الصف<input data-ki="svct" value="' + esc(kitSvc().t || "") + '"></label>' + (X.length ? '<ul class="kt-l">' + X.map(function(x, i){ return kitTile(x, i, X.length); }).join("") + '</ul>' : '') + '<p></p><button type="button" class="btn btn-brand" data-k="add" data-t="svc">＋ أضف مربع</button></div>' +
+      '<div class="card"><h2>صفحات جديدة</h2><p class="hint">سوّ صفحة فيها صور ونصوص ومنتجات (مثل: تجهيزات رمضان)، وبعدها أضف لها مربع فوق يفتحها.</p>' + (P.length ? '<ul class="kt-l">' + P.map(function(p, i){ return kitPage(p, i, P.length); }).join("") + '</ul>' : '') + '<button type="button" class="btn btn-brand" data-k="add" data-t="pages">＋ أضف صفحة</button></div>' +
+      '<input type="file" id="ktFile" accept="image/*" hidden>';
+    box.onclick = kitClick; box.oninput = kitInput; box.onchange = kitChange;
+  }
+  function kitFind(L, id){ return (L || []).filter(function(x){ return x.id === id; })[0]; }
+  function kitAny(id){ var st = draft.store; return kitFind(st.cook, id) || kitFind(kitSvc().items, id) || kitFind(st.pages, id); }
+  function kitDone(){ markDirty(); renderKit(); }
+  function kitClick(e){ var b = e.target.closest("[data-k]"); if (!b) return; var a = b.dataset.k, id = b.dataset.id, j = Number(b.dataset.j), st = draft.store, o = kitAny(id), L, i, it, q, x;
+    if (a === "open") { kitOpen = kitOpen === id ? "" : id; return renderKit(); }
+    if (a === "photo") { kitPick = b.dataset.p; $("ktFile").value = ""; return $("ktFile").click(); }
+    if (a === "pub") { if (b.dataset.c !== "1") { b.dataset.c = "1"; b.textContent = "متأكد؟ اضغط ثاني"; return; } if (!st[id]) st[id] = true; st.labs = (st.labs || []).filter(function(l){ return l.id !== id; }); return kitDone(); }
+    if (a === "add") { x = b.dataset.t; if (x === "cook") { (st.cook = st.cook || []).push({ id: uid("r_"), name: "", en: "", c: "#F3F0EA", items: [], min: 30, steps: [], off: 1 }); kitOpen = st.cook[st.cook.length - 1].id; } else if (x === "svc") kitSvc().items.push({ id: uid("x_"), t: "", s: "", go: "", site: 1, app: 1 }); else { (st.pages = st.pages || []).push({ id: uid("p_"), t: "", blocks: [] }); kitOpen = st.pages[st.pages.length - 1].id; }
+      kitDone(); var F = $("aKit").querySelectorAll(x === "cook" ? '[data-ki="name"]' : x === "svc" ? '[data-ki="xt"]' : '[data-ki="pt"]'); if (F.length) F[F.length - 1].focus(); return; }
+    L = b.dataset.t === "cook" ? st.cook : b.dataset.t === "svc" ? kitSvc().items : st.pages;
+    if (a === "up" || a === "dn") { i = L.indexOf(o); L.splice(i, 1); L.splice(i + (a === "up" ? -1 : 1), 0, o); return kitDone(); }
+    if (a === "del") { if (b.dataset.c !== "1") { b.dataset.c = "1"; b.textContent = "متأكد؟ اضغط ثاني"; return; } L.splice(L.indexOf(o), 1); return kitDone(); }
+    if (a === "iadd") { ppOpen("مقدار جديد", "اختر المنتج الأساسي أول، وبعده البدائل لو خلص.", [], function(ids){ if (!ids.length) return; o.items.push({ n: dById(ids[0]).name, en: dById(ids[0]).name_en || "", a: 1, u: "", ids: ids.map(function(p){ return [p, 4]; }) }); renderKit(); }); return; }
+    if (a === "prod") { it = o.items[j]; ppOpen(it.n || "المقدار", "الأول هو اللي ينضاف للسلة، والباقي بدائل بالترتيب.", it.ids.map(function(p){ return p[0]; }), function(ids){ if (!ids.length) return; q = kitQty(it); x = (it.ids[0] || [0, 4])[1]; it.ids = ids.map(function(p){ return it.ids.filter(function(y){ return y[0] === p; })[0] || [p, x]; }); it.a = q * it.ids[0][1] / 4; renderKit(); }); return; }
+    if (a === "qu" || a === "qd") { it = o.items[j]; x = kitW(it) ? 0.25 : 1; q = Math.round((kitQty(it) + (a === "qu" ? x : -x)) * 100) / 100; if (q <= 0 || q > 50 || !it.ids[0]) return; it.a = q * it.ids[0][1] / 4; return kitDone(); }
+    if (a === "idel") { o.items.splice(j, 1); return kitDone(); }
+    if (a === "badd") { o.blocks.push({ k: b.dataset.b }); return kitDone(); }
+    if (a === "bdel") { o.blocks.splice(j, 1); return kitDone(); }
+    if (a === "bup" || a === "bdn") { x = o.blocks.splice(j, 1)[0]; o.blocks.splice(j + (a === "bup" ? -1 : 1), 0, x); return kitDone(); }
+    if (a === "bprods") { x = o.blocks[j]; ppOpen("منتجات الصفحة", "بالترتيب اللي تختاره.", x.ids || [], function(ids){ x.ids = ids; renderKit(); }); }
+  }
+  function kitInput(e){ var t = e.target, k = t.dataset.ki; if (!k) return; var v = t.value, o = kitAny(t.dataset.id), j = Number(t.dataset.j);
+    if (k === "svct") kitSvc().t = v; else if (k === "name" || k === "en") o[k] = v; else if (k === "min") { if (Number(v) > 0) o.min = Math.round(Number(v)); else delete o.min; }
+    else if (k === "steps") o.steps = v.split("\n").map(function(x){ return x.trim(); }).filter(Boolean); else if (k === "iname") o.items[j].n = v;
+    else if (k === "xt" || k === "pt") o.t = v; else if (k === "xs") o.s = v; else if (k === "bh") o.blocks[j].h = v; else if (k === "bt") o.blocks[j].t = v; markDirty(); }
+  function kitChange(e){ var t = e.target, k = t.dataset.kc, id = t.dataset.id, o = kitAny(id), j = Number(t.dataset.j), on = t.checked;
+    if (t.id === "ktFile") return kitUpload(t); if (!k) return;
+    if (k === "fsite" || k === "fapp") kitOff(k === "fapp" ? "app" : "site", id, on);
+    else if (k === "on") { if (on) { var bad = kitBad(o).filter(function(x){ return x !== "الصورة" && x !== "طريقة التحضير"; }); if (bad.length) { t.checked = false; kitOpen = id; renderKit(); $("aStatus").className = "status err"; $("aStatus").textContent = "كمّل " + bad.join(" و") + " أول، وبعدها تظهر للزبون."; return; } delete o.off; } else o.off = 1; }
+    else if (k === "home") { if (on) o.items[j].home = 1; else delete o.items[j].home; }
+    else if (k === "xsite") o.site = on ? 1 : 0; else if (k === "xapp") o.app = on ? 1 : 0;
+    else if (k === "xgo" || k === "bgo") { var g = k === "xgo" ? o : o.blocks[j]; if (t.value === "@prod") { ppOpen("المنتج اللي يفتحه", "اختر منتج واحد.", /^prod:/.test(g.go || "") ? [g.go.slice(5)] : [], function(ids){ g.go = ids.length ? "prod:" + ids[ids.length - 1] : ""; renderKit(); }); return; } g.go = t.value; }
+    kitDone(); }
+  function kitUpload(inp){ var f = inp.files && inp.files[0]; if (!f) return; var r = new FileReader();
+    r.onload = function(){ var im = new Image(); im.onerror = function(){ $("aStatus").className = "status err"; $("aStatus").textContent = "ما قدرنا نقرأ الصورة. جرّب صورة JPG أو PNG."; };
+      im.onload = function(){ var sc = Math.min(1, 800 / Math.max(im.width, im.height)), c = document.createElement("canvas"), x, url, k = uid("u"), a = kitPick.split(":"), o = kitAny(a[1]); c.width = Math.round(im.width * sc); c.height = Math.round(im.height * sc); x = c.getContext("2d"); x.fillStyle = "#fff"; x.fillRect(0, 0, c.width, c.height); x.drawImage(im, 0, 0, c.width, c.height);
+        url = c.toDataURL("image/webp", 0.76); if (url.indexOf("image/webp") < 0) url = c.toDataURL("image/jpeg", 0.78); if (!o) return; draft.imgs[k] = url; if (a[0] === "page") o.blocks[Number(a[2])].img = k; else o.img = k; kitDone(); };
+      im.src = r.result; }; r.readAsDataURL(f); }
