@@ -1868,6 +1868,397 @@ html.sp-on,html.sp-on body{overflow:hidden}
 @keyframes spUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @keyframes spBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+/* ===== واجهة متاجر أحد الجديدة (إعادة التصميم) ===== */
+:root{
+  --oh-em:#0B6E58;
+  --oh-em-deep:#07503F;
+  --oh-em-bright:#0F8A6E;
+  --oh-em-soft:#E4F4EE;
+  --oh-amber:#E57217;
+  --oh-amber-deep:#C25309;
+  --oh-amber-soft:#FFF2E6;
+  --oh-ground:#F4F6F3;
+  --oh-ink:#12231E;
+  --oh-ink-2:#354841;
+  --oh-muted:#64746E;
+  --oh-line:rgba(18,35,30,.075);
+}
+html:not(.android) body[data-screen="home"],
+html:not(.android) body[data-screen="cats"],
+html:not(.android) body[data-screen="search"],
+html:not(.android) body[data-screen="aisle"],
+html:not(.android) body[data-screen="fav"],
+html:not(.android) body[data-screen="cart"],
+html:not(.android) body[data-screen="more"],
+html:not(.android) body[data-screen="account"]{
+  background:var(--oh-ground);
+  color:var(--oh-ink);
+}
+html:not(.android):not(.is-embed) body:not([data-screen="admin"]):not([data-screen="driver"])::before{
+  background:#E1F2EB;
+}
+html:not(.android) .kq-head{
+  background:linear-gradient(180deg,#E1F2EB 0%,#EEF7F3 62%,var(--oh-ground) 100%);
+  padding:12px 0 6px;
+}
+html:not(.android) .kq-head.skyon,
+html:not(.android) .khero .kq-head{
+  background:transparent!important;
+}
+html:not(.android) .kq-head .wrap{gap:10px}
+html:not(.android) .kq-row{gap:10px}
+html:not(.android) .kq-logo{gap:10px}
+html:not(.android) .kq-logo img{
+  width:44px;height:44px;padding:3px;border-radius:14px;
+  background:#fff;object-fit:contain;filter:none;
+  box-shadow:0 3px 10px rgba(7,80,63,.13),0 0 0 1px rgba(11,110,88,.08);
+}
+html:not(.android) .kq-logo b{
+  color:var(--oh-em-deep);font-size:19.5px;font-weight:800;letter-spacing:-.015em;
+}
+html:not(.android) .kqsky.ktop.s-night .kq-logo b,
+html:not(.android) .kqsky.ktop.s-maghrib .kq-logo b{color:#FDE68A}
+html:not(.android) .khero.dark .kq-logo b{color:#fff!important}
+html:not(.android) .kq-meta{gap:3px}
+html:not(.android) .kq-sched{
+  border:1px solid rgba(11,110,88,.22);
+  background:rgba(255,255,255,.9);
+  color:var(--oh-em-deep);
+  border-radius:999px;
+  padding:3px 10px;
+  font-size:11px;font-weight:700;
+  box-shadow:0 2px 6px rgba(7,80,63,.06);
+}
+html:not(.android) .kq-sched svg.i{color:var(--oh-em);width:13px;height:13px}
+html:not(.android) .kq-loc{color:var(--oh-ink-2);font-size:11.5px;font-weight:600}
+html:not(.android) .kq-loc svg.i{color:var(--oh-em)}
+html:not(.android) .langbtn{
+  background:rgba(255,255,255,.92);color:var(--oh-ink);
+  border:1px solid var(--oh-line);
+  box-shadow:0 2px 6px rgba(18,35,30,.05);
+  height:34px;min-width:38px;
+}
+html:not(.android) .kq-search{
+  height:48px;border-radius:16px;background:#fff;
+  border:1.5px solid rgba(11,110,88,.14);
+  box-shadow:0 6px 20px rgba(7,80,63,.07);
+  padding:0 14px;color:#6A7973;font-size:13.5px;
+  transition:border-color .15s,box-shadow .15s;
+}
+html:not(.android) .kq-search svg.i{color:var(--oh-em);width:19px;height:19px}
+html:not(.android) .kq-search:focus-within{
+  border-color:var(--oh-em);
+  box-shadow:0 6px 22px rgba(11,110,88,.14);
+}
+html:not(.android) .pinban{margin-top:8px}
+html:not(.android) .pinban img{
+  border-radius:22px;
+  box-shadow:0 12px 28px rgba(7,80,63,.16);
+  border:1px solid rgba(255,255,255,.7);
+}
+/* شريط اطلب بـ 3 خطوات — مدمج وعملي */
+html:not(.android) .howto{
+  margin:12px 0 2px;padding:13px 14px;border-radius:20px;
+  background:#fff;border:1px solid var(--oh-line);
+  box-shadow:0 4px 16px rgba(18,35,30,.045);gap:9px;
+}
+html:not(.android) .howto>b{
+  font-size:15px;font-weight:800;color:var(--oh-ink);
+}
+html:not(.android) .howto ol{
+  grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;
+}
+html:not(.android) .howto li{
+  flex-direction:column;align-items:flex-start;gap:5px;
+  background:#F4F8F6;border:1px solid rgba(11,110,88,.09);
+  border-radius:13px;padding:8px 7px;
+  font-size:11px;font-weight:700;line-height:1.38;color:#173028;
+  letter-spacing:-.01em;
+}
+html:not(.android) .howto li i{
+  width:21px;height:21px;font-size:11px;font-weight:800;
+  background:var(--oh-em);color:#fff;
+  box-shadow:0 2px 6px rgba(11,110,88,.25);
+}
+html:not(.android) .howto p{
+  font-size:11.5px;color:var(--oh-muted);font-weight:500;padding-inline:2px;
+}
+html:not(.android) .howto-b{grid-template-columns:1.35fr 1fr;gap:8px}
+html:not(.android) .howto-b .btn{
+  min-height:42px;border-radius:13px;font-size:13px;font-weight:700;
+}
+html:not(.android) .howto-b .btn-teal,
+html:not(.android) .btn-teal,
+html:not(.android) .btn-brand{
+  background:linear-gradient(135deg,var(--oh-em-bright),var(--oh-em-deep));
+  color:#fff;box-shadow:0 4px 12px rgba(7,80,63,.22);
+}
+html:not(.android) .howto-b .btn-soft{
+  background:var(--oh-amber-soft);color:var(--oh-amber-deep);
+  border:1px solid rgba(229,114,23,.22);box-shadow:none;
+}
+/* عناوين الأقسام */
+html:not(.android) .kq-sec{margin:20px 0 11px}
+html:not(.android) .kq-sec h2{
+  font-size:18px;font-weight:800;color:var(--oh-ink);gap:7px;
+}
+html:not(.android) .kq-sec h2 svg.i{width:20px;height:20px;color:var(--oh-em)}
+html:not(.android) .kq-sec button{
+  background:var(--oh-em-soft);color:var(--oh-em-deep);
+  padding:5px 11px;border-radius:999px;font-size:11.5px;font-weight:700;gap:3px;
+  transition:background .15s;
+}
+html:not(.android) .kq-sec .clr{background:#FDECEB;color:#B42318}
+html:not(.android) .sm-hint{margin:0 0 10px;font-size:12.5px;color:var(--oh-muted)}
+/* شريط المقاضي والأقسام */
+html:not(.android) .kq-cats.krow{
+  gap:9px;margin:0 -20px;padding:2px 20px 8px;
+}
+html:not(.android) .kq-cats.krow .kq-cat{
+  flex:0 0 78px;font-size:11.5px;font-weight:700;gap:6px;
+  line-height:1.3;color:#162B24;
+}
+html:not(.android) .kq-cat{color:#162B24;font-weight:700}
+html:not(.android) .kq-cat .tile,
+html:not(.android) .kq-cats.krow .kq-cat .tile{
+  border-radius:18px;
+  background:linear-gradient(180deg,#FFFFFF 0%,#F0F7F4 100%);
+  border:1px solid var(--oh-line);
+  box-shadow:0 4px 12px rgba(18,35,30,.055);
+}
+/* بطاقات المزايا: قائمة مشترياتي واطلب لبيتك */
+html:not(.android) .qk{
+  border-radius:20px;padding:14px 15px;
+  border:1px solid var(--oh-line);
+  transition:transform .15s ease,box-shadow .15s ease;
+}
+html:not(.android) .qk b{font-size:16px;font-weight:800;color:var(--oh-ink)}
+html:not(.android) .qk small{font-size:12.5px;line-height:1.45;color:var(--oh-ink-2)}
+html:not(.android) .qk.hs{
+  background:linear-gradient(135deg,#FFFBF0 0%,#FCEAC1 100%);
+  border-color:rgba(229,114,23,.24);
+  box-shadow:0 6px 18px rgba(180,115,20,.085);
+}
+html:not(.android) .qk.hs small{color:#5C4B30}
+html:not(.android) .qk.gf{
+  background:linear-gradient(135deg,#F2FBF7 0%,#D3EFE4 100%);
+  border-color:rgba(11,110,88,.2);
+  box-shadow:0 6px 18px rgba(11,110,88,.085);
+}
+html:not(.android) .qk.gf small{color:#2D5347}
+html:not(.android) .qk.row{
+  margin-top:14px;gap:12px;
+  grid-template-columns:auto minmax(0,1fr) auto;
+}
+html:not(.android) .qk.row::after{
+  content:"\203A";
+  width:32px;height:32px;border-radius:50%;
+  background:rgba(255,255,255,.85);
+  color:var(--oh-em-deep);
+  display:grid;place-items:center;
+  font-size:20px;font-weight:700;line-height:1;padding-bottom:2px;
+  box-shadow:0 2px 8px rgba(18,35,30,.08);
+}
+html:not(.android) .qk.hs.row::after{color:var(--oh-amber-deep)}
+html:not(.android) .qk.row .qk-art{
+  height:52px;width:68px;filter:drop-shadow(0 4px 8px rgba(18,35,30,.1));
+}
+/* بطاقات المنتجات الجديدة */
+html:not(.android) .rail{
+  grid-auto-columns:156px;gap:10px;padding:4px 20px 12px;
+}
+html:not(.android) .rail .kq-card{width:156px}
+html:not(.android) .kq-grid{gap:11px;padding-top:8px}
+html:not(.android) .kq-card{
+  display:flex;flex-direction:column;
+  background:#fff;border-radius:18px;padding:8px 8px 11px;
+  border:1px solid var(--oh-line);
+  box-shadow:0 3px 12px rgba(18,35,30,.045);
+  gap:3px;overflow:hidden;
+  transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;
+}
+@media (hover:hover){
+  html:not(.android) .kq-card:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 24px rgba(7,80,63,.1);
+    border-color:rgba(11,110,88,.18);
+  }
+}
+html:not(.android) .kq-img{
+  width:100%;border-radius:13px;background:#F5F7F5;margin-bottom:5px;flex:none;
+}
+html:not(.android) .kq-card .ctl{left:7px;bottom:7px}
+html:not(.android)[dir="ltr"] .kq-card .ctl{left:auto;right:7px}
+html:not(.android) .kq-card .add{
+  width:34px;height:34px;border-radius:50%;
+  background:var(--oh-em);color:#fff;
+  box-shadow:0 4px 12px rgba(11,110,88,.34);
+  transition:transform .12s,background .15s;
+}
+html:not(.android) .kq-card .add:active{transform:scale(.92)}
+html:not(.android) .kq-card .add.locked{
+  background:#EFF2F0;color:#7C8883;box-shadow:none;
+}
+html:not(.android) .kq-card .stepper{
+  background:var(--oh-em);color:#fff;
+  box-shadow:0 4px 12px rgba(11,110,88,.3);
+}
+html:not(.android) .kq-card .stepper button.plus{
+  background:#fff;color:var(--oh-em-deep);
+}
+html:not(.android) .fav{
+  top:7px;right:7px;width:30px;height:30px;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  color:#7F8D87;box-shadow:0 2px 8px rgba(18,35,30,.1);
+}
+html:not(.android)[dir="ltr"] .fav{right:auto;left:7px}
+html:not(.android) .fav[aria-pressed="true"]{color:#E5484D}
+html:not(.android) .kq-badge{
+  top:7px;left:7px;background:var(--oh-amber);color:#fff;
+  border-radius:8px;padding:3px 7px;font-size:10px;font-weight:800;
+  box-shadow:0 2px 6px rgba(229,114,23,.28);
+}
+html:not(.android)[dir="ltr"] .kq-card .kq-badge{left:auto;right:7px}
+html:not(.android) .kq-badge.deal,
+html:not(.android) .kq-badge.multi{
+  background:var(--oh-em);box-shadow:0 2px 6px rgba(11,110,88,.25);
+}
+html:not(.android) .kq-badge.out{background:#1E2C27;box-shadow:none}
+html:not(.android) .kq-card .kq-price,
+html:not(.android) .kq-card .kq-brand,
+html:not(.android) .kq-card .kq-name,
+html:not(.android) .kq-card .kq-size,
+html:not(.android) .kq-card .kq-was,
+html:not(.android) .kq-card .sm-why{padding-inline:3px}
+html:not(.android) .kq-price{gap:5px;margin-top:1px}
+html:not(.android) .kq-now{
+  font-size:16px;font-weight:800;color:var(--oh-ink);letter-spacing:-.01em;
+}
+html:not(.android) .kq-now.sale{color:var(--oh-amber-deep)}
+html:not(.android) .kq-price s{font-size:11.5px;color:#8A9691}
+html:not(.android) .kq-brand{font-size:10.5px;color:var(--oh-em);font-weight:700}
+html:not(.android) .kq-name{
+  font-size:12.5px;font-weight:700;color:#162B24;line-height:1.4;
+}
+html:not(.android) .kq-size{
+  font-size:11px;color:#73827C;font-weight:500;
+  margin-top:auto;padding-top:4px;
+}
+html:not(.android) .kq-save{
+  align-self:flex-start;font-size:11px;padding:2px 8px;
+}
+html:not(.android) .kq-qty{
+  background:var(--oh-amber);color:#fff;border-radius:999px;
+  padding:1px 7px;font-size:10px;font-weight:700;
+}
+/* شريط التصنيفات المثبت */
+html:not(.android) .kq-chips{
+  background:rgba(244,246,243,.92);
+  backdrop-filter:blur(16px) saturate(1.3);
+  -webkit-backdrop-filter:blur(16px) saturate(1.3);
+  border-bottom:1px solid rgba(18,35,30,.05);
+  padding:10px 0;margin-top:10px;
+}
+html:not(.android) .kq-filter{
+  width:39px;height:39px;border-radius:999px;
+  border:1px solid rgba(18,35,30,.09);background:#fff;
+  color:var(--oh-ink);box-shadow:0 2px 6px rgba(18,35,30,.04);
+}
+html:not(.android) .kq-chip{
+  height:39px;padding:0 14px;border-radius:999px;
+  border:1px solid rgba(18,35,30,.09);background:#fff;
+  color:#1A2F28;font-size:12.5px;font-weight:700;
+  box-shadow:0 2px 6px rgba(18,35,30,.04);
+  transition:background .15s,color .15s,border-color .15s,box-shadow .15s;
+}
+html:not(.android) .kq-chip[aria-pressed="true"]{
+  background:var(--oh-em);border-color:var(--oh-em);color:#fff;
+  box-shadow:0 4px 12px rgba(11,110,88,.26);
+}
+html:not(.android) .kq-chip[aria-pressed="true"] svg.i{color:#fff}
+/* الشريط السفلي وسلة المشتريات */
+html:not(.android) .kq-nav{
+  height:66px;border-radius:34px;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(22px) saturate(1.5);
+  -webkit-backdrop-filter:blur(22px) saturate(1.5);
+  border:1px solid rgba(18,35,30,.08);
+  box-shadow:0 12px 34px rgba(7,46,37,.15);
+  padding:0 8px;
+}
+html:not(.android) .kq-nav button{
+  color:#53645E;font-size:10.5px;font-weight:600;
+  padding:6px 0;border-radius:26px;
+  transition:background .15s,color .15s;
+}
+html:not(.android) .kq-nav button[aria-current="page"]{
+  background:var(--oh-em-soft);color:var(--oh-em-deep);font-weight:800;
+}
+html:not(.android) .kq-nav button[aria-current="page"] svg.i{color:var(--oh-em)}
+html:not(.android) .kq-nav .kq-mid{
+  width:52px;height:52px;border-radius:50%;
+  background:linear-gradient(135deg,#F28527,#DF6612);
+  color:#fff;
+  box-shadow:0 6px 18px rgba(223,102,18,.38),inset 0 1px 1px rgba(255,255,255,.35);
+}
+html:not(.android) .kq-nav .kq-mid svg.i{color:#fff;width:23px;height:23px}
+html:not(.android) .nav .count{
+  background:var(--oh-amber);color:#fff;font-weight:800;
+  box-shadow:0 0 0 2px #fff;
+}
+html:not(.android) .cartbar{
+  background:linear-gradient(135deg,var(--oh-em-bright),var(--oh-em-deep));
+  box-shadow:0 12px 28px rgba(7,80,63,.34);
+}
+html:not(.android) .kq-free{
+  border:1px solid rgba(11,110,88,.14);border-radius:20px;
+  box-shadow:0 4px 16px rgba(11,110,88,.07);
+}
+html:not(.android) .kq-free .ic{background:var(--oh-em-soft);color:var(--oh-em)}
+html:not(.android) .kq-free em{background:var(--oh-amber)}
+html:not(.android) .kq-more{
+  background:#fff;color:var(--oh-em-deep);
+  border:1.5px solid rgba(11,110,88,.22);border-radius:999px;
+  box-shadow:0 3px 10px rgba(18,35,30,.05);
+}
+html:not(.android) .kq-sug{color:var(--oh-em);border-color:rgba(11,110,88,.15)}
+/* تنسيق سطح المكتب */
+@media (min-width:900px){
+  html:not(.android):not(.is-embed) body:not([data-screen="admin"]):not([data-screen="driver"]):not(.is-embed)::before{
+    background:var(--oh-ground);
+  }
+  html:not(.android) .kq-head{
+    border-radius:0 0 28px 28px;max-width:1180px;margin:0 auto;
+    padding:14px 0 16px;border:1px solid rgba(11,110,88,.09);border-top:0;
+  }
+  html:not(.android) .pinban{margin-top:16px}
+  html:not(.android) .pinban img{
+    max-width:860px;margin:0 auto;border-radius:24px;
+  }
+  html:not(.android) .howto{
+    grid-template-columns:1fr auto;align-items:center;
+    gap:10px 18px;padding:16px 20px;margin-top:16px;
+  }
+  html:not(.android) .howto>b{grid-column:1;grid-row:1;font-size:16px}
+  html:not(.android) .howto p{grid-column:1;grid-row:2;margin-top:-6px;font-size:12.5px}
+  html:not(.android) .howto-b{grid-column:2;grid-row:1/3;grid-template-columns:auto auto;align-self:center}
+  html:not(.android) .howto-b .btn{padding:0 18px;white-space:nowrap}
+  html:not(.android) .howto ol{grid-column:1/-1;grid-row:3;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:2px}
+  html:not(.android) .howto li{flex-direction:row;align-items:center;padding:9px 12px;font-size:12.5px;gap:8px}
+  html:not(.android) .kq-cats.krow{margin:0;padding:4px 0 10px;gap:12px}
+  html:not(.android) .kq-cats.krow .kq-cat{flex:0 0 96px;font-size:12.5px}
+  html:not(.android) .rail{grid-auto-columns:186px;gap:12px;margin:0;padding:4px 0 12px}
+  html:not(.android) .rail .kq-card{width:186px}
+  html:not(.android) .kq-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+  html:not(.android) .kq-nav{
+    height:60px;border-radius:20px;padding:0 12px;gap:6px;
+    box-shadow:0 8px 24px rgba(7,46,37,.08);
+  }
+  html:not(.android) .kq-nav button{border-radius:14px;font-size:13px;padding:8px 16px}
+  html:not(.android) .kq-nav .kq-mid{width:42px;height:42px;border-radius:50%;padding:0}
+  html:not(.android) .kq-chips{top:84px}
+}
 /* ===== تصميم أندرويد (يشتغل بس داخل تطبيق أندرويد: html.android). الموقع وآيفون ما يتأثرون أبداً ===== */
 html.android{--teal:#0E8A6A!important;--teal-deep:#086650!important;--sky:#DDF1EA!important;--sky-2:#C4E6DA!important;--mint:#DDF1EA!important;--orange:#EE7417!important;--orange-text:#C4560A!important;--orange-soft:#FFF1E4!important;--ink:#0D1420!important;--muted:#596171!important;--line:#E3E8E6!important;--tile:#F3F6F5!important;--display:"Noto Kufi Arabic","Readex Pro",Tahoma,sans-serif!important}
 html.android .kq-head{background:linear-gradient(180deg,#CBEBDF 0%,#E4F4EE 62%,#fff 100%)}
