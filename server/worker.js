@@ -1158,6 +1158,10 @@ export default {
       if (body.cfg) { const c = nudgeClean(body.cfg); await env.DB.batch([env.DB.prepare("INSERT INTO app_settings (k, v) VALUES ('nudge', ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v").bind(JSON.stringify(c)), logStmt(env, staff(body), "nudge_save", "", { on: c.on })]); }
       return reply(200, { ok: true, cfg: await nudgeCfg(env), stats: await nudgeStats(env, Math.min(365, Math.max(1, Number(body.days) || 30))) });
     }
+    if (path === "/admin/features") {
+      if (!env.DB) return reply(500, { ok: false, code: "config", missing: "DB" });
+      return reply(200, { ok: true, ...(await readFeatures(env, Number(body.days) || 30)) });
+    }
     if (path === "/admin/visit-hours") {
       if (!env.DB) return reply(500, { ok: false, code: "config", missing: "DB" });
       return reply(200, { ok: true, ...(await readVisitHours(env, body)) });
@@ -1348,6 +1352,7 @@ async function ensureSchema(env) {
   // كل فتحة للموقع بوقتها (للساعات: أي ساعة فيها كم زائر، ومتى دخل كل واحد). ينمسح بعد ١٢٠ يوم
   extra.push(env.DB.prepare("CREATE TABLE IF NOT EXISTS vlog (at INTEGER NOT NULL, dev TEXT NOT NULL, src TEXT NOT NULL DEFAULT '', kind TEXT NOT NULL DEFAULT '')"));
   extra.push(env.DB.prepare("CREATE INDEX IF NOT EXISTS vlog_at ON vlog (at)"));
+  extra.push(env.DB.prepare("CREATE TABLE IF NOT EXISTS fday (day TEXT NOT NULL, f TEXT NOT NULL, dev TEXT NOT NULL, s INTEGER NOT NULL, at INTEGER NOT NULL, n INTEGER NOT NULL DEFAULT 1, PRIMARY KEY (day, f, dev, s))"));
   extra.push(env.DB.prepare("CREATE TABLE IF NOT EXISTS fam_carts (id TEXT PRIMARY KEY, dev TEXT NOT NULL, until INTEGER NOT NULL, state TEXT NOT NULL)"));
   extra.push(env.DB.prepare("CREATE TABLE IF NOT EXISTS fam_members (cart TEXT NOT NULL, m INTEGER NOT NULL, dev TEXT NOT NULL, name TEXT NOT NULL, items TEXT NOT NULL, at INTEGER NOT NULL, PRIMARY KEY (cart, dev))"));
   // عروض الرجعة (١٧ نوفمبر ٢٠٢٦): المنتجات اللي شافها الجهاز (v) واللي في سلته (c)، وأكواد خصم شخصية مربوطة بالجهاز
@@ -2379,6 +2384,11 @@ async function recordHits(env, dev, list, staff, kind) {
   for (const h of list) {
     if (!h || typeof h !== "object") continue;
     let at = Math.floor(Number(h.at) || now); if (!(at > now - 3 * 864e5 && at < now + 5 * 60e3)) at = now;
+    if (h.f != null) {   // استخدام ميزة: ما ينحسب زيارة
+      const s = Number(h.s);
+      if (FEAT_IDS.includes(h.f) && Number.isInteger(s) && s >= 0 && s <= 3) st.push(env.DB.prepare("INSERT INTO fday (day, f, dev, s, at) VALUES (?, ?, ?, ?, ?) ON CONFLICT(day, f, dev, s) DO UPDATE SET n = n + 1").bind(riyadhDateAt(at), h.f, dev, s, at));
+      continue;
+    }
     const stage = Math.max(0, Math.min(3, Math.floor(Number(h.st) || 0))), open = stage === 0 && h.o !== 0 ? 1 : 0;
     const k = h.app === "ios" || h.app === "android" ? h.app : kind;
     st.push(env.DB.prepare("INSERT INTO vday (day, dev, first_at, last_at, opens, sess, stage, src, kind) VALUES (?1, ?2, ?3, ?3, ?4, 1, ?5, ?6, ?7) ON CONFLICT(day, dev) DO UPDATE SET opens = opens + ?4, sess = sess + CASE WHEN ?4 = 1 AND ?3 - last_at > 1800000 THEN 1 ELSE 0 END, first_at = MIN(first_at, ?3), last_at = MAX(last_at, ?3), stage = MAX(stage, ?5), src = CASE WHEN src = '' THEN ?6 ELSE src END, kind = CASE WHEN kind = '' THEN ?7 ELSE kind END")
@@ -2408,6 +2418,70 @@ async function recordHits(env, dev, list, staff, kind) {
 }
 // تقرير الزوار: كل الأرقام من سطور الأجهزة نفسها (زائر = جهاز مختلف)، والطلبات من جدول الطلبات. أجهزة الموظفين مستثناة
 // الزيارات بالساعة: يوم معيّن (day) أو آخر N يوم، ولو اختار ساعة (h) يرجع كل زيارة فيها بوقتها
+// «أداء الميزات» (المالك ٢٤ ديسمبر ٢٠٢٦): كل ميزة جديدة: كم جهاز شافها، فتحها، استخدمها، وكم طلب بعدها.
+// fday: سطر لكل جهاز بكل يوم لكل ميزة لكل خطوة (0 شاف، 1 فتح، 2 بدأ يستخدم، 3 كمّل). بدون اسم ولا جوال. أجهزة الموظفين مستثناة في التقرير
+const FEAT_IDS = ["house", "gift", "family", "again", "due", "moment", "season", "myoffers"];
+async function readFeatures(env, days) {
+  await ensureSchema(env); await ensureOperations(env);
+  days = Math.min(120, Math.max(1, Math.floor(days)));
+  const now = Date.now(), from = riyadhDate(-(days - 1)), ms = Date.parse(from + "T00:00:00+03:00");
+  const Q = (q, ...a) => env.DB.prepare(q).bind(...a).all().then((r) => r.results || []);
+  const [ev, ordAll, staffRows, vis, start, adds, subs, rates, sugg, remind, pushes, sets, prom, pe] = await Promise.all([
+    Q("SELECT day, f, dev, s, at, n FROM fday WHERE day >= ? AND dev NOT IN (SELECT dev FROM staff_dev)", from),
+    Q("SELECT no, dev, day, created, status, total, json_extract(data,'$.via') via, json_extract(data,'$.free') IS NOT NULL free, json_extract(data,'$.to') IS NOT NULL gift, json_extract(data,'$.cancel.by') cby, json_extract(data,'$.cancel.reason') why FROM orders WHERE created >= ? AND src NOT IN ('pos','phone','whatsapp','store')", ms - 8 * 864e5),
+    Q("SELECT dev FROM staff_dev"),
+    Q("SELECT CASE WHEN kind IN ('ios','android') THEN 'app' ELSE 'site' END k, COUNT(DISTINCT dev) n FROM vday WHERE day >= ? AND dev NOT IN (SELECT dev FROM staff_dev) GROUP BY 1", from),
+    Q("SELECT MIN(at) at FROM fday"),
+    Q("SELECT DISTINCT ref FROM alog WHERE act = 'order_add' AND at >= ?", ms),
+    Q("SELECT state, COUNT(*) n FROM sub_offers WHERE created >= ? GROUP BY state", ms),
+    Q("SELECT COUNT(*) n, AVG(stars) av, SUM(stars <= 2) low FROM ratings WHERE created >= ?", ms),
+    Q("SELECT COUNT(*) n FROM alog WHERE act = 'suggestion' AND at >= ?", ms),
+    Q("SELECT COUNT(*) n, SUM(EXISTS(SELECT 1 FROM orders o WHERE o.dev = d.dev AND o.status != 'canceled' AND o.created > d.reminded_at AND o.created < d.reminded_at + 86400000)) got FROM devices d WHERE d.reminded_at >= ? AND d.dev NOT IN (SELECT dev FROM staff_dev)", ms),
+    Q("SELECT at, info FROM alog WHERE act = 'promo_push' AND at >= ? ORDER BY at DESC LIMIT 60", ms),
+    Q("SELECT k, v FROM app_settings WHERE k IN ('promo_sched','nudge','cart_remind')"),
+    Q("SELECT COUNT(DISTINCT endpoint) n FROM subs WHERE role = 'promo'"),
+    Q("SELECT COUNT(DISTINCT ref) n FROM alog WHERE act = 'prep_edit' AND at >= ?", ms),
+  ]);
+  const staffSet = new Set(staffRows.map((r) => r.dev)), cust = ordAll.filter((o) => !o.dev || !staffSet.has(o.dev)), inR = cust.filter((o) => o.created >= ms);
+  const isApp = (o) => /_app$/.test(o.via || ""), good = (o) => o.status !== "canceled", sum = (l) => round2(l.reduce((a, o) => a + Number(o.total || 0), 0));
+  const pack = (l) => { const g = l.filter(good); return { orders: g.length, sales: sum(g), app: g.filter(isApp).length, canceled: l.length - g.length }; };
+  const byDev = {}; for (const o of inR) if (o.dev && good(o)) (byDev[o.dev] ||= []).push(o);
+  const feats = {};
+  for (const f of FEAT_IDS) {
+    const rows = ev.filter((r) => r.f === f), steps = [0, 1, 2, 3].map((s) => new Set(rows.filter((r) => r.s >= s).map((r) => r.dev)));
+    // الطلب ينحسب للميزة لو الجهاز كمّل خطوتها الأخيرة وبعدها بـ٢٤ ساعة طلب
+    const nos = new Set(), got = []; for (const r of rows) if (r.s === 3) for (const o of byDev[r.dev] || []) if (o.created >= r.at - 6e4 && o.created < r.at + 864e5 && !nos.has(o.no)) { nos.add(o.no); got.push(o); }
+    const use = {}; for (const r of rows) if (r.s >= 1) (use[r.dev] ||= new Set()).add(r.day);
+    const only = [...steps[0]].filter((d) => !steps[1].has(d)), conv = (l) => l.filter((d) => byDev[d]).length;
+    const daily = {}; for (const r of rows) { const d = (daily[r.day] ||= [new Set(), new Set(), new Set()]); d[0].add(r.dev); if (r.s >= 1) d[1].add(r.dev); if (r.s >= 3) d[2].add(r.dev); }
+    feats[f] = { steps: steps.map((x) => x.size), ...pack(got), again: Object.values(use).filter((x) => x.size > 1).length,
+      usedN: steps[1].size, usedBuy: conv([...steps[1]]), skipN: only.length, skipBuy: conv(only),
+      daily: Object.keys(daily).sort().map((d) => ({ day: d, seen: daily[d][0].size, used: daily[d][1].size, done: daily[d][2].size })) };
+  }
+  // «اطلب لبيتك»: الطلب نفسه فيه بيانات المستلم، فالعدد أكيد مو تقدير
+  feats.gift = { ...feats.gift, ...pack(inR.filter((o) => o.gift)) };
+  const pick = (l) => new Map(l.map((o) => [o.no, o])), M = pick(inR);
+  const addOrders = adds.map((r) => M.get(Number(String(r.ref).replace(/\D/g, "")) - 1000)).filter(Boolean);
+  const delivered = inR.filter((o) => o.status === "delivered").length, sb = Object.fromEntries(subs.map((r) => [r.state, r.n]));
+  const why = {}; let cN = 0, cApp = 0, cSaved = 0; for (const o of inR) if (o.status === "canceled" && o.cby === "customer") { cN++; if (isApp(o)) cApp++; const k = o.why || "بدون سبب"; why[k] = (why[k] || 0) + 1; if (o.dev && (byDev[o.dev] || []).some((x) => x.created > o.created && x.created < o.created + 3 * 36e5)) cSaved++; }
+  // الإشعار: كم طلب جا خلال ٣ ساعات بعده، وكم المعتاد بنفس الساعات في الأيام السبعة اللي قبله
+  const win = (a, b) => cust.filter((o) => good(o) && o.created >= a && o.created < b).length;
+  const pl = pushes.filter((p) => now - p.at > 3 * 36e5).map((p) => { const i = safeJson(p.info); let u = 0; for (let d = 1; d <= 7; d++) u += win(p.at - d * 864e5, p.at - d * 864e5 + 3 * 36e5); return { at: p.at, body: String(i.body || "").slice(0, 90), sent: Number(i.total) || 0, got: win(p.at, p.at + 3 * 36e5), usual: Math.round(u / 7 * 10) / 10, auto: !!i.auto }; });
+  const cfg = Object.fromEntries(sets.map((r) => [r.k, r.v]));
+  return {
+    days, from, now, since: (start[0] && start[0].at) || 0,
+    visitors: Object.fromEntries(vis.map((r) => [r.k, r.n])), all: pack(inR), delivered, feats,
+    srv: {
+      free: pack(inR.filter((o) => o.free)), add: pack(addOrders),
+      subs: { yes: sb.accepted || 0, no: sb.rejected || 0, gone: sb.withdrawn || 0, wait: sb.pending || 0 },
+      rate: { n: rates[0].n, avg: Math.round(Number(rates[0].av || 0) * 100) / 100, low: rates[0].low || 0 }, sugg: sugg[0].n,
+      remind: { n: remind[0].n, got: remind[0].got || 0, on: cfg.cart_remind === "on" },
+      cancel: { n: cN, app: cApp, back: cSaved, why: Object.entries(why).sort((a, b) => b[1] - a[1]) },
+      push: { subs: prom[0].n, list: pl }, prepEdit: pe[0].n,
+    },
+    on: { sched: !!safeJson(cfg.promo_sched || "{}").on, nudge: !!safeJson(cfg.nudge || "{}").on },
+  };
+}
 async function readVisitHours(env, body) {
   await ensureSchema(env);
   const day = /^\d{4}-\d{2}-\d{2}$/.test(String(body.day || "")) ? String(body.day) : null, days = Math.min(365, Math.max(1, Math.floor(Number(body.days) || 7)));

@@ -24,7 +24,7 @@
     if (staffAuth && staffAuth.user.role === "preparer") { preparerShell(); return; }
     if (ordersOnly()) { ordersShell(); return; }
     draft = JSON.parse(JSON.stringify(D)); dirty = false;
-    var TABS = [["over","نظرة عامة","home"],["olist","الطلبات","cart"],["cust","استرجاع الزبائن","user"],["rates","التقييمات والاقتراحات","spark"],["sign","ورقة عرض للمحل","tag"],["visits","الزوار والتحويل","user"],["otimes","أوقات الطلبات","chart"],["bulk","رسالة جماعية","user"],["stats","التحليل","chart"],["prods","المنتجات","box"],["cats","الأقسام","grid"],["offers","العروض","tag"],["codes","أكواد الخصم","tag"],["costs","التكاليف ومستشار العروض","chart"],["layout","ترتيب الواجهة","layers"],["bans","البنرات و«لك»","spark"],["look","المظهر واللغة","palette"],["store","بيانات المحل","store"],["orders","المندوب والإشعارات","truck"],["log","سجل العمليات","layers"]];
+    var TABS = [["over","نظرة عامة","home"],["olist","الطلبات","cart"],["cust","استرجاع الزبائن","user"],["rates","التقييمات والاقتراحات","spark"],["sign","ورقة عرض للمحل","tag"],["visits","الزوار والتحويل","user"],["feats","أداء الميزات","spark"],["otimes","أوقات الطلبات","chart"],["bulk","رسالة جماعية","user"],["stats","التحليل","chart"],["prods","المنتجات","box"],["cats","الأقسام","grid"],["offers","العروض","tag"],["codes","أكواد الخصم","tag"],["costs","التكاليف ومستشار العروض","chart"],["layout","ترتيب الواجهة","layers"],["bans","البنرات و«لك»","spark"],["look","المظهر واللغة","palette"],["store","بيانات المحل","store"],["orders","المندوب والإشعارات","truck"],["log","سجل العمليات","layers"]];
     app.innerHTML = '<div class="adm">' +
       '<aside class="adm-side"><div class="adm-brand"><img class="logo" src="' + D.imgs.logo + '" alt=""><div><b>' + esc(D.store.name) + '</b><span>لوحة الإدارة</span></div></div>' +
       '<nav class="adm-nav" aria-label="أقسام الإدارة">' + TABS.map(function(x){ return '<button type="button" data-atab="' + x[0] + '"' + (x[0] === aTab ? ' aria-current="page"' : '') + '>' + ic(x[2]) + '<span>' + x[1] + '</span>' + (x[0] === "prods" ? '<em class="n">' + draft.products.length + '</em>' : x[0] === "cats" ? '<em class="n">' + draft.cats.length + '</em>' : '') + '</button>'; }).join("") + '</nav>' +
@@ -34,6 +34,7 @@
       '<section class="adm-panel" data-panel="over" id="aOver"></section>' +
       '<section class="adm-panel" data-panel="stats" id="aStats"></section>' +
       '<section class="adm-panel" data-panel="visits" id="aVisits"></section>' +
+      '<section class="adm-panel" data-panel="feats" id="aFeats"></section>' +
       '<section class="adm-panel" data-panel="otimes" id="aOTimes"></section>' +
       '<section class="adm-panel" data-panel="bulk" id="aBulk"></section>' +
       '<section class="adm-panel" data-panel="olist" id="aOList"></section>' +
@@ -174,6 +175,7 @@
     if (id === "over") renderOver();
     if (id === "stats") renderStats();
     if (id === "visits") renderVisits();
+    if (id === "feats") renderFeats();
     if (id === "otimes") renderOTimes();
     if (id === "bulk") renderBulk();
     if (id === "olist") { if (!staffCache && apiUrl()) loadStaff(function(){ if (aTab === "olist") renderOList(); }); renderOList(); }
@@ -2427,6 +2429,91 @@
       else if (t.dataset.bkone) send(t.dataset.bkone);
       else if (t.hasAttribute("data-bkreset")) { if (confirm("تبدأ من أول رقم من جديد؟")) { var x = bulkGet(); x.sent = {}; bulkSet(x); renderBulk(); } }
       else if (t.hasAttribute("data-bkclear")) { if (confirm("تمسح كل الأرقام؟")) { var y = bulkGet(); y.nums = ""; y.sent = {}; bulkSet(y); renderBulk(); } } };
+  }
+  /* ---------- أداء الميزات (٢٤ ديسمبر ٢٠٢٦، طلب المالك): كل ميزة جديدة: مين شافها، مين استخدمها، وكم طلب جابت ----------
+     ميزة جديدة = سطر هنا + معرّفها في FEAT_IDS بالخادم وFT_SEL في index.html */
+  var ftDays = 30, FT_MIN = 30;
+  var FT_LIST = [
+    { id: "house", t: "قائمة مشترياتي", d: "22 ديسمبر", at: "2026-12-22", s: ["شافوها", "فتحوها", "حطّوا فيها منتج", "أضافوها للسلة"], fix: "جرّب ترفعها فوق في «ترتيب الصفحة الرئيسية»." },
+    { id: "gift", t: "اطلب لبيتك", d: "22 ديسمبر", at: "2026-12-22", s: ["شافوها", "فتحوها", "كتبوا المستلم", "أرسلوا الطلب"], fix: "جرّب إشعار وقت الدوام: «أنت برّا؟ اطلب لبيتك»." },
+    { id: "family", t: "سلة العائلة", d: "تحت التجربة", trial: "family", s: ["شافوها", "بدأوها", "أرسلوا الرابط", "طلبوا فيها"], fix: "" },
+    { id: "again", t: "طلباتك المعتادة / الأكثر طلباً", d: "14 نوفمبر", s: ["شافوه", "ضغطوا عليه", "", "أضافوا منه"], fix: "" },
+    { id: "due", t: "يمكن خلص عندك؟", d: "14 نوفمبر", s: ["شافوه", "ضغطوا عليه", "", "أضافوا منه"], fix: "" },
+    { id: "moment", t: "صف وقت اليوم (فطور، غدا، سهرة)", d: "14 نوفمبر", s: ["شافوه", "ضغطوا عليه", "", "أضافوا منه"], fix: "" },
+    { id: "season", t: "صف الموسم (مقاضي الشهر، رمضان)", d: "14 نوفمبر", s: ["شافوه", "ضغطوا عليه", "", "أضافوا منه"], fix: "" },
+    { id: "myoffers", t: "عروض على أغراضك", d: "14 نوفمبر", s: ["شافوه", "ضغطوا عليه", "", "أضافوا منه"], fix: "" }
+  ];
+  function ftP(v){ return num(Math.round(v)); }
+  function ftVerdict(x, f){
+    var a = f.steps[0], b = f.steps[1], c = f.steps[3];
+    if (x.trial && (S.labs || []).some(function(l){ return l && l.id === x.trial; })) return ["wait", "تحت التجربة", "ما نزلت للزباين، فما لها أرقام."];
+    if (!a) return ["wait", "ما فيه أرقام", "ما أحد شافها من بدأ القياس، أو إنها ما تطلع إلا لبعض الزباين."];
+    if (a < FT_MIN) return ["wait", "بدري نحكم", "شافها " + num(a) + " بس. نحكم بعد ما يشوفها " + num(FT_MIN) + " على الأقل."];
+    if (b / a < 0.05) return ["bad", "ما أحد ينتبه لها", "من كل 100 شافوها فتحها " + ftP(visPct(b, a)) + ". المشكلة في مكانها أو اسمها. " + x.fix];
+    if (c / Math.max(1, b) < 0.25) return ["mid", "يفتحونها ويتركونها", "فتحها " + num(b) + " وكمّلها " + num(c) + ". العنوان يجذب، بس اللي بداخلها ما أقنعهم."];
+    if (!f.orders) return ["mid", "تُستخدم بدون طلبات", "كمّلها " + num(c) + " وما طلب أحد بعدها خلال 24 ساعة."];
+    return ["good", "شغّالة", "كمّلها " + num(c) + "، وجا بعدها " + num(f.orders) + " طلب."];
+  }
+  function ftBars(st, names){ var m = st[0] || 1; return '<div class="ft-f">' + names.map(function(n, i){ return n ? '<div><span>' + n + '</span><i><u style="width:' + (st[i] ? Math.max(3, Math.round(st[i] / m * 100)) : 0) + '%"></u></i><b>' + num(st[i]) + '</b></div>' : ''; }).join("") + '</div>'; }
+  function ftCard(x, f){
+    var v = ftVerdict(x, f), cmp = f.usedN >= 10 && f.skipN >= 10, days = f.daily.slice(-14), mx = Math.max.apply(null, days.map(function(d){ return d.seen; }).concat([1]));
+    return '<details class="ft-c"><summary><span class="ft-n"><b>' + x.t + '</b><small>' + x.d + ' · الموقع بس</small></span><span class="ft-v ' + v[0] + '">' + v[1] + '</span><span class="ft-q">' + v[2] + '</span></summary>' +
+      (f.steps[0] ? ftBars(f.steps, x.s) + '<div class="ft-k"><div><b>' + num(f.orders) + '</b><span>طلب بعدها</span></div><div><b>' + mny(f.sales) + '</b><span>ر.س مبيعاتها</span></div><div><b>' + num(f.again) + '</b><span>رجعوا لها بيوم ثاني</span></div></div>' +
+        '<p class="ft-p">' + (cmp ? 'اللي استخدموها طلب منهم <b>' + ftP(visPct(f.usedBuy, f.usedN)) + '٪</b>، واللي شافوها وتركوها <b>' + ftP(visPct(f.skipBuy, f.skipN)) + '٪</b>. الفرق مؤشر مو دليل: الزبون الجاد يستخدم الميزات أكثر أصلاً.' : 'المقارنة بين اللي استخدمها واللي تركها تطلع لما يصير بكل جهة 10 أشخاص.') + '</p>' +
+        '<div class="ft-d" role="img" aria-label="آخر ' + days.length + ' يوم">' + days.map(function(d){ return '<div><i style="height:' + Math.round(d.seen / mx * 54 + 2) + 'px"><u style="height:' + Math.round(d.used / Math.max(1, d.seen) * 100) + '%"></u></i><small>' + Number(d.day.slice(8)) + '</small></div>'; }).join("") + '</div><p class="ft-p s">كل عمود يوم: الفاتح شافوها، والغامق استخدموها.</p>'
+        : '') + '</details>';
+  }
+  function ftSrv(t, d, where, big, unit, txt, more){ return '<details class="ft-c"><summary><span class="ft-n"><b>' + t + '</b><small>' + d + ' · ' + where + '</small></span><span class="ft-b"><b>' + big + '</b> ' + unit + '</span><span class="ft-q">' + txt + '</span></summary>' + more + '</details>'; }
+  function renderFeats(){
+    var box = $("aFeats"); if (!box) return;
+    if (!$("ftCss")) { var st = document.createElement("style"); st.id = "ftCss"; st.textContent = [
+      "#aFeats .card>h2{margin:0 0 4px}.ft-chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 6px}.ft-chips button{min-height:40px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font:inherit;font-weight:700;font-size:13.5px;padding:0 16px;cursor:pointer}.ft-chips button[aria-pressed=true]{background:#17212B;color:#fff;border-color:#17212B}",
+      ".ft-i{list-style:none;margin:8px 0 0;padding:0}.ft-i li{display:grid;gap:4px;padding:14px 0;border-top:1px solid var(--line)}.ft-i li:first-child{border-top:0}.ft-i b{font-size:15.5px;line-height:1.5}.ft-i p{margin:0;color:#4A5560;font-size:14px;line-height:1.7}.ft-i .linkbtn{justify-self:start;min-height:36px;font-weight:700}",
+      ".ft-c{border-top:1px solid var(--line)}.ft-c:first-of-type{border-top:0}.ft-c summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:14px 0;cursor:pointer;list-style:none}.ft-c summary::-webkit-details-marker{display:none}.ft-c summary:focus-visible{outline:2px solid #0E8A6A;outline-offset:2px}",
+      ".ft-n{display:grid;min-width:0}.ft-n b{font-size:16px}.ft-n small{color:#66707C;font-size:12.5px}.ft-q{grid-column:1/-1;font-size:14px;color:#4A5560;line-height:1.65}.ft-v{font-size:13px;font-weight:700;border-radius:999px;padding:5px 12px;white-space:nowrap}.ft-v.good{background:#DDF1EA;color:#0A5E49}.ft-v.mid{background:#FFEBCF;color:#7A4300}.ft-v.bad{background:#FBE0DD;color:#8F1D14}.ft-v.wait{background:#ECEEF1;color:#48525D}",
+      ".ft-b{font-size:13px;color:#4A5560;white-space:nowrap}.ft-b b{font-size:23px;color:#17212B;font-variant-numeric:tabular-nums}",
+      ".ft-f{display:grid;gap:8px;padding:4px 0 12px}.ft-f div{display:grid;grid-template-columns:118px minmax(0,1fr) 40px;gap:10px;align-items:center;font-size:13.5px}.ft-f i{height:14px;background:#EEF0F3;border-radius:7px;overflow:hidden;display:block}.ft-f u{display:block;height:100%;background:#0E8A6A;border-radius:7px}.ft-f b{text-align:end;font-variant-numeric:tabular-nums}",
+      ".ft-k{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.ft-k div{background:#F4F5F7;border-radius:12px;padding:10px;display:grid}.ft-k b{font-size:20px;font-variant-numeric:tabular-nums}.ft-k span{font-size:12.5px;color:#4A5560}.ft-p{font-size:14px;line-height:1.7;margin:12px 0}.ft-p.s{font-size:12.5px;color:#66707C;margin-top:4px}",
+      ".ft-d{display:flex;gap:4px;align-items:flex-end}.ft-d div{flex:1;max-width:34px;display:grid;justify-items:center;gap:3px}.ft-d i{width:100%;background:#CFE9E0;border-radius:4px 4px 0 0;display:flex;align-items:flex-end;overflow:hidden}.ft-d u{display:block;width:100%;background:#0E8A6A}.ft-d small{font-size:11px;color:#66707C}",
+      ".ft-t{width:100%;border-collapse:collapse;font-size:13.5px}.ft-t td,.ft-t th{padding:9px 4px;border-top:1px solid var(--line);text-align:start;vertical-align:top}.ft-t th{border:0;font-size:12.5px;color:#66707C}.ft-t .n{text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap}.ft-t small{display:block;color:#66707C}",
+      "@media(max-width:520px){.ft-f div{grid-template-columns:100px minmax(0,1fr) 34px;gap:8px}}"
+    ].join("\n"); document.head.appendChild(st); }
+    box.innerHTML = '<div class="card"><p class="status">جاري التحميل…</p></div>';
+    api("/admin/features", { pin: adminPin, days: ftDays }).then(function(j){
+      if (!$("aFeats")) return;
+      if (!j.ok) { box.innerHTML = '<div class="card"><p class="status err">' + (j.code === "not_found" ? "هذي الشاشة تحتاج تحديث الخادم." : opError(j)) + '</p></div>'; return; }
+      var R = j.srv, A = j.all, site = A.orders - A.app, appP = Math.round(visPct(A.app, A.orders)), day = function(t){ return new Date(t).toLocaleDateString("ar-SA-u-ca-gregory-nu-latn", { day: "numeric", month: "long", timeZone: "Asia/Riyadh" }); };
+      var ins = [], say = function(t, p, tab, lbl){ ins.push('<li><b>' + t + '</b><p>' + p + '</p>' + (tab ? '<button type="button" class="linkbtn" data-atab="' + tab + '">' + lbl + '</button>' : '') + '</li>'); };
+      if (A.orders >= 10 && appP >= 50) say(num(appP) + "٪ من طلباتك من تطبيق الآيفون", "وميزات «قائمة مشترياتي» و«اطلب لبيتك» في الموقع بس، يعني ما وصلت إلا لأصحاب " + num(site) + " طلب من " + num(A.orders) + ".");
+      var ed = (R.cancel.why.filter(function(w){ return w[0] === "أبي أعدّل الطلب"; })[0] || [0, 0])[1], mis = (R.cancel.why.filter(function(w){ return w[0] === "طلبته بالغلط"; })[0] || [0, 0])[1], late = (R.cancel.why.filter(function(w){ return w[0] === "تأخر"; })[0] || [0, 0])[1];
+      if (R.cancel.n >= 5 && late) say(num(late) + " طلب انلغى لأنه تأخر", "من " + num(R.cancel.n) + " إلغاء من الزباين. شوف وين يوقف الطلب في المحل.", "otimes", "افتح أوقات الطلبات");
+      if (ed >= 3) say(num(ed) + " ألغوا لأنهم يبون يعدّلون الطلب", "ما عندهم زر تعديل، فيلغون ويطلبون من جديد. من كل الإلغاءات رجع طلب خلال 3 ساعات " + num(R.cancel.back) + ".");
+      if (R.remind.n >= 20) say("تذكير السلة رجّع " + num(R.remind.got) + " من " + num(R.remind.n), visPct(R.remind.got, R.remind.n) < 10 ? "النسبة ضعيفة. التذكير لحاله ما يكفي، ممكن يحتاج سبب يرجعون له." : "نسبة جيدة، خلّه شغّال.");
+      var sTot = R.subs.yes + R.subs.no + R.subs.gone;
+      if (sTot >= 10 && R.subs.gone / sTot > 0.3) say(num(R.subs.gone) + " من " + num(sTot) + " بديل انسحب قبل ما يرد الزبون", "الزبون ما شاف السؤال، أو المندوب ما انتظر. اللي ردوا وافق منهم " + num(R.subs.yes) + " ورفض " + num(R.subs.no) + ".");
+      var P = R.push.list, pg = P.reduce(function(a, p){ return a + p.got; }, 0), pu = Math.round(P.reduce(function(a, p){ return a + p.usual; }, 0) * 10) / 10;
+      var weak = P.length >= 5 && pg <= pu;
+      if (weak) say("الإشعارات ما زادت الطلبات", "بعد " + num(P.length) + " إشعار جا " + num(pg) + " طلب، والمعتاد بنفس الساعات " + ftP(pu) + ". الرسالة العامة للكل ما تحرّك أحد، جرّب شريحة محددة بعرض واضح.", "orders", "افتح إشعارات الزبائن");
+      if (!j.on.sched) say("الإشعارات اليومية جاهزة ومطفية", num(R.push.subs) + " جهاز مشترك. " + (weak ? "غيّر نوع الرسائل قبل ما تشغّلها." : "الجدول ما يرسل لين تشغّله."), "orders", "افتح جدول الإشعارات");
+      box.innerHTML = '<div class="card"><h2>أداء الميزات</h2><p class="hint">كل ميزة أضفناها: مين شافها، مين استخدمها، وكم طلب جابت. اضغط على أي ميزة تفتح تفاصيلها.</p>' +
+        '<div class="ft-chips" role="group" aria-label="المدة">' + [[7, "7 أيام"], [30, "30 يوم"], [90, "3 شهور"]].map(function(x){ return '<button type="button" data-ftd="' + x[0] + '" aria-pressed="' + (ftDays === x[0]) + '">' + x[1] + '</button>'; }).join("") + '</div>' +
+        '<p class="hint">' + num(A.orders) + ' طلب بهالمدة: ' + num(A.app) + ' من التطبيق و' + num(site) + ' من الموقع. أجهزة الموظفين مستثناة.</p></div>' +
+        (ins.length ? '<div class="card"><h2>وش تقول الأرقام</h2><ul class="ft-i">' + ins.join("") + '</ul></div>' : '') +
+        '<div class="card"><h2>ميزات الصفحة</h2><p class="hint">' + (j.since ? "بدأ القياس " + day(j.since) + ". اللي قبله ما انحسب." : "القياس يبدأ من أول زبون يفتح الموقع بعد التحديث.") + '</p>' + FT_LIST.map(function(x){ return ftCard(x, j.feats[x.id]); }).join("") + '</div>' +
+        '<div class="card"><h2>ميزات الطلب</h2><p class="hint">أرقام مؤكدة من الطلبات نفسها، في التطبيق والموقع.</p>' +
+          ftSrv("ما لقيت غرضك؟", "الزبون يكتب اللي يبغاه", "التطبيق والموقع", num(R.free.orders), "طلب", mny(R.free.sales) + " ر.س مبيعات الطلبات اللي فيها منتج مكتوب.", '<p class="ft-p">من التطبيق ' + num(R.free.app) + '، ومن الموقع ' + num(R.free.orders - R.free.app) + '، وانلغى ' + num(R.free.canceled) + '. اللي يكتبونه دليل على منتجات ناقصة عندك.</p>') +
+          ftSrv("نسيت شي؟", "إضافة بعد إرسال الطلب", "التطبيق والموقع", num(R.add.orders), "طلب", "من كل 100 طلب انضاف على " + ftP(visPct(R.add.orders, A.orders)) + ".", '<p class="ft-p">إجمالي الطلبات اللي انضاف عليها ' + mny(R.add.sales) + ' ر.س (الطلب كامل، مو الإضافة لحالها).</p>') +
+          ftSrv("البديل بموافقة الزبون", "المندوب يقترح والزبون يرد", "التطبيق والموقع", num(R.subs.yes), "وافقوا", "رفض " + num(R.subs.no) + "، وانسحب " + num(R.subs.gone) + " بدون رد.", ftBars([sTot, R.subs.yes + R.subs.no, R.subs.yes, 0], ["اقتراح", "رد الزبون", "وافق", ""])) +
+          ftSrv("تقييم الطلب", "نجوم بعد التوصيل", "التطبيق والموقع", num(R.rate.n), "تقييم", "قيّم " + ftP(visPct(R.rate.n, j.delivered)) + "٪ من الطلبات الواصلة. المتوسط " + R.rate.avg.toFixed(1) + " من 5.", '<p class="ft-p">' + num(R.rate.low) + ' تقييم نجمتين أو أقل. <button type="button" class="linkbtn" data-atab="rates">افتح التقييمات</button></p>') +
+          ftSrv("اقتراحات الزباين", "يكتبون لك مباشرة", "التطبيق والموقع", num(R.sugg), "اقتراح", "كل واحد له رد جاهز في «التقييمات والاقتراحات».", '') +
+          ftSrv("تذكير السلة", "إشعار لمن ترك سلته", R.remind.on ? "شغّال" : "مطفي", num(R.remind.got), "طلبوا", "من " + num(R.remind.n) + " جهاز وصله تذكير، خلال 24 ساعة.", '<p class="ft-p">ينحسب آخر تذكير لكل جهاز.</p>') +
+          ftSrv("إلغاء الطلب من الزبون", "بدون ما يتصل", "التطبيق والموقع", num(R.cancel.n), "إلغاء", num(R.cancel.app) + " من التطبيق. وبعد الإلغاء رجع وطلب خلال 3 ساعات " + num(R.cancel.back) + ".", ftBars([R.cancel.n].concat(R.cancel.why.slice(0, 5).map(function(w){ return w[1]; })), ["الكل"].concat(R.cancel.why.slice(0, 5).map(function(w){ return esc(w[0]); })))) +
+          ftSrv("تعديل المجهز للطلب", "السعر أو الكمية بسبب", "شاشة المجهز", num(R.prepEdit), "طلب", "كل تعديل محفوظ بسببه داخل الطلب.", '') + '</div>' +
+        '<div class="card"><h2>الإشعارات: هل تجيب طلبات؟</h2>' + (P.length ? '<p class="hint">بعد ' + num(P.length) + ' إشعار جا ' + num(pg) + ' طلب خلال 3 ساعات، والمعتاد بنفس الساعات ' + ftP(pu) + '.' + (P.length < 10 ? ' العدد قليل، فخذها مؤشر.' : '') + '</p><table class="ft-t"><thead><tr><th>الإشعار</th><th class="n">طلبات</th><th class="n">المعتاد</th></tr></thead><tbody>' +
+          P.slice(0, 12).map(function(p){ return '<tr><td>' + esc(p.body) + '<small>' + day(p.at) + ' · ' + num(p.sent) + ' جهاز' + (p.auto ? ' · تلقائي' : '') + '</small></td><td class="n"><b>' + num(p.got) + '</b></td><td class="n">' + (p.usual < 1 ? 'أقل من 1' : ftP(p.usual)) + '</td></tr>'; }).join("") + '</tbody></table>' : '<p class="hint">ما فيه إشعارات بهالمدة.</p>') + '</div>' +
+        '<div class="card"><h2>كيف نحسبها</h2><p class="ft-p">«شافها» يعني طلعت قدامه على الشاشة، مو إنه فتح الموقع وبس. «طلب بعدها» يعني كمّل الميزة وطلب خلال 24 ساعة، وممكن كان بيطلب بدونها. الشخص اللي عنده جوالين ينحسب اثنين. التطبيق ما يرسل استخدام ميزات الصفحة للحين.</p></div>';
+      box.querySelectorAll("[data-ftd]").forEach(function(b){ b.onclick = function(){ ftDays = Number(b.dataset.ftd); renderFeats(); }; });
+    });
   }
   function renderOTimes(){
     var box = $("aOTimes"); if (!box) return;
