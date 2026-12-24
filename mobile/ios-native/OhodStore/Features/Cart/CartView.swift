@@ -33,6 +33,7 @@ struct CartView: View {
             } else {
                 ScrollView {
                     VStack(alignment: .leading, spacing: 12) {
+                        GiftCartNote()
                         DeliveryCard(eta: catalog.store.eta, area: catalog.store.area, address: orders.address) {
                             sendAfterAddress = false
                             if orders.addresses.isEmpty { showAddress = true } else { showBook = true }

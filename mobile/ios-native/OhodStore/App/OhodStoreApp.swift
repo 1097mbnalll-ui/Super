@@ -196,6 +196,8 @@ struct RootView: View {
         else if go.hasPrefix("o:") || go.hasPrefix("c:") { tab = .categories; categoriesPath = NavigationPath(); categoriesPath.append(Route.category(String(go.dropFirst(2)))) }
         // إشعار عرض منتج (p:<المنتج>): يفتح صفحة المنتج مباشرة
         else if go.hasPrefix("p:"), go.count > 2 { tab = .home; homePath = NavigationPath(); homePath.append(Route.product(String(go.dropFirst(2)))) }
+        // أي وجهة من «الوصفات والميزات»: recipes، recipe:<وصفة>، house، gift، page:<صفحة>
+        else if let r = catalog.route(go: go) { tab = .home; homePath = NavigationPath(); homePath.append(r) }
     }
 
     private func applyLaunchArguments() {
@@ -249,6 +251,7 @@ struct RootView: View {
         else if value == "address" { tab = .cart; previewAddress = true }
         else if value == "placed" { tab = .cart; previewPlaced = orders.orders.first }
         else if value == "deals" { tab = .home; homePath.append(Route.deals) }
+        else if value.hasPrefix("go:"), let r = catalog.route(go: String(value.dropFirst(3))) { tab = .home; homePath.append(r) }
         else if value == "daily" { tab = .home; homePath.append(Route.daily) }
         else if value == "bundle" { tab = .home; homePath.append(Route.banner("pv-bundle")) }
         else if value == "favorites" { tab = .account; accountPath.append(Route.favorites) }
@@ -296,6 +299,11 @@ struct TabStack<Root: View>: View {
                     case .live(let page): LiveScreen(page: page, path: $path)
                     case .favorites: FavoritesView()
                     case .addresses: AddressBookView()
+                    case .recipes: RecipesView(path: $path)
+                    case .recipe(let id): RecipeView(recipeID: id)
+                    case .lists: ShoppingListView()
+                    case .gift: GiftView()
+                    case .page(let id): ExtraPageView(pageID: id, path: $path)
                     }
                 }
                 .environment(\.livePath, $path)

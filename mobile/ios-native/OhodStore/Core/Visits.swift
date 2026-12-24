@@ -66,6 +66,16 @@ final class Visits {
         }
     }
 
+    /// أداء الميزات (نفس featHit في الموقع): أول مرة باليوم لكل ميزة وخطوة. 0 شافها، 1 فتحها، 2 بدأ يستخدمها، 3 كمّل.
+    /// f: cook / house / gift، أو k_<وصفة>، أو x_<مربع من الإدارة>
+    func feature(_ f: String, _ step: Int) {
+        let k = "hit.f.\(Self.day)", tag = "\(f):\(step)"
+        var seen = UserDefaults.standard.stringArray(forKey: k) ?? []
+        guard !seen.contains(tag) else { return }
+        seen.append(tag); UserDefaults.standard.set(seen, forKey: k)
+        add(["st": 0, "o": 0, "f": f, "s": step])
+    }
+
     /// وصل صفحة إكمال الطلب (مرة باليوم)
     func checkout() {
         let k = "hit.co.\(Self.day)"

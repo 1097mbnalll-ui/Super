@@ -64,21 +64,25 @@ struct HomeView: View {
 
     private var sections: [String] {
         let lay = catalog.store.layout
-        if lay.isEmpty { return ["featured", "promos", "catoffers", "free", "catgrid", "grid"] }   // العروض و٠٫٩٥ مخفية افتراضياً
+        if lay.isEmpty { return ["featured", "promos", "svc", "catoffers", "free", "catgrid", "grid"] }   // العروض و٠٫٩٥ مخفية افتراضياً
         var out = lay.filter { $0.on }.map(\.id)
         // اللي مو بالترتيب (جديد) ينضاف بعد، ما عدا العروض و٠٫٩٥
         for id in ["promos", "free", "catgrid", "grid"] where !lay.contains(where: { $0.id == id }) { out.append(id) }
         if !lay.contains(where: { $0.id == "featured" }) { out.insert("featured", at: 0) }
         // «عروض الأقسام»: لو ما هي في ترتيب المالك تنحط بعد البنرات (مثل الموقع)
         if !lay.contains(where: { $0.id == "catoffers" }), let i = out.firstIndex(of: "promos") { out.insert("catoffers", at: i + 1) }
+        // «خلّها على أحد» أول شي تحت البنرات، إلا لو المالك حط مكانها في الترتيب (svc)
+        if !lay.contains(where: { $0.id == "svc" }) { out.insert("svc", at: 0) }
         return out
     }
 
     /// أقسام الرئيسية اللي لها شاشة أصلية تحت السما (featured وpromos داخل السما نفسها)
-    static let native: Set<String> = ["catoffers", "free", "catgrid", "offers", "deals", "grid"]
+    static let native: Set<String> = ["svc", "catoffers", "free", "catgrid", "offers", "deals", "grid"]
 
     @ViewBuilder private func section(_ id: String) -> some View {
         switch id {
+        case "svc":
+            ServicesRow(path: $path)
         case "catoffers":
             CatOffersGrid(path: $path, tab: $tab)
         case "free":

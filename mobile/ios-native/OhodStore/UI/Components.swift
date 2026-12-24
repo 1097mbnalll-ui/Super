@@ -18,6 +18,12 @@ enum Route: Hashable {
     /// «المفضلة» و«عناويني» من «حسابي»
     case favorites
     case addresses
+    /// «خلّها على أحد»: الوصفات، وصفة، قائمة مشترياتي، اطلب لبيتك، وصفحة من الإدارة
+    case recipes
+    case recipe(String)
+    case lists
+    case gift
+    case page(String)
 }
 
 private struct ZoomNamespaceKey: EnvironmentKey {

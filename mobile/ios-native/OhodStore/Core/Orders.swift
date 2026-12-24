@@ -220,6 +220,14 @@ final class OrderCenter {
     var phone: String = UserDefaults.standard.string(forKey: "order.phone") ?? "" {
         didSet { UserDefaults.standard.set(phone, forKey: "order.phone") }
     }
+    /// «اطلب لبيتك»: المستلم للطلب الجاي، وآخر مستلم (نعبّيه المرة الجاية)
+    private(set) var gift: GiftTo? = OrderCenter.load("order.gift") { didSet { Self.store(gift, "order.gift") } }
+    private(set) var lastGift: GiftTo? = OrderCenter.load("order.giftLast") { didSet { Self.store(lastGift, "order.giftLast") } }
+    func startGift(_ g: GiftTo) { gift = g; lastGift = g }
+    func endGift() {
+        if let b = gift?.backAddress, addresses.contains(where: { $0.id == b }) { selectedAddressID = b }
+        gift = nil
+    }
     private(set) var orders: [SavedOrder] = [] { didSet { Self.store(orders, "order.history") } }
     private(set) var sending = false
     /// موقع المندوب لكل طلب في الطريق (ما ينحفظ)
@@ -362,6 +370,8 @@ final class OrderCenter {
         if !promo.isEmpty { body["promo"] = promo }
         let freeText = cart.free.trimmingCharacters(in: .whitespacesAndNewlines)
         if !freeText.isEmpty, !catalog.store.isOff("free") { body["free"] = String(freeText.prefix(600)) }
+        let giftNow = catalog.store.isOff("gift") ? nil : gift
+        if let g = giftNow { body["to"] = ["name": g.name, "phone": g.phone, "msg": g.msg] }
         let signature = Self.signature(body)
         var resendingOld = false
         // محاولة قديمة ما تأكدنا منها: بعد ٢٠ دقيقة ما نرسلها (لا ترسل سلة قديمة بدل الجديدة)
@@ -414,6 +424,7 @@ final class OrderCenter {
             let usedWallet = CatalogParser.num(body["walletAmount"]) ?? 0
             if usedWallet > 0 { order2.walletCents = Int((usedWallet * 100).rounded()); wallet?.spent(usedWallet) }
             if !resendingOld { cart.note = ""; cart.free = "" }
+            if !resendingOld, giftNow != nil { Visits.shared.feature("gift", 3); endGift() }
             if !orders.contains(where: { $0.no == no }) { orders.insert(order2, at: 0) }
             if orders.count > 30 { orders.removeLast(orders.count - 30) }
             CartPing.shared.orderPlaced()   // الخادم صفّر عدّ السلة مع الطلب

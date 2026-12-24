@@ -17,6 +17,7 @@ enum AppConfig {
     static func asset(_ path: String?) -> URL? {
         guard let path, !path.isEmpty else { return nil }
         if path.hasPrefix("http") { return URL(string: path) }
+        if path.hasPrefix("u"), let f = UploadedImages.url(path) { return f }
         guard path.hasPrefix("p/") || path.hasPrefix("cat/") || path.hasPrefix("ban/") else { return nil }
         return URL(string: path, relativeTo: site)?.absoluteURL
     }
@@ -96,7 +97,7 @@ struct Product: Hashable, Sendable, Identifiable {
     var rk: Double = 0
 
     var imageURL: URL? { AppConfig.asset(image) }
-    var hasPhoto: Bool { image?.hasPrefix("p/") == true }
+    var hasPhoto: Bool { image?.hasPrefix("p/") == true || image?.hasPrefix("u") == true }
     /// كرتون أو شدّة (الوحدة من ملف التحديث اليومي، أو خيار بيع) ← قسم «الكراتين والشدّات»
     var isCarton: Bool {
         let re = ["كرتون", "كرتونه", "شدّة", "شدة", "شده"]
@@ -362,6 +363,8 @@ struct StoreInfo: Sendable {
     /// خدمة الطباعة (store.print): «قريباً»، وأقل طلب لو السلة طباعة بس
     var printSoon = false
     var printMinOrder: Double? = nil
+    /// الوصفات ومربعات «خلّها على أحد» والصفحات (الإدارة ← الوصفات والميزات)
+    var extras = Extras()
 }
 
 /// قاعدة تصرف زر (store.app.tap = [{on, ids, cat, group, page, label}]): أول قاعدة تطابق تفوز.
@@ -411,6 +414,8 @@ enum CatalogParser {
         let s = root["store"] as? [String: Any] ?? [:]
         var store = StoreInfo()
         let en = AppLang.english
+        UploadedImages.store(root["imgs"])
+        store.extras = Extras.parse(s, english: en)
         /// الحقل الإنجليزي (name_en...) لو التطبيق إنجليزي وموجود
         func pick(_ k: String) -> Any? { en ? (s[k + "_en"] ?? s[k]) : s[k] }
         store.name = str(pick("name")) ?? store.name
