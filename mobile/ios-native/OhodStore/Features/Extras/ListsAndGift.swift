@@ -16,77 +16,99 @@ struct ShoppingListView: View {
     private var book: ListBook { ListBook.shared }
 
     var body: some View {
-        let list = book.list
-        let ready = list.items.filter { $0.on && usable($0) != nil }
-        ScrollView {
-            VStack(alignment: .leading, spacing: 14) {
-                if !infoSeen { info }
-                field
-                if !query.trimmingCharacters(in: .whitespaces).isEmpty { found } else {
-                    chips
-                    if list.items.isEmpty { empty } else {
-                        Text("ما تحتاج شي هالمرة؟ اضغط عليه وينشال من الطلب بس.").font(.ui(size: 14)).foregroundStyle(Theme.muted)
-                        VStack(spacing: 0) {
-                            ForEach(list.items) { it in
-                                if let p = catalog.product(it.id) {
-                                    row(it, p)
-                                    if it.id != list.items.last?.id { Divider() }
-                                }
-                            }
-                        }
+        screen
+            .task(id: query) { await find() }
+            .alert("قائمة جديدة", isPresented: $naming) {
+                TextField("مثال: أغراض الجمعة", text: $newName)
+                Button("إنشاء") { book.create(newName) }
+                Button("إلغاء", role: .cancel) {}
+            }
+            .alert("اسم القائمة", isPresented: $renaming) {
+                TextField("الاسم", text: $newName)
+                Button("حفظ") { book.rename(newName) }
+                Button("إلغاء", role: .cancel) {}
+            }
+            .confirmationDialog("تحذف القائمة وكل اللي فيها؟", isPresented: $confirmDelete, titleVisibility: .visible) {
+                Button("احذف القائمة", role: .destructive) { book.deleteCurrent() }
+                Button("إلغاء", role: .cancel) {}
+            }
+            .onAppear { Visits.shared.feature("house", 1) }
+    }
+
+    private var screen: some View {
+        ScrollView { content.padding(16) }
+            .scrollDismissesKeyboard(.interactively)
+            .background(Theme.pageBG)
+            .navigationTitle("قائمة مشترياتي")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar { ToolbarItem(placement: .topBarTrailing) { options } }
+            .safeAreaInset(edge: .bottom) { bottom }
+    }
+
+    private var content: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            if !infoSeen { info }
+            field
+            if query.trimmingCharacters(in: .whitespaces).isEmpty {
+                chips
+                if book.list.items.isEmpty { empty } else { rows }
+            } else {
+                found
+            }
+        }
+    }
+
+    private var rows: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            Text("ما تحتاج شي هالمرة؟ اضغط عليه وينشال من الطلب بس.").font(.ui(size: 14)).foregroundStyle(Theme.muted)
+            VStack(spacing: 0) {
+                ForEach(book.list.items) { it in
+                    if let p = catalog.product(it.id) {
+                        row(it, p)
+                        Divider()
                     }
                 }
             }
-            .padding(16)
         }
-        .scrollDismissesKeyboard(.interactively)
-        .background(Theme.pageBG)
-        .navigationTitle("قائمة مشترياتي")
-        .navigationBarTitleDisplayMode(.inline)
-        .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
-                Menu {
-                    Button("غيّر اسم القائمة", systemImage: "pencil") { newName = book.list.name; renaming = true }
-                    Button("احذف القائمة", systemImage: "trash", role: .destructive) { confirmDelete = true }
-                } label: { Image(systemName: "ellipsis.circle") }
-                .accessibilityLabel("خيارات القائمة")
-            }
-        }
-        .safeAreaInset(edge: .bottom) {
-            if !list.items.isEmpty && !typing {
-                Button { addAll(ready) } label: {
-                    HStack {
-                        Text(tv: ready.isEmpty ? "ما اخترت شي" : "أضف القائمة للسلة")
-                        Spacer()
-                        if !ready.isEmpty { Text(tv: Money.sar(ready.reduce(0) { $0 + price($1) })) }
-                    }
+    }
+
+    private var options: some View {
+        Menu {
+            Button("غيّر اسم القائمة", systemImage: "pencil") { newName = book.list.name; renaming = true }
+            Button("احذف القائمة", systemImage: "trash", role: .destructive) { confirmDelete = true }
+        } label: { Image(systemName: "ellipsis.circle") }
+        .accessibilityLabel("خيارات القائمة")
+    }
+
+    @ViewBuilder private var bottom: some View {
+        let ready = book.list.items.filter { $0.on && usable($0) != nil }
+        if !book.list.items.isEmpty && !typing {
+            Button { addAll(ready) } label: {
+                HStack {
+                    Text(tv: ready.isEmpty ? "ما اخترت شي" : "أضف القائمة للسلة")
+                    Spacer()
+                    if !ready.isEmpty { Text(tv: Money.sar(total(ready))) }
                 }
-                .buttonStyle(PrimaryButtonStyle())
-                .disabled(ready.isEmpty).opacity(ready.isEmpty ? 0.5 : 1)
-                .padding(.horizontal, 16).padding(.vertical, 8).background(.bar)
             }
+            .buttonStyle(PrimaryButtonStyle())
+            .disabled(ready.isEmpty).opacity(ready.isEmpty ? 0.5 : 1)
+            .padding(.horizontal, 16).padding(.vertical, 8).background(.bar)
         }
-        .task(id: query) {
-            try? await Task.sleep(for: .milliseconds(200))
-            guard !Task.isCancelled else { return }
-            let q = query.trimmingCharacters(in: .whitespaces)
-            results = q.count < 2 ? [] : Array(catalog.search(q, limit: 40).filter { catalog.isAvailable($0) && $0.price > 0 && !$0.isPrint }.prefix(12))
-        }
-        .alert("قائمة جديدة", isPresented: $naming) {
-            TextField("مثال: أغراض الجمعة", text: $newName)
-            Button("إنشاء") { book.create(newName) }
-            Button("إلغاء", role: .cancel) {}
-        }
-        .alert("اسم القائمة", isPresented: $renaming) {
-            TextField("الاسم", text: $newName)
-            Button("حفظ") { book.rename(newName) }
-            Button("إلغاء", role: .cancel) {}
-        }
-        .confirmationDialog("تحذف القائمة وكل اللي فيها؟", isPresented: $confirmDelete, titleVisibility: .visible) {
-            Button("احذف القائمة", role: .destructive) { book.deleteCurrent() }
-            Button("إلغاء", role: .cancel) {}
-        }
-        .onAppear { Visits.shared.feature("house", 1) }
+    }
+
+    private func total(_ items: [ShoppingItem]) -> Double {
+        var t = 0.0
+        for it in items { t += price(it) }
+        return t
+    }
+
+    private func find() async {
+        try? await Task.sleep(for: .milliseconds(200))
+        guard !Task.isCancelled else { return }
+        let q = query.trimmingCharacters(in: .whitespaces)
+        guard q.count >= 2 else { results = []; return }
+        let all = catalog.search(q, limit: 40).filter { catalog.isAvailable($0) && $0.price > 0 && !$0.isPrint }
+        results = Array(all.prefix(12))
     }
 
     private var info: some View {

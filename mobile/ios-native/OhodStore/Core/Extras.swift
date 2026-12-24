@@ -152,7 +152,11 @@ enum RecipeMath {
             let options = available(it, catalog)
             var chosen = options.first { $0.0.id == picks[i] }
             if chosen == nil, it.best {
-                chosen = options.min { quantity(it, $0.0, weighed: catalog.isWeighed($0.1)) * $0.1.price < quantity(it, $1.0, weighed: catalog.isWeighed($1.1)) * $1.1.price }
+                var low = Double.infinity
+                for (o, p) in options {
+                    let cost = quantity(it, o, weighed: catalog.isWeighed(p)) * p.price
+                    if cost < low - 0.001 { low = cost; chosen = (o, p) }
+                }
             }
             guard let (o, p) = chosen ?? options.first else { return RecipeLine(index: i, item: it, product: nil, qty: 0, weighed: false, on: false) }
             let w = catalog.isWeighed(p)

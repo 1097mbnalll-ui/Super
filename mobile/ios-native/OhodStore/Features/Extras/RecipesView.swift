@@ -101,9 +101,9 @@ struct RecipeView: View {
             .safeAreaInset(edge: .bottom) {
                 Button { add(r, chosen) } label: {
                     HStack {
-                        Text(tv: chosen.isEmpty ? "ما اخترت شي" : addedBefore(r) ? "حدّث السلة" : "أضف \(chosen.count) \(chosen.count > 10 ? "غرض" : "أغراض") للسلة")
+                        Text(tv: buttonTitle(r, chosen.count))
                         Spacer()
-                        if !chosen.isEmpty { Text(tv: Money.sar(chosen.reduce(0) { $0 + $1.total })) }
+                        if !chosen.isEmpty { Text(tv: Money.sar(total(chosen))) }
                     }
                 }
                 .buttonStyle(PrimaryButtonStyle())
@@ -112,7 +112,7 @@ struct RecipeView: View {
                 .background(.bar)
             }
             .sheet(item: $editing) { l in
-                IngredientSheet(line: l, options: RecipeMath.available(l.item, catalog).map(\.1), pick: { picks[l.index] = $0; qtys[l.index] = nil },
+                IngredientSheet(line: l, options: RecipeMath.available(l.item, catalog).map { $0.1 }, pick: { picks[l.index] = $0; qtys[l.index] = nil },
                                 quantity: { qtys[l.index] = $0 })
                     .presentationDetents([.medium, .large])
             }
@@ -207,6 +207,17 @@ struct RecipeView: View {
             }
         }
         .padding(.horizontal, 16)
+    }
+
+    private func buttonTitle(_ r: Recipe, _ n: Int) -> String {
+        if n == 0 { return "ما اخترت شي" }
+        if addedBefore(r) { return "حدّث السلة" }
+        return n > 10 ? "أضف \(n) غرض للسلة" : "أضف \(n) أغراض للسلة"
+    }
+    private func total(_ lines: [RecipeLine]) -> Double {
+        var t = 0.0
+        for l in lines { t += l.total }
+        return t
     }
 
     private func addedBefore(_ r: Recipe) -> Bool {
