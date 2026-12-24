@@ -365,6 +365,8 @@ struct StoreInfo: Sendable {
     var printMinOrder: Double? = nil
     /// الوصفات ومربعات «خلّها على أحد» والصفحات (الإدارة ← الوصفات والميزات)
     var extras = Extras()
+    /// تنبيه «فيه نسخة جديدة» (الإدارة ← الوصفات والميزات ← تنبيه تحديث التطبيق)
+    var update: AppUpdate? = nil
 }
 
 /// قاعدة تصرف زر (store.app.tap = [{on, ids, cat, group, page, label}]): أول قاعدة تطابق تفوز.
@@ -511,6 +513,10 @@ enum CatalogParser {
         if let app = s["app"] as? [String: Any] {
             store.liveHead = (app["liveHead"] as? Bool) ?? false
             if let bi = app["banImg"] as? [String: Any] { store.banImg = bi.compactMapValues { str($0) } }
+            if let u = AppUpdate.parse(app["update"] as? [String: Any]) {
+                // المحدّث يشوف بنر المحل العادي، والنسخ القديمة تشوف بنر التحديث من banImg
+                if u.isCurrent { store.banImg["launch"] = u.regularBanner } else { store.update = u }
+            }
             if let o = app["off"] as? [Any] { store.off = Set(o.compactMap { str($0) }) }
             if (app["web"] as? Bool) == true { store.webScreens = ["*"] }
             else if let l = app["web"] as? [Any] { store.webScreens = Set(l.compactMap { str($0) }) }

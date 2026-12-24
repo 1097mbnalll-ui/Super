@@ -45,6 +45,7 @@ struct RootView: View {
     /// تعريف أول فتحة (IntroView): يطلع فوق كل شي، وسؤال الإشعارات ينتظره
     @State private var showIntro = false
     @State private var introChecked = false
+    @State private var showUpdate = false
     private struct PendingSub: Identifiable { let offer: SubOffer; let order: SavedOrder; var id: Int { offer.id } }
     private var pendingSub: PendingSub? {
         for o in orders.orders where o.isActive { if let s = (orders.subs[o.no] ?? []).first(where: { !seenSubs.contains($0.id) }) { return PendingSub(offer: s, order: o) } }
@@ -98,6 +99,10 @@ struct RootView: View {
             applyLaunchArguments()
             Push.shared.resumePromo(api: catalog.apiBase)
             if let go = UserDefaults.standard.string(forKey: "push.go") { openGo(go) }
+            await askToUpdate()
+        }
+        .sheet(isPresented: $showUpdate) {
+            if let u = catalog.store.update { UpdateSheet(update: u).presentationDetents([.fraction(0.82), .large]).presentationDragIndicator(.visible) }
         }
         // قرار المالك ١٤ نوفمبر ٢٠٢٦: أول فتحة يطلع سؤال آبل مباشرة، ولو وافق نرسل له كل الإشعارات (الطلب والعروض)
         .task {
@@ -189,6 +194,15 @@ struct RootView: View {
     /// للتصوير الآلي على المحاكي (Codemagic): -screen home|categories|category:<id>|product:<id>|cart|offers|account|address|addresses|favorites|placed و -seed-cart و -seed-order و -seed-fav و -seed-addresses
     /// و -seed-delivered (الطلب وصل وينتظر تقييم) و -intro (تعريف أول فتحة)
     /// وجهة إشعار العروض: العروض أو قسم معيّن
+    /// تنبيه النسخة الجديدة: مرة، وبعد «لاحقاً» يرجع بعد كم يوم. ما يزاحم التعريف ولا طلب شغّال ولا نافذة ثانية
+    private func askToUpdate() async {
+        guard let u = catalog.store.update, u.due, orders.current == nil, UserDefaults.standard.bool(forKey: "push.asked") else { return }
+        try? await Task.sleep(for: .seconds(1.2))
+        guard !showIntro, !catalog.store.launchLocked, pendingSub == nil, !OfferCenter.shared.showSheet, tab == .home, homePath.isEmpty else { return }
+        u.markShown()
+        showUpdate = true
+    }
+
     private func openGo(_ go: String) {
         UserDefaults.standard.removeObject(forKey: "push.go")
         if go == "offers" { tab = .offers }
