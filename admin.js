@@ -2918,11 +2918,20 @@
      store.svc = {t, order, items:[{id:"x_…", t, s, img, go, site, app}]} صف «خلّها على أحد» · store.pages صفحات جديدة */
   var kitOpen = "", kitPick = "";
   var KIT_F = [["cook", "وصفات أحد", "الزبون يختار وصفة ومقاديرها تنضاف للسلة"], ["house", "قائمة مشترياتي", "الزبون يحفظ أغراضه لطلباته الجاية"], ["gift", "اطلب لبيتك", "يطلب وهو برّا، والطلب يوصل بيته"]];
-  function kitImgs(st){ var o = []; (st.cook || []).forEach(function(d){ o.push(d.img); }); ((st.svc && st.svc.items) || []).forEach(function(x){ o.push(x.img); }); (st.pages || []).forEach(function(p){ (p.blocks || []).forEach(function(b){ o.push(b.img); }); }); return o.filter(Boolean); }
+  function kitImgs(st){ var o = []; (st.cook || []).forEach(function(d){ o.push(d.img); }); ((st.svc && st.svc.items) || []).forEach(function(x){ o.push(x.img); }); (st.pages || []).forEach(function(p){ (p.blocks || []).forEach(function(b){ o.push(b.img); }); }); var up = (st.app || {}).update; if (up) { o.push(up.img); (up.items || []).forEach(function(x){ o.push(x.img); }); } return o.filter(Boolean); }
+  // تنبيه التحديث: نافذة في التطبيق (من 1.3) لكل نسخة أقدم من v، وبنر للنسخ اللي ما فيها النافذة. ban = بنر المحل العادي (للمحدّثين، ويرجع مع الإيقاف)
+  var KIT_UB = "ban/update.webp?v=1";
+  function kitUpd(){ var A = draft.store.app = draft.store.app || {}; if (!A.update) A.update = { v: "1.3", t: "تحديث جديد لتطبيقك", s: "حدّث الحين، وجرّب اللي أضفناه لك", img: "ban/dish-kabsa.webp", days: 3, items: [{ id: "ui0", t: "وصفات أحد", s: "اختر الطبخة، ومقاديرها توصلك", img: "ban/dish-kabsa.webp" }, { id: "ui1", t: "قائمة مشترياتي", s: "احفظ أغراضك واطلبها بضغطة", img: "ban/art-list.webp" }, { id: "ui2", t: "اطلب لبيتك", s: "أنت برّا، والطلب يوصل أهلك", img: "ban/art-bag.webp" }] }; return A.update; }
+  function kitUpdOn(on){ var A = draft.store.app, u = kitUpd(), b = A.banImg = A.banImg || {}; if (on) { u.on = 1; if (b.launch !== KIT_UB) { u.ban = b.launch || ""; b.launch = KIT_UB; } } else { delete u.on; if (b.launch === KIT_UB) { if (u.ban) b.launch = u.ban; else delete b.launch; } delete u.ban; } }
+  function kitUpdHTML(){ var u = kitUpd();
+    return '<div class="card"><h2>تنبيه تحديث التطبيق</h2><p class="hint">يعرّف الزبون إن فيه نسخة جديدة. شغّله <b>بعد ما تنزل النسخة في App Store</b>، مو قبلها. اللي حدّث ما يطلع له.</p>' + kitSw('data-kc="upon"', !!u.on, u.on ? "شغّال" : "موقوف") +
+      '<div class="kt-ed">' + kitPhoto(kitSrc(u.img), "upd:upd") + '<div class="kt-2"><label class="kt-f">رقم النسخة الجديدة<input dir="ltr" inputmode="decimal" data-ki="uv" value="' + esc(u.v || "") + '" placeholder="1.4"></label><label class="kt-f">العنوان<input data-ki="ut" value="' + esc(u.t || "") + '"></label><label class="kt-f">السطر اللي تحته<input data-ki="us" value="' + esc(u.s || "") + '"></label></div><h3>وش الجديد</h3>' +
+      u.items.map(function(x){ return '<div class="kt-b">' + kitPhoto(kitSrc(x.img), "upd:" + x.id) + '<div class="kt-2"><label class="kt-f">الاسم<input data-ki="xt" data-id="' + x.id + '" value="' + esc(x.t || "") + '"></label><label class="kt-f">الشرح<input data-ki="xs" data-id="' + x.id + '" value="' + esc(x.s || "") + '"></label></div><div class="kt-foot"><button type="button" class="linkbtn kt-x" data-k="udel" data-id="' + x.id + '">شيله</button></div></div>'; }).join("") +
+      (u.items.length < 4 ? '<button type="button" class="btn btn-soft" data-k="uadd">＋ أضف سطر</button>' : '') + '</div></div>'; }
   function kitSvc(){ var st = draft.store; if (!st.svc) st.svc = { t: "خلّها على أحد" }; if (!Array.isArray(st.svc.items)) st.svc.items = []; return st.svc; }
   function kitOff(where, id, on){ var st = draft.store, o = where === "app" ? (st.app = st.app || {}) : st, k = where === "app" ? "off" : "featOff", L = (o[k] || []).filter(function(x){ return x !== id; }); if (!on) L.push(id); if (L.length) o[k] = L; else delete o[k]; }
   function kitIsOn(where, id){ var L = where === "app" ? (draft.store.app || {}).off : draft.store.featOff; return (L || []).indexOf(id) < 0; }
-  function kitSrc(k){ return !k ? "" : isPath(k) ? k : draft.imgs[k] || ""; }
+  function kitSrc(k){ return !k ? "" : isPath(k) || /^ban\//.test(k) ? k : draft.imgs[k] || ""; }
   function kitDishSrc(d){ if (kitSrc(d.img)) return kitSrc(d.img); if (!/^r_/.test(d.id)) return "ban/dish-" + d.id + ".webp"; var it = (d.items || [])[0], p = it && dById((it.ids[0] || [])[0]); return p ? kitSrc(p.img) : ""; }
   // المنتج اللي ينضاف فعلاً: الأرخص لو «best»، وإلا أول واحد متوفر (نفس ckLines)
   function kitQ(it, x){ var p = dById(x[0]), v = it.a * 4 / x[1]; return p && isW(p) ? Math.max(0.25, Math.ceil(v * 4 - 0.2) / 4) : Math.max(1, Math.ceil(v - 0.12)); }
@@ -2989,16 +2998,18 @@
       '<div class="card"><h2>الوصفات</h2><p class="hint">اضغط على الوصفة تفتح تفاصيلها. الترتيب هنا هو ترتيبها عند الزبون.</p><ul class="kt-l">' + C.map(function(d, i){ return kitRecipe(d, i, C.length); }).join("") + '</ul><button type="button" class="btn btn-brand" data-k="add" data-t="cook">＋ أضف وصفة</button></div>' +
       '<div class="card"><h2>صف «' + esc(kitSvc().t || "خلّها على أحد") + '»</h2><p class="hint">الصف اللي فيه وصفات أحد وقائمة مشترياتي واطلب لبيتك. أضف له مربعات جديدة تفتح قسم أو منتج أو صفحة.</p><label class="kt-f">عنوان الصف<input data-ki="svct" value="' + esc(kitSvc().t || "") + '"></label>' + (X.length ? '<ul class="kt-l">' + X.map(function(x, i){ return kitTile(x, i, X.length); }).join("") + '</ul>' : '') + '<p></p><button type="button" class="btn btn-brand" data-k="add" data-t="svc">＋ أضف مربع</button></div>' +
       '<div class="card"><h2>صفحات جديدة</h2><p class="hint">سوّ صفحة فيها صور ونصوص ومنتجات (مثل: تجهيزات رمضان)، وبعدها أضف لها مربع فوق يفتحها.</p>' + (P.length ? '<ul class="kt-l">' + P.map(function(p, i){ return kitPage(p, i, P.length); }).join("") + '</ul>' : '') + '<button type="button" class="btn btn-brand" data-k="add" data-t="pages">＋ أضف صفحة</button></div>' +
-      '<input type="file" id="ktFile" accept="image/*" hidden>';
+      kitUpdHTML() + '<input type="file" id="ktFile" accept="image/*" hidden>';
     box.onclick = kitClick; box.oninput = kitInput; box.onchange = kitChange;
   }
   function kitFind(L, id){ return (L || []).filter(function(x){ return x.id === id; })[0]; }
-  function kitAny(id){ var st = draft.store; return kitFind(st.cook, id) || kitFind(kitSvc().items, id) || kitFind(st.pages, id); }
+  function kitAny(id){ var st = draft.store; if (id === "upd") return kitUpd(); return kitFind(kitUpd().items, id) || kitFind(st.cook, id) || kitFind(kitSvc().items, id) || kitFind(st.pages, id); }
   function kitDone(){ markDirty(); renderKit(); }
   function kitClick(e){ var b = e.target.closest("[data-k]"); if (!b) return; var a = b.dataset.k, id = b.dataset.id, j = Number(b.dataset.j), st = draft.store, o = kitAny(id), L, i, it, q, x;
     if (a === "open") { kitOpen = kitOpen === id ? "" : id; return renderKit(); }
     if (a === "photo") { kitPick = b.dataset.p; $("ktFile").value = ""; return $("ktFile").click(); }
     if (a === "pub") { if (b.dataset.c !== "1") { b.dataset.c = "1"; b.textContent = "متأكد؟ اضغط ثاني"; return; } if (!st[id]) st[id] = true; st.labs = (st.labs || []).filter(function(l){ return l.id !== id; }); return kitDone(); }
+    if (a === "uadd") { kitUpd().items.push({ id: uid("ui"), t: "", s: "", img: "" }); return kitDone(); }
+    if (a === "udel") { x = kitUpd(); x.items = x.items.filter(function(y){ return y.id !== id; }); return kitDone(); }
     if (a === "add") { x = b.dataset.t; if (x === "cook") { (st.cook = st.cook || []).push({ id: uid("r_"), name: "", en: "", c: "#F3F0EA", items: [], min: 30, steps: [], off: 1 }); kitOpen = st.cook[st.cook.length - 1].id; } else if (x === "svc") kitSvc().items.push({ id: uid("x_"), t: "", s: "", go: "", site: 1, app: 1 }); else { (st.pages = st.pages || []).push({ id: uid("p_"), t: "", blocks: [] }); kitOpen = st.pages[st.pages.length - 1].id; }
       kitDone(); var F = $("aKit").querySelectorAll(x === "cook" ? '[data-ki="name"]' : x === "svc" ? '[data-ki="xt"]' : '[data-ki="pt"]'); if (F.length) F[F.length - 1].focus(); return; }
     L = b.dataset.t === "cook" ? st.cook : b.dataset.t === "svc" ? kitSvc().items : st.pages;
@@ -3014,12 +3025,13 @@
     if (a === "bprods") { x = o.blocks[j]; ppOpen("منتجات الصفحة", "بالترتيب اللي تختاره.", x.ids || [], function(ids){ x.ids = ids; renderKit(); }); }
   }
   function kitInput(e){ var t = e.target, k = t.dataset.ki; if (!k) return; var v = t.value, o = kitAny(t.dataset.id), j = Number(t.dataset.j);
-    if (k === "svct") kitSvc().t = v; else if (k === "name" || k === "en") o[k] = v; else if (k === "min") { if (Number(v) > 0) o.min = Math.round(Number(v)); else delete o.min; }
+    if (k === "uv") kitUpd().v = asciiDigits(v).replace(/[^0-9.]/g, ""); else if (k === "ut") kitUpd().t = v; else if (k === "us") kitUpd().s = v; else if (k === "svct") kitSvc().t = v; else if (k === "name" || k === "en") o[k] = v; else if (k === "min") { if (Number(v) > 0) o.min = Math.round(Number(v)); else delete o.min; }
     else if (k === "steps") o.steps = v.split("\n").map(function(x){ return x.trim(); }).filter(Boolean); else if (k === "iname") o.items[j].n = v;
     else if (k === "xt" || k === "pt") o.t = v; else if (k === "xs") o.s = v; else if (k === "bh") o.blocks[j].h = v; else if (k === "bt") o.blocks[j].t = v; markDirty(); }
   function kitChange(e){ var t = e.target, k = t.dataset.kc, id = t.dataset.id, o = kitAny(id), j = Number(t.dataset.j), on = t.checked;
     if (t.id === "ktFile") return kitUpload(t); if (!k) return;
-    if (k === "fsite" || k === "fapp") kitOff(k === "fapp" ? "app" : "site", id, on);
+    if (k === "upon") { if (on && !/^\d+(\.\d+){1,2}$/.test(kitUpd().v || "")) { t.checked = false; $("aStatus").className = "status err"; $("aStatus").textContent = "اكتب رقم النسخة الجديدة أول، مثل 1.4"; return; } kitUpdOn(on); }
+    else if (k === "fsite" || k === "fapp") kitOff(k === "fapp" ? "app" : "site", id, on);
     else if (k === "on") { if (on) { var bad = kitBad(o).filter(function(x){ return x !== "الصورة" && x !== "طريقة التحضير"; }); if (bad.length) { t.checked = false; kitOpen = id; renderKit(); $("aStatus").className = "status err"; $("aStatus").textContent = "كمّل " + bad.join(" و") + " أول، وبعدها تظهر للزبون."; return; } delete o.off; } else o.off = 1; }
     else if (k === "home") { if (on) o.items[j].home = 1; else delete o.items[j].home; }
     else if (k === "best") { if (on) o.items[j].best = 1; else delete o.items[j].best; }
