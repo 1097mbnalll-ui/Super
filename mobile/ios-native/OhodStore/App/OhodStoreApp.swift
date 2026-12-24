@@ -102,7 +102,7 @@ struct RootView: View {
             await askToUpdate()
         }
         .sheet(isPresented: $showUpdate) {
-            if let u = catalog.store.update { UpdateSheet(update: u).presentationDetents([.fraction(0.82), .large]).presentationDragIndicator(.visible) }
+            if let u = catalog.store.update { UpdateSheet(update: u).presentationDetents([.fraction(u.items.isEmpty ? 0.62 : 0.82), .large]).presentationDragIndicator(.visible) }
         }
         // قرار المالك ١٤ نوفمبر ٢٠٢٦: أول فتحة يطلع سؤال آبل مباشرة، ولو وافق نرسل له كل الإشعارات (الطلب والعروض)
         .task {

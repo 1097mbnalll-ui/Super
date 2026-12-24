@@ -26,7 +26,7 @@ struct AppUpdate: Hashable, Sendable {
             if !t.isEmpty { items.append(Item(title: t, sub: CatalogParser.str(r["s"]) ?? "", image: AppConfig.asset(CatalogParser.str(r["img"])))) }
         }
         let ban = s("ban")
-        return AppUpdate(version: v, title: s("t").isEmpty ? "تحديث جديد لتطبيقك" : s("t"), sub: s("s"), image: AppConfig.asset(CatalogParser.str(d["img"])),
+        return AppUpdate(version: v, title: s("t").isEmpty ? "نزل تحديث جديد" : s("t"), sub: s("s"), image: AppConfig.asset(CatalogParser.str(d["img"])),
                          items: items, days: max(1, CatalogParser.num(d["days"]) ?? 3), regularBanner: ban.isEmpty ? nil : ban)
     }
 
@@ -45,7 +45,7 @@ struct UpdateSheet: View {
         ScrollView {
             VStack(spacing: 0) {
                 if let u = update.image {
-                    RemoteImage(url: u, maxPixel: 900, contentMode: .fit, blendWhite: false).frame(height: 200).padding(.top, 22)
+                    RemoteImage(url: u, maxPixel: 900, contentMode: .fit, blendWhite: false).frame(height: isShort ? 230 : 200).padding(.top, 22)
                 }
                 Text(tv: update.title).font(.kufi(24, .bold)).foregroundStyle(Theme.ink).multilineTextAlignment(.center).padding(.top, 10)
                 if !update.sub.isEmpty {
@@ -70,6 +70,8 @@ struct UpdateSheet: View {
             .padding(.horizontal, 22).padding(.top, 8).background(.white)
         }
     }
+
+    private var isShort: Bool { update.items.isEmpty }
 
     private func row(_ i: AppUpdate.Item) -> some View {
         VStack(spacing: 0) {
