@@ -3621,8 +3621,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
   function ckImg(d){ return '<img src="ban/cook-' + esc(d.id) + '.webp?2" alt="" decoding="async">'; }
   function ckHomeHTML(){ if (!featOn("cook")) return ''; var L = ckAll(), h = new Date(Date.now() + 108e5).getUTCHours(), m = h < 12 && h >= 4 ? ["foul", "shakshuka"] : h >= 19 || h < 4 ? ["burger", "tuna", "shakshuka"] : []; if (!L.length) return '';
     L = L.slice().sort(function(a, b){ var x = m.indexOf(a.id), y = m.indexOf(b.id); return (x < 0 ? 9 : x) - (y < 0 ? 9 : y); });
-    return '<div class="wrap ck-h"><div class="kq-sec"><h2>' + tr("وش طبختكم اليوم؟", "What's cooking today?") + '</h2></div><p class="ck-sub">' + tr("اختر الوصفة، ومقاديرها كلها توصلك لبيتك", "Pick a dish and get all its ingredients delivered") + '</p><div class="ck-rail">' + L.map(function(d){
-      return '<button type="button" class="ck-d" style="--ck:' + esc(d.c) + '" data-ck="open" data-d="' + esc(d.id) + '">' + ckImg(d).replace("<img", '<img loading="lazy"') + '<b>' + esc(ckName(d)) + '</b><small>' + rial(ckTot(d, CK.n)) + '</small></button>'; }).join("") + '</div></div>'; }
+    return '<div class="wrap ck-h"><div class="kq-sec"><h2>' + tr("وصفات أحد", "Ohod recipes") + '</h2><button type="button" data-nav="recipes">' + tr("عرض الكل", "See all") + ic("fwd") + '</button></div><p class="ck-tip">' + tr("اختر الوصفة، ومقاديرها كلها توصلك لبيتك.", "Pick a recipe and get all its ingredients delivered.") + '</p><div class="ck-more">' + ckCards(L) + '</div></div>'; }
   function ckNow(){ var L = ckAll(); return L.filter(function(d){ return d.id === CK.d; })[0] || L[0]; }
   function ckPic(d){ return '<img src="ban/dish-' + esc(d.id) + '.webp" alt="" decoding="async">'; }
   function ckMeta(d){ return d.min ? tr("جاهزة خلال ", "Ready in ") + num(d.min) + tr(" دقيقة", " min") : ''; }
