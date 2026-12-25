@@ -281,6 +281,8 @@ private struct HomeBanner: Identifiable {
     /// بدل route: يفتح تبويب (السلة لبنر التوصيل المجاني والهدية)، أو بنر عرض المجموعة (ديمة) بتصميمه
     var tab: AppTab? = nil
     var group: ProductGroup? = nil
+    /// رابط يفتح برّا التطبيق (مثل App Store لبنر التحديث)
+    var link: URL? = nil
 }
 
 /// البنرات المتحركة (kqBanners في الموقع) بشاشة أصلية: بنر واحد بعرض الشاشة كل مرة، تسحب تتنقل صفحة صفحة (ما يوقف بين بنرين أبداً)،
@@ -291,6 +293,7 @@ struct BannerCarousel: View {
     /// عرض المجموعة (ديمة) أول البنرات لو قسمه مطفي في ترتيب الرئيسية
     var featured: ProductGroup? = nil
     @Environment(CatalogStore.self) private var catalog
+    @Environment(\.openURL) private var openURL
     @Environment(Cart.self) private var cart
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var current: String?
@@ -369,7 +372,8 @@ struct BannerCarousel: View {
     }
 
     private func open(_ banner: HomeBanner) {
-        if let g = banner.group { path.append(Route.live("g:" + g.id)) }
+        if let u = banner.link { openURL(u) }
+        else if let g = banner.group { path.append(Route.live("g:" + g.id)) }
         else if let t = banner.tab { tab?.wrappedValue = t }
         else if let r = banner.route { path.append(r) }
     }
@@ -540,9 +544,12 @@ struct BannerCarousel: View {
         var own: [HomeBanner] = []
         for b in store.extras.banners {
             let r = catalog.route(go: b.go)
-            if r == nil, !b.go.isEmpty { continue }
-            own.append(HomeBanner(id: b.id, kicker: "", title: b.title, subtitle: "", button: "", style: .light, images: [], route: r, picture: b.image, showText: false))
+            let link = b.go.hasPrefix("https://") ? URL(string: b.go) : nil
+            if r == nil, link == nil, !b.go.isEmpty { continue }
+            own.append(HomeBanner(id: b.id, kicker: "", title: b.title, subtitle: "", button: "", style: .light, images: [], route: r, picture: b.image, showText: false, link: link))
         }
+        // نسخة قديمة: بنر «نزل تحديث جديد» يفتح App Store مباشرة (المالك ٢٥ ديسمبر ٢٠٢٦)
+        if store.update != nil, let i = list.firstIndex(where: { $0.id == "launch" }) { list[i].link = AppUpdate.appStore }
         return own + list
     }
 }

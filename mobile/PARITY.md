@@ -98,3 +98,4 @@
 | تنبيه «فيه نسخة جديدة» (نافذة بصور الجديد، «حدّث» و«لاحقاً») | `store.app.update` | ✍️ `UpdateSheet` (مكتوب، ما انبنى) |
 | بنرات التطبيق من الإدارة (أول الدوّار) | `store.app.bans` | ✍️ `BannerCarousel` (مكتوب، ما انبنى) |
 | تحديث إجباري (نافذة بالنص ما تتقفل، بعد التأكد من App Store، ما عدا اللي عنده طلب شغّال) | `store.app.update.force` | ✍️ `ForceUpdateView` |
+| بنر التحديث يفتح App Store مباشرة، وبنر الإدارة يقبل رابط https | `banImg.launch` + `store.app.update` / `store.app.bans[].go` | ✍️ مكتوب بعد 1.3 (2612242356)، ما انبنى |
