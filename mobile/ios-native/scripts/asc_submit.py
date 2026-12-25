@@ -50,7 +50,17 @@ if MODE != "submit":
     print("قراءة بس، ما تغيّر شي"); sys.exit(0)
 
 # ١) آخر بناء صالح لهالنسخة
-cand = [b for b in builds["data"] if pre.get((b["relationships"]["preReleaseVersion"]["data"] or {}).get("id")) == VER and b["attributes"]["processingState"] == "VALID" and not b["attributes"].get("expired")]
+# أحدث بناء لازم يكون خلص معالجة، عشان ما ينقدّم بناء أقدم منه بالغلط
+for _ in range(40):
+    newest = next((b for b in builds["data"] if pre.get((b["relationships"]["preReleaseVersion"]["data"] or {}).get("id")) == VER), None)
+    if newest and newest["attributes"]["processingState"] != "PROCESSING":
+        break
+    print("  ننتظر آبل تخلص معالجة البناء…"); time.sleep(30)
+    builds = call("GET", f"/v1/builds?filter[app]={AID}&sort=-uploadedDate&limit=8&include=preReleaseVersion")
+    pre = {x["id"]: x["attributes"]["version"] for x in builds.get("included", []) if x["type"] == "preReleaseVersions"}
+if not newest or newest["attributes"]["processingState"] != "VALID":
+    print("❌ أحدث بناء للنسخة", VER, "مو صالح:", newest and newest["attributes"]["processingState"]); sys.exit(1)
+cand = [b for b in [newest] if pre.get((b["relationships"]["preReleaseVersion"]["data"] or {}).get("id")) == VER and b["attributes"]["processingState"] == "VALID" and not b["attributes"].get("expired")]
 if not cand:
     print("❌ ما فيه بناء صالح للنسخة", VER, "(ارفع البناء أول وانتظر آبل تعالجه)"); sys.exit(1)
 build = cand[0]
@@ -80,6 +90,20 @@ for l in locs:
     if txt:
         call("PATCH", f"/v1/appStoreVersionLocalizations/{l['id']}", {"data": {"type": "appStoreVersionLocalizations", "id": l["id"], "attributes": {"whatsNew": txt}}})
         print("  وش الجديد:", loc, "✓")
+
+# ٣ب) ملاحظة للمراجع (review_note.txt): تنضاف على الموجود، وما تنطبع في السجل
+npath = os.path.join(ROOT, "review_note.txt")
+NOTE = open(npath).read().strip() if os.path.exists(npath) else ""
+if NOTE:
+    d = (call("GET", f"/v1/appStoreVersions/{VID}/appStoreReviewDetail", ok=(200, 404)) or {}).get("data")
+    if d:
+        old = (d["attributes"].get("notes") or "").strip()
+        if NOTE not in old:
+            call("PATCH", f"/v1/appStoreReviewDetails/{d['id']}", {"data": {"type": "appStoreReviewDetails", "id": d["id"], "attributes": {"notes": (old + "\n\n" + NOTE).strip()}}})
+        print("  ملاحظة المراجع ✓")
+    else:
+        call("POST", "/v1/appStoreReviewDetails", {"data": {"type": "appStoreReviewDetails", "attributes": {"notes": NOTE}, "relationships": {"appStoreVersion": {"data": {"type": "appStoreVersions", "id": VID}}}}})
+        print("  ملاحظة المراجع (جديدة) ✓")
 
 # ٤) التقديم للمراجعة (نستخدم مراجعة مفتوحة لو موجودة)
 open_sub = next((s for s in subs if s["attributes"].get("state") in ("READY_FOR_REVIEW",)), None)

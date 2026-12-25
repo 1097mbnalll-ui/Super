@@ -1,0 +1,1 @@
+Version 1.3 note: at the bottom of the Account tab ("حسابي") there are two small buttons that preview our "update available" prompts. They are shown only when the app runs with a sandbox receipt (TestFlight and App Review) and are not shown to App Store customers.
