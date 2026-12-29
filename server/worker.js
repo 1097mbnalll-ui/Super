@@ -81,6 +81,24 @@ export default {
     const ip = request.headers.get("CF-Connecting-IP") || "unknown";
     if (body.pin != null) body.pin = asciiDigits(String(body.pin));
 
+    // كود التجربة (المالك ٢٩ ديسمبر ٢٠٢٦): طلب معه الكود، وكل متابعة لرقم من #901001، يروح لخادم التجربة (server/trial.js) وما يدخل قاعدة المحل.
+    // لو خادم التجربة مو موجود يرجع خطأ، وما ينسجل أبداً كطلب حقيقي
+    if (env.DB && !env.IS_TRIAL) {
+      const toTrial = async () => { if (!env.TRIAL) return reply(503, { ok: false, code: "promo_invalid" });
+        const h = new Headers(request.headers); h.delete("Content-Length"); const r = await env.TRIAL.fetch(new Request(request.url, { method: "POST", headers: h, body: JSON.stringify(body) }));
+        return new Response(await r.text(), { status: r.status, headers: { ...cors, "Content-Type": "application/json; charset=utf-8" } }); };
+      if (/^\/(track|cancel|rate|order-add|suggest|sub-answer|push\/order)$/.test(path) && Number(String(body.no || "").replace(/\D/g, "")) > 901000) return toTrial();
+      if (body.promo && (path === "/order" || path === "/quote") || path === "/promo/check") {
+        const code = normCode(path === "/promo/check" ? body.code : body.promo), t = code ? await trialGet(env) : null;
+        if (t && t.code === code) {
+          if (path === "/promo/check" && !body.tr) return reply(400, { ok: false, code: "promo_invalid" });   // صفحة قديمة محفوظة بالمتصفح ما ترسل الكود مع الطلب
+          if (Date.now() > t.until) { if (path !== "/quote") return reply(400, { ok: false, code: "promo_expired" }); }
+          else if (path === "/order") return toTrial();
+          else if (path === "/promo/check") return reply(200, { ok: true, code, kind: "amount", value: 0, min: 0, cap: 0, trial: true });
+          else body.trialOn = code;
+        } else delete body.trialOn;
+      } else delete body.trialOn;
+    }
     // طلب من زبون: ما يحتاج رقم سري
     // تسعير السلة من الخادم (للتطبيق): أي قاعدة تسعير جديدة (مجموعات، أكواد، هدايا) تطلع صح بدون تحديث التطبيق
     if (path === "/quote") {
@@ -89,7 +107,8 @@ export default {
       const pr = priceOrder(data, body, true);
       if (pr.error) return reply(200, { ok: false, code: pr.error, id: pr.id, n: pr.n, min: pr.min });
       let promo = 0, promoCode = "";
-      if (body.promo && env.DB) { const pc = await promoCheck(env, body.promo, normPhone(body.phone) || null, pr.subtotal, normDev(body.dev), body.items); if (!pc.error) { promo = promoAmount(pc.rule, pr.subtotal); promoCode = pc.rule.code; } else promoCode = "!" + pc.error; }
+      if (body.trialOn) promoCode = body.trialOn;
+      else if (body.promo && env.DB) { const pc = await promoCheck(env, body.promo, normPhone(body.phone) || null, pr.subtotal, normDev(body.dev), body.items); if (!pc.error) { promo = promoAmount(pc.rule, pr.subtotal); promoCode = pc.rule.code; } else promoCode = "!" + pc.error; }
       const gift = !promo ? (pr.gift || 0) : 0;
       const S = data.store || {}, onlyPrint = pr.lines.length > 0 && pr.lines.every((l) => l.p.print), minOrder = onlyPrint && S.print && S.print.minOrder != null ? Number(S.print.minOrder) || 0 : Number(S.minOrder) || 0;
       return reply(200, { ok: true, subtotal: pr.subtotal, fee: pr.fee, gift, promo, promoCode, total: round2(pr.subtotal + pr.fee - gift - promo), count: pr.count,
@@ -1151,6 +1170,19 @@ export default {
       return reply(200, { ok: true, ...(await readVisits(env, Number(body.days) || 7)) });
     }
     // مكافأة المندوب على طلبات التطبيق والموقع (المالك ٢٤ نوفمبر ٢٠٢٦): من الطلب رقم (الحد + ١) في اليوم، مبلغ لكل طلب. الاتصال والواتساب ما تنحسب
+    if (path === "/admin/trial") {   // كود التجربة: قراءة، أو تشغيل ٣ ساعات {code}، أو إيقاف {off}
+      if (!env.DB) return reply(500, { ok: false, code: "config", missing: "DB" });
+      await ensureSchema(env);
+      let t = await trialGet(env);
+      if (body.code || body.off) {
+        const code = normCode(body.code || (t && t.code));
+        if (!/^[A-Z0-9\u0600-\u06FF_-]{5,24}$/.test(code)) return reply(400, { ok: false, code: "bad_code" });
+        if (await env.DB.prepare("SELECT 1 x FROM promo_codes WHERE code = ?").bind(code).first()) return reply(409, { ok: false, code: "code_taken" });
+        t = { code, until: body.off ? 0 : Date.now() + 3 * 3600e3 };
+        await env.DB.batch([env.DB.prepare("INSERT INTO app_settings (k, v) VALUES ('trial', ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v").bind(JSON.stringify(t)), logStmt(env, staff(body), body.off ? "trial_off" : "trial_on", "", {})]);
+      }
+      return reply(200, { ok: true, ready: !!env.TRIAL, code: t ? t.code : "", until: t ? t.until : 0 });
+    }
     if (path === "/admin/app-bonus") {
       if (!env.DB) return reply(500, { ok: false, code: "config", missing: "DB" });
       await ensureSchema(env);
@@ -1713,6 +1745,7 @@ const giftAsked = (note) => /هدي[ةه]\s*(?:ال)?اعتذار/.test(String(n
 // أكواد الخصم: يضيفها المالك أو المدير من الإدارة (جدول promo_codes، سري: ما ينحفظ في data.json)
 // kind: amount (ريال) أو percent (نسبة، مع حد أعلى cap). min: أقل مبلغ منتجات. until: آخر وقت (0 = بدون). max_uses: كل الاستخدامات (0 = بدون حد). per_phone: كم مرة لكل جوال (0 = بدون حد)
 // الكود ما يجتمع مع «هدية اعتذار»: واحد بس لكل طلب
+async function trialGet(env) { await ensureSchema(env); const r = await env.DB.prepare("SELECT v FROM app_settings WHERE k = 'trial'").first().catch(() => null), t = r ? safeJson(r.v) : null; return t && t.code ? t : null; }
 function normCode(v) { return asciiDigits(String(v || "")).replace(/\s+/g, "").toUpperCase().slice(0, 24); }
 function promoAmount(rule, subtotal) {
   if (!rule || subtotal < Number(rule.min || 0)) return 0;

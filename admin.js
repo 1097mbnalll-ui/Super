@@ -285,8 +285,7 @@
       '<div class="card openbox' + (draft.store.closed ? ' closed' : '') + '"><span class="ic">' + ic(draft.store.closed ? "lock" : "unlock") + '</span><span class="t"><b>' + (draft.store.closed ? 'استقبال طلبات التوصيل متوقف' : 'طلبات التوصيل مفتوحة') + '</b><span>' + (draft.store.minOrder ? 'أقل مبلغ للطلب ' + num(draft.store.minOrder) + ' ر.س' : 'بدون حد أدنى للطلب') + '</span></span><button class="btn ' + (draft.store.closed ? 'btn-brand' : 'btn-ghost') + '" type="button" id="aToggleOpen">' + (draft.store.closed ? 'افتح استقبال الطلبات' : 'أوقف الطلبات مؤقتًا') + '</button></div>' +
       '<div class="card"><h2>اختصارات</h2><div class="quick">' +
         '<button type="button" class="btn btn-brand" data-onew>+ طلب بالتلفون أو الواتساب</button>' + '<button type="button" class="btn btn-ghost" data-atab="prods">تعديل الأسعار</button><button type="button" class="btn btn-ghost" data-atab="offers">عرض اليوم والعروض</button>' +
-        '<button type="button" class="btn btn-ghost" data-atab="layout">ترتيب الصفحة الرئيسية</button><button type="button" class="btn btn-ghost" data-atab="look">الألوان واللغة</button></div></div>' +
-        (S.trialApi && !supervisorOnly() ? '<div class="card" id="aTrial"><h2>جرّب كأنك زبون</h2><p class="hint">تطلب من هالجوال بنفس الموقع والأسعار، والطلب ما يوصل العمال ولا ينحسب في المبيعات. يطلع شريط أصفر فوق وأنت تجرّب، وسلتك وطلباتك الحقيقية ترجع لما تطلع.</p><button type="button" class="btn btn-brand" data-trialgo>ابدأ التجربة</button></div>' : '') + '<div class="card">' +
+        '<button type="button" class="btn btn-ghost" data-atab="layout">ترتيب الصفحة الرئيسية</button><button type="button" class="btn btn-ghost" data-atab="look">الألوان واللغة</button></div>' +
         lowHTML() + (noEn ? '<p class="hint">فيه ' + noEn + ' منتج بدون اسم إنجليزي، ويطلعون بالعربي في النسخة الإنجليزية.</p>' : '') + '</div>';
     simplifyOverview(); a2Over();
     if (apiUrl()) { loadToday(); loadDrvLoc(); $("aDrvRe").addEventListener("click", function(){ loadDrvLoc(true); }); }
@@ -449,10 +448,25 @@
     }).join("") + '</tbody></table></div>';
   }
   var codesCache = [];
+  // كود التجربة: المالك يطلب من التطبيق أو الموقع والطلب ما يوصل العمال (server/trial.js)
+  function trialCard(body){
+    var c = $("trialCard"); if (!c) return; if (!body) c.innerHTML = '<h2>كود التجربة</h2><p class="hint">جاري التحميل…</p>';
+    api("/admin/trial", Object.assign({ pin: adminPin }, body || {})).then(function(j){ c = $("trialCard"); if (!c) return;
+      if (!j.ok && body) { $("trMsg").textContent = { bad_code: "الكود لازم ٥ إلى ٢٤ حرف أو رقم بدون مسافات", code_taken: "هالكود مستخدم كود خصم، اختر غيره" }[j.code] || "ما انحفظ، جرّب مرة ثانية"; return; }
+      if (!j.ok || !j.ready) { c.hidden = true; return; }
+      var on = j.until > Date.now(), code = j.code || "TJ" + Math.random().toString(36).slice(2, 7).toUpperCase();
+      c.innerHTML = '<h2>كود التجربة</h2><p class="hint">اكتبه مكان كود الخصم في التطبيق أو الموقع واطلب عادي. الطلب ما يوصل العمال ولا ينحسب في المبيعات، ويمشي لحاله: جاهز، في الطريق، وصل (٤ دقايق تقريباً). رقم طلب التجربة يبدأ بـ 90.</p>' +
+        '<label class="fld">الكود<input id="trCode" maxlength="24" dir="ltr" style="text-transform:uppercase" value="' + esc(code) + '"></label>' +
+        '<p class="status ' + (on ? "ok" : "") + '" id="trMsg">' + (on ? "شغّال لين الساعة " + esc(oTime(j.until)) : "موقّف. شغّله قبل ما تجرّب، ويوقف لحاله بعد ٣ ساعات") + '</p>' +
+        '<div class="actions"><button type="button" class="btn btn-brand" id="trOn">' + (on ? "مدّد ٣ ساعات" : "شغّل الكود") + '</button>' + (on ? '<button type="button" class="btn btn-soft" id="trOff">وقّفه</button>' : '') + '</div>';
+      $("trOn").onclick = function(){ this.disabled = true; var b = this; trialCard({ code: $("trCode").value }); setTimeout(function(){ b.disabled = false; }, 1500); };
+      if ($("trOff")) $("trOff").onclick = function(){ this.disabled = true; trialCard({ off: true }); };
+    });
+  }
   function renderCodes(){
     var box = $("aCodes"); if (!box) return;
     if (!apiUrl()) { box.innerHTML = '<div class="card"><p class="hint">يحتاج ربط الخادم.</p></div>'; return; }
-    box.innerHTML = '<div class="card"><h2>كود جديد</h2><p class="hint">الزبون يكتب الكود في صفحة الدفع. الكود ما يجتمع مع «هدية اعتذار»، وينحسب على المنتجات بس (مو التوصيل). الطلب الملغى ما ينحسب من الاستخدام.</p>' +
+    box.innerHTML = '<div class="card" id="trialCard"></div><div class="card"><h2>كود جديد</h2><p class="hint">الزبون يكتب الكود في صفحة الدفع. الكود ما يجتمع مع «هدية اعتذار»، وينحسب على المنتجات بس (مو التوصيل). الطلب الملغى ما ينحسب من الاستخدام.</p>' +
       '<form id="codeForm" class="codes-form"><label class="fld">الكود<input id="cdCode" required minlength="3" maxlength="24" dir="ltr" placeholder="مثلاً OHOD10" style="text-transform:uppercase"></label>' +
       '<label class="fld">نوع الخصم<select id="cdKind"><option value="amount">مبلغ ثابت (ريال)</option><option value="percent">نسبة ٪</option></select></label>' +
       '<label class="fld">قيمة الخصم<input id="cdValue" type="number" step="0.5" min="0.5" required inputmode="decimal"></label>' +
@@ -466,7 +480,7 @@
       '<div class="card"><h2>الأكواد</h2><div id="codesBox"><p class="hint">جاري التحميل…</p></div></div>';
     var show = function(j){ var b = $("codesBox"); if (!b) return; if (!j.ok) { b.innerHTML = '<p class="status err">' + (j.code === "not_found" ? "حدّث خادم Cloudflare عشان تشتغل الأكواد." : "ما قدرنا نحمّل الأكواد (" + esc(j.code || "?") + ").") + '</p>'; return; } codesCache = j.codes || []; b.innerHTML = codesList(j); };
     var save = function(body, st){ return api("/admin/promo-save", Object.assign({ pin: adminPin }, body)).then(function(j){ if (st) { st.textContent = j.ok ? "انحفظ ✓" : ({ bad_code: "الكود لازم ٣ إلى ٢٤ حرف أو رقم بدون مسافات", bad_value: "قيمة الخصم غلط (النسبة حدها ٩٠٪، والمبلغ ٥٠٠)", forbidden: "ما عندك صلاحية" }[j.code] || "ما انحفظ (" + esc(j.code || "?") + ")"); st.className = "status" + (j.ok ? "" : " err"); } if (j.ok) show(j); return j; }); };
-    api("/admin/promos", { pin: adminPin }).then(show);
+    api("/admin/promos", { pin: adminPin }).then(show); trialCard();
     $("codeForm").onsubmit = function(e){ e.preventDefault(); var u = $("cdUntil").value;
       save({ code: $("cdCode").value, kind: $("cdKind").value, value: Number($("cdValue").value), cap: Number($("cdCap").value) || 0, min: Number($("cdMin").value) || 0, until: u ? Date.parse(u + "T23:59:59+03:00") : 0, perPhone: Number($("cdPer").value) || 0, maxUses: Number($("cdMax").value) || 0, note: $("cdNote").value, active: this.dataset.active !== "0" }, $("cdStatus")).then(function(j){ if (j.ok) { this.reset(); $("cdCode").readOnly = false; delete this.dataset.active; } }.bind(this)); };
     $("codesBox").onclick = function(e){ var t = e.target.closest("[data-ctog],[data-cdel],[data-cedit]"); if (!t) return;
@@ -2058,7 +2072,7 @@
 
   /* ---------- activity log ---------- */
   var LOGROLE = { supervisor: "مشرف", manager: "مدير", orders: "موظف طلبات", preparer: "مجهّز", cashier: "كاشير توصيل", driver: "مندوب" };
-  var LOGACT = {
+  var LOGACT = { trial_on: "شغّل كود التجربة", trial_off: "وقّف كود التجربة",
     staff_account: function(i, r){ return 'حفظ حساب الموظف <b>' + esc(i.name || r) + '</b> · ' + (i.active ? 'مفعّل' : 'موقوف') + ' · ' + (LOGROLE[i.role] || 'موظف') + (i.pin ? ' · رقم سري جديد' : ''); },
     staff_add: function(i){ return 'أضاف ' + (LOGROLE[i.role] || 'موظف') + ' <b>' + esc(i.name || "") + '</b>'; },
     staff_edit: function(i){ return 'عدّل ' + (LOGROLE[i.role] || 'موظف') + ' <b>' + esc(i.name || "") + '</b> · ' + (i.active ? 'مفعّل' : 'موقوف') + (i.pin ? ' · رقم سري جديد' : ''); },
@@ -2236,10 +2250,6 @@
     var j0 = rt.data, x0 = j0 && (j0.suggestions || []).filter(function(y){ return String(y.id) === String(id); })[0];
     if (x0 && !x0.replied) setTimeout(function(){ sgMark(id, false); }, t.dataset.sgwa ? 600 : 1500);
   });
-  document.addEventListener("click", function(e){ if (mode !== "admin" || !e.target.closest || !e.target.closest("[data-trialgo]")) return;
-    if (dirty && !confirm("عندك تغييرات ما انحفظت وبتروح. تكمل؟")) return;
-    if (!trialStart()) { sToast("ما قدرنا نبدأ التجربة على هالجهاز"); return; }
-    dirty = false; location.replace(location.pathname + "?z=" + Date.now()); });
   /* ---------- «وش كتبوا الزباين» (طلب المالك ٢٩ ديسمبر ٢٠٢٦): المكتوب في «ما لقيت غرضك؟» ومطابقته مع منتجاتنا (askFind في index.html) ---------- */
   var ak = { days: 30, f: "no", data: null, open: "" };
   function akGroups(j){
