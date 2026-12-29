@@ -1418,7 +1418,6 @@
     "white_packaging": false,
     "primary_url": "https://cdn.salla.sa/GYNEpb/fa7b212b-d376-4664-bd31-9f592776b180-1000x1000-90AKGttOx3FwkmSvdNNTRa0vpjJdSjEYnNmYljd0.webp",
     "fallback_urls": [
-      "https://cdn.salla.sa/AzAbWD/KZw6DZRyVZgdBthybgmbgrIkccM4ZRakF8qQfQbK.png",
       "https://cdn.salla.sa/dPKDdg/955a0226-a765-433d-bd93-f12858adb22f-374.42660550459x1000-nwV2Bi4Tx9GYImN6y9yb9f0r0asBzisKdC9C4ITr.png"
     ]
   },
@@ -2049,8 +2048,7 @@
     "white_packaging": false,
     "primary_url": "https://cdn.salla.sa/QdydVV/c21e07b1-c44d-462b-91f7-23f484cfcb4f-1000x1000-bUA6QGNEAChyJyIXUFFfoduoXnSoU9u5RbsrGLoe.png",
     "fallback_urls": [
-      "https://cdn.salla.sa/Rwzaq/c9dc235d-46ee-41ef-bf6b-563929fcd95a-1000x1000-FmibHrIc6h1WqG68sm1A4QgwIOUH848KpyhcDAQU.jpg",
-      "https://cdn.salla.sa/onBjjB/e6iYq4Il4ZwpcEsZiKcJmUT04dU2YAlqSBM7h6u6.jpg"
+      "https://cdn.salla.sa/Rwzaq/c9dc235d-46ee-41ef-bf6b-563929fcd95a-1000x1000-FmibHrIc6h1WqG68sm1A4QgwIOUH848KpyhcDAQU.jpg"
     ]
   },
   {

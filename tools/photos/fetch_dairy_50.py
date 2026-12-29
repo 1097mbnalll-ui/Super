@@ -5,6 +5,7 @@
   - dairy  (الألبان والبيض:   tools/photos/dairy_50_sources.json -> raw_dairy_50/)
   - cheese (الأجبان:          tools/photos/cheese_sources.json   -> raw_cheese/)
   - drinks (المشروبات والمياه: tools/photos/drinks_sources.json   -> raw_drinks/)
+  - juice  (العصائر:          tools/photos/juice_sources.json    -> raw_juice/)
   - all    (جميع الأقسام المجهّزة معاً)
 
 الاستخدام:
@@ -37,6 +38,10 @@ SOURCE_CONFIGS = {
     "drinks": {
         "sources": os.path.join(HERE, "drinks_sources.json"),
         "raw_dir": os.path.join(HERE, "raw_drinks"),
+    },
+    "juice": {
+        "sources": os.path.join(HERE, "juice_sources.json"),
+        "raw_dir": os.path.join(HERE, "raw_juice"),
     },
 }
 
@@ -208,9 +213,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument(
         "--sources",
-        choices=["dairy", "cheese", "drinks", "all"],
+        choices=["dairy", "cheese", "drinks", "juice", "all"],
         default="dairy",
-        help="القسم المستهدف: dairy (الألبان والبيض) أو cheese (الأجبان) أو drinks (المشروبات والمياه) أو all (الكل)",
+        help="القسم المستهدف: dairy (الألبان والبيض) أو cheese (الأجبان) أو drinks (المشروبات والمياه) أو juice (العصائر) أو all (الكل)",
     )
     ap.add_argument("--download", action="store_true", help="تنزيل الصور الحقيقية وفحص الجودة وتجهيز لوحات المراجعة")
     ap.add_argument("--force-download", action="store_true", help="إعادة تنزيل الصور حتى لو كانت محفوظة مسبقاً")

@@ -1,0 +1,2581 @@
+[
+  {
+    "id": "x6281007053723",
+    "bc": "6281007053723",
+    "name": "المراعي عصير التوت المشكل",
+    "unit": "200 مل",
+    "rk": 334,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bc0bd5758be5c484bcc5.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/14ef2052-417c-49c1-96df-c4dcd93f4ef4-666x1000-NOEa2qkXFrCeV2V8WI7f5plAiEU0Ec7DAWe4JYmr.png",
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/d4809453-714c-4a27-b797-4fb41189e8f3.png",
+      "https://cdn.salla.sa/jROPm/RvON0i1LHmd0V1sUwZvAa7w51sGlUIw9uYSfUpBY.jpg"
+    ]
+  },
+  {
+    "id": "x6281057018390",
+    "bc": "6281057018390",
+    "name": "عصير التوت البري صغير",
+    "unit": "180 مل",
+    "rk": 314,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/9b7ffffc-b6e5-4d83-8e78-e566c0d7e295?w=1080",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/0YoC5wkVrDvnb00Gr6mDyaVYGc9Gs53rsVuU9Xdn.jpg"
+    ]
+  },
+  {
+    "id": "xN-1171",
+    "bc": "N-1171",
+    "name": "عصير نادك رمان 180 مل",
+    "unit": "حبة",
+    "rk": 226,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://www.nadec.com/sites/default/files/styles/product_detail_style/public/2025-02/Pomegranate180ml-Eya.png?itok=tkRiXLTQ",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/164750203/Ar.jpg?t=1744675200",
+      "https://cdn.salla.sa/GYNEpb/170ee661-9c77-49c7-92c5-030cb981dd09-904.7619047619x1000-otZ8s8gHlE157hvPnQLDUegMOwNhb2jkErFQPdFE.png",
+      "https://cdn.salla.sa/AzAbWD/fiASYyYsPFYC7pzeK32TAiFXjrsmjPF4VinHH5jz.jpg"
+    ]
+  },
+  {
+    "id": "x6281026164202",
+    "bc": "6281026164202",
+    "name": "عصير الربيع تفاح",
+    "unit": "250 مل",
+    "rk": 177,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/qQqpAm/9ffd9f65-b863-4a66-811a-4dc01a0ea7b3-1000x1000-FeBjFWKCGOv4DF9A4FtezCTrMHt30euUN3F0SaZy.jpg",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/714705/Ar.jpg?t=1744675200"
+    ]
+  },
+  {
+    "id": "x6281057015689",
+    "bc": "6281057015689",
+    "name": "نادك عصير التفاح",
+    "unit": "125 مل",
+    "rk": 94,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/d5b1385c-85bc-423c-a328-477eabe5bbf2-1000x1000-snSaxHo3hGenS307596gydqAvoFXGJcr46naoXKe.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/8e8e8d59-4dcf-4049-82b0-ed4eb6fcf78b-666.82855755221x1000-OFlaTL0dTW2oU0nrNCl0zOuncYcgdKsQy5mmqeHI.jpg",
+      "https://cdn.salla.sa/AzAbWD/ZVlUbI7Eiu7g2MQUrQDlEqoXD259ha6gfw4ChAWm.jpg"
+    ]
+  },
+  {
+    "id": "x6281007061544",
+    "bc": "6281007061544",
+    "name": "المراعي فارمز شمندر",
+    "unit": "250 مل",
+    "rk": 87,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a9e62e01cd5d6fc08e265dc.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281057013760",
+    "bc": "6281057013760",
+    "name": "نادك عصير نكتار جوافة",
+    "unit": "180 مل",
+    "rk": 84,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/b4a6a738-b43f-4780-8508-47c70c4997bf-1000x1000-G0XEkwVp5qcjtG735YA8sCevGQ7cnsH7ssQn29um.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/a83414f0-ee35-4d2e-bbaa-f6a502533f91-750x1000-3PJJAbEPEZAVz3TsIex24ZkOyyikV04tBKrgsD78.png",
+      "https://cdn.salla.sa/onBjjB/vIzGl7DW3pjc2PuMbj4gdqyWNfkeBPVcMCAHtj10.png"
+    ]
+  },
+  {
+    "id": "x5411188081852",
+    "bc": "5411188081852",
+    "name": "البرو مشروب الصويا فانيليا",
+    "unit": "1 لتر",
+    "rk": 80,
+    "sub": "juice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/c3ec9aed-bbbf-45aa-9e9e-a24e6a041ffd-1000x1000-FvcV2MagrHEX96LpHBmDQdSNgtBZIXiR840HspvN.png",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/685d1437e85118e9e57f6375.png",
+      "https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/d52f7d70-3b06-485b-a807-7b85b717ee35.webp"
+    ]
+  },
+  {
+    "id": "x6281026180486",
+    "bc": "6281026180486",
+    "name": "الربيع عصير مانجو الفونسو",
+    "unit": "250 مل",
+    "rk": 80,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/b8a2409d-e643-4c64-8ce1-d47f2107c66c-500x500-Mev0eQrKLQ2epwLECOFSpqxmPYDkgb3RLeTMgklM.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281007061551",
+    "bc": "6281007061551",
+    "name": "المراعي عصير فارمز سيلكت شمندر برتقال تفاح",
+    "unit": "1 لتر",
+    "rk": 76,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/1db319c4-dba5-4329-a095-f7d7c6576c3e-1000x1000-0Vl1i4m0u8BWSNRoj9n2wcDR2tD6yFF1NVNvRbUB.png",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/c81dd56b-b7d7-4a11-981f-00539e88d920.webp",
+      "https://img.ananinja.com/media/bra-public-files/services-admin/files/e5a1393d-1f3b-4650-b8fd-66ac7791bb7d",
+      "https://cdn.salla.sa/jROPm/MadAXxQ16UlAHMTKQ4god64YONnBBRLuttr7Vrgx.jpg"
+    ]
+  },
+  {
+    "id": "x5449000323132",
+    "bc": "5449000323132",
+    "name": "مشروب شويبس جريب فروت",
+    "unit": "250 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68af2dc4c97953c77461748d.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/6bc25ef7-02fc-4cc9-b8b6-a48bae8999a7-1000x1000-jQGqwBtCKKybJnj5PQI4ik9PJ9R7imBNHtlrwayj.jpg",
+      "https://cdn.salla.sa/AzAbWD/krcw5FrWmLFw79ok3DtWX0jMjlrogdndtzsaXkXJ.png",
+      "https://cdn.salla.sa/OZbXg/632b6bfc-300b-4f5f-b654-0e06be7cab36-1000x1000-e2dWJQpO4xVY9zahNYQYSCQhmg5mTtwLkUe5E3Qw.png"
+    ]
+  },
+  {
+    "id": "x6281007053662",
+    "bc": "6281007053662",
+    "name": "المراعي عصير الليمون باللب",
+    "unit": "200 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/5a35394e-37e0-401a-8018-d9886848f159-750x1000-dpXHDphMkAMEotV6AnwdUCWa78uEvZ2Gb1JFbdm1.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281007055284",
+    "bc": "6281007055284",
+    "name": "المراعي عصير برتقال بدون سكر",
+    "unit": "200 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/cdd7e891-988e-48f3-8792-8935292c504d-1000x1000-l7mq4FcoXMeL3doDqRgLsNVhe0ntpoPSrDuSL3Gz.png",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/6a0c06b60afa4b57809016d1.jpg?width=1440&quality=75&webp=true",
+      "https://img.ananinja.com/media/bra-public-files/services-admin/files/0ecfb177-2225-4adc-bb57-86a4ce01cace?w=1080"
+    ]
+  },
+  {
+    "id": "x6281022159035",
+    "bc": "6281022159035",
+    "name": "الصافي عصير فراولة",
+    "unit": "180 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/Studio/A75A76/6281022159035_1.png?w=3840&q=90",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/6ac14ce60f54ba4e691d1ace.png?width=1440&quality=75&webp=true",
+      "https://images.todoorstep.com/product/100127592/Ar.jpg?t=1787573736"
+    ]
+  },
+  {
+    "id": "x6281022159066",
+    "bc": "6281022159066",
+    "name": "الصافي عصير فواكه مشكلة",
+    "unit": "180 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/Banmaly/6281022159066_1.png?w=3840&q=75",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/6abb7a3234f7db20f2108bf0.png?width=1440&quality=75&webp=true",
+      "https://img.fattuta.com/p/FS761CAE49E9/e8154f423b_640.webp"
+    ]
+  },
+  {
+    "id": "x6281026164400",
+    "bc": "6281026164400",
+    "name": "الربيع عصير مانجو",
+    "unit": "250 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/nPeO2UCLMd9f14VA4drwIAYNq8NFItfPm962WFS6.jpg",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/714755/Ar.jpg?t=1784107230"
+    ]
+  },
+  {
+    "id": "x6281026164417",
+    "bc": "6281026164417",
+    "name": "الربيع عصير التوت المشكل",
+    "unit": "250 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/6diDX31PBnkV8FuvcRUPXolhonc3IyIpohd9Gvhy.jpg",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/68af2f7dc97953c774629aef.png?width=1440&quality=75&webp=true",
+      "https://cdn.salla.sa/xPdma/bfabbebf-4495-4d2e-bcd4-f3fa3d000213-1000x1000-v0KUkejjBSSm3oF3gsdYIGEvbTPUdqPM3EPhMhX1.jpg"
+    ]
+  },
+  {
+    "id": "x6281026164462",
+    "bc": "6281026164462",
+    "name": "الربيع شراب جوافة",
+    "unit": "250 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wWZjln/a7e1abfa-6ca4-40f3-a934-6029f8df92c1-1000x1000-zxGkTgLjvdRxq7R0so62MGqLvSKE3W8Ru6YXNCCo.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPNRyP/ABvuxIQgAV5vwo8YwMBB0BrJVqyK91NUMrxtKA6k.png",
+      "https://mudha.net/wp-content/uploads/2024/08/OX1GxR7ZEhMudOp4LxEVAFPWOkQMklANdSsmDryQ.webp",
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/3a29f4e9-11d0-49ab-af57-2071ce78e908/6c06eeda-cb6a-4625-9b32-0ccd54967ab1.jpg"
+    ]
+  },
+  {
+    "id": "x6281026165094",
+    "bc": "6281026165094",
+    "name": "الربيع عصير فواكه مشكلة",
+    "unit": "250 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/qpDebSW76bLFAD8LrsXLr0yUMiTMWGdgESSgunwX.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/xPdma/564348c6-90f5-4712-8d5b-8d7bb67e3faa-1000x1000-giDb6myEu4WlUoQA2EmII1KZTFbJmVdwv2O2oNaz.jpg"
+    ]
+  },
+  {
+    "id": "x6281026165131",
+    "bc": "6281026165131",
+    "name": "الربيع عصير تفاح",
+    "unit": "125 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/28f48f03-d2b4-437f-a166-97cef85a06b6-1000x1000-Ek7O5MNXREV1xTXcb3vAs5kL3vNaYMqY5DP1sEb6.jpg",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/6aec1997588654dec69e82a5.png",
+      "https://cdn.salla.sa/onBjjB/t8FuU8tafqOxRZlmcVlSTnm5gg06H3n9o0HAX8CE.png"
+    ]
+  },
+  {
+    "id": "x6281026165155",
+    "bc": "6281026165155",
+    "name": "الربيع عصير توت مشكل",
+    "unit": "125 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69707878fc32592cbd50e492.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/27768db8-eaa7-4cb7-ac4e-c4ae0189f728-500x458-2UAZJBrfxHTTADrUkXH4fU8hiMSe1EWdUjZCWGTm.jpg"
+    ]
+  },
+  {
+    "id": "x6281026165667",
+    "bc": "6281026165667",
+    "name": "الربيع عصير الفواكه المشكلة",
+    "unit": "125 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/70bc6322-401d-43ba-878d-9dd1c589997f-1000x1000-xhyYhLfWYrLH6A9nR1XhX16fCnBA9XP0b8mS88Tx.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281026170128",
+    "bc": "6281026170128",
+    "name": "الربيع أناناس",
+    "unit": "330 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68f7a10e9ffe5c1e36c67577.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/9bd97c10-1918-4814-a4a0-757f24411176-1000x1000-KB5WyPpBtuBX4pIMDUgUISDzts5xlieBJ3iS8T5J.jpg"
+    ]
+  },
+  {
+    "id": "x6281026170241",
+    "bc": "6281026170241",
+    "name": "الربيع فواكه مشكل",
+    "unit": "250 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68deb03ce02071aa8759a979.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281026170890",
+    "bc": "6281026170890",
+    "name": "الربيع عصير ليمون ونعناع",
+    "unit": "250 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/QdBRRa/KbIQNz2ajPqzkM4sDWmJwxiwP2WM18JrQCm1ocme.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281057013739",
+    "bc": "6281057013739",
+    "name": "نادك عصير نكتار فواكه مشكل",
+    "unit": "180 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6866ab90d35f4cb212119c08.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281057013777",
+    "bc": "6281057013777",
+    "name": "نادك عصير نكتار أناناس مشكل",
+    "unit": "180 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/422727bf-9ca0-4c92-a55e-bd8a2d0e3168-1000x1000-VMelWEDhZnRRQgKhZ7BKRUxtj7bmkUM3ip809Qip.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/d89f9a55-9413-4401-9921-007ba8cb1617-1000x1000-gN61I1sc3q0iv0Myq7AJCh2TSWB1wSR1GhrIRe0z.jpg",
+      "https://www.nadec.com/sites/default/files/styles/product_detail_style/public/2025-02/Pineapple180m.png?itok=J663vcyW"
+    ]
+  },
+  {
+    "id": "x6281057013784",
+    "bc": "6281057013784",
+    "name": "نادك عصير نكتار كيوي وليمون ونعناع",
+    "unit": "180 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/41aa3c9f-0b97-41ad-814c-81adc069125e-1000x1000-7Wz1heyaXu5dTG7VQvrXmo449cTQeTOhjcWqonIb.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/8597595e-f7e0-4bc5-9060-e359ea523c47-854.61323392358x1000-EggNrfRTsgjwnAzATRAPcGai7Ed0RODboDInc11e.png",
+      "https://www.nadec.com/sites/default/files/styles/product_detail_style/public/2025-02/KIWILIMEMint180ml-Eya_1.png?itok=s9KImaHx",
+      "https://images.todoorstep.com/product/164750182/Ar.jpg?t=1744675200"
+    ]
+  },
+  {
+    "id": "x6281057013814",
+    "bc": "6281057013814",
+    "name": "نادك عصير قمر الدين",
+    "unit": "180 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/882fbefa-2a04-4138-9ea9-22a454366d66-1000x1000-TE1mHg5xlWJ8Bl9mR5CWBaRJMGfXUYyTHZxzUVu2.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/c0372875-ec2f-4167-a1d6-85e22ccaee98-1000x1000-CzgZJaYGqbb0iLnJroYuwyAi8CdNS7nqTmyQhqcV.jpg",
+      "https://img.ananinja.com/media/bra-public-files/services-admin/files/75a96fcc-8c8d-4436-9bcb-e533b6e2c861",
+      "https://f.nooncdn.com/p/b9d37f9193de5823a0dc3c4700ef5ebc%7Cpzsku/Z4C3777508C1D007F15CCZ/45/1769495567/4d41e9cc-4c00-43c0-8bb8-d77dcda72bf0.jpg?width=940"
+    ]
+  },
+  {
+    "id": "x6281057015672",
+    "bc": "6281057015672",
+    "name": "نادك عصير البرتقال",
+    "unit": "125 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69a561eebf9c55b759d3fa4c.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/daddbde7-7cbb-4b75-be4d-ac9a5de9b817-1000x1000-OgVXpZ3zi7qcyX6IxfLXjJiPNfoX9R7mNaQj0Brg.png",
+      "https://cdn.salla.sa/dPKDdg/6548f763-e3f3-44e3-8885-7911a9228376-666.94317710494x1000-1hXC2H3SKE4dgFP0ir4Zx9apscH4zpp41sPQjoR5.jpg"
+    ]
+  },
+  {
+    "id": "x6281057017959",
+    "bc": "6281057017959",
+    "name": "نادك سوبيا",
+    "unit": "180 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/edb9e67f-ff3b-4480-ba37-98e25370b60b",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281057017973",
+    "bc": "6281057017973",
+    "name": "نادك عصير تمر هندي",
+    "unit": "180 مل",
+    "rk": 73,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/293664d5-a41e-4c71-9f9b-7a3c4dde769c",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287042915699",
+    "bc": "6287042915699",
+    "name": "ريتا رد فيب سليم صغير أحمر",
+    "unit": "185 مل",
+    "rk": 68,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BErKw/4fa6acee-b572-45d1-9f0e-fc76e7dde067-1000x1000-IjjKvpvH4OxmAkPEoYpPrSqbql4dFiaxfPSnuhT9.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x5411188116592",
+    "bc": "5411188116592",
+    "name": "الصافي البرو مشروب اجوز الهند",
+    "unit": "1 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6866aae4d35f4cb2121161b5.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/OZbXg/c009e4c0-ae23-4394-b8eb-2e4d0f0c60b2-1000x1000-6PdPMjKXpMabkYzny9gFlTzl4LdiCB9Oe4jD2LSf.png"
+    ]
+  },
+  {
+    "id": "x6281007053358",
+    "bc": "6281007053358",
+    "name": "المراعي عصير مانجو بدون سكر",
+    "unit": "300 مل",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/698c4b56a4e594b1e593f59e.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/227a768b-f49d-4c55-b6a8-870412c980af-750x1000-yQ7yCeCxnr9JZ6HNejH5VHMBZF9vuVoqN1XrkSX7.png",
+      "https://images.matjrah.online/1510/image/catalog/productimage/1926dc10b4562ebd760b8544e448f9f070cb-550x550.jpg"
+    ]
+  },
+  {
+    "id": "x6281007054959",
+    "bc": "6281007054959",
+    "name": "المراعي عصير تفاح",
+    "unit": "140 مل",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a05761264b5657af74668b4.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/qQqpAm/jTvJUCIDwkOMmbOZVmt51CFAB0x5fjixeeX0h4it.png"
+    ]
+  },
+  {
+    "id": "x6281007056021",
+    "bc": "6281007056021",
+    "name": "المراعي عصير سوبر",
+    "unit": "1 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://careem-catalog-media.media.careem.com/catalogs/13bd2ba59f1c32555466a3648e6b15cc.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/1b0f9d2c-8da2-4b2d-a644-77db500f1433-328.45433255269x1000-FvKniNAB8XxXrT5r5epQTJRUlXT1JjIbjDZXSXJC.webp"
+    ]
+  },
+  {
+    "id": "x6281007070737",
+    "bc": "6281007070737",
+    "name": "المراعي عصير برتقال",
+    "unit": "1.4 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bcbad5758be5c484f554.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/53d5ec42-9926-4f1d-a313-4e1c1e47206d-1000x1000-o21l0sifrZhqfMlUkYq24FBnCqHI1hKhCkn21UYB.jpg",
+      "https://cdn.salla.sa/dPKDdg/4d8184a6-305d-47f3-b964-98a69619df57-749.80205859066x1000-bxV6h6k3KX429IYaqhvHTqb7BVe5wNEkGPiuInem.png",
+      "https://cdn.salla.sa/jROPm/fv1Y5jaky45klQKALEKsqU8jN9FfgXZwDZ9aj0Az.jpg"
+    ]
+  },
+  {
+    "id": "x6281007070768",
+    "bc": "6281007070768",
+    "name": "المراعي عصير توت مشكل",
+    "unit": "1.4 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68af2c33c97953c774608483.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/products/4vnbiDZVLWPj74DMCzdiMavWQbn029PMvaJQ512L.png",
+      "https://cdn.salla.sa/jROPm/g6C18ArIAUZH7hRFvFvwlMohYaiIuivSl0fJtGy4.jpg",
+      "https://images.todoorstep.com/product/133100136/Ar.jpg?t=1787575261"
+    ]
+  },
+  {
+    "id": "x6281022111415",
+    "bc": "6281022111415",
+    "name": "داناو 5 فيتامين الصافي مشروب عصير مع الحليب",
+    "unit": "900 مل",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ac0f5fe463a1e748a46c094.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281022122534",
+    "bc": "6281022122534",
+    "name": "الصافي داناو خوخ ومشمش بدون سكر",
+    "unit": "160 مل",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/ea79eb1d-bc16-472e-8af5-879516357efe-752.94117647059x1000-yLtAnODbN4tzgmGKluywvAN36FbM9lpcAH1NsV38.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281022122541",
+    "bc": "6281022122541",
+    "name": "الصافي داناو برتقال وموز وفراولة بدون سكر",
+    "unit": "160 مل",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6937f35b315c7c1d7eac0070.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281022131321",
+    "bc": "6281022131321",
+    "name": "الصافي مشروب البان يوناني سادة 280 مل بروتين",
+    "unit": "22 جم",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/8c06bd45-1a2d-4ce4-963d-d73f169d85ad-1000x1000-ZTXujufqXKz81EDGAiGVjHrZa2Ye04CDfUmq3SmL.jpg",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/6ae2efca9b609e896db75432.png?width=1440&quality=75&webp=true",
+      "https://maqadhe.com/media/catalog/product/cache/862f3393147bbca584b2c2345b91935f/a/y/ayfs304-1-2.png"
+    ]
+  },
+  {
+    "id": "x6281022156836",
+    "bc": "6281022156836",
+    "name": "الصافي عصير توت مشكل 1.4 لتر",
+    "unit": "1.4 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/BAWACWrC9Q7WNp9sfgS5vvoaFUdVXak5b6OMWTGM.jpg",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/6a0ab354c7a15323e7419147.png?width=1440&quality=75&webp=true"
+    ]
+  },
+  {
+    "id": "x6281022157352",
+    "bc": "6281022157352",
+    "name": "الصافي عصير نكتار المانجو مع فواكه مشكلة بدون سكر",
+    "unit": "1.5 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bcd0d5758be5c484fa54.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/1c71b3b1-682d-4a7e-a970-1ca3045c8a46-500x415.14598540146-2uDuEKDCDffuvDa8c1hTYnKlvGB6yoR3lgvjmjYn.png"
+    ]
+  },
+  {
+    "id": "x6281022159189",
+    "bc": "6281022159189",
+    "name": "الصافي عصير فراولة",
+    "unit": "1.5 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/aaae37e0-88b6-48d1-b68e-f3c91b3cb9f5-1000x1000-vvoGARBEgQDm5odkNzvzHzGEXL5JGWLEReEcZjRF.jpg",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/100127495/Ar.jpg?t=1787573745",
+      "https://cdn.salla.sa/onBjjB/XMzZGDrZUdsuJYVMo77K0vnGT2hkuuJBKI2YLKNj.jpg"
+    ]
+  },
+  {
+    "id": "x6281022159202",
+    "bc": "6281022159202",
+    "name": "الصافي عصير ليمون",
+    "unit": "1.5 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ac639a875fa2e2fff394c5e.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/8f912e43-6aff-4751-9185-dbecfc5643ef-1000x1000-y4WC4GQF7kZgRIJICUtAWBTob0wISQwSaBtbpRuh.jpg",
+      "https://images.todoorstep.com/product/100127573/Ar.jpg?t=1787573742",
+      "https://cdn.salla.sa/AzAbWD/qTMyytIhiqs09I1OBRasCxRUsz3sTg8bDlhYvHZF.jpg"
+    ]
+  },
+  {
+    "id": "x6281022159783",
+    "bc": "6281022159783",
+    "name": "الصافي عصير رمان عضوي",
+    "unit": "1 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/4c014624-206d-43df-a6d3-064b19937af4/8840d04c-9e9d-458f-b0e9-4d6fc03dbd65.jpg",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/6857a861970b3561ec677bbf.jpg?width=1440&quality=75&webp=true",
+      "https://images.todoorstep.com/product/100177343/Ar.jpg?t=1785917866"
+    ]
+  },
+  {
+    "id": "x6281026083664",
+    "bc": "6281026083664",
+    "name": "الربيع تفاح",
+    "unit": "120 مل",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/685ff55fe03a9c5aef0fe70c.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://img.ananinja.com/media/bra-public-files/services-admin/files/a617eebc-d784-49d7-ac16-d7cccb7ced1e"
+    ]
+  },
+  {
+    "id": "x6281026120840",
+    "bc": "6281026120840",
+    "name": "الربيع مانجو",
+    "unit": "185 مل",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/689df8aeeca7e0ad0dd0e5c8.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://media.ansargallery.com/media/catalog/product/6/2/6281026120840_1.jpg",
+      "https://hungerstation.dhmedia.io/image/product-information-management/6925b80cfb6fd061c9b0f179.png"
+    ]
+  },
+  {
+    "id": "x6281026122288",
+    "bc": "6281026122288",
+    "name": "الربيع كيوي وليمون",
+    "unit": "185 مل",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6abb6066345757cffa55882d.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://images.matjrah.online/1510/image/catalog/productimage/3267ea944d9cd3c8409e7581bc2dffcfa58-550x550.jpg"
+    ]
+  },
+  {
+    "id": "x6281026166800",
+    "bc": "6281026166800",
+    "name": "الربيع عصير خوخ وبرتقال",
+    "unit": "185 مل",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/f46b4658-0967-4937-9df6-dc1387d135c6.jpeg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281026305001",
+    "bc": "6281026305001",
+    "name": "الربيع برتقال وفواكه مشكلة",
+    "unit": "1 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/0231eacf-4f86-45fe-b402-dad5818710c5",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onBjjB/KUzGm4usM4cCNiXDLQ9CVP5nVcrl6O5bPGUh2DVv.jpg"
+    ]
+  },
+  {
+    "id": "x6281026305407",
+    "bc": "6281026305407",
+    "name": "الربيع عصير أناناس",
+    "unit": "1 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6afd82e6197e41d66564ca91.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://img.ananinja.com/media/bra-public-files/services-admin/files/4c3fe225-7c8e-464f-8d69-c44685ebde43",
+      "https://images.todoorstep.com/product/100256703/Ar.jpg?t=1787574774"
+    ]
+  },
+  {
+    "id": "x6281026305605",
+    "bc": "6281026305605",
+    "name": "الربيع عنب",
+    "unit": "1 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6937e03b6b4284f536c5aea4.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/6937e019864e74631375c509.png"
+    ]
+  },
+  {
+    "id": "x6281026306008",
+    "bc": "6281026306008",
+    "name": "الربيع مانجو",
+    "unit": "1 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6937df2c864e74631375c4d7.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/12ae3b6a-4b87-4882-ac47-1a274767f9b2-1000x995.47511312217-ZdWZIShXsoiiO7CEYpeC6MiaruFpINOf1Y8OHzJA.jpg",
+      "https://cdn.salla.sa/qQqpAm/a2d93a1c-6b7f-4abd-9a5a-ddcbdbd68b75-1000x1000-5BmgKVaiHMaP3oQxDhOmxAHL6UqBFnx9XwG2nTsa.jpg"
+    ]
+  },
+  {
+    "id": "x6281026306671",
+    "bc": "6281026306671",
+    "name": "الربيع عصير تمر هندي وتمر",
+    "unit": "1 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68deb045e02071aa8759ad18.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281026310708",
+    "bc": "6281026310708",
+    "name": "الربيع توت مشكل",
+    "unit": "1 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6937e232699519dd84b01f8b.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/3a3b6b8f-fcb5-45e3-9a9c-59dc20b95d45/b7686736-c541-4575-aa39-1a1bd62f9ed5.jpg"
+    ]
+  },
+  {
+    "id": "x6281026311354",
+    "bc": "6281026311354",
+    "name": "الربيع كيوي وليمون",
+    "unit": "1 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ac35ce9ce4b510b63010408.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/da7710d9-924a-4217-a749-956f0591e1e2-1000x1000-0qaDCmYnYnSG48kt8SD58Up92FGeRgCraPl81EaB.webp",
+      "https://cdn.mafrservices.com/pim-content/SAU/media/product/510233/1721311204/510233_main.jpg"
+    ]
+  },
+  {
+    "id": "x6281026311552",
+    "bc": "6281026311552",
+    "name": "الربيع عصير ليمون ونعناع",
+    "unit": "1 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/689e00098fefcf4041dc9805.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/100256736/Ar.jpg?t=1780484989",
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/3a3b6b8f-fcb5-45e3-9a9c-59dc20b95d45/e95caa0d-f2ee-4460-b862-50a368c332d4.jpg"
+    ]
+  },
+  {
+    "id": "x6281026311668",
+    "bc": "6281026311668",
+    "name": "الربيع مانجو الفونسو وفواكه مشكلة",
+    "unit": "1 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BErKw/4e41af31-ed4b-483b-90a2-6f8a31952f7a-1000x1000-eNX44tc95IxhELYHSHz64hc0gz91dPUOXxwTEAxo.jpg",
+    "fallback_urls": [
+      "https://alghoneim.com/Content/Images/20251026134045369_6281026311668.jpg"
+    ]
+  },
+  {
+    "id": "x6281026326242",
+    "bc": "6281026326242",
+    "name": "الربيع عصير شمندر ورمان فواكه مشكلة",
+    "unit": "10 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/onBjjB/wQEDfv61fjD4xG5OS57YP38KhSxUbbiMXj4xyOVO.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281039121117",
+    "bc": "6281039121117",
+    "name": "السعودية شراب صويا",
+    "unit": "1 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/e80e8100-5b7a-4562-9dd2-2c4e40abd348-1000x1000-r371sr741Ukk9KXvygQqBE4OOgnmQXhTInBgB5Xv.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/321ec3ad-51b2-45f8-bc7e-97a54d92068f-922.5x1000-k3Cj26WKdNfg4TSsjiN6jtj9T7U01QFrjb8BlLT4.jpg",
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/3a3b6b8f-fcb5-45e3-9a9c-59dc20b95d45/02187238-bb28-4dc5-8590-8f785f2acc1e.png"
+    ]
+  },
+  {
+    "id": "x6281039121315",
+    "bc": "6281039121315",
+    "name": "السعودية مشروب الشوفان",
+    "unit": "1 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ad4bfde30fa8afde45758d6.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/121500116/Ar.jpg?t=1780486133",
+      "https://cdn.salla.sa/XRVjV/66f99b66-726e-45d6-8075-690075fe08a3-915.29411764706x1000-0LJAd8ZzyKXduN00J7kUIJiWR7A7o4aTzPw5XRwy.png"
+    ]
+  },
+  {
+    "id": "x6281039121414",
+    "bc": "6281039121414",
+    "name": "السعودية مشروب اللوز",
+    "unit": "1 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/685d1549e85118e9e57fb464.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/30a26b02-2e6f-4aab-a5b7-e922954e6d4f-1000x1000-cxw0b3XgqVaMRtsisMeMVbloZc1PdZBitu0xpw5z.jpg",
+      "https://images.todoorstep.com/product/173400424/Ar.jpg?t=1777884676"
+    ]
+  },
+  {
+    "id": "x6281039121711",
+    "bc": "6281039121711",
+    "name": "مشروب السعودية جوز الهند",
+    "unit": "1 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6908abcb6c2c6e5a18782ef3.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wWZjln/fa1a4f0a-0142-43e3-99c4-0caab42f34d4-1000x1000-4yJiYSn5CxhcKRgfCOGUXSlT9DXp14phh6aPnrXx.webp",
+      "https://cdn.salla.sa/ydoxvD/b200971a-948c-48e2-a8bc-a95d2a24ca7b-1000x1000-8WycEJ3H2iGHi9BTZhMXiCZf1a3g2XDMIyVptaNK.jpg"
+    ]
+  },
+  {
+    "id": "x6281057007981",
+    "bc": "6281057007981",
+    "name": "نادك عصير نكتار مشكل",
+    "unit": "300 مل",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69a561ca83b86bcb29ee9a4c.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://www.nadec.com/sites/default/files/styles/product_detail_style/public/2025-02/MixFruit300ml-Eya.png?itok=NAqXMnnX"
+    ]
+  },
+  {
+    "id": "x6281057008018",
+    "bc": "6281057008018",
+    "name": "نادك عصير نكتار فراولة",
+    "unit": "300 مل",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bca8d5758be5c484ec76.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://www.nadec.com/sites/default/files/styles/product_detail_style/public/2025-02/Strawberry300ml-Eya.png?itok=l_Nwwlyn"
+    ]
+  },
+  {
+    "id": "x6281057008117",
+    "bc": "6281057008117",
+    "name": "نادك عصير نكتار تفاح بدون سكر",
+    "unit": "300 مل",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6b28f415300c74a5606b985f.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/e9ab2e3e-a01e-4c9c-9bea-5dae8c1383d7-749.7975708502x1000-0cytTlRZllLcKiNrDSRXiSwozKizvozRsRX49dY8.png",
+      "https://cdn.salla.sa/jROPm/xAvp1x4rFXBLQziDPFYPJg2H8iSxz6rqx7Nu3LmK.jpg"
+    ]
+  },
+  {
+    "id": "x6281057008148",
+    "bc": "6281057008148",
+    "name": "نادك عصير برتقال بدون سكر",
+    "unit": "300 مل",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/1101bfc3-7701-448f-a691-4d3f9a6e7bc8-750.40916530278x1000-vICJllSismQUhACcbdZ4NlVPB8F4GYIaXfTgOBQH.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/WRX55fac4tTwNKUm276ZwHtX0Tcy9FaDCpI69Q0X.jpg",
+      "https://images.matjrah.online/1510/image/catalog/productimage/350e05a6e71a689d02b09f40e78c205bf01-550x550.jpg"
+    ]
+  },
+  {
+    "id": "x6281057013555",
+    "bc": "6281057013555",
+    "name": "نادك عصير نكتار برتقال",
+    "unit": "1.3 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://images.todoorstep.com/product/164550156/Ar.jpg?t=1787575883",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/c2e78aaa-e8e5-49a8-8d76-2f5ab5ae1a0d-399x500-Ej5T2JqixdHg0qwJ2YKJK2ZJvjui3FJnNfGSrFpU.jpg"
+    ]
+  },
+  {
+    "id": "x6281057013609",
+    "bc": "6281057013609",
+    "name": "نادك عصير فواكه مشكلة 8 فيتامينات",
+    "unit": "1.3 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BErKw/olRp9fAbkWQyJQ5LHQmk2yyVj6tLSwQdIz2rEodX.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/Yr6AGgnrKNoEtNDH6GLYgoPbBxTdenVmnV0II8pM.jpg",
+      "https://cdn.salla.sa/qQqpAm/e0e511c8-5f36-4b1b-8012-c5d8c98ce49c-1000x1000-JWAOBUH4uqRTVoxk8FdTxQg27iqYGifvF3iKCFC6.jpg"
+    ]
+  },
+  {
+    "id": "x6281057013616",
+    "bc": "6281057013616",
+    "name": "نادك عصير برتقال وجزر",
+    "unit": "1.3 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/1377f4e9-cb3c-4457-822b-67ed20aab768-1000x1000-eycHe3g9vHxcPdpYhxdcwvGchbarewCC8Vuv6Rne.png",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/164550121/Ar.jpg?t=1787575887",
+      "https://cdn.salla.sa/onBjjB/Lf32HS3R1k9eaDCxIGM0EkU6iMxMzbJVoBiZ7D1d.png"
+    ]
+  },
+  {
+    "id": "x6281057013623",
+    "bc": "6281057013623",
+    "name": "نادك عصير نكتار جوافة",
+    "unit": "1.3 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/4ea95bd6-6e0d-4a2d-8f9d-20819a50f379-1000x1000-lMhv7Be3KQmfNgEyQPyNtrueHyM7H7hF5JndBu3j.png",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/164550201/Ar.jpg?t=1787575920",
+      "https://cdn.salla.sa/dPKDdg/d0485820-1094-4f9b-9fc5-f0f268986528-667.05882352941x1000-Vi81GoGs8EM5evJCQjdXHeJk7zDbIB67ACPyXWxU.jpg",
+      "https://cdn.salla.sa/jROPm/kM1UkiYp2vMb6FXq9XRDemZGfaKbdBPXlRabsqMp.jpg"
+    ]
+  },
+  {
+    "id": "x6281057013630",
+    "bc": "6281057013630",
+    "name": "نادك عصير نكتار أناناس مشكل",
+    "unit": "1.3 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/cce23880-06ca-4485-8dc8-ae93bc4ffac6-1000x1000-dlNc1r4EXoAqS9pgb7bDMnc1jMyIXqRcrT6Xn6Kr.png",
+    "fallback_urls": [
+      "https://images.matjrah.online/1510/image/catalog/productimage/88184dafd2582315fd61215ece46202e1d6-550x550.jpg"
+    ]
+  },
+  {
+    "id": "x6281057013654",
+    "bc": "6281057013654",
+    "name": "نادك عصير رمان",
+    "unit": "1.3 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/products/2VpoWsZQWIMcHX0ibylJKdDeMPjzArnZ03dRkt3j.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/1f8b0051-50f4-44e0-a048-58134c8d47a6-750x1000-E4bJQi1BlFcarVeBKM0leXjhruiKo7hAuW3oL3jP.jpg",
+      "https://images.todoorstep.com/product/164550199/Ar.jpg?t=1787575922",
+      "https://cdn.salla.sa/AzAbWD/go2Ukkp8DU84EdMQyVohpcqo40EBE4FoKasM510p.jpg"
+    ]
+  },
+  {
+    "id": "x6281057013661",
+    "bc": "6281057013661",
+    "name": "نادك عصير ليمون ونعناع",
+    "unit": "1.3 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/12c2ada0-bf5b-4eb2-84bb-92d8648fb192-1000x1000-cXU2XaixAhWS8K4hyQ28lCTVVNdb9G6m7ALlz15m.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/cD2b900ulZbgRvXMtKCZlbgDh1Q7i8GCHYnpVJzO.png",
+      "https://cdn.salla.sa/qQqpAm/13fad565-ae59-42f7-b03e-d50a700ef0b6-1000x1000-GZQWL17iEImFV4l636gt3QA1U3I6IK8nvGMW1FXA.jpg"
+    ]
+  },
+  {
+    "id": "x6281057013678",
+    "bc": "6281057013678",
+    "name": "نادك عصير قمر الدين",
+    "unit": "1.3 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/2604b520-6141-44ec-9d1c-75b83fc3cf03?w=1080",
+    "fallback_urls": [
+      "https://f.nooncdn.com/p/b9d37f9193de5823a0dc3c4700ef5ebc%7Cpzsku/Z5D5FDC9383B22F174472Z/45/1769495480/78cdbcb8-271d-4bd1-a484-77d1299051d2.jpg?width=940"
+    ]
+  },
+  {
+    "id": "x6281057017966",
+    "bc": "6281057017966",
+    "name": "نادك شراب تمر هندي",
+    "unit": "1.3 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/fcc9e761-8109-449f-a30c-ed9cd876b395",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281057019045",
+    "bc": "6281057019045",
+    "name": "نادك عصير تفاح",
+    "unit": "185 مل",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/d665fcbf-1109-4daf-a142-e24e928fe33b-1000x1000-WBbmQZho6eG1lVpW53txX6Xzk45JMzYEZXRN4TpM.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281057019717",
+    "bc": "6281057019717",
+    "name": "نادك عصير ليمون خوخ",
+    "unit": "1.3 لتر",
+    "rk": 65,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/1d3d4147-0876-4c8c-b27b-95badffd9a44?w=1080",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281034900748",
+    "bc": "6281034900748",
+    "name": "راني مشكل",
+    "unit": "1.5 لتر",
+    "rk": 61,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BErKw/20169f74-ee1f-49e0-96be-577568ddec7b-1000x1000-oFMsEvRCQkURV2mQUDf5y8WICQoGWdAcbABEBlku.jpg",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/aa820d4f-a7f3-4463-86b8-b3c5b2bfdd6d.png",
+      "https://cdn.salla.sa/Rwzaq/50c6dd0f-572c-4bfb-b750-527edce20edd-512x1000-abwQ305SUZS7ZZ2n7pzYhXy4bnTXHQnad5QRIohF.jpg"
+    ]
+  },
+  {
+    "id": "x5411188119753",
+    "bc": "5411188119753",
+    "name": "البرو مشروب جوز الهند والصويا",
+    "unit": "1 لتر",
+    "rk": 55,
+    "sub": "juice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/xAwyaw/b1144077-0bb6-4b16-b23f-4fa4a1062565-1000x1000-HNF8F41sloFfIHHdpmYVWU4SPu6CUxnKcGNH45QR.png",
+    "fallback_urls": [
+      "https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/6bade748-7839-4672-8d1e-e66ac9b5c902.webp",
+      "https://media.zid.store/768e4e24-3271-498c-8f8f-f19e99d60504/bfe0d86f-724b-48fb-8612-8f9d007f6967.webp"
+    ]
+  },
+  {
+    "id": "x5060337506700",
+    "bc": "5060337506700",
+    "name": "مشروب منستر انرجي",
+    "unit": "250 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/c0afa228-be5a-4422-b281-253e22e1d263-1000x1000-suSrFox5oT2ocKxM2u6jE07fJvnhxTKXN7120PP5.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onWjRz/1f7309e5-f0db-4b88-b04f-0a1351f8ecfd-1000x1000-5fzfTOkFbZaeRnVZi4xAbhirpA5i2ySMMkFvvM1G.jpg",
+      "https://cdn.salla.sa/XRVjV/535e0f8d-93f8-4df3-866e-7db0218038a4-1000x1000-d9fwxBDaSkiokqP5HGCq5jg3uYsq4jzxjKPM74F5.png"
+    ]
+  },
+  {
+    "id": "x5711953185755",
+    "bc": "5711953185755",
+    "name": "ارلا بروتين مشروب شوكولاتة",
+    "unit": "250 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68af2e80c97953c77461f357.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/36496342-9cab-4a99-8be0-bf03e64c1760.webp"
+    ]
+  },
+  {
+    "id": "x6251916000101",
+    "bc": "6251916000101",
+    "name": "كودو توت وعنب",
+    "unit": "200 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/93474657-e0d1-4e90-a058-d537ed4a9f79-1000x1000-REDcDMZRnuhYVcrR34WcvVv3R2CYmnWNbol0k1tF.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6251916000460",
+    "bc": "6251916000460",
+    "name": "كودو شراب الفاكهة توت الأزرق",
+    "unit": "200 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/afb0920c-98c9-4641-bc13-9d5e12d18f0c-1000x1000-z0dEkpGOrk88lMgXuTt3y2QLdBP93jPkwDiG2i7u.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6253500771671",
+    "bc": "6253500771671",
+    "name": "ميني جواهر شراب أخضر",
+    "unit": "200 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/8f69c530-5ef7-4fb3-9818-b6e9078616bc/12fe6940-b006-4738-9272-6fbe75af387c.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6253500771688",
+    "bc": "6253500771688",
+    "name": "ميني جواهر شراب أزرق",
+    "unit": "200 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/8f69c530-5ef7-4fb3-9818-b6e9078616bc/f1124e64-393c-442b-bbb9-a5563c11fbe7.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6253500771695",
+    "bc": "6253500771695",
+    "name": "ميني جواهر شراب أحمر",
+    "unit": "200 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/8f69c530-5ef7-4fb3-9818-b6e9078616bc/9cfc2725-f64c-4bf8-808e-52f972806d9f.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6270290000347",
+    "bc": "6270290000347",
+    "name": "مشروب فلاش أزرق",
+    "unit": "180 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/23743cc4-9368-4aba-b20f-0da2e409ae30-1000x1000-X9uNLXGgXoimLojGyI3DiTtMf8qWndOhTQjDlm7M.webp",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/6ac7c0a6065e2429551d43e1.png?width=1440&quality=75&webp=true"
+    ]
+  },
+  {
+    "id": "x6270290000361",
+    "bc": "6270290000361",
+    "name": "مشروب فلاش وردي",
+    "unit": "180 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/5d69e3e1-898a-4f6b-a772-2dae5fd3ac84-1000x1000-D1LOgeWxtpi3XhBrTDCfcjau3TSEh5zNj7pq0hfi.webp",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/6aca55c7eb667f96e6ee12f6.png?width=1440&quality=75&webp=true",
+      "https://cdn.salla.sa/jROPm/7eed7685-5b2b-4ba9-885e-490986fad801-1000x1000-smSyqOASZhAL6lhhmG9vBiRLOzEbz8zaYj24JqVE.jpg",
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/109567dd-afb7-4549-b537-7d002c8217c2.webp"
+    ]
+  },
+  {
+    "id": "x6271002205166",
+    "bc": "6271002205166",
+    "name": "كددي مانجو 125 مل 6 حبة ربطة",
+    "unit": "ربطة",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68d9559e93d9cc11ab3e5569.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://img.ananinja.com/media/bra-public-files/services-admin/files/6e86cf55-23be-4166-9b3b-e4afb0123fce"
+    ]
+  },
+  {
+    "id": "x6271002205586",
+    "bc": "6271002205586",
+    "name": "كددي عصير جود فور مي تفاح وتوت",
+    "unit": "250 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69819e1db00dec8f0c264fc2.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6271002220916",
+    "bc": "6271002220916",
+    "name": "كددي عصير برتقال",
+    "unit": "180 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a40cadf562e517e1f0b8c74.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/69281ba20052908ef281abbf.png"
+    ]
+  },
+  {
+    "id": "x6271014010321",
+    "bc": "6271014010321",
+    "name": "سانكيست عصير بالمانجو",
+    "unit": "200 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/527160bc-5489-40ee-b51c-a6efc9f4b220-1000x1000-XW86zgNoOR5V3GTfgTNR8XYhRmm89xsOq1VUgHJZ.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/7d4b8d92-5213-438d-844b-b58750306ff0-769.69696969697x1000-OinHUaFh33X3F85wh3c8Ih16B5Csm7N8IOkrM0Tm.png"
+    ]
+  },
+  {
+    "id": "x6281012033345",
+    "bc": "6281012033345",
+    "name": "سن توب توت مشكل",
+    "unit": "250 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/7e8fd459-6f77-4d0d-92be-8244c128ffc0.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/NteUQ7XamKUKSY5AzPBGskDtTmW4kGovojO8Fyxz.jpg"
+    ]
+  },
+  {
+    "id": "x6281012034267",
+    "bc": "6281012034267",
+    "name": "سن توب عنب وتفاح",
+    "unit": "180 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/b96befca-0a1f-4710-a4d6-fa4911624369-1000x1000-DbU48USXUBtxuaQsHLdAQU23YK5nLKB8ecmAU2g1.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281012034441",
+    "bc": "6281012034441",
+    "name": "سن توب جوافة",
+    "unit": "125 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://tajerlink.com/uploads/merchants/tj_8db429_siraj_8dbc02/documents/items/102037704660943814-dde73158e1e56907829d8a9af8d5e8018d3e886cfc00536fa484ec4eb0a5a432.jpeg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281022101126",
+    "bc": "6281022101126",
+    "name": "داناو خوخ ومشمش",
+    "unit": "180 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6937f293fd54198ff38a5f02.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/b8331f81-1a93-4a04-9b51-cd6572b2fadc-1000x765.32399299475-nxLGfYq5GmwAaKMqE93HrRaEyW16kdX4ZrdZ1vRp.png",
+      "https://cdn.salla.sa/xPdma/gtpuzcYWyhUlG2O3jyI4laapNxdYl3MTIrVdh9AL.jpg"
+    ]
+  },
+  {
+    "id": "x6281022101133",
+    "bc": "6281022101133",
+    "name": "داناو برتقال وموز وفراولة",
+    "unit": "180 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/67d485a6-021b-4d44-8491-b91586c157d5-1000x1000-r2ZPttwkWweDatrqovLxGUBr5rmK5aT743SqnbIZ.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/566a9181-725b-407b-9808-d8fb334c18d1-1000x765.32399299475-0lSdvGCVkKmo0y0pOk3KMWLUMU56ltAlpg9rz6Do.png",
+      "https://cdn.salla.sa/wpzly/094535bc-e0e4-4e1a-bb69-5e28303767c6-1000x1000-0S4J99WmwKmLtGwL5hV4LFMAXKkW9wNPcN7gjHdD.jpg",
+      "https://cdn.salla.sa/xPdma/RMk3XZkpIGRFbqVlcRTwwTQtARG661yjsf7RiD0T.jpg"
+    ]
+  },
+  {
+    "id": "x6281034906375",
+    "bc": "6281034906375",
+    "name": "راني جوافة حبيبات",
+    "unit": "240 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/70bd0758-8a96-42b3-8137-f60c16a9f304-996.53379549393x1000-BA3NihA0WpxWWq7Y4YkFvCVNPxqaR7cC4KhTEPzM.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/qQqpAm/3d785dd3-165c-437f-abf5-a5a07ebdcb49-1000x1000-9ZYB8oFxeqKMI0QXGSii6Uw57jeQBrX4JclTXofu.jpg",
+      "https://cdn.salla.sa/BrBYGy/827c3d99-7d5b-4a66-b0b1-b083423b1ee4-1000x750-Ko2ddIbgg53JbzMdHSrSYQTP7Wxm1AFNXEbVxYGx.jpg"
+    ]
+  },
+  {
+    "id": "x6281034910204",
+    "bc": "6281034910204",
+    "name": "راني عصير حبيبات برتقال",
+    "unit": "240 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68b6abb3bb023540ad8e1248.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/00sIovGWNXT8dAIOd7DoAi9B5DCQIokxOutRJgGj.png",
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/02873677-f4c2-41fa-aa11-3632386627c4.png"
+    ]
+  },
+  {
+    "id": "x6281034915698",
+    "bc": "6281034915698",
+    "name": "بربكان راني توت المثلج",
+    "unit": "250 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/d1afc7d5-a469-44fb-a72b-532830d0a04a-1000x1000-NWSagqUEJgJ6diKXXHuLdoofIIksmslow8WusWUr.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281034916329",
+    "bc": "6281034916329",
+    "name": "راني حبيبات خوخ",
+    "unit": "200 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69cbdc3e4426ae71993de8bf.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281060100082",
+    "bc": "6281060100082",
+    "name": "سيزر عصير فواكه",
+    "unit": "250 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/xPdma/69a493b4-409b-4cd7-8e47-6430f864d98a-1000x1000-0W3zzFylahVwvXwfMOrOx6ggcWahluLGcmnDqfgN.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281060301779",
+    "bc": "6281060301779",
+    "name": "سيزر عصير مانجو",
+    "unit": "200 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/cb5aa9a2-30f6-43fd-b91b-6338dcc46caf.jpeg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281060301816",
+    "bc": "6281060301816",
+    "name": "سيزر عصير تفاح تتراباك",
+    "unit": "200 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/fit=scale-down,width=770,height=770/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/fefbd4fd-cdc1-4efb-8f37-2bfb68dbc19b.jpeg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281060780024",
+    "bc": "6281060780024",
+    "name": "سيزر عصير ليمون ونعناع",
+    "unit": "250 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/sa_creations/supplier/6281060780024.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/QqZDzzXXMdbFVN0Hw3hBGkiZGDFXEvqWkTqKTAWn.jpg",
+      "https://cdn.salla.sa/AzAbWD/qHwGcf2QgapuQoxCwTiaYrKnKQNz0a715x5tl2sh.jpg"
+    ]
+  },
+  {
+    "id": "x6281060903140",
+    "bc": "6281060903140",
+    "name": "سيزر جوافة بدون سكر",
+    "unit": "250 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/products/NZUQtbNqEz02ruaYEGsjrdTRAGZVlxmweeusVWdd.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/ydBwpz/3fef3561-97bf-4137-bf7c-11129dc6c909-1000x1000-HwZd6OuU8Sm7GLvs43jvS70lf4NiZ1PR568U5z5a.jpg"
+    ]
+  },
+  {
+    "id": "x6281060903164",
+    "bc": "6281060903164",
+    "name": "سيزر مانجو وفواكه مشكلة بدون سكر",
+    "unit": "250 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/4e8cd924-c2fb-44cf-9a47-373418f2353b-1000x1000-DUKEm3M7b8jr90rh3YsEN3SvQGmuHd7WW2iUpEAZ.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/ydBwpz/74552dac-15d3-4077-8275-2da62f6009e5-1000x1000-dJwNASHVZgkBkBq6NCNZoVkAX3xiN6qWUd1nqROO.jpg"
+    ]
+  },
+  {
+    "id": "x6281060903331",
+    "bc": "6281060903331",
+    "name": "سيزر عصير ليمون نعناع",
+    "unit": "250 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68556baa970b3561ec67767f.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/89PgKkxp0r894ymOpq3qxPfAQgJW6wIFQdCzhxaD.jpg"
+    ]
+  },
+  {
+    "id": "x6281100390145",
+    "bc": "6281100390145",
+    "name": "الري عصير فواكه مشكلة",
+    "unit": "125 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/5cff99f5-567a-4d51-b573-d262b1990d89-1000x1000-urj0V3xqGGM5oSoJRaA5grDUrCImRyAUPzSgtLjG.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100390169",
+    "bc": "6281100390169",
+    "name": "الري عصير كوكتيل المانجو والعنب",
+    "unit": "125 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/7f17e222-87dd-44e1-9193-235b8b1a4730-1000x1000-a1oFjE2VrjrCCE8Y5xJH1aLc918iwYscrixmEXlh.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100396710",
+    "bc": "6281100396710",
+    "name": "الري عصير كوكتيل العنب والفواكه المشكلة",
+    "unit": "200 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://f.nooncdn.com/p/pzsku/ZDA8ABBD5FB02DF605819Z/45/_/1790721007/44738987-1b67-471c-b58b-f927b29ab9d9.jpg?width=940",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100515050",
+    "bc": "6281100515050",
+    "name": "أورجينال عصير جونيور مانجو",
+    "unit": "125 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://images.todoorstep.com/product/100213810/Ar.jpg?t=1783338046",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100515074",
+    "bc": "6281100515074",
+    "name": "أورجينال عصير جونيور مشكل",
+    "unit": "125 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://images.todoorstep.com/product/100213803/Ar.jpg?t=1783338009",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281101260096",
+    "bc": "6281101260096",
+    "name": "كابري سن برتقال",
+    "unit": "200 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/rbrHvjFsAiSnM4hYU5Ambt8PLHUOGCi5JZBRaoqv.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/PfhrkS67HhDSqfnSfQdaWwmc6n1PVXizU06NHlqF.png"
+    ]
+  },
+  {
+    "id": "x6281101260102",
+    "bc": "6281101260102",
+    "name": "كابري سن مانجو",
+    "unit": "200 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/iXaHVhKnREcDvg4oUsTMcF7ZTDUKx4KMDcJqAc7F.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281104970015",
+    "bc": "6281104970015",
+    "name": "أهلا وسهلا مانجو زجاج",
+    "unit": "250 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/products/CneLApEyqoYGDu2QCrei17dqHBUAX55BH8jQDgVP.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281104970053",
+    "bc": "6281104970053",
+    "name": "أهلا وسهلا شراب الجوافة",
+    "unit": "250 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://durkignexzcpg.cloudfront.net/media/thumbs/products/Untitled-1_dSiMIAV.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285572000649",
+    "bc": "6285572000649",
+    "name": "ريتا توت بري",
+    "unit": "240 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/689dffbb8fefcf4041dc58db.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/KtInHsyPOEWKq4tLv1hutzleimmbU0seZ4m7ZwDQ.png",
+      "https://cdn.salla.sa/Rwzaq/c6a5d6ca-0903-49a1-990a-9382eb63a7e1-733.75x1000-pCbk97caJqYV4LxLFs8I3fD6neNK7zeMdBOK0Erx.jpg"
+    ]
+  },
+  {
+    "id": "x6285572000670",
+    "bc": "6285572000670",
+    "name": "ريتا مسك علب",
+    "unit": "240 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/685d30f32c3f1fd36a79ea3c.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/422b5c91-174c-4789-942b-9c5f74f5a2a9/a9d768d1-7179-4a23-b029-48f180b7f900.jpg"
+    ]
+  },
+  {
+    "id": "x6285572000922",
+    "bc": "6285572000922",
+    "name": "ريتا رد",
+    "unit": "180 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/5fbf12d4-76c6-4bd7-9ed5-63e31d80b348-1000x1000-0qomx8hFhpXh2VRKFhlfXSspyJSaVnlwcvTVO2Ys.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285572001257",
+    "bc": "6285572001257",
+    "name": "ريتا شراب بلونا تفاح زجاج",
+    "unit": "250 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BrBYGy/728ff644-8cb2-4001-a581-84d1d79c3307-749.79079497908x1000-6Ia8NjLkNQaT4YXmvt0up13LrzPbBEfe5ltFr68z.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/fd16e572-5331-411c-8f4d-5655c9556344-752.30898404702x1000-N6X2qvuBruUbJNVl7D3RKeTTXgS6G5SLfXWf63jX.jpg"
+    ]
+  },
+  {
+    "id": "x6285572002148",
+    "bc": "6285572002148",
+    "name": "ريتا مشروب ليمون ونعناع",
+    "unit": "240 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68af2d38c97953c7746119f8.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/689d841eeca7e0ad0dce4a59.png?width=1440&quality=75&webp=true"
+    ]
+  },
+  {
+    "id": "x6287014280053",
+    "bc": "6287014280053",
+    "name": "عصير قها سعودي",
+    "unit": "250 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/30ab4d66-85b4-441c-a637-ba2c675b60a8-1000x998-aGT5EIYDyPeMddTwfJfYwp0EuZBXRDYTGpuN5CHD.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287014280435",
+    "bc": "6287014280435",
+    "name": "عصير قها سعودي صغير",
+    "unit": "180 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://images.matjrah.online/1510/image/catalog/1665385241-74CUu1592924323-550x550.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287014280466",
+    "bc": "6287014280466",
+    "name": "تارو نكتار مانجو",
+    "unit": "180 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/d8ade63d-8c9a-4581-958f-681a265f4e8e-1000x1000-6Ru67kPL8rRRaKWNDyMxqS98gS7TtKlzzHB00RMj.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287042953288",
+    "bc": "6287042953288",
+    "name": "جيمي بيري توت",
+    "unit": "240 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69e89ff77d31abdd1de505b1.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvXnEg/cadb6743-5d15-4328-9380-dff4822f3269-452.23880597015x1000-D5A7cfwc5q6O5FOKeDPG0weog73AKQZGcn9QRfjN.jpg"
+    ]
+  },
+  {
+    "id": "x6287042955008",
+    "bc": "6287042955008",
+    "name": "جيمي مشروب بينك ليمونيد",
+    "unit": "240 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/15846e6c-2a80-4fd6-96d4-533b0af75b5d",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287042955022",
+    "bc": "6287042955022",
+    "name": "ريتا سكتلز علبة",
+    "unit": "240 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/4f3b66f7-88f8-41e0-bf07-aa523f8ac46c-995.03722084367x1000-1vbYhqCexgxfK0t82zQNpIBRM4Kd09ak71qh1P6D.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/QdydVV/products/JwiQS7mzCwRCpdjQ9a6ggK4KpSva8czkpQXh8czj.png",
+      "https://cdn.salla.sa/QdBRRa/13gV6qngPevA8o1a6RB9pi0mJH4U5SQf9BgHBTT0.jpg"
+    ]
+  },
+  {
+    "id": "x6287042955848",
+    "bc": "6287042955848",
+    "name": "جيمي ليمون لايت",
+    "unit": "240 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/3a29f4e9-11d0-49ab-af57-2071ce78e908/e3a7ecb6-36b1-41c5-9033-a944108d78df.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287042956371",
+    "bc": "6287042956371",
+    "name": "ريتا جيمي برتقال",
+    "unit": "240 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/138d5d56-64fb-4529-91de-b7f661c2f0cb-1000x1000-fr0Z0wIcMVomgoTZcBY0DNpmZPXdJoBJy2DT93rH.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/1eac57d7-d545-4108-a621-4fc288eab8fa-1000x1000-KFPYNuSM6TuQVv3NG96BGolTftCZjwObJXXHLXAN.jpg"
+    ]
+  },
+  {
+    "id": "x7427306964653",
+    "bc": "7427306964653",
+    "name": "سن بلس عصير برتقال بدون سكر",
+    "unit": "200 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/ABKxd/ZXqD8FsGnEMv8W6OeejtcXC3e5Nad2UcYw5SnHlp.png",
+    "fallback_urls": [
+      "https://biofood.sa/cdn/shop/files/m_2000_6_31df652c-cdb8-4c90-a069-f730bbee83e4.jpg?v=1776361309&width=720"
+    ]
+  },
+  {
+    "id": "x8681845444444",
+    "bc": "8681845444444",
+    "name": "مشروب اليوسفي كلاسيك",
+    "unit": "250 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/33b58a1e-b476-4e4a-849c-e0486410f4bf-1000x1000-sI2qwlqjKwphHr3oWdkQet7sJYaK6EFeGd7Uz2ZU.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/U57fopog0St1axiKu6xrPNIwg3njduiu0DVG8nwU.jpg"
+    ]
+  },
+  {
+    "id": "x87295627",
+    "bc": "87295627",
+    "name": "شراب بوني موز",
+    "unit": "250 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/xPdma/6d035d05-1474-4741-826d-9b1c86b6fa22-1000x1000-rWjHJdMalNTpTcEQ0qNdTy3h6k4rkAzgp7vcYm1k.png",
+    "fallback_urls": [
+      "https://media.mapp.sa/423760/1610545630_BONNY.jpg",
+      "https://images.matjrah.online/1510/image/catalog/productimage/3189ebdbdf94b38f1aae590dc604a0f7283-550x550.jpg"
+    ]
+  },
+  {
+    "id": "x9008700152648",
+    "bc": "9008700152648",
+    "name": "راوخ خوخ زجاج",
+    "unit": "250 مل",
+    "rk": 48,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/Ld2ohfrvJK61lft44BllF0gJbEyQI5Rb0400lS1H.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281034016425",
+    "bc": "6281034016425",
+    "name": "راني مانجو",
+    "unit": "1.4 لتر",
+    "rk": 47,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/b3625339-6565-4355-a26e-b18ff0c14e14-1000x1000-xMSjr43I5TU7qMm5WD8e23QFwqMbDUOnJXGbvAxD.png",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/6937f40cfd54198ff38a6031.png",
+      "https://cdn.salla.sa/onBjjB/ALp6rG8CAfL5HE0EDiMEpX6v2rs09UFY07MUCRds.png",
+      "https://cdn.salla.sa/jROPm/7AARl1jlurfQioeigvgG3MSLu3kdYGdyzQgeFVvk.jpg"
+    ]
+  },
+  {
+    "id": "x6281034917388",
+    "bc": "6281034917388",
+    "name": "راني مانجو حبيبات بلاستيك",
+    "unit": "1 لتر",
+    "rk": 47,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69d75e08d639abbc81d13ba8.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/QdBRRa/8c605d60-6f12-403d-b622-51da072f6688-1000x1000-XWiHmhilCfOnXOOkcWo3rxGIAEvuRvUd3bcCrg9J.jpg"
+    ]
+  },
+  {
+    "id": "x5010543200466",
+    "bc": "5010543200466",
+    "name": "شراب توت كريستال",
+    "unit": "725 مل",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/VqPwee/f3a64ccb-8acb-4422-a59e-81d4810a7808-1000x1000-r8FKpIBe1F9iayzPLcsHUJhXPbeq1HeW4UvOWjCH.webp",
+    "fallback_urls": [
+      "https://mudha.net/wp-content/uploads/2024/08/QEGL2nkMQ452dmekQjwj9uNPgRHqjCvTRYEqFhCO-1.webp",
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/09926029-6c23-459b-a8cc-b6ea01330575/105afa50-21e4-4666-9ffa-f9b429310a77.png"
+    ]
+  },
+  {
+    "id": "x5411188115366",
+    "bc": "5411188115366",
+    "name": "البرو مشروب حليب الشوفان",
+    "unit": "1 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": true,
+    "primary_url": "https://careem-catalog-media.media.careem.com/catalogs/0c88888364bd29edaceb95e671cb244d.jpg",
+    "fallback_urls": [
+      "https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/81a7aa1a-9c95-410e-9721-a573de848963.jpg"
+    ]
+  },
+  {
+    "id": "x6221004018301",
+    "bc": "6221004018301",
+    "name": "تانج برتقال دايت",
+    "unit": "1.5 كجم",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://f.nooncdn.com/p/b9d37f9193de5823a0dc3c4700ef5ebc%7Cpzsku/Z843ED254502EF45BBF2EZ/45/1769522352/eb271be7-44e3-4e42-93fe-74abb615a6e8.jpg?width=940",
+    "fallback_urls": [
+      "https://images.matjrah.online/1510/image/cache/catalog/productimage/2026/11/26/img_6b08048129acf-500x500.jpg"
+    ]
+  },
+  {
+    "id": "x6223000811139",
+    "bc": "6223000811139",
+    "name": "وادي النحل مشروب الزنجبيل",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68dced9b18028f95d0bbeaac.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/eQVY/6ef0a565-8dcc-4aca-a3f5-ec78e3c49a7f-1000x1000-zxQSNRXoLjLKMeJ9cIt3oHKgRioFshmzcaCQBGVm.png",
+      "https://cdn.salla.sa/RPbby/de4e6445-1f60-440a-8833-c2f6d9f2b521-1000x1000-uBJe0Z7Lk8edGKT3W9cA75phSIcd7pgKL1wrkZdW.jpg"
+    ]
+  },
+  {
+    "id": "x6251916000026",
+    "bc": "6251916000026",
+    "name": "فريشكو شراب تفاح",
+    "unit": "210 مل",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/8f69c530-5ef7-4fb3-9818-b6e9078616bc/573cb8df-9b17-405f-837f-6fd7d34c483f.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6271002203018",
+    "bc": "6271002203018",
+    "name": "كددي عصير برتقال",
+    "unit": "1 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/689dfcd58fefcf4041da1e8e.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6271002203117",
+    "bc": "6271002203117",
+    "name": "كددي عصير أناناس",
+    "unit": "1 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ad4bfd930fa8afde45756b0.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://alghoneim.com/Content/Images/20240817100531868_1801677.jpg",
+      "https://images.matjrah.online/1510/image/cache/catalog/productimage/2026/08/19/img_6a856e675c06d-550x550h.jpeg"
+    ]
+  },
+  {
+    "id": "x6271002203513",
+    "bc": "6271002203513",
+    "name": "كددي مانجو",
+    "unit": "1 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/689dfd388fefcf4041da6d5c.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/UFtFuFO4z37uFTAWZCQsc2Zcytqz9bjgMSa4ddXV.jpg"
+    ]
+  },
+  {
+    "id": "x6271002203810",
+    "bc": "6271002203810",
+    "name": "كددي عصير تفاح",
+    "unit": "1 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/689dffcf8fefcf4041dc691d.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://img.ananinja.com/media/bra-public-files/services-admin/files/f55518f1-80f5-41e8-b54c-6204518151f1",
+      "https://cdn.salla.sa/AzAbWD/YbeEt0DFhNRcPr8AANTYptfgT72PRHzu87xB8zwv.jpg",
+      "https://images.todoorstep.com/product/3038995/Ar.jpg?t=1787572842"
+    ]
+  },
+  {
+    "id": "x6271002203919",
+    "bc": "6271002203919",
+    "name": "كددي عصير عنب أحمر",
+    "unit": "1 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/692c2ccd63bb6b1d0b96c015.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/bcf3226e-611b-400e-aa22-0972105d7940.webp",
+      "https://cdn.salla.sa/AzAbWD/nflcKg33rslZ3qSNFhOOF4fWANa2IMm40j7qlGak.jpg"
+    ]
+  },
+  {
+    "id": "x6271002205852",
+    "bc": "6271002205852",
+    "name": "كددي الكويتي نكتار الأناناس",
+    "unit": "1 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://shofankom.com/wp-content/uploads/2026/10/kdd-pineapple-nectar-1l-store-1024.jpg",
+    "fallback_urls": [
+      "https://img.ananinja.com/media/bra-public-files/services-admin/files/300bec56-3aec-4bb0-b3c4-2b6b50e65098",
+      "https://cdn.salla.sa/ydoxvD/a696ae95-6edd-4a56-8010-eca543efdf42-1000x1000-wN4iiWH5xM9yXTC43RI8jKzJz503kyWpf6xGWkzC.png"
+    ]
+  },
+  {
+    "id": "x6271002205982",
+    "bc": "6271002205982",
+    "name": "الكويتي نكتار برتقال وعنب",
+    "unit": "1 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://furdtk.com/web/image/product.template/220850/image_1024?unique=f33caea",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onBjjB/6wmTYtLCgxwz8Ni94UIQ5C9273NJhwQd26jnThVS.jpg"
+    ]
+  },
+  {
+    "id": "x6271014002197",
+    "bc": "6271014002197",
+    "name": "سانكيست نكتار البرتقال",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/7418521b-0e68-4f79-97fe-04b9d3ff7da9/d8cc71a8-d4f0-4533-b333-b3c7ac4572fa.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281012046109",
+    "bc": "6281012046109",
+    "name": "سن كويك ليمون",
+    "unit": "700 مل",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/UWUu9tvSwkDqmXjzINscxvBo2EjtYDsJCanEVRpl.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/NNKNq/be07c4e2-7dbc-4b29-8550-ae3958f2d15a-1000x991.42040038132-znqDafNNXFrAtZFvjiiort3a5hop9iduh23oCmg6.png"
+    ]
+  },
+  {
+    "id": "x6281012046116",
+    "bc": "6281012046116",
+    "name": "سن كويك مانجو",
+    "unit": "700 مل",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68556ba5970b3561ec677433.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/09926029-6c23-459b-a8cc-b6ea01330575/dd97ce74-0b4a-498c-9e29-0e62cc848bc6.png"
+    ]
+  },
+  {
+    "id": "x6281012046130",
+    "bc": "6281012046130",
+    "name": "سن كويك توت مشكل",
+    "unit": "700 مل",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68e3e1c8e739c0da7348fac4.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/WM8LAENblfAHhtkGOSJ8tTy8Qe12DuaWimvu0UDC.jpg"
+    ]
+  },
+  {
+    "id": "x6281034900090",
+    "bc": "6281034900090",
+    "name": "راني برتقال",
+    "unit": "1.4 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ac66a0c5de77c116113ff3a.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/b68315e0-f288-4909-ae70-71120ae6d3ae-1000x1000-EwVNkSh8z14G1JiaJhN45t30oqv40sh9qnUsax9A.png",
+      "https://cdn.salla.sa/BErKw/0bb7d8ae-bcbf-4289-a920-8f24007c318e-1000x1000-LqdJ3FsD1U6Jl8zLzo4NGKDQDN1XQee9COPRCXKh.jpg"
+    ]
+  },
+  {
+    "id": "x6281034900106",
+    "bc": "6281034900106",
+    "name": "راني أناناس",
+    "unit": "1.4 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/0acfcaa1-8664-44df-b195-9980a7f207b8-1000x1000-klNmfrvMX81yUB67Ob8PASCZTrbXnBdooqH8t4c1.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/BErKw/c63fe021-30b8-4b65-aa60-8b4b20b666cf-1000x1000-SBzSvSqZehQ97OCR4q6dpeMVdpYdx6BVo5Dv88Tz.png"
+    ]
+  },
+  {
+    "id": "x6281034904036",
+    "bc": "6281034904036",
+    "name": "راني جوافة",
+    "unit": "1.4 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bbe2d5758be5c484b4ab.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/100130850/Ar.jpg?t=1787573756",
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/3a3b6b8f-fcb5-45e3-9a9c-59dc20b95d45/0e102f31-e55b-4fa5-b74f-dad9d1228417.jpg"
+    ]
+  },
+  {
+    "id": "x6281034913953",
+    "bc": "6281034913953",
+    "name": "راني رمان 1.4 لتر",
+    "unit": "1.4 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/fff6037c-2059-4626-b6a6-e415d7df9836-1000x1000-TmmnJuvLPb5WDYf9RfFWySvxizvZmWTteOEVVxcN.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/743c33a2-56c1-456f-9a9b-03f9eca1d4ad-1000x1000-OCpxNVNcpSMzbwzw6HnbcARBSYkJShrIEatnNKKY.png"
+    ]
+  },
+  {
+    "id": "x6281034916183",
+    "bc": "6281034916183",
+    "name": "راني حبيبات علبة أناناس وجوز الهند",
+    "unit": "235 مل",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/wpzly/4e65bd76-54f3-492c-8aa0-9c51b5fb32be-903.52504638219x1000-GNSQvQstXvA9lnxVPyNz5nIdJDSaWCLSqfikr1RT.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/QdBRRa/PQw2MVUuRBXEeiBH7ClJUBkkizu91ptYnkXS0jOE.jpg"
+    ]
+  },
+  {
+    "id": "x6281034916206",
+    "bc": "6281034916206",
+    "name": "راني حبيبات مانجو",
+    "unit": "1 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/9b5e6637-e1c5-460f-b554-9cec760bc200-342.66886326194x500-3skK2P0IK4c6bdkU99eaJ5L6EJl0xMDVMQBSrJlD.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281034916824",
+    "bc": "6281034916824",
+    "name": "راني حبيبات ليموناضة وردية",
+    "unit": "235 جم",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/d91b1473-2894-4019-994e-4d9a0e47a356-1000x1000-my7snqNHY7bDOeoenLRUX6OH5EJUIFHNZ1R3wlM6.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/Ga0fvzqK9bPFf3C0g3nB6SXKt4nHIgwfStaB7NAb.png",
+      "https://cdn.salla.sa/jROPm/a2c490dd-6d24-4a32-a24f-ab3061ef7c3b-750x1000-J8mO4CKoNQOy4Oex28xwVmF68uHkN72HfD5mJR2s.jpg"
+    ]
+  },
+  {
+    "id": "x6281034917395",
+    "bc": "6281034917395",
+    "name": "راني خوخ حبيبات بلاستيك",
+    "unit": "1 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvXnEg/940246b5-cf85-479f-b649-a881a25c35b2-1000x1000-q26A48JqJERtQ0Y3Ind3H8Lniax9hklsM9AQaV81.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281057018383",
+    "bc": "6281057018383",
+    "name": "عصير التوت البري",
+    "unit": "1.3 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.mafrservices.com/pim-content/SAU/media/product/769918/1791894600/769918_main.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/Ubv0SBjNhuovfXz2zZFVvZqazvmczPPI152jSr6P.jpg"
+    ]
+  },
+  {
+    "id": "x6281058250249",
+    "bc": "6281058250249",
+    "name": "السي ليمون",
+    "unit": "185 مل",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/hksD3BVRCUPcIcYbBxjtZchwr7JvKsT0Heu1E65R.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvXnEg/c601ea3d-f780-4184-80e3-cdbf54e1ba58-1000x1000-9T8A5bYrVtfvUW2MDY335i8T7swdEw2lrP1fsZfj.jpg",
+      "https://cdn.salla.sa/BErKw/97ceca5c-3897-4e81-9558-a03c44cdb603-1000x649.94425863991-uoRpw5kyJN8yzVhTKAaBW9W6ixTeeqSGuBB6gcnt.jpg"
+    ]
+  },
+  {
+    "id": "x6281060103618",
+    "bc": "6281060103618",
+    "name": "سيزر مانجو",
+    "unit": "1 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/xPdma/Db3SSO4XaLJKjKHARIBeNL8Z9TWz0pAYYLNj2fEV.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281060103656",
+    "bc": "6281060103656",
+    "name": "سيزر مشكل",
+    "unit": "1 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/xPdma/82EqcSoHS0TL6iEQII4l6RbuWtdYDVY6Leyk6KVR.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281060268218",
+    "bc": "6281060268218",
+    "name": "كادية ليمون زنجبيل",
+    "unit": "300 مل",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6981ec7635d73899719e22eb.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/156dde2a-35cc-4142-8776-0fe88ccfdb88-1000x1000-HSTWCrim80Q2EH7sfDY9EcV6GDSXroStCuiJVwPb.jpg",
+      "https://cdn.salla.sa/BrBYGy/f531651a-21a1-404b-a561-a177095c3fec-1000x1000-U0geTtWOs1pUGRX14QfNjQSrv0EivojrPmW3mNdO.jpg"
+    ]
+  },
+  {
+    "id": "x6281060903232",
+    "bc": "6281060903232",
+    "name": "سيزر عصير فواكه مشكل",
+    "unit": "1 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/691d21b5a702bc98f44d22a0.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/263f3f69-e9a0-4f5c-8ae8-8d4cf9e976e9-1000x714.28571428571-CkCrxiIaZrryHkeGkQjHdWueZUZcLNrc1myNXnXe.jpg"
+    ]
+  },
+  {
+    "id": "x6281060903287",
+    "bc": "6281060903287",
+    "name": "سيزر عصير مانجو وفواكه مشكلة",
+    "unit": "1 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68af2f7dc97953c774629af7.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/dc6a1ca6-3727-4d74-9b2a-1f30627f951c-1000x714.28571428571-LOg54q1Oe4pjk8NP7Tr4WwcDatJrsm5PGTl8rurY.jpg"
+    ]
+  },
+  {
+    "id": "x6281063881230",
+    "bc": "6281063881230",
+    "name": "فرشلي عصير ليمون",
+    "unit": "946 مل",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6abff3205751ce1abdade5bb.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/170885bf-9111-403b-97cf-312db7202c31-531.20849933599x1000-3DeOVIG0BNI1OSk1kkS9yaONdXPIW106CBjgfcv6.png",
+      "https://cdn.salla.sa/jROPm/9FGOtoAH7Y2bnzLMCXPBmthm8mnhZloolhu4mBS7.jpg"
+    ]
+  },
+  {
+    "id": "x6281063882633",
+    "bc": "6281063882633",
+    "name": "فرشلي عصير ليمون",
+    "unit": "443 مل",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/afaf1cd3-4cc1-4d0e-827a-17da5c922ad7-1000x1000-25zVz1qrbTRD1R6CLmvP23R8Zx0ISUAsIjSzq5Zt.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/22lIkkPs6ptgb2bdvIB9fMUNc6ZIsxCRVKliI5Re.png",
+      "https://cdn.salla.sa/dPKDdg/02d561cd-680f-4ed0-bc45-5dc882cbcdff-672x1000-ZTrgCAyLIJMeF1NIYitw8vLdYpsTIuWObNYPDpOu.jpg",
+      "https://cdn.salla.sa/qQqpAm/3846df2d-1573-4902-8ada-359328c9ba59-1000x996.66295884316-yY5Xi3L0hwElNgFJ2fDDG17zjZxP9fNQRaDXq0Bw.png"
+    ]
+  },
+  {
+    "id": "x6281100320012",
+    "bc": "6281100320012",
+    "name": "شراب مركز تونو",
+    "unit": "710 جم",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/0907c914-5816-4314-99fb-25bae65a2ea6-333.52941176471x500-RVX8cgmfYF1LWFWpwr7JPV6rYPG3gML3V2SMiGpr.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100390398",
+    "bc": "6281100390398",
+    "name": "الري ليمون",
+    "unit": "190 مل",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/1606708c-901a-46d1-9441-63f65492aa8a-1000x1000-neQ1aHgymCET8EvAXpuh3ocTk3PDMx868AZedeLY.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100514428",
+    "bc": "6281100514428",
+    "name": "أورجينال عصير أناناس",
+    "unit": "1.4 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68556b30970b3561ec674f23.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/3a3b6b8f-fcb5-45e3-9a9c-59dc20b95d45/34dfd989-2482-46ff-826d-5e65e034a6b8.jpg"
+    ]
+  },
+  {
+    "id": "x6281100515531",
+    "bc": "6281100515531",
+    "name": "أورجينال عصير تفاح",
+    "unit": "400 مل",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/695a596182ccd9b810d44d5d.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100515548",
+    "bc": "6281100515548",
+    "name": "أورجينال عصير أناناس",
+    "unit": "400 مل",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/qQqpAm/07bdd4f6-3b10-42a7-b6ee-890846a3888b-1000x1000-BWUfiFECcr6OJ7gsOzbO3PEoYdJVoZETQ8hEzqYd.jpg",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/3a29f4e9-11d0-49ab-af57-2071ce78e908/f4d2b0c3-792e-4bcb-82fb-2fb630352221.jpg"
+    ]
+  },
+  {
+    "id": "x6281100519614",
+    "bc": "6281100519614",
+    "name": "أورجينال عصير تفاح بدون سكر",
+    "unit": "1.4 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/Banmaly/6281100519614_1.png",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/6866a93351a43e92058a14e0.png?width=1440&quality=75&webp=true",
+      "https://images.todoorstep.com/product/100210693/Ar.jpg?t=1787574343"
+    ]
+  },
+  {
+    "id": "x6281102642082",
+    "bc": "6281102642082",
+    "name": "هايل عصير برتقال بودرة",
+    "unit": "2.2 كجم",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.files.salla.network/products/1885578355/c9638639-9417-4340-b5fd-134740c11e6d-original.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281112002715",
+    "bc": "6281112002715",
+    "name": "مشروب رمان وادي النحل",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/RrKRy/cc293c25-274a-401c-8211-17dc1bedeee8-1000x1000-E1Vnog4AD7StTaI0IuBN1z3LEob5Dj4JSSGiR8iR.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onqKZz/bykF1p3QFNFQGZhiWPZoeiL5tZjQ3EqPwN7rUogq.jpg",
+      "https://cdn.salla.sa/ABKxd/HcQGzYPBNaW1E86rhRhx459aRVddC3jobkw74xnk.png"
+    ]
+  },
+  {
+    "id": "x6281112152137",
+    "bc": "6281112152137",
+    "name": "مشروب الكمون",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/fQTOAIrVt2GeYZOAMF5x8J8KjfAbo8QC9MZ8cokQ.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/bqmn/bYnzIwURo3Bvzb3KAmLTAkkQFhUBWiOoQDw9HCyo.jpg"
+    ]
+  },
+  {
+    "id": "x6281112152144",
+    "bc": "6281112152144",
+    "name": "مشروب الزعتر",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/RrKRy/e88f6289-191b-47da-a23f-8f83930dbebf-1000x1000-1kZKqlv9bTJtEdXkHAKpIpLyJug6nTnQD30agJdg.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/HvC64T2nVZTCOGkqDMtMWmUAUXcjVpsBphkOrb1B.jpg",
+      "https://cdn.salla.sa/onqKZz/1e75edd7-e237-40b0-a5c6-7340f9b3d4de-750x1000-ZbDWafdgCKMBFACdUUMf3o8Kak4kooMnl9sRltph.jpg",
+      "https://cdn.salla.sa/ABKxd/UhUxvTkeeLMV6Lpl8KemKBrIkqWYgvIdDZAqE0Ww.png"
+    ]
+  },
+  {
+    "id": "x6285572000953",
+    "bc": "6285572000953",
+    "name": "ريتا توت",
+    "unit": "185 مل",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/6dd3a9b2-d44f-4533-b3f0-4ae5e66dc832-1000x1000-ppKteOWY02MN20Og0qvbl2La0nFNlZbKLMp4eZMz.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/P78sqaSUa5unGRhoLTfoK2PNnYj2Jj8bCGiEkgZk.png"
+    ]
+  },
+  {
+    "id": "x6287042953219",
+    "bc": "6287042953219",
+    "name": "ريتا رد بدون سكر",
+    "unit": "185 مل",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvXnEg/acd60018-b39e-4585-a31f-3997aa9c3be2-1000x1000-yIMTyHflnMoYwjh44jgQkC8FnCYNMC3y39icrMYE.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/QdBRRa/LTQKQIaxRzSV84U1OCIAkiRQaTnbRHnXEp0LJHZ9.jpg"
+    ]
+  },
+  {
+    "id": "x6287042955718",
+    "bc": "6287042955718",
+    "name": "ريتا أزرق",
+    "unit": "185 مل",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ae1b12da97f8a615ad7c1cb.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/3a29f4e9-11d0-49ab-af57-2071ce78e908/eb96c1e4-09ec-44a0-b614-b978c73918f3.jpg"
+    ]
+  },
+  {
+    "id": "x7622201128456",
+    "bc": "7622201128456",
+    "name": "تانج برتقال علبة مربع",
+    "unit": "2 كجم",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/RJEyWtQoDxn84Uk7RybATBuMajDcr9xOrYzGIliY.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/0fd3d581-ec5d-4efa-88d6-408d4c90b618-667.05882352941x1000-Qn8itFOGZeCaEXNadH5eOBnC6VUmNA86UFQajXRD.jpg",
+      "https://shuyukhcoffee.com/image/cache/wp/gj/easyphoto/1129/7622201128456-1-1000x1000.webp"
+    ]
+  },
+  {
+    "id": "x7622201128548",
+    "bc": "7622201128548",
+    "name": "تانج ليمون",
+    "unit": "2 كجم",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvlWQP/9f5712b4-894f-4c4f-91bc-06766b117b69-1000x1000-ASYjBfOLn4HK5VvT2aMpq23KHlqIorUAlrBIAtSl.jpg",
+    "fallback_urls": [
+      "https://img.ananinja.com/media/ninja-catalog-42/item_pics/7622201128548/7622201128548_2.png",
+      "https://cdn.salla.sa/dPKDdg/0549a10c-d455-4127-91c1-434729f04ebd-667.05882352941x1000-uuDxeI2km4LeaBXDSHIglHWI8VSSwbWtdhAZIYwG.jpg",
+      "https://images.todoorstep.com/product/100203926/Ar.jpg?t=1787574338"
+    ]
+  },
+  {
+    "id": "x7622202360497",
+    "bc": "7622202360497",
+    "name": "تانج برتقال قليل السكر علبة",
+    "unit": "1.5 كجم",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://f.bflcdn.com/t_mpm/f_auto,q_auto/products/26/9/7622202360497_1.JPG",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/208151836/Ar.jpg?t=1787577310"
+    ]
+  },
+  {
+    "id": "x7622210967602",
+    "bc": "7622210967602",
+    "name": "تانج برتقال",
+    "unit": "2 كجم",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/1d836e6a-4ad7-43ac-9093-9f240d429a3a.jpeg",
+    "fallback_urls": [
+      "https://pinoyhyper.com/cdn/shop/files/tang-orange-instant-powdered-drink-2kg-pinoyhyper-1.png?v=1738878002"
+    ]
+  },
+  {
+    "id": "x7622300473723",
+    "bc": "7622300473723",
+    "name": "تانج مانجو زجاج",
+    "unit": "750 جم",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/edc45afa-112c-40b8-b6e5-4c9677f9b0ad-1000x1000-TuXQUKAMlH1nsbuC0xdm6hoRKIcB2PfVLtMRjkP5.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/5fe95286-0662-4f04-a238-f1e18f37147c-667.05882352941x1000-UjDQlwU6q4RTahwnEtVuCEsAvBE29nGoLL4zQI2S.jpg",
+      "https://mudha.net/wp-content/uploads/2024/08/31.jpg"
+    ]
+  },
+  {
+    "id": "x800100300112",
+    "bc": "800100300112",
+    "name": "مشروب النعناع البري",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/RrKRy/254ca307-5dc2-40dd-894d-4aecef2ee4a3-1000x1000-MUTyPsQwvIVeMZ0fJkeGB9FvnICZ0ZES02WpnXz1.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/NNKNq/d742a2e3-4e45-4ce9-83c9-128707357c20-1000x787.41168914579-OD4JU1HlpcKRcYGFyH8jQ2gES4CXfBQB9qeKUB4U.png"
+    ]
+  },
+  {
+    "id": "x8005533052696",
+    "bc": "8005533052696",
+    "name": "شراب ايطالي ترينكيتو",
+    "unit": "70 مل",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68c3c57e7062ae1a9d27a765.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/616befee-796e-4021-829e-d2ba51e9a5dc-963.96396396396x1000-hWbAGjVuxt1EjkCVOkGwEuppM6CnVlBQiACwmASW.webp",
+      "https://cdn.salla.sa/zvXnEg/ebb293a8-7b4e-4b6d-9369-36da8df9e2ae-500x500-ihSCxMJIPhIIuojzzLYggtEcT5CUKJWDPO3jmDwK.jpg"
+    ]
+  },
+  {
+    "id": "x90020049",
+    "bc": "90020049",
+    "name": "راوخ تفاح زجاج",
+    "unit": "900 مل",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://images.todoorstep.com/product/3111245/Ar.jpg?t=1793862846",
+    "fallback_urls": [
+      "https://alghoneim.com/Content/Images/20210227104029553_1801034.jpg"
+    ]
+  },
+  {
+    "id": "x90020056",
+    "bc": "90020056",
+    "name": "راوخ عنب أحمر",
+    "unit": "900 مل",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69fa5df149e38ea9aacd56f1.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://images.matjrah.online/1510/image/cache/catalog/productimage/3073a62f3090de3f88d5a84a9137c16a6ac-550x550.jpg"
+    ]
+  },
+  {
+    "id": "x9008700120364",
+    "bc": "9008700120364",
+    "name": "راوخ خوخ زجاج",
+    "unit": "1 لتر",
+    "rk": 40,
+    "sub": "juice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/695f557d0c3350e2ec781cf0.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281057016440",
+    "bc": "6281057016440",
+    "name": "نادك عصير مانجو بلو",
+    "unit": "185 مل",
+    "rk": 25,
+    "sub": "",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/B7lIYAuX3UHyqEED74HwOXQgFlZHyQ5uOZJ84xdz.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/1960880e-d76e-49dc-8767-8b7a102b64bb-500x500-NJe6GfAMa8zKfpmXFqNhA0zL92ZdAX0L1Yu3f7YB.png",
+      "https://cdn.salla.sa/zvXnEg/7f82a33d-d32e-4356-bbb8-e26345e9decc-500x500-HlmfdvOQrlmRLRwhuWGz4uk6u6wmF9WE4YKiKKAk.jpg"
+    ]
+  },
+  {
+    "id": "x6271002205159",
+    "bc": "6271002205159",
+    "name": "كددي عصير مانجو",
+    "unit": "125 مل",
+    "rk": 15,
+    "sub": "",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ad4bff230fa8afde4575af0.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/3W93oxD1lwKV1ueQK58LGgMpC5eSGRVHrO4NzpRs.png",
+      "https://images.todoorstep.com/product/3374865/Ar.jpg?t=1783338060",
+      "https://img.ananinja.com/media/bra-public-files/services-admin/files/6ce0674e-9c84-4bcb-bba9-7faec4905c1a"
+    ]
+  },
+  {
+    "id": "x6271002203612",
+    "bc": "6271002203612",
+    "name": "كددي عصير كركديه مشكل",
+    "unit": "1 لتر",
+    "rk": 0,
+    "sub": "",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/b6f931d4-ca56-4014-aa62-ded00fc5e511-1000x1000-5eHvxW9CwZUD0eVpOZM2RvgpgrrE94DSkN1LBF2u.webp",
+    "fallback_urls": [
+      "https://images.matjrah.online/1510/image/cache/catalog/productimage/2026/08/19/img_6a856f03632f8-550x550h.jpeg"
+    ]
+  },
+  {
+    "id": "x8964000122006",
+    "bc": "8964000122006",
+    "name": "روح افزا",
+    "unit": "800 مل",
+    "rk": 0,
+    "sub": "",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/15cba54f-1f76-4e47-8e5e-7e0a1af322cd-1000x1000-oOXgf3C3FwfT8aiHh1YQ1tLd0knw9aYW1t31xw3a.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/QdydVV/0204b3ad-45f0-47ae-bfc2-d58174e1b668-1000x1000-LvxUMolpaDtDGpH0QbR78TPxMiIDrzBylz9nFdtE.png",
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/a0248980-74dc-4e3a-ac92-bb4c7bf6f589/0ebea011-d02d-4afa-8a92-b597073b8242.jpg",
+      "https://cdn.salla.sa/dPKDdg/50c02422-5a8c-4406-b719-8579cdd1ee9b-500x500-jQfKbnocXqOaTnBVRLjr02ANy5LauUhgEetzr9a6.jpg"
+    ]
+  }
+]

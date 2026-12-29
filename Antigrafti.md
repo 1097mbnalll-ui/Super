@@ -1,12 +1,13 @@
-# Antigrafti — خطة وروابط الصور الحقيقية للمنتجات (`dairy` + `cheese` + `drinks`)
+# Antigrafti — خطة وروابط الصور الحقيقية للمنتجات (`dairy` + `cheese` + `drinks` + `juice`)
 
 - **المستودع:** `1097mbnalll-ui/Super`
 - **الفرع:** `ag/dairy-50-images` (لم يُدمج في `main` أو `gh-pages` انتظاراً لأمر المالك «نزّله»)
 - **حالة الصور المولّدة السابقة:** **تم حذف جميع الـ 12 صورة المولّدة بالذكاء الاصطناعي بالكامل** واسترجاع `data.json` لنسخة `origin/main` الأصلية.
-- **إجمالي المنتجات الجاهزة بروابط صور حقيقية مطابقة بالباركود:** **405 منتجاً** عبر أعلى ثلاثة أقسام مبيعاً:
+- **إجمالي المنتجات الجاهزة بروابط صور حقيقية مطابقة بالباركود:** **605 منتجاً** عبر أعلى أربعة أقسام مبيعاً:
   - **قسم الألبان والبيض (`dairy`):** **160 منتجاً** (**59.7%** من أصل 268 منتجاً بلا صورة؛ المتبقي 108 أغلبها أصناف محلية أو باركودات داخلية).
   - **قسم الأجبان (`cheese`):** **79 منتجاً** (**67.5%** من أصل 117 منتجاً بلا صورة؛ المتبقي 38 تشمل أصنافاً محلية مثل الريع والعتش ومروج وكاكوفطيرة و5 أصناف بها تعارض بيانات موثّقة أدناه).
   - **قسم المشروبات والمياه (`drinks`):** **166 منتجاً** (**58.2%** من أصل 285 منتجاً بلا صورة؛ المتبقي 119 تشمل 22 صنفاً مصنّفاً بالخطأ داخل القسم من أدوات وحلويات وشاي جاف + تعارضي بيانات موثّقين أدناه + أصناف محلية/محدودة الفهرسة).
+  - **قسم العصائر (`juice`):** **200 منتجاً** (**66.7%** من إجمالي 300 منتج بلا صورة، و**72.5%** من أصل 276 مشروباً فعلياً بعد استبعاد **24 صنفاً مصنّفاً بالخطأ** من جوارب وعناية شخصية وأدوات ومعلبات موثّقة أدناه).
 - **تاريخ التحديث:** 2026-12-29
 
 ---
@@ -17,7 +18,7 @@
 2. **التدقيق البصري الإجباري قبل ربط أي صورة في `data.json`:**
    - مطابقة **اسم الشركة/العلامة التجارية**.
    - مطابقة **الوزن / الحجم / العدد** (جم، كجم، مل، لتر، طبق 30 حبة، عدد الشرائح أو المثلثات/المربعات).
-   - مطابقة **النكهة ومستوى الدسم أو السكر** (كامل/قليل/خالي الدسم، عادي/دايت/زيرو سكر، موهيتو، توت، حمضيات، شعير...).
+   - مطابقة **النكهة ومستوى الدسم أو السكر** (كامل/قليل/خالي الدسم، عادي/دايت/زيرو سكر، بدون سكر مضاف، موهيتو، توت، حمضيات، شعير، حبيبات...).
    - التأكد أنها **صورة حبة واحدة** وليست كرتوناً أو عرض شدّة (إلا لو المنتج نفسه شدّة/ربطة مثل ربطة المراعي خالي اللاكتوز 4×1 لتر، أو شدّة المراعي شيدر 6×113 جم، أو عرض كرافت 2×870 جم، أو كرتون مياه/عبوات محددة بالوحدة).
 3. **فحص الجودة (`STANDARD.md` / `process.py`):**
    - تُرفض الصورة إذا كان بُعد المنتج أقل من `450` بكسل (`MIN_PX = 450`)، أو مظلمة (`lum < 60`)، أو مهزوزة (`sharpness < 150`).
@@ -25,7 +26,7 @@
    - الحفظ بصيغة `p/<id>-std.webp` بمقاس `300×300` `RGBA WEBP` (لا نكتب فوق ملف موجود).
    - حجم المنتج داخل المربع: العرض حتى `84%` والطول حتى `78%`، متوسّط أفقياً ونازل قليلاً عن المنتصف (`BOTTOM = 0.14`).
    - صور الاستوديو (خلفية بيضاء أو شفافة) لا نرفع سطوعها (`gamma = 1.0`) حتى لا تبهت الألوان، مع تباين ولون `1.06` وحدة خفيفة.
-   - **العبوات البيضاء أو الشفافة ذات الحواف الفاتحة** (جالون حليب/لبن، علب زبادي ولبنة وفيتا بيضاء، برطمانات جبن كريمي، عبوات مياه شفافة أو علب بيضاء مثل دايت/مونستر ألترا أبيض) تُحفظ على **خلفية بيضاء نقية** حتى لا يتآكل جسم العبوة، والعبوات الملونة/المعدنية/الشفافة ذات أصل PNG شفاف تُفرّغ خلفيتها.
+   - **العبوات البيضاء أو الشفافة ذات الحواف الفاتحة** (جالون حليب/لبن، علب زبادي ولبنة وفيتا بيضاء، برطمانات جبن كريمي، عبوات مياه شفافة أو علب بيضاء، ومشروبات الحليب النباتي/البروتين البيضاء) تُحفظ على **خلفية بيضاء نقية** حتى لا يتآكل جسم العبوة، والعبوات الملونة/المعدنية/الشفافة ذات أصل PNG شفاف تُفرّغ خلفيتها.
 5. **بعد ربط الصور المعتمدة:** تشغيل `python3 tools/photos/cutouts.py data.json` لتجهيز صور البنرات المقصوصة في `pc/`.
 6. **سياسة النشر:** العمل على فرع خاص `ag/dairy-50-images` فقط، وعدم الدمج في `main` أو `gh-pages` إلا بأمر صريح «نزّله».
 
@@ -35,8 +36,8 @@
 
 في هذه البيئة السحابية، الاتصال المباشر بالمواقع الخارجية محجوب عن الطرفية والمتصفح، بينما البحث بالباركود يعمل. لإكمال التنزيل والتدقيق البصري هنا مباشرة (أو من جهازك):
 
-- **الخيار أ (تشغيل من هنا مباشرة):** فعّل الوصول الخارجي (Turbo mode) أو أضف هذه النطاقات (40 نطاقاً) إلى `allowed_hosts` ثم أخبرني، وسأنزّل الصور الـ 405 وأفحصها بصرياً وحدة بوحدة وأعالجها وأرفعها على الفرع:
-  `alghoneim.com`, `almmedia.almarai.com`, `app-api.storeseco.com`, `assets.wuiltstore.com`, `bf1af2.akinoncloudcdn.com`, `buyzo.co`, `calories-mall.com`, `careem-catalog-media.media.careem.com`, `cdn.files.salla.network`, `cdn.mafrservices.com`, `cdn.moshtare.com`, `cdn.salla.sa`, `d2j6dbq0eux0bg.cloudfront.net`, `durkignexzcpg.cloudfront.net`, `ecombe.nahdionline.com`, `ed0f1e.cdn.akinoncloud.com`, `f.nooncdn.com`, `furdtk.com`, `hungerstation.dhmedia.io`, `images.matjrah.online`, `images.todoorstep.com`, `img.ananinja.com`, `img.fattuta.com`, `img.zid.store`, `maqadhe.com`, `market.hypermousa.com`, `masterpoint.tajer.es`, `mcprod.hyperone.com.eg`, `media.ansargallery.com`, `media.mapp.sa`, `media.zid.store`, `mubarkiah.fra1.cdn.digitaloceanspaces.com`, `mudha.net`, `nada.com.sa`, `storeseco.com`, `wadifatma.com.sa`, `wave-grocery.s3.eu-central-1.amazonaws.com`, `waw.sa`, `www.mumzworld.com`, `www.nadec.com`
+- **الخيار أ (تشغيل من هنا مباشرة):** فعّل الوصول الخارجي (Turbo mode) أو أضف هذه النطاقات (46 نطاقاً) إلى `allowed_hosts` ثم أخبرني، وسأنزّل الصور الـ 605 وأفحصها بصرياً وحدة بوحدة وأعالجها وأرفعها على الفرع:
+  `alghoneim.com`, `almmedia.almarai.com`, `app-api.storeseco.com`, `assets.wuiltstore.com`, `bf1af2.akinoncloudcdn.com`, `biofood.sa`, `buyzo.co`, `calories-mall.com`, `careem-catalog-media.media.careem.com`, `cdn.files.salla.network`, `cdn.mafrservices.com`, `cdn.moshtare.com`, `cdn.salla.sa`, `d2j6dbq0eux0bg.cloudfront.net`, `durkignexzcpg.cloudfront.net`, `ecombe.nahdionline.com`, `ed0f1e.cdn.akinoncloud.com`, `f.bflcdn.com`, `f.nooncdn.com`, `furdtk.com`, `hungerstation.dhmedia.io`, `images.matjrah.online`, `images.todoorstep.com`, `img.ananinja.com`, `img.fattuta.com`, `img.zid.store`, `maqadhe.com`, `market.hypermousa.com`, `masterpoint.tajer.es`, `mcprod.hyperone.com.eg`, `media.ansargallery.com`, `media.mapp.sa`, `media.zid.store`, `mubarkiah.fra1.cdn.digitaloceanspaces.com`, `mudha.net`, `nada.com.sa`, `pinoyhyper.com`, `shofankom.com`, `shuyukhcoffee.com`, `storeseco.com`, `tajerlink.com`, `wadifatma.com.sa`, `wave-grocery.s3.eu-central-1.amazonaws.com`, `waw.sa`, `www.mumzworld.com`, `www.nadec.com`
 - **الخيار ب (تشغيل فوري من جهازك عبر السكربت الجاهز):**
   ```bash
   git checkout ag/dairy-50-images
@@ -45,16 +46,18 @@
   #   tools/photos/raw_dairy_50/review_sheet_*.png
   #   tools/photos/raw_cheese/review_sheet_*.png
   #   tools/photos/raw_drinks/review_sheet_*.png
+  #   tools/photos/raw_juice/review_sheet_*.png
   python3 tools/photos/fetch_dairy_50.py --sources all --apply
   python3 tools/photos/cutouts.py data.json
   ```
-  (ويمكن تشغيل قسم واحد فقط عبر `--sources dairy` أو `--sources cheese` أو `--sources drinks`).
+  (ويمكن تشغيل قسم واحد فقط عبر `--sources dairy` أو `--sources cheese` أو `--sources drinks` أو `--sources juice`).
 
 الملفات الجاهزة على الفرع:
 - `tools/photos/dairy_50_sources.json` — قائمة الـ **160 منتجاً** لقسم الألبان والبيض بروابطها الحقيقية الأساسية والبديلة.
 - `tools/photos/cheese_sources.json` — قائمة الـ **79 منتجاً** لقسم الأجبان بروابطها الحقيقية الأساسية والبديلة.
 - `tools/photos/drinks_sources.json` — قائمة الـ **166 منتجاً** لقسم المشروبات والمياه بروابطها الحقيقية الأساسية والبديلة.
-- `tools/photos/fetch_dairy_50.py` — سكربت التنزيل (يدعم `--sources {dairy,cheese,drinks,all}` والاستئناف التلقائي عبر الكاش) وفحص الجودة وتوليد لوحات المراجعة والمعالجة حسب `STANDARD.md`.
+- `tools/photos/juice_sources.json` — قائمة الـ **200 منتجاً** لقسم العصائر بروابطها الحقيقية الأساسية والبديلة.
+- `tools/photos/fetch_dairy_50.py` — سكربت التنزيل (يدعم `--sources {dairy,cheese,drinks,juice,all}` والاستئناف التلقائي عبر الكاش) وفحص الجودة وتوليد لوحات المراجعة والمعالجة حسب `STANDARD.md`.
 
 ---
 
@@ -484,7 +487,214 @@
 
 ---
 
-## 6) ملاحظات تدقيق بيانات ومنتجات استُبعدت حفاظاً على الدقة
+## 6) قائمة الـ 200 منتجاً الأعلى مبيعاً في قسم العصائر (`juice`)
+
+| # | المعرّف | الباركود | الاسم | الحجم | `rk` | عبوة بيضاء | رابط الصورة الحقيقية الأساسي |
+|---|---|---|---|---|---|---|---|
+| 1 | `x6281007053723` | `6281007053723` | المراعي عصير التوت المشكل | 200 مل | 334 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bc0bd5758be5c484bcc5.jpg) |
+| 2 | `x6281057018390` | `6281057018390` | عصير التوت البري صغير | 180 مل | 314 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/9b7ffffc-b6e5-4d83-8e78-e566c0d7e295?w=1080) |
+| 3 | `xN-1171` | `N-1171` | عصير نادك رمان 180 مل | حبة | 226 | لا | [رابط الصورة](https://www.nadec.com/sites/default/files/styles/product_detail_style/public/2025-02/Pomegranate180ml-Eya.png?itok=tkRiXLTQ) |
+| 4 | `x6281026164202` | `6281026164202` | عصير الربيع تفاح | 250 مل | 177 | لا | [رابط الصورة](https://cdn.salla.sa/qQqpAm/9ffd9f65-b863-4a66-811a-4dc01a0ea7b3-1000x1000-FeBjFWKCGOv4DF9A4FtezCTrMHt30euUN3F0SaZy.jpg) |
+| 5 | `x6281057015689` | `6281057015689` | نادك عصير التفاح | 125 مل | 94 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/d5b1385c-85bc-423c-a328-477eabe5bbf2-1000x1000-snSaxHo3hGenS307596gydqAvoFXGJcr46naoXKe.png) |
+| 6 | `x6281007061544` | `6281007061544` | المراعي فارمز شمندر | 250 مل | 87 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a9e62e01cd5d6fc08e265dc.jpg) |
+| 7 | `x6281057013760` | `6281057013760` | نادك عصير نكتار جوافة | 180 مل | 84 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/b4a6a738-b43f-4780-8508-47c70c4997bf-1000x1000-G0XEkwVp5qcjtG735YA8sCevGQ7cnsH7ssQn29um.png) |
+| 8 | `x5411188081852` | `5411188081852` | البرو مشروب الصويا فانيليا | 1 لتر | 80 | نعم | [رابط الصورة](https://cdn.salla.sa/GYNEpb/c3ec9aed-bbbf-45aa-9e9e-a24e6a041ffd-1000x1000-FvcV2MagrHEX96LpHBmDQdSNgtBZIXiR840HspvN.png) |
+| 9 | `x6281026180486` | `6281026180486` | الربيع عصير مانجو الفونسو | 250 مل | 80 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/b8a2409d-e643-4c64-8ce1-d47f2107c66c-500x500-Mev0eQrKLQ2epwLECOFSpqxmPYDkgb3RLeTMgklM.jpg) |
+| 10 | `x6281007061551` | `6281007061551` | المراعي عصير فارمز سيلكت شمندر برتقال تفاح | 1 لتر | 76 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/1db319c4-dba5-4329-a095-f7d7c6576c3e-1000x1000-0Vl1i4m0u8BWSNRoj9n2wcDR2tD6yFF1NVNvRbUB.png) |
+| 11 | `x5449000323132` | `5449000323132` | مشروب شويبس جريب فروت | 250 مل | 73 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68af2dc4c97953c77461748d.png?width=1440&quality=75&webp=true) |
+| 12 | `x6281007053662` | `6281007053662` | المراعي عصير الليمون باللب | 200 مل | 73 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/5a35394e-37e0-401a-8018-d9886848f159-750x1000-dpXHDphMkAMEotV6AnwdUCWa78uEvZ2Gb1JFbdm1.png) |
+| 13 | `x6281007055284` | `6281007055284` | المراعي عصير برتقال بدون سكر | 200 مل | 73 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/cdd7e891-988e-48f3-8792-8935292c504d-1000x1000-l7mq4FcoXMeL3doDqRgLsNVhe0ntpoPSrDuSL3Gz.png) |
+| 14 | `x6281022159035` | `6281022159035` | الصافي عصير فراولة | 180 مل | 73 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/Studio/A75A76/6281022159035_1.png?w=3840&q=90) |
+| 15 | `x6281022159066` | `6281022159066` | الصافي عصير فواكه مشكلة | 180 مل | 73 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/Banmaly/6281022159066_1.png?w=3840&q=75) |
+| 16 | `x6281026164400` | `6281026164400` | الربيع عصير مانجو | 250 مل | 73 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/nPeO2UCLMd9f14VA4drwIAYNq8NFItfPm962WFS6.jpg) |
+| 17 | `x6281026164417` | `6281026164417` | الربيع عصير التوت المشكل | 250 مل | 73 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/6diDX31PBnkV8FuvcRUPXolhonc3IyIpohd9Gvhy.jpg) |
+| 18 | `x6281026164462` | `6281026164462` | الربيع شراب جوافة | 250 مل | 73 | لا | [رابط الصورة](https://cdn.salla.sa/wWZjln/a7e1abfa-6ca4-40f3-a934-6029f8df92c1-1000x1000-zxGkTgLjvdRxq7R0so62MGqLvSKE3W8Ru6YXNCCo.jpg) |
+| 19 | `x6281026165094` | `6281026165094` | الربيع عصير فواكه مشكلة | 250 مل | 73 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/qpDebSW76bLFAD8LrsXLr0yUMiTMWGdgESSgunwX.jpg) |
+| 20 | `x6281026165131` | `6281026165131` | الربيع عصير تفاح | 125 مل | 73 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/28f48f03-d2b4-437f-a166-97cef85a06b6-1000x1000-Ek7O5MNXREV1xTXcb3vAs5kL3vNaYMqY5DP1sEb6.jpg) |
+| 21 | `x6281026165155` | `6281026165155` | الربيع عصير توت مشكل | 125 مل | 73 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69707878fc32592cbd50e492.png?width=1440&quality=75&webp=true) |
+| 22 | `x6281026165667` | `6281026165667` | الربيع عصير الفواكه المشكلة | 125 مل | 73 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/70bc6322-401d-43ba-878d-9dd1c589997f-1000x1000-xhyYhLfWYrLH6A9nR1XhX16fCnBA9XP0b8mS88Tx.jpg) |
+| 23 | `x6281026170128` | `6281026170128` | الربيع أناناس | 330 مل | 73 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68f7a10e9ffe5c1e36c67577.jpg?width=1440&quality=75&webp=true) |
+| 24 | `x6281026170241` | `6281026170241` | الربيع فواكه مشكل | 250 مل | 73 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68deb03ce02071aa8759a979.png?width=1440&quality=75&webp=true) |
+| 25 | `x6281026170890` | `6281026170890` | الربيع عصير ليمون ونعناع | 250 مل | 73 | لا | [رابط الصورة](https://cdn.salla.sa/QdBRRa/KbIQNz2ajPqzkM4sDWmJwxiwP2WM18JrQCm1ocme.jpg) |
+| 26 | `x6281057013739` | `6281057013739` | نادك عصير نكتار فواكه مشكل | 180 مل | 73 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6866ab90d35f4cb212119c08.png?width=1440&quality=75&webp=true) |
+| 27 | `x6281057013777` | `6281057013777` | نادك عصير نكتار أناناس مشكل | 180 مل | 73 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/422727bf-9ca0-4c92-a55e-bd8a2d0e3168-1000x1000-VMelWEDhZnRRQgKhZ7BKRUxtj7bmkUM3ip809Qip.jpg) |
+| 28 | `x6281057013784` | `6281057013784` | نادك عصير نكتار كيوي وليمون ونعناع | 180 مل | 73 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/41aa3c9f-0b97-41ad-814c-81adc069125e-1000x1000-7Wz1heyaXu5dTG7VQvrXmo449cTQeTOhjcWqonIb.jpg) |
+| 29 | `x6281057013814` | `6281057013814` | نادك عصير قمر الدين | 180 مل | 73 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/882fbefa-2a04-4138-9ea9-22a454366d66-1000x1000-TE1mHg5xlWJ8Bl9mR5CWBaRJMGfXUYyTHZxzUVu2.png) |
+| 30 | `x6281057015672` | `6281057015672` | نادك عصير البرتقال | 125 مل | 73 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69a561eebf9c55b759d3fa4c.png?width=1440&quality=75&webp=true) |
+| 31 | `x6281057017959` | `6281057017959` | نادك سوبيا | 180 مل | 73 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/edb9e67f-ff3b-4480-ba37-98e25370b60b) |
+| 32 | `x6281057017973` | `6281057017973` | نادك عصير تمر هندي | 180 مل | 73 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/293664d5-a41e-4c71-9f9b-7a3c4dde769c) |
+| 33 | `x6287042915699` | `6287042915699` | ريتا رد فيب سليم صغير أحمر | 185 مل | 68 | لا | [رابط الصورة](https://cdn.salla.sa/BErKw/4fa6acee-b572-45d1-9f0e-fc76e7dde067-1000x1000-IjjKvpvH4OxmAkPEoYpPrSqbql4dFiaxfPSnuhT9.png) |
+| 34 | `x5411188116592` | `5411188116592` | الصافي البرو مشروب اجوز الهند | 1 لتر | 65 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6866aae4d35f4cb2121161b5.png?width=1440&quality=75&webp=true) |
+| 35 | `x6281007053358` | `6281007053358` | المراعي عصير مانجو بدون سكر | 300 مل | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/698c4b56a4e594b1e593f59e.png?width=1440&quality=75&webp=true) |
+| 36 | `x6281007054959` | `6281007054959` | المراعي عصير تفاح | 140 مل | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a05761264b5657af74668b4.jpg?width=1440&quality=75&webp=true) |
+| 37 | `x6281007056021` | `6281007056021` | المراعي عصير سوبر | 1 لتر | 65 | لا | [رابط الصورة](https://careem-catalog-media.media.careem.com/catalogs/13bd2ba59f1c32555466a3648e6b15cc.jpg) |
+| 38 | `x6281007070737` | `6281007070737` | المراعي عصير برتقال | 1.4 لتر | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bcbad5758be5c484f554.jpg?width=1440&quality=75&webp=true) |
+| 39 | `x6281007070768` | `6281007070768` | المراعي عصير توت مشكل | 1.4 لتر | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68af2c33c97953c774608483.png?width=1440&quality=75&webp=true) |
+| 40 | `x6281022111415` | `6281022111415` | داناو 5 فيتامين الصافي مشروب عصير مع الحليب | 900 مل | 65 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ac0f5fe463a1e748a46c094.png?width=1440&quality=75&webp=true) |
+| 41 | `x6281022122534` | `6281022122534` | الصافي داناو خوخ ومشمش بدون سكر | 160 مل | 65 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/ea79eb1d-bc16-472e-8af5-879516357efe-752.94117647059x1000-yLtAnODbN4tzgmGKluywvAN36FbM9lpcAH1NsV38.jpg) |
+| 42 | `x6281022122541` | `6281022122541` | الصافي داناو برتقال وموز وفراولة بدون سكر | 160 مل | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6937f35b315c7c1d7eac0070.png) |
+| 43 | `x6281022131321` | `6281022131321` | الصافي مشروب البان يوناني سادة 280 مل بروتين | 22 جم | 65 | نعم | [رابط الصورة](https://cdn.salla.sa/GYNEpb/8c06bd45-1a2d-4ce4-963d-d73f169d85ad-1000x1000-ZTXujufqXKz81EDGAiGVjHrZa2Ye04CDfUmq3SmL.jpg) |
+| 44 | `x6281022156836` | `6281022156836` | الصافي عصير توت مشكل 1.4 لتر | 1.4 لتر | 65 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/BAWACWrC9Q7WNp9sfgS5vvoaFUdVXak5b6OMWTGM.jpg) |
+| 45 | `x6281022157352` | `6281022157352` | الصافي عصير نكتار المانجو مع فواكه مشكلة بدون سكر | 1.5 لتر | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bcd0d5758be5c484fa54.jpg?width=1440&quality=75&webp=true) |
+| 46 | `x6281022159189` | `6281022159189` | الصافي عصير فراولة | 1.5 لتر | 65 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/aaae37e0-88b6-48d1-b68e-f3c91b3cb9f5-1000x1000-vvoGARBEgQDm5odkNzvzHzGEXL5JGWLEReEcZjRF.jpg) |
+| 47 | `x6281022159202` | `6281022159202` | الصافي عصير ليمون | 1.5 لتر | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ac639a875fa2e2fff394c5e.png?width=1440&quality=75&webp=true) |
+| 48 | `x6281022159783` | `6281022159783` | الصافي عصير رمان عضوي | 1 لتر | 65 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/4c014624-206d-43df-a6d3-064b19937af4/8840d04c-9e9d-458f-b0e9-4d6fc03dbd65.jpg) |
+| 49 | `x6281026083664` | `6281026083664` | الربيع تفاح | 120 مل | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/685ff55fe03a9c5aef0fe70c.jpg?width=1440&quality=75&webp=true) |
+| 50 | `x6281026120840` | `6281026120840` | الربيع مانجو | 185 مل | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689df8aeeca7e0ad0dd0e5c8.png?width=1440&quality=75&webp=true) |
+| 51 | `x6281026122288` | `6281026122288` | الربيع كيوي وليمون | 185 مل | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6abb6066345757cffa55882d.png?width=1440&quality=75&webp=true) |
+| 52 | `x6281026166800` | `6281026166800` | الربيع عصير خوخ وبرتقال | 185 مل | 65 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/f46b4658-0967-4937-9df6-dc1387d135c6.jpeg) |
+| 53 | `x6281026305001` | `6281026305001` | الربيع برتقال وفواكه مشكلة | 1 لتر | 65 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/0231eacf-4f86-45fe-b402-dad5818710c5) |
+| 54 | `x6281026305407` | `6281026305407` | الربيع عصير أناناس | 1 لتر | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6afd82e6197e41d66564ca91.png?width=1440&quality=75&webp=true) |
+| 55 | `x6281026305605` | `6281026305605` | الربيع عنب | 1 لتر | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6937e03b6b4284f536c5aea4.png?width=1440&quality=75&webp=true) |
+| 56 | `x6281026306008` | `6281026306008` | الربيع مانجو | 1 لتر | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6937df2c864e74631375c4d7.png?width=1440&quality=75&webp=true) |
+| 57 | `x6281026306671` | `6281026306671` | الربيع عصير تمر هندي وتمر | 1 لتر | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68deb045e02071aa8759ad18.png?width=1440&quality=75&webp=true) |
+| 58 | `x6281026310708` | `6281026310708` | الربيع توت مشكل | 1 لتر | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6937e232699519dd84b01f8b.png?width=1440&quality=75&webp=true) |
+| 59 | `x6281026311354` | `6281026311354` | الربيع كيوي وليمون | 1 لتر | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ac35ce9ce4b510b63010408.png?width=1440&quality=75&webp=true) |
+| 60 | `x6281026311552` | `6281026311552` | الربيع عصير ليمون ونعناع | 1 لتر | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689e00098fefcf4041dc9805.png?width=1440&quality=75&webp=true) |
+| 61 | `x6281026311668` | `6281026311668` | الربيع مانجو الفونسو وفواكه مشكلة | 1 لتر | 65 | لا | [رابط الصورة](https://cdn.salla.sa/BErKw/4e41af31-ed4b-483b-90a2-6f8a31952f7a-1000x1000-eNX44tc95IxhELYHSHz64hc0gz91dPUOXxwTEAxo.jpg) |
+| 62 | `x6281026326242` | `6281026326242` | الربيع عصير شمندر ورمان فواكه مشكلة | 10 لتر | 65 | لا | [رابط الصورة](https://cdn.salla.sa/onBjjB/wQEDfv61fjD4xG5OS57YP38KhSxUbbiMXj4xyOVO.webp) |
+| 63 | `x6281039121117` | `6281039121117` | السعودية شراب صويا | 1 لتر | 65 | نعم | [رابط الصورة](https://cdn.salla.sa/GYNEpb/e80e8100-5b7a-4562-9dd2-2c4e40abd348-1000x1000-r371sr741Ukk9KXvygQqBE4OOgnmQXhTInBgB5Xv.png) |
+| 64 | `x6281039121315` | `6281039121315` | السعودية مشروب الشوفان | 1 لتر | 65 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ad4bfde30fa8afde45758d6.png?width=1440&quality=75&webp=true) |
+| 65 | `x6281039121414` | `6281039121414` | السعودية مشروب اللوز | 1 لتر | 65 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/685d1549e85118e9e57fb464.png?width=1440&quality=75&webp=true) |
+| 66 | `x6281039121711` | `6281039121711` | مشروب السعودية جوز الهند | 1 لتر | 65 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6908abcb6c2c6e5a18782ef3.png?width=1440&quality=75&webp=true) |
+| 67 | `x6281057007981` | `6281057007981` | نادك عصير نكتار مشكل | 300 مل | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69a561ca83b86bcb29ee9a4c.png?width=1440&quality=75&webp=true) |
+| 68 | `x6281057008018` | `6281057008018` | نادك عصير نكتار فراولة | 300 مل | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bca8d5758be5c484ec76.jpg?width=1440&quality=75&webp=true) |
+| 69 | `x6281057008117` | `6281057008117` | نادك عصير نكتار تفاح بدون سكر | 300 مل | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6b28f415300c74a5606b985f.png) |
+| 70 | `x6281057008148` | `6281057008148` | نادك عصير برتقال بدون سكر | 300 مل | 65 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/1101bfc3-7701-448f-a691-4d3f9a6e7bc8-750.40916530278x1000-vICJllSismQUhACcbdZ4NlVPB8F4GYIaXfTgOBQH.png) |
+| 71 | `x6281057013555` | `6281057013555` | نادك عصير نكتار برتقال | 1.3 لتر | 65 | لا | [رابط الصورة](https://images.todoorstep.com/product/164550156/Ar.jpg?t=1787575883) |
+| 72 | `x6281057013609` | `6281057013609` | نادك عصير فواكه مشكلة 8 فيتامينات | 1.3 لتر | 65 | لا | [رابط الصورة](https://cdn.salla.sa/BErKw/olRp9fAbkWQyJQ5LHQmk2yyVj6tLSwQdIz2rEodX.png) |
+| 73 | `x6281057013616` | `6281057013616` | نادك عصير برتقال وجزر | 1.3 لتر | 65 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/1377f4e9-cb3c-4457-822b-67ed20aab768-1000x1000-eycHe3g9vHxcPdpYhxdcwvGchbarewCC8Vuv6Rne.png) |
+| 74 | `x6281057013623` | `6281057013623` | نادك عصير نكتار جوافة | 1.3 لتر | 65 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/4ea95bd6-6e0d-4a2d-8f9d-20819a50f379-1000x1000-lMhv7Be3KQmfNgEyQPyNtrueHyM7H7hF5JndBu3j.png) |
+| 75 | `x6281057013630` | `6281057013630` | نادك عصير نكتار أناناس مشكل | 1.3 لتر | 65 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/cce23880-06ca-4485-8dc8-ae93bc4ffac6-1000x1000-dlNc1r4EXoAqS9pgb7bDMnc1jMyIXqRcrT6Xn6Kr.png) |
+| 76 | `x6281057013654` | `6281057013654` | نادك عصير رمان | 1.3 لتر | 65 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/products/2VpoWsZQWIMcHX0ibylJKdDeMPjzArnZ03dRkt3j.png) |
+| 77 | `x6281057013661` | `6281057013661` | نادك عصير ليمون ونعناع | 1.3 لتر | 65 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/12c2ada0-bf5b-4eb2-84bb-92d8648fb192-1000x1000-cXU2XaixAhWS8K4hyQ28lCTVVNdb9G6m7ALlz15m.png) |
+| 78 | `x6281057013678` | `6281057013678` | نادك عصير قمر الدين | 1.3 لتر | 65 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/2604b520-6141-44ec-9d1c-75b83fc3cf03?w=1080) |
+| 79 | `x6281057017966` | `6281057017966` | نادك شراب تمر هندي | 1.3 لتر | 65 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/fcc9e761-8109-449f-a30c-ed9cd876b395) |
+| 80 | `x6281057019045` | `6281057019045` | نادك عصير تفاح | 185 مل | 65 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/d665fcbf-1109-4daf-a142-e24e928fe33b-1000x1000-WBbmQZho6eG1lVpW53txX6Xzk45JMzYEZXRN4TpM.jpg) |
+| 81 | `x6281057019717` | `6281057019717` | نادك عصير ليمون خوخ | 1.3 لتر | 65 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/1d3d4147-0876-4c8c-b27b-95badffd9a44?w=1080) |
+| 82 | `x6281034900748` | `6281034900748` | راني مشكل | 1.5 لتر | 61 | لا | [رابط الصورة](https://cdn.salla.sa/BErKw/20169f74-ee1f-49e0-96be-577568ddec7b-1000x1000-oFMsEvRCQkURV2mQUDf5y8WICQoGWdAcbABEBlku.jpg) |
+| 83 | `x5411188119753` | `5411188119753` | البرو مشروب جوز الهند والصويا | 1 لتر | 55 | نعم | [رابط الصورة](https://cdn.salla.sa/xAwyaw/b1144077-0bb6-4b16-b23f-4fa4a1062565-1000x1000-HNF8F41sloFfIHHdpmYVWU4SPu6CUxnKcGNH45QR.png) |
+| 84 | `x5060337506700` | `5060337506700` | مشروب منستر انرجي | 250 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/c0afa228-be5a-4422-b281-253e22e1d263-1000x1000-suSrFox5oT2ocKxM2u6jE07fJvnhxTKXN7120PP5.jpg) |
+| 85 | `x5711953185755` | `5711953185755` | ارلا بروتين مشروب شوكولاتة | 250 مل | 48 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68af2e80c97953c77461f357.png?width=1440&quality=75&webp=true) |
+| 86 | `x6251916000101` | `6251916000101` | كودو توت وعنب | 200 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/93474657-e0d1-4e90-a058-d537ed4a9f79-1000x1000-REDcDMZRnuhYVcrR34WcvVv3R2CYmnWNbol0k1tF.png) |
+| 87 | `x6251916000460` | `6251916000460` | كودو شراب الفاكهة توت الأزرق | 200 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/afb0920c-98c9-4641-bc13-9d5e12d18f0c-1000x1000-z0dEkpGOrk88lMgXuTt3y2QLdBP93jPkwDiG2i7u.png) |
+| 88 | `x6253500771671` | `6253500771671` | ميني جواهر شراب أخضر | 200 مل | 48 | لا | [رابط الصورة](https://media.zid.store/8f69c530-5ef7-4fb3-9818-b6e9078616bc/12fe6940-b006-4738-9272-6fbe75af387c.png) |
+| 89 | `x6253500771688` | `6253500771688` | ميني جواهر شراب أزرق | 200 مل | 48 | لا | [رابط الصورة](https://media.zid.store/8f69c530-5ef7-4fb3-9818-b6e9078616bc/f1124e64-393c-442b-bbb9-a5563c11fbe7.png) |
+| 90 | `x6253500771695` | `6253500771695` | ميني جواهر شراب أحمر | 200 مل | 48 | لا | [رابط الصورة](https://media.zid.store/8f69c530-5ef7-4fb3-9818-b6e9078616bc/9cfc2725-f64c-4bf8-808e-52f972806d9f.png) |
+| 91 | `x6270290000347` | `6270290000347` | مشروب فلاش أزرق | 180 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/23743cc4-9368-4aba-b20f-0da2e409ae30-1000x1000-X9uNLXGgXoimLojGyI3DiTtMf8qWndOhTQjDlm7M.webp) |
+| 92 | `x6270290000361` | `6270290000361` | مشروب فلاش وردي | 180 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/5d69e3e1-898a-4f6b-a772-2dae5fd3ac84-1000x1000-D1LOgeWxtpi3XhBrTDCfcjau3TSEh5zNj7pq0hfi.webp) |
+| 93 | `x6271002205166` | `6271002205166` | كددي مانجو 125 مل 6 حبة ربطة | ربطة | 48 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68d9559e93d9cc11ab3e5569.png?width=1440&quality=75&webp=true) |
+| 94 | `x6271002205586` | `6271002205586` | كددي عصير جود فور مي تفاح وتوت | 250 مل | 48 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69819e1db00dec8f0c264fc2.png?width=1440&quality=75&webp=true) |
+| 95 | `x6271002220916` | `6271002220916` | كددي عصير برتقال | 180 مل | 48 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a40cadf562e517e1f0b8c74.png?width=1440&quality=75&webp=true) |
+| 96 | `x6271014010321` | `6271014010321` | سانكيست عصير بالمانجو | 200 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/527160bc-5489-40ee-b51c-a6efc9f4b220-1000x1000-XW86zgNoOR5V3GTfgTNR8XYhRmm89xsOq1VUgHJZ.jpg) |
+| 97 | `x6281012033345` | `6281012033345` | سن توب توت مشكل | 250 مل | 48 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/7e8fd459-6f77-4d0d-92be-8244c128ffc0.webp) |
+| 98 | `x6281012034267` | `6281012034267` | سن توب عنب وتفاح | 180 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/b96befca-0a1f-4710-a4d6-fa4911624369-1000x1000-DbU48USXUBtxuaQsHLdAQU23YK5nLKB8ecmAU2g1.png) |
+| 99 | `x6281012034441` | `6281012034441` | سن توب جوافة | 125 مل | 48 | لا | [رابط الصورة](https://tajerlink.com/uploads/merchants/tj_8db429_siraj_8dbc02/documents/items/102037704660943814-dde73158e1e56907829d8a9af8d5e8018d3e886cfc00536fa484ec4eb0a5a432.jpeg) |
+| 100 | `x6281022101126` | `6281022101126` | داناو خوخ ومشمش | 180 مل | 48 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6937f293fd54198ff38a5f02.png?width=1440&quality=75&webp=true) |
+| 101 | `x6281022101133` | `6281022101133` | داناو برتقال وموز وفراولة | 180 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/67d485a6-021b-4d44-8491-b91586c157d5-1000x1000-r2ZPttwkWweDatrqovLxGUBr5rmK5aT743SqnbIZ.jpg) |
+| 102 | `x6281034906375` | `6281034906375` | راني جوافة حبيبات | 240 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/wpzly/70bd0758-8a96-42b3-8137-f60c16a9f304-996.53379549393x1000-BA3NihA0WpxWWq7Y4YkFvCVNPxqaR7cC4KhTEPzM.png) |
+| 103 | `x6281034910204` | `6281034910204` | راني عصير حبيبات برتقال | 240 مل | 48 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68b6abb3bb023540ad8e1248.jpg?width=1440&quality=75&webp=true) |
+| 104 | `x6281034915698` | `6281034915698` | بربكان راني توت المثلج | 250 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/d1afc7d5-a469-44fb-a72b-532830d0a04a-1000x1000-NWSagqUEJgJ6diKXXHuLdoofIIksmslow8WusWUr.jpg) |
+| 105 | `x6281034916329` | `6281034916329` | راني حبيبات خوخ | 200 مل | 48 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69cbdc3e4426ae71993de8bf.png?width=1440&quality=75&webp=true) |
+| 106 | `x6281060100082` | `6281060100082` | سيزر عصير فواكه | 250 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/xPdma/69a493b4-409b-4cd7-8e47-6430f864d98a-1000x1000-0W3zzFylahVwvXwfMOrOx6ggcWahluLGcmnDqfgN.jpg) |
+| 107 | `x6281060301779` | `6281060301779` | سيزر عصير مانجو | 200 مل | 48 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/cb5aa9a2-30f6-43fd-b91b-6338dcc46caf.jpeg) |
+| 108 | `x6281060301816` | `6281060301816` | سيزر عصير تفاح تتراباك | 200 مل | 48 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=770,height=770/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/fefbd4fd-cdc1-4efb-8f37-2bfb68dbc19b.jpeg) |
+| 109 | `x6281060780024` | `6281060780024` | سيزر عصير ليمون ونعناع | 250 مل | 48 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/sa_creations/supplier/6281060780024.jpg) |
+| 110 | `x6281060903140` | `6281060903140` | سيزر جوافة بدون سكر | 250 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/products/NZUQtbNqEz02ruaYEGsjrdTRAGZVlxmweeusVWdd.png) |
+| 111 | `x6281060903164` | `6281060903164` | سيزر مانجو وفواكه مشكلة بدون سكر | 250 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/wpzly/4e8cd924-c2fb-44cf-9a47-373418f2353b-1000x1000-DUKEm3M7b8jr90rh3YsEN3SvQGmuHd7WW2iUpEAZ.jpg) |
+| 112 | `x6281060903331` | `6281060903331` | سيزر عصير ليمون نعناع | 250 مل | 48 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68556baa970b3561ec67767f.png) |
+| 113 | `x6281100390145` | `6281100390145` | الري عصير فواكه مشكلة | 125 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/5cff99f5-567a-4d51-b573-d262b1990d89-1000x1000-urj0V3xqGGM5oSoJRaA5grDUrCImRyAUPzSgtLjG.jpg) |
+| 114 | `x6281100390169` | `6281100390169` | الري عصير كوكتيل المانجو والعنب | 125 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/7f17e222-87dd-44e1-9193-235b8b1a4730-1000x1000-a1oFjE2VrjrCCE8Y5xJH1aLc918iwYscrixmEXlh.webp) |
+| 115 | `x6281100396710` | `6281100396710` | الري عصير كوكتيل العنب والفواكه المشكلة | 200 مل | 48 | لا | [رابط الصورة](https://f.nooncdn.com/p/pzsku/ZDA8ABBD5FB02DF605819Z/45/_/1790721007/44738987-1b67-471c-b58b-f927b29ab9d9.jpg?width=940) |
+| 116 | `x6281100515050` | `6281100515050` | أورجينال عصير جونيور مانجو | 125 مل | 48 | لا | [رابط الصورة](https://images.todoorstep.com/product/100213810/Ar.jpg?t=1783338046) |
+| 117 | `x6281100515074` | `6281100515074` | أورجينال عصير جونيور مشكل | 125 مل | 48 | لا | [رابط الصورة](https://images.todoorstep.com/product/100213803/Ar.jpg?t=1783338009) |
+| 118 | `x6281101260096` | `6281101260096` | كابري سن برتقال | 200 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/rbrHvjFsAiSnM4hYU5Ambt8PLHUOGCi5JZBRaoqv.jpg) |
+| 119 | `x6281101260102` | `6281101260102` | كابري سن مانجو | 200 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/iXaHVhKnREcDvg4oUsTMcF7ZTDUKx4KMDcJqAc7F.jpg) |
+| 120 | `x6281104970015` | `6281104970015` | أهلا وسهلا مانجو زجاج | 250 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/products/CneLApEyqoYGDu2QCrei17dqHBUAX55BH8jQDgVP.png) |
+| 121 | `x6281104970053` | `6281104970053` | أهلا وسهلا شراب الجوافة | 250 مل | 48 | لا | [رابط الصورة](https://durkignexzcpg.cloudfront.net/media/thumbs/products/Untitled-1_dSiMIAV.webp) |
+| 122 | `x6285572000649` | `6285572000649` | ريتا توت بري | 240 مل | 48 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689dffbb8fefcf4041dc58db.png?width=1440&quality=75&webp=true) |
+| 123 | `x6285572000670` | `6285572000670` | ريتا مسك علب | 240 مل | 48 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/685d30f32c3f1fd36a79ea3c.png?width=1440&quality=75&webp=true) |
+| 124 | `x6285572000922` | `6285572000922` | ريتا رد | 180 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/wpzly/5fbf12d4-76c6-4bd7-9ed5-63e31d80b348-1000x1000-0qomx8hFhpXh2VRKFhlfXSspyJSaVnlwcvTVO2Ys.png) |
+| 125 | `x6285572001257` | `6285572001257` | ريتا شراب بلونا تفاح زجاج | 250 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/BrBYGy/728ff644-8cb2-4001-a581-84d1d79c3307-749.79079497908x1000-6Ia8NjLkNQaT4YXmvt0up13LrzPbBEfe5ltFr68z.jpg) |
+| 126 | `x6285572002148` | `6285572002148` | ريتا مشروب ليمون ونعناع | 240 مل | 48 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68af2d38c97953c7746119f8.png?width=1440&quality=75&webp=true) |
+| 127 | `x6287014280053` | `6287014280053` | عصير قها سعودي | 250 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/30ab4d66-85b4-441c-a637-ba2c675b60a8-1000x998-aGT5EIYDyPeMddTwfJfYwp0EuZBXRDYTGpuN5CHD.png) |
+| 128 | `x6287014280435` | `6287014280435` | عصير قها سعودي صغير | 180 مل | 48 | لا | [رابط الصورة](https://images.matjrah.online/1510/image/catalog/1665385241-74CUu1592924323-550x550.jpg) |
+| 129 | `x6287014280466` | `6287014280466` | تارو نكتار مانجو | 180 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/d8ade63d-8c9a-4581-958f-681a265f4e8e-1000x1000-6Ru67kPL8rRRaKWNDyMxqS98gS7TtKlzzHB00RMj.png) |
+| 130 | `x6287042953288` | `6287042953288` | جيمي بيري توت | 240 مل | 48 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69e89ff77d31abdd1de505b1.png?width=1440&quality=75&webp=true) |
+| 131 | `x6287042955008` | `6287042955008` | جيمي مشروب بينك ليمونيد | 240 مل | 48 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/15846e6c-2a80-4fd6-96d4-533b0af75b5d) |
+| 132 | `x6287042955022` | `6287042955022` | ريتا سكتلز علبة | 240 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/4f3b66f7-88f8-41e0-bf07-aa523f8ac46c-995.03722084367x1000-1vbYhqCexgxfK0t82zQNpIBRM4Kd09ak71qh1P6D.jpg) |
+| 133 | `x6287042955848` | `6287042955848` | جيمي ليمون لايت | 240 مل | 48 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/3a29f4e9-11d0-49ab-af57-2071ce78e908/e3a7ecb6-36b1-41c5-9033-a944108d78df.jpg) |
+| 134 | `x6287042956371` | `6287042956371` | ريتا جيمي برتقال | 240 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/138d5d56-64fb-4529-91de-b7f661c2f0cb-1000x1000-fr0Z0wIcMVomgoTZcBY0DNpmZPXdJoBJy2DT93rH.webp) |
+| 135 | `x7427306964653` | `7427306964653` | سن بلس عصير برتقال بدون سكر | 200 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/ABKxd/ZXqD8FsGnEMv8W6OeejtcXC3e5Nad2UcYw5SnHlp.png) |
+| 136 | `x8681845444444` | `8681845444444` | مشروب اليوسفي كلاسيك | 250 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/33b58a1e-b476-4e4a-849c-e0486410f4bf-1000x1000-sI2qwlqjKwphHr3oWdkQet7sJYaK6EFeGd7Uz2ZU.png) |
+| 137 | `x87295627` | `87295627` | شراب بوني موز | 250 مل | 48 | نعم | [رابط الصورة](https://cdn.salla.sa/xPdma/6d035d05-1474-4741-826d-9b1c86b6fa22-1000x1000-rWjHJdMalNTpTcEQ0qNdTy3h6k4rkAzgp7vcYm1k.png) |
+| 138 | `x9008700152648` | `9008700152648` | راوخ خوخ زجاج | 250 مل | 48 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/Ld2ohfrvJK61lft44BllF0gJbEyQI5Rb0400lS1H.jpg) |
+| 139 | `x6281034016425` | `6281034016425` | راني مانجو | 1.4 لتر | 47 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/b3625339-6565-4355-a26e-b18ff0c14e14-1000x1000-xMSjr43I5TU7qMm5WD8e23QFwqMbDUOnJXGbvAxD.png) |
+| 140 | `x6281034917388` | `6281034917388` | راني مانجو حبيبات بلاستيك | 1 لتر | 47 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69d75e08d639abbc81d13ba8.jpg?width=1440&quality=75&webp=true) |
+| 141 | `x5010543200466` | `5010543200466` | شراب توت كريستال | 725 مل | 40 | لا | [رابط الصورة](https://cdn.salla.sa/VqPwee/f3a64ccb-8acb-4422-a59e-81d4810a7808-1000x1000-r8FKpIBe1F9iayzPLcsHUJhXPbeq1HeW4UvOWjCH.webp) |
+| 142 | `x5411188115366` | `5411188115366` | البرو مشروب حليب الشوفان | 1 لتر | 40 | نعم | [رابط الصورة](https://careem-catalog-media.media.careem.com/catalogs/0c88888364bd29edaceb95e671cb244d.jpg) |
+| 143 | `x6221004018301` | `6221004018301` | تانج برتقال دايت | 1.5 كجم | 40 | لا | [رابط الصورة](https://f.nooncdn.com/p/b9d37f9193de5823a0dc3c4700ef5ebc%7Cpzsku/Z843ED254502EF45BBF2EZ/45/1769522352/eb271be7-44e3-4e42-93fe-74abb615a6e8.jpg?width=940) |
+| 144 | `x6223000811139` | `6223000811139` | وادي النحل مشروب الزنجبيل | حبة | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68dced9b18028f95d0bbeaac.png?width=1440&quality=75&webp=true) |
+| 145 | `x6251916000026` | `6251916000026` | فريشكو شراب تفاح | 210 مل | 40 | لا | [رابط الصورة](https://media.zid.store/8f69c530-5ef7-4fb3-9818-b6e9078616bc/573cb8df-9b17-405f-837f-6fd7d34c483f.webp) |
+| 146 | `x6271002203018` | `6271002203018` | كددي عصير برتقال | 1 لتر | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689dfcd58fefcf4041da1e8e.png?width=1440&quality=75&webp=true) |
+| 147 | `x6271002203117` | `6271002203117` | كددي عصير أناناس | 1 لتر | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ad4bfd930fa8afde45756b0.png?width=1440&quality=75&webp=true) |
+| 148 | `x6271002203513` | `6271002203513` | كددي مانجو | 1 لتر | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689dfd388fefcf4041da6d5c.png?width=1440&quality=75&webp=true) |
+| 149 | `x6271002203810` | `6271002203810` | كددي عصير تفاح | 1 لتر | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689dffcf8fefcf4041dc691d.png?width=1440&quality=75&webp=true) |
+| 150 | `x6271002203919` | `6271002203919` | كددي عصير عنب أحمر | 1 لتر | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/692c2ccd63bb6b1d0b96c015.png?width=1440&quality=75&webp=true) |
+| 151 | `x6271002205852` | `6271002205852` | كددي الكويتي نكتار الأناناس | 1 لتر | 40 | لا | [رابط الصورة](https://shofankom.com/wp-content/uploads/2026/10/kdd-pineapple-nectar-1l-store-1024.jpg) |
+| 152 | `x6271002205982` | `6271002205982` | الكويتي نكتار برتقال وعنب | 1 لتر | 40 | لا | [رابط الصورة](https://furdtk.com/web/image/product.template/220850/image_1024?unique=f33caea) |
+| 153 | `x6271014002197` | `6271014002197` | سانكيست نكتار البرتقال | حبة | 40 | لا | [رابط الصورة](https://media.zid.store/7418521b-0e68-4f79-97fe-04b9d3ff7da9/d8cc71a8-d4f0-4533-b333-b3c7ac4572fa.png) |
+| 154 | `x6281012046109` | `6281012046109` | سن كويك ليمون | 700 مل | 40 | لا | [رابط الصورة](https://cdn.salla.sa/wpzly/UWUu9tvSwkDqmXjzINscxvBo2EjtYDsJCanEVRpl.png) |
+| 155 | `x6281012046116` | `6281012046116` | سن كويك مانجو | 700 مل | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68556ba5970b3561ec677433.png?width=1440&quality=75&webp=true) |
+| 156 | `x6281012046130` | `6281012046130` | سن كويك توت مشكل | 700 مل | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68e3e1c8e739c0da7348fac4.png?width=1440&quality=75&webp=true) |
+| 157 | `x6281034900090` | `6281034900090` | راني برتقال | 1.4 لتر | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ac66a0c5de77c116113ff3a.png?width=1440&quality=75&webp=true) |
+| 158 | `x6281034900106` | `6281034900106` | راني أناناس | 1.4 لتر | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/0acfcaa1-8664-44df-b195-9980a7f207b8-1000x1000-klNmfrvMX81yUB67Ob8PASCZTrbXnBdooqH8t4c1.png) |
+| 159 | `x6281034904036` | `6281034904036` | راني جوافة | 1.4 لتر | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bbe2d5758be5c484b4ab.jpg?width=1440&quality=75&webp=true) |
+| 160 | `x6281034913953` | `6281034913953` | راني رمان 1.4 لتر | 1.4 لتر | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/fff6037c-2059-4626-b6a6-e415d7df9836-1000x1000-TmmnJuvLPb5WDYf9RfFWySvxizvZmWTteOEVVxcN.png) |
+| 161 | `x6281034916183` | `6281034916183` | راني حبيبات علبة أناناس وجوز الهند | 235 مل | 40 | نعم | [رابط الصورة](https://cdn.salla.sa/wpzly/4e65bd76-54f3-492c-8aa0-9c51b5fb32be-903.52504638219x1000-GNSQvQstXvA9lnxVPyNz5nIdJDSaWCLSqfikr1RT.png) |
+| 162 | `x6281034916206` | `6281034916206` | راني حبيبات مانجو | 1 لتر | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/9b5e6637-e1c5-460f-b554-9cec760bc200-342.66886326194x500-3skK2P0IK4c6bdkU99eaJ5L6EJl0xMDVMQBSrJlD.jpg) |
+| 163 | `x6281034916824` | `6281034916824` | راني حبيبات ليموناضة وردية | 235 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/d91b1473-2894-4019-994e-4d9a0e47a356-1000x1000-my7snqNHY7bDOeoenLRUX6OH5EJUIFHNZ1R3wlM6.jpg) |
+| 164 | `x6281034917395` | `6281034917395` | راني خوخ حبيبات بلاستيك | 1 لتر | 40 | لا | [رابط الصورة](https://cdn.salla.sa/zvXnEg/940246b5-cf85-479f-b649-a881a25c35b2-1000x1000-q26A48JqJERtQ0Y3Ind3H8Lniax9hklsM9AQaV81.jpg) |
+| 165 | `x6281057018383` | `6281057018383` | عصير التوت البري | 1.3 لتر | 40 | لا | [رابط الصورة](https://cdn.mafrservices.com/pim-content/SAU/media/product/769918/1791894600/769918_main.jpg) |
+| 166 | `x6281058250249` | `6281058250249` | السي ليمون | 185 مل | 40 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/hksD3BVRCUPcIcYbBxjtZchwr7JvKsT0Heu1E65R.jpg) |
+| 167 | `x6281060103618` | `6281060103618` | سيزر مانجو | 1 لتر | 40 | لا | [رابط الصورة](https://cdn.salla.sa/xPdma/Db3SSO4XaLJKjKHARIBeNL8Z9TWz0pAYYLNj2fEV.jpg) |
+| 168 | `x6281060103656` | `6281060103656` | سيزر مشكل | 1 لتر | 40 | لا | [رابط الصورة](https://cdn.salla.sa/xPdma/82EqcSoHS0TL6iEQII4l6RbuWtdYDVY6Leyk6KVR.jpg) |
+| 169 | `x6281060268218` | `6281060268218` | كادية ليمون زنجبيل | 300 مل | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6981ec7635d73899719e22eb.png?width=1440&quality=75&webp=true) |
+| 170 | `x6281060903232` | `6281060903232` | سيزر عصير فواكه مشكل | 1 لتر | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/691d21b5a702bc98f44d22a0.png?width=1440&quality=75&webp=true) |
+| 171 | `x6281060903287` | `6281060903287` | سيزر عصير مانجو وفواكه مشكلة | 1 لتر | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68af2f7dc97953c774629af7.png?width=1440&quality=75&webp=true) |
+| 172 | `x6281063881230` | `6281063881230` | فرشلي عصير ليمون | 946 مل | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6abff3205751ce1abdade5bb.png?width=1440&quality=75&webp=true) |
+| 173 | `x6281063882633` | `6281063882633` | فرشلي عصير ليمون | 443 مل | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/afaf1cd3-4cc1-4d0e-827a-17da5c922ad7-1000x1000-25zVz1qrbTRD1R6CLmvP23R8Zx0ISUAsIjSzq5Zt.png) |
+| 174 | `x6281100320012` | `6281100320012` | شراب مركز تونو | 710 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/0907c914-5816-4314-99fb-25bae65a2ea6-333.52941176471x500-RVX8cgmfYF1LWFWpwr7JPV6rYPG3gML3V2SMiGpr.jpg) |
+| 175 | `x6281100390398` | `6281100390398` | الري ليمون | 190 مل | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/1606708c-901a-46d1-9441-63f65492aa8a-1000x1000-neQ1aHgymCET8EvAXpuh3ocTk3PDMx868AZedeLY.png) |
+| 176 | `x6281100514428` | `6281100514428` | أورجينال عصير أناناس | 1.4 لتر | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68556b30970b3561ec674f23.png?width=1440&quality=75&webp=true) |
+| 177 | `x6281100515531` | `6281100515531` | أورجينال عصير تفاح | 400 مل | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/695a596182ccd9b810d44d5d.png?width=1440&quality=75&webp=true) |
+| 178 | `x6281100515548` | `6281100515548` | أورجينال عصير أناناس | 400 مل | 40 | لا | [رابط الصورة](https://cdn.salla.sa/qQqpAm/07bdd4f6-3b10-42a7-b6ee-890846a3888b-1000x1000-BWUfiFECcr6OJ7gsOzbO3PEoYdJVoZETQ8hEzqYd.jpg) |
+| 179 | `x6281100519614` | `6281100519614` | أورجينال عصير تفاح بدون سكر | 1.4 لتر | 40 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/Banmaly/6281100519614_1.png) |
+| 180 | `x6281102642082` | `6281102642082` | هايل عصير برتقال بودرة | 2.2 كجم | 40 | لا | [رابط الصورة](https://cdn.files.salla.network/products/1885578355/c9638639-9417-4340-b5fd-134740c11e6d-original.jpg) |
+| 181 | `x6281112002715` | `6281112002715` | مشروب رمان وادي النحل | حبة | 40 | لا | [رابط الصورة](https://cdn.salla.sa/RrKRy/cc293c25-274a-401c-8211-17dc1bedeee8-1000x1000-E1Vnog4AD7StTaI0IuBN1z3LEob5Dj4JSSGiR8iR.jpg) |
+| 182 | `x6281112152137` | `6281112152137` | مشروب الكمون | حبة | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/fQTOAIrVt2GeYZOAMF5x8J8KjfAbo8QC9MZ8cokQ.jpg) |
+| 183 | `x6281112152144` | `6281112152144` | مشروب الزعتر | حبة | 40 | لا | [رابط الصورة](https://cdn.salla.sa/RrKRy/e88f6289-191b-47da-a23f-8f83930dbebf-1000x1000-1kZKqlv9bTJtEdXkHAKpIpLyJug6nTnQD30agJdg.jpg) |
+| 184 | `x6285572000953` | `6285572000953` | ريتا توت | 185 مل | 40 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/6dd3a9b2-d44f-4533-b3f0-4ae5e66dc832-1000x1000-ppKteOWY02MN20Og0qvbl2La0nFNlZbKLMp4eZMz.jpg) |
+| 185 | `x6287042953219` | `6287042953219` | ريتا رد بدون سكر | 185 مل | 40 | لا | [رابط الصورة](https://cdn.salla.sa/zvXnEg/acd60018-b39e-4585-a31f-3997aa9c3be2-1000x1000-yIMTyHflnMoYwjh44jgQkC8FnCYNMC3y39icrMYE.jpg) |
+| 186 | `x6287042955718` | `6287042955718` | ريتا أزرق | 185 مل | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ae1b12da97f8a615ad7c1cb.png?width=1440&quality=75&webp=true) |
+| 187 | `x7622201128456` | `7622201128456` | تانج برتقال علبة مربع | 2 كجم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/RJEyWtQoDxn84Uk7RybATBuMajDcr9xOrYzGIliY.jpg) |
+| 188 | `x7622201128548` | `7622201128548` | تانج ليمون | 2 كجم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/zvlWQP/9f5712b4-894f-4c4f-91bc-06766b117b69-1000x1000-ASYjBfOLn4HK5VvT2aMpq23KHlqIorUAlrBIAtSl.jpg) |
+| 189 | `x7622202360497` | `7622202360497` | تانج برتقال قليل السكر علبة | 1.5 كجم | 40 | لا | [رابط الصورة](https://f.bflcdn.com/t_mpm/f_auto,q_auto/products/26/9/7622202360497_1.JPG) |
+| 190 | `x7622210967602` | `7622210967602` | تانج برتقال | 2 كجم | 40 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/1d836e6a-4ad7-43ac-9093-9f240d429a3a.jpeg) |
+| 191 | `x7622300473723` | `7622300473723` | تانج مانجو زجاج | 750 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/edc45afa-112c-40b8-b6e5-4c9677f9b0ad-1000x1000-TuXQUKAMlH1nsbuC0xdm6hoRKIcB2PfVLtMRjkP5.png) |
+| 192 | `x800100300112` | `800100300112` | مشروب النعناع البري | حبة | 40 | لا | [رابط الصورة](https://cdn.salla.sa/RrKRy/254ca307-5dc2-40dd-894d-4aecef2ee4a3-1000x1000-MUTyPsQwvIVeMZ0fJkeGB9FvnICZ0ZES02WpnXz1.jpg) |
+| 193 | `x8005533052696` | `8005533052696` | شراب ايطالي ترينكيتو | 70 مل | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68c3c57e7062ae1a9d27a765.png?width=1440&quality=75&webp=true) |
+| 194 | `x90020049` | `90020049` | راوخ تفاح زجاج | 900 مل | 40 | لا | [رابط الصورة](https://images.todoorstep.com/product/3111245/Ar.jpg?t=1793862846) |
+| 195 | `x90020056` | `90020056` | راوخ عنب أحمر | 900 مل | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69fa5df149e38ea9aacd56f1.png?width=1440&quality=75&webp=true) |
+| 196 | `x9008700120364` | `9008700120364` | راوخ خوخ زجاج | 1 لتر | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/695f557d0c3350e2ec781cf0.png?width=1440&quality=75&webp=true) |
+| 197 | `x6281057016440` | `6281057016440` | نادك عصير مانجو بلو | 185 مل | 25 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/B7lIYAuX3UHyqEED74HwOXQgFlZHyQ5uOZJ84xdz.jpg) |
+| 198 | `x6271002205159` | `6271002205159` | كددي عصير مانجو | 125 مل | 15 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ad4bff230fa8afde4575af0.png?width=1440&quality=75&webp=true) |
+| 199 | `x6271002203612` | `6271002203612` | كددي عصير كركديه مشكل | 1 لتر | 0 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/b6f931d4-ca56-4014-aa62-ded00fc5e511-1000x1000-5eHvxW9CwZUD0eVpOZM2RvgpgrrE94DSkN1LBF2u.webp) |
+| 200 | `x8964000122006` | `8964000122006` | روح افزا | 800 مل | 0 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/15cba54f-1f76-4e47-8e5e-7e0a1af322cd-1000x1000-oOXgf3C3FwfT8aiHh1YQ1tLd0knw9aYW1t31xw3a.jpg) |
+
+---
+
+## 7) ملاحظات تدقيق بيانات ومنتجات استُبعدت حفاظاً على الدقة
 
 ### أ) قسم الألبان والبيض (`dairy`)
 
@@ -521,3 +731,21 @@
 | `x6281102740863`, `x8690997022042`, `x8850632606918`, `x6253505460341` | متفرقة (4 أصناف) | كاكو كورسون برونتو ديو (كرواسون)، جيمي حامض بيج كولا (حلوى)، سورزنك ميني كولا حلاوة جلي (حلوى)، شاي الكبوس 100 جم (شاي جاف) | متعددة | **تصنيف خاطئ في `data.json`:** تنتمي لأقسام المخبوزات والحلويات والشاي الجاف وليس المشروبات |
 | `x54491014`, `x12000108037`, `x12000802843` | 3 أصناف | كوكاكولا كويتي / سفن اب قارورة / ميرندا قارورة | متفرقة | **تنبيه دقة (مدرجة للمراجعة):** الرابط الأساسي من `waw.sa` بارتفاع `380px` (أقل من `MIN_PX = 450`) وسيُنبّه عنه سكربت الفحص تلقائياً عند التنزيل لتأكيده أو استبداله بصورة أعلى دقة |
 | أصناف مياه/مشروبات محلية وبلا باركود قياسي (`xn3f88c6be0d` ثلج الصيعري، `xn735f7faf28` ماء أبيض، مياه محلية محدودة الفهرسة) | متفرقة | أصناف محلية وداخلية | متعددة | لا تتوفر لها صور رسمية مفهرسة بالباركود على الويب؛ يُفضّل تصويرها من الرف ومعالجتها بـ `tools/photos/process.py` |
+
+### د) قسم العصائر (`juice`)
+
+| المعرّف | الباركود | الاسم في `data.json` | الحجم / الملاحظة | سبب الاستبعاد / الملاحظة |
+|---|---|---|---|---|
+| `x01-115`, `x14_47`, `x1952-01-01_00_00_00`, `x2030120117232`, `x44466`, `x6294018398974`, `x66551`, `x6920250612027`, `x6920250612041`, `x6920250612058`, `x6941761307622`, `x6948393206897`, `x6959346700010`, `x6981562386013`, `x741`, `x7454342456811`, `x8695662023263`, `x8695662827274` | متفرقة (18 صنفاً) | جوارب («شراب» الخروف، صيني، رويال، اسباني، برمودة، ملون، سبورت، شتوي، سيراميك...) | جوارب (`x1952-01-01_00_00_00` يحمل أيضاً باركوداً تالفاً بتحويل تاريخ إكسل) | **تصنيف خاطئ في `data.json`:** جوارب أُدخلت بالخطأ في قسم العصائر بسبب كلمة «شراب» — استُبعدت تماماً ويجب نقلها لقسم الملابس/المنوعات |
+| `x5011321361089`, `x8858854618818` | صنفان | هيدشولدر ليمون طبيعة 400 مل (شامبو)، صنفره شفاء توت 300 مل (مقشر جسم) | عناية شخصية | **تصنيف خاطئ في `data.json`:** منتجات عناية شخصية تنتمي لقسم `care` — استُبعدت تماماً |
+| `x1746408000004`, `x984256931258` | صنفان | كاسات عصير بيرل وسط، جيك عصير شفاف كبير | أدوات منزلية | **تصنيف خاطئ في `data.json`:** أواني وكاسات تنتمي لقسم الأدوات المنزلية (`misc`) — استُبعدت تماماً |
+| `x6281063632115`, `x6281063450283` | صنفان | أناناس حلق بالشراب 565 جم، فرشلي شراب التوفي 15 أونز 425 جم | معلبات / صوص حلويات | **تصنيف خاطئ في `data.json`:** تنتمي لأقسام المعلبات/الحلويات (`pantry`/`sweets`) وليس العصائر — استُبعدت |
+| `x6281026326242` | `6281026326242` | الربيع عصير شمندر ورمان | الوحدة مكتوبة `10 لتر` | **خطأ وحدة في `data.json` (مدرجة بصورة العبوة الفعلية):** الباركود يطابق عبوة **1 لتر** وليس 10 لتر — يُنصح بتصحيح الوحدة إلى `1 لتر` |
+| `x6281022131321` | `6281022131321` | الصافي لبن يوناني بروتين سادة | الوحدة مكتوبة `22 جم` | **خطأ وحدة في `data.json` (مدرجة بصورة العبوة الفعلية):** `22 جم` هو محتوى البروتين بينما حجم العبوة الفعلي **280 مل** |
+| `x6281026165681` | `6281026165681` | الربيع عصير شراب برتقال | الوحدة مكتوبة `1.25 مل × 18` | **خطأ مطبعي في الوحدة (مدرجة):** المقصود **125 مل × 18** |
+| `x76222023593165` | `76222023593165` | تانج برتقال دايت | 300 جم | **باركود تالف (14 رقماً بدلاً من 13):** رقم زائد بالباركود — استُبعد لحين تصحيح الباركود |
+| `x6281034915698` | `6281034915698` | بربكان راني توت المثلج | 250 مل | **ملاحظة اسم/تصنيف (مدرجة بالباركود):** الباركود يخص **بربيكان شراب شعير توت مثلج علبة 250 مل** (يُنصح بنقله لقسم `drinks`) |
+| `x6287014280053` | `6287014280053` | عصير قها سعودي | 250 مل | **تعارض اسم (مدرجة بالباركود):** الباركود يعود رسمياً لـ **ذوقها عصير المانجو والعنب 250 مل** وليس عصير قها |
+| `x6271002203612` | `6271002203612` | كددي عصير كركديه مشكل | 1 لتر | **خطأ اسم في `data.json` (مدرجة بالباركود):** الباركود يطابق **كي دي دي شراب الفواكه المشكلة (الكوكتيل) 1 لتر** (خطأ إملائي بين «كوكتيل» و«كركديه») |
+| `xN-1171`, `x26-374` | أكواد داخلية | عصير نادك رمان 180 مل (`xN-1171`)، عصير غوار (`x26-374`) | كود POS داخلي | تستخدم أكواد متجر داخلية بدلاً من باركود EAN-13؛ تم توثيق صورة `xN-1171` (نادك رمان 180 مل) واستبعاد `x26-374` لعدم وضوح الحجم والنكهة |
+| مشروبات غازية/طاقة، حليب نباتي/بروتين، وأكياس أعشاب وادي النحل | متفرقة | مثل: شويبس (`5449000323132`)، مونستر (`5060337506700`)، بريداتور (`5060895749106`)، السي، فلاش، ريتا/جيمي، ألبرو/السعودية (شوفان/صويا/لوز/جوز الهند)، آرلا بروتين، وأكياس مشروبات وادي النحل | مشروبات فعلية | **مدرجة بصورها الحقيقية المؤكدة:** هذه مشروبات حقيقية مسجلة حالياً ضمن قسم `juice` في `data.json`، ويمكن لاحقاً إعادة توزيعها على `drinks` و`dairy` و`hot` حسب رغبة المالك |
