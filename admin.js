@@ -24,7 +24,7 @@
     if (staffAuth && staffAuth.user.role === "preparer") { preparerShell(); return; }
     if (ordersOnly()) { ordersShell(); return; }
     draft = JSON.parse(JSON.stringify(D)); dirty = false;
-    var TABS = [["over","نظرة عامة","home"],["olist","الطلبات","cart"],["cust","استرجاع الزبائن","user"],["rates","التقييمات والاقتراحات","spark"],["asked","وش كتبوا الزباين","box"],["sign","ورقة عرض للمحل","tag"],["visits","الزوار والتحويل","user"],["feats","أداء الميزات","spark"],["otimes","أوقات الطلبات","chart"],["bulk","رسالة جماعية","user"],["stats","التحليل","chart"],["prods","المنتجات","box"],["cats","الأقسام","grid"],["kit","الوصفات والميزات","spark"],["offers","العروض","tag"],["codes","أكواد الخصم","tag"],["costs","التكاليف ومستشار العروض","chart"],["layout","ترتيب الواجهة","layers"],["bans","البنرات و«لك»","spark"],["look","المظهر واللغة","palette"],["store","بيانات المحل","store"],["orders","المندوب والإشعارات","truck"],["log","سجل العمليات","layers"]];
+    var TABS = [["over","نظرة عامة","home"],["olist","الطلبات","cart"],["cust","استرجاع الزبائن","user"],["rates","التقييمات والاقتراحات","spark"],["asked","وش كتبوا الزباين","box"],["members","المسجلين برقمهم","user"],["sign","ورقة عرض للمحل","tag"],["visits","الزوار والتحويل","user"],["feats","أداء الميزات","spark"],["otimes","أوقات الطلبات","chart"],["bulk","رسالة جماعية","user"],["stats","التحليل","chart"],["prods","المنتجات","box"],["cats","الأقسام","grid"],["kit","الوصفات والميزات","spark"],["offers","العروض","tag"],["codes","أكواد الخصم","tag"],["costs","التكاليف ومستشار العروض","chart"],["layout","ترتيب الواجهة","layers"],["bans","البنرات و«لك»","spark"],["look","المظهر واللغة","palette"],["store","بيانات المحل","store"],["orders","المندوب والإشعارات","truck"],["log","سجل العمليات","layers"]];
     app.innerHTML = '<div class="adm">' +
       '<aside class="adm-side"><div class="adm-brand"><img class="logo" src="' + D.imgs.logo + '" alt=""><div><b>' + esc(D.store.name) + '</b><span>لوحة الإدارة</span></div></div>' +
       '<nav class="adm-nav" aria-label="أقسام الإدارة">' + TABS.map(function(x){ return '<button type="button" data-atab="' + x[0] + '"' + (x[0] === aTab ? ' aria-current="page"' : '') + '>' + ic(x[2]) + '<span>' + x[1] + '</span>' + (x[0] === "prods" ? '<em class="n">' + draft.products.length + '</em>' : x[0] === "cats" ? '<em class="n">' + draft.cats.length + '</em>' : '') + '</button>'; }).join("") + '</nav>' +
@@ -43,6 +43,7 @@
       '<section class="adm-panel" data-panel="cust" id="aCust"></section>' +
       '<section class="adm-panel" data-panel="rates" id="aRates"></section>' +
       '<section class="adm-panel" data-panel="asked" id="aAsked"></section>' +
+      '<section class="adm-panel" data-panel="members" id="aMembers"></section>' +
       '<section class="adm-panel" data-panel="sign" id="aSign"></section>' +
       '<section class="adm-panel" data-panel="bans" id="aBans"></section>' +
       '<section class="adm-panel" data-panel="prods"><div class="card" id="aDrafts" hidden></div><div class="card" id="aImport"></div><div class="card" id="openItems" hidden></div><div class="card"><div class="adm-tools"><input class="search" id="aQ" type="search" placeholder="ابحث بالاسم أو الباركود…" aria-label="بحث في المنتجات"><select id="aCat" aria-label="فلتر القسم"></select><button class="btn btn-soft" type="button" id="offProds">🔥 منتجات العروض</button><button class="btn btn-brand" type="button" id="addProd">+ منتج جديد</button></div>' +
@@ -185,6 +186,7 @@
     if (id === "log") renderLog();
     if (id === "cust") renderWinback();
     if (id === "rates") renderRatings(true);
+    if (id === "members") { mb.data = null; mb.open = ""; renderMembers(); }
     if (id === "asked") { ak.data = null; renderAsked(); }
     if (id === "sign") renderSign();
     if (id === "orders") { renderCash(); renderStaff(); if ($("apkCopy")) $("apkCopy").onclick = function(){ var u = new URL("driver-app.apk", location.href).href, m = $("apkMsg"); (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(function(){ m.className = "status"; m.textContent = "اننسخ الرابط. أرسله للمندوب بالواتساب."; }, function(){ m.className = "status"; m.textContent = u; }); }; }
@@ -1435,7 +1437,7 @@
   // الشريحة المقترحة لكل عبارة (تنختار لحالها لما يضغط المالك العبارة، ويقدر يغيّرها)
   var PP_SUGG = { "🛒 سلتك تنتظرك": "cart", "💚 اشتقنا لك": "lapsed", "🔁 اطلب مرة ثانية": "ordered", "⭐ قيّمنا": "ordered", "🙏 اعتذار": "ordered", "🤝 جارنا العزيز": "never", "🎁 كود هدية": "never", "🆕 وصلنا جديد": "all" };
   // لمين؟ شرائح المشتركين (الخادم يحسبها من جهاز الزبون المجهول: سلته وطلباته، بدون اسم ولا جوال)
-  var PP_SEGS = [["all", "الكل"], ["cart", "سلتهم فيها أغراض وما كمّلوا (من ساعتين وأكثر)"], ["never", "ما طلبوا أبداً"], ["ordered", "طلبوا قبل"], ["lapsed", "طلبوا وانقطعوا"], ["loyal", "الزبائن الدائمين (٣ طلبات وأكثر)"]];
+  var PP_SEGS = [["all", "الكل"], ["cart", "سلتهم فيها أغراض وما كمّلوا (من ساعتين وأكثر)"], ["never", "ما طلبوا أبداً"], ["ordered", "طلبوا قبل"], ["lapsed", "طلبوا وانقطعوا"], ["loyal", "الزبائن الدائمين (٣ طلبات وأكثر)"], ["members", "سجّلوا رقمهم"]];
   /* إشعار العروض (طلب المالك ١٧ نوفمبر ٢٠٢٦): قائمة أفضل العروض الحين، مرتبة من الأقوى. اختيار عرض يكتب الإشعار ويخليه يفتح المنتج */
   function dealList(){
     var out = [], st = draft.store || {}, short = function(n){ n = String(n || ""); return n.length > 34 ? n.slice(0, 33) + "…" : n; };
@@ -2072,7 +2074,7 @@
 
   /* ---------- activity log ---------- */
   var LOGROLE = { supervisor: "مشرف", manager: "مدير", orders: "موظف طلبات", preparer: "مجهّز", cashier: "كاشير توصيل", driver: "مندوب" };
-  var LOGACT = { trial_on: "شغّل كود التجربة", trial_off: "وقّف كود التجربة",
+  var LOGACT = { trial_on: "شغّل كود التجربة", trial_off: "وقّف كود التجربة", member_send: "أرسل رسالة خاصة لزبون",
     staff_account: function(i, r){ return 'حفظ حساب الموظف <b>' + esc(i.name || r) + '</b> · ' + (i.active ? 'مفعّل' : 'موقوف') + ' · ' + (LOGROLE[i.role] || 'موظف') + (i.pin ? ' · رقم سري جديد' : ''); },
     staff_add: function(i){ return 'أضاف ' + (LOGROLE[i.role] || 'موظف') + ' <b>' + esc(i.name || "") + '</b>'; },
     staff_edit: function(i){ return 'عدّل ' + (LOGROLE[i.role] || 'موظف') + ' <b>' + esc(i.name || "") + '</b> · ' + (i.active ? 'مفعّل' : 'موقوف') + (i.pin ? ' · رقم سري جديد' : ''); },
@@ -2250,6 +2252,36 @@
     var j0 = rt.data, x0 = j0 && (j0.suggestions || []).filter(function(y){ return String(y.id) === String(id); })[0];
     if (x0 && !x0.replied) setTimeout(function(){ sgMark(id, false); }, t.dataset.sgwa ? 600 : 1500);
   });
+  /* ---------- «المسجلين برقمهم» (المالك ٢٩ ديسمبر ٢٠٢٦): زبون سجّل رقمه من التطبيق أو الموقع، ونرسل له إشعار أو هدية خاصة ---------- */
+  var mb = { data: null, open: "", det: null, q: "" };
+  function renderMembers(){
+    var box = $("aMembers"); if (!box) return;
+    if (!$("mbCss")) { var st = document.createElement("style"); st.id = "mbCss"; st.textContent = ".mb-r{border-top:1px solid var(--line);padding:12px 0;display:grid;gap:10px}.mb-r:first-child{border-top:0;padding-top:0}.mb-h{display:flex;align-items:center;gap:10px;justify-content:space-between}.mb-h>span{display:grid;gap:3px;min-width:0}.mb-h b{font-size:15.5px}.mb-h small{font-size:12.5px;color:#5B6672;line-height:1.6}.mb-h .btn{min-height:44px;padding:0 14px;font-size:13.5px;flex:none}.mb-d{background:#F4F5F7;border-radius:14px;padding:14px;display:grid;gap:12px}.mb-d h3{margin:0;font-size:14.5px}.mb-d p{margin:0;font-size:13.5px;line-height:1.7}.mb-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.mb-g label{font-size:12.5px}"; document.head.appendChild(st); }
+    var head = '<div class="card"><h2>المسجلين برقمهم</h2><p class="hint">زباين حطوا رقمهم بأنفسهم في التطبيق أو الموقع. افتح أي واحد وشوف وش يشتري، وأرسل له عرض أو هدية تطلع له لحاله. الرقم ما نتحقق منه برسالة، فلا تكتب معلومات خاصة.</p>';
+    if (!mb.data) { box.innerHTML = head + '<p class="status">جاري التحميل…</p></div>'; api("/admin/members", { pin: adminPin }).then(function(j){ mb.data = j; if (aTab === "members") renderMembers(); }); return; }
+    if (!mb.data.ok) { box.innerHTML = head + '<p class="status err">' + (mb.data.code === "not_found" ? "هذي الشاشة تحتاج تحديث الخادم." : opError(mb.data)) + '</p></div>'; return; }
+    var A = mb.data.list, day = function(t){ return new Date(t).toLocaleDateString("ar-SA-u-ca-gregory-nu-latn", { day: "numeric", month: "long", timeZone: "Asia/Riyadh" }); };
+    var q = asciiDigits(mb.q).trim(), L = A.filter(function(m){ return !q || m.phone.indexOf(q) >= 0 || (m.name || "").indexOf(q) >= 0; });
+    box.innerHTML = head + '<div class="ak-k mb-g"><div><b>' + num(A.length) + '</b> <small>مسجل</small></div><div><b>' + num(A.filter(function(m){ return m.orders; }).length) + '</b> <small>طلبوا</small></div><div><b>' + num(A.filter(function(m){ return m.reach; }).length) + '</b> <small>يوصلهم إشعار</small></div></div></div>' +
+      '<div class="card">' + (A.length ? '<label class="fld">ابحث بالاسم أو الرقم<input id="mbQ" value="' + esc(mb.q) + '"></label>' + (L.map(function(m){ var op = mb.open === m.phone;
+        return '<div class="mb-r"><div class="mb-h"><span><b>' + (m.name ? esc(m.name) + ' · ' : '') + '<span dir="ltr">' + esc(m.phone) + '</span></b><small>' + (m.orders ? num(m.orders) + ' طلب · ' + mny(m.total) + ' ر.س · آخرها ' + day(m.last) : 'ما طلب للحين') + '<br>سجّل ' + day(m.at) + (m.src === "app" ? ' من التطبيق' : ' من الموقع') + ' · ' + (m.reach ? 'يوصله إشعار' : 'بدون إشعارات، يشوفها في «حسابي»') + '</small></span><button type="button" class="btn ' + (op ? 'btn-soft' : 'btn-teal') + '" data-mbopen="' + esc(m.phone) + '" aria-expanded="' + op + '">' + (op ? 'سكّر' : 'افتح') + '</button></div>' + (op ? mbDetail(m, day) : '') + '</div>'; }).join("") || '<p class="hint">ما فيه أحد بهالاسم أو الرقم.</p>') : '<p class="hint">ما سجّل أحد للحين. أول ما يحط زبون رقمه يطلع هنا.</p>') + '</div>';
+  }
+  function mbDetail(m, day){
+    var d = mb.det; if (!d) return '<p class="status">جاري التحميل…</p>'; if (!d.ok) return '<p class="status err">' + opError(d) + '</p>';
+    var I = d.items.map(function(x){ var p = byId(String(x.id).split(":").pop()); return p ? { name: p.name, n: x.n } : null; }).filter(Boolean);
+    return '<div class="mb-d">' + (I.length ? '<div><h3>أكثر شي يشتريه</h3><p>' + I.map(function(x){ return esc(x.name) + (x.n > 1 ? ' (' + num(x.n) + ' مرات)' : ''); }).join("، ") + '</p></div>' : '') +
+      (d.msgs.length ? '<div><h3>آخر اللي أرسلته له</h3>' + d.msgs.map(function(x){ return '<p>' + day(x.at) + ' · ' + esc(x.title) + (x.code ? ' · كود ' + esc(x.code) + (x.used ? ' (استخدمه)' : ' (ما استخدمه)') : '') + '</p>'; }).join("") + '</div>' : '') +
+      '<form id="mbForm" class="codes-form"><label class="fld" style="grid-column:1/-1">العنوان<input id="mbT" maxlength="60" required value="عندنا لك شي خاص"></label><label class="fld" style="grid-column:1/-1">الرسالة<textarea id="mbB" maxlength="180" rows="3" required placeholder="مثلاً: شكراً لثقتك فينا، هذي هدية بسيطة على طلبك الجاي"></textarea></label>' +
+      '<label class="chk" style="grid-column:1/-1"><input type="checkbox" id="mbG"> أرفق معها خصم خاص له</label><div class="mb-g" id="mbGf" style="grid-column:1/-1" hidden><label class="fld">الخصم (ريال)<input id="mbV" type="number" min="1" max="100" step="0.5" value="5" inputmode="decimal"></label><label class="fld">على طلب من<input id="mbM" type="number" min="0" max="1000" value="30" inputmode="numeric"></label><label class="fld">صالح كم يوم<input id="mbD" type="number" min="1" max="60" value="7" inputmode="numeric"></label></div>' +
+      '<div class="actions" style="grid-column:1/-1"><button type="submit" class="btn btn-brand">أرسل له</button></div><p class="status" id="mbS" role="status" style="grid-column:1/-1"></p></form></div>';
+  }
+  document.addEventListener("click", function(e){ var t = mode === "admin" && e.target.closest && e.target.closest("[data-mbopen]"); if (!t) return; var ph = t.dataset.mbopen;
+    if (mb.open === ph) { mb.open = ""; renderMembers(); return; } mb.open = ph; mb.det = null; renderMembers(); api("/admin/members", { pin: adminPin, phone: ph }).then(function(j){ if (mb.open !== ph) return; mb.det = j; if (aTab === "members") renderMembers(); }); });
+  document.addEventListener("change", function(e){ if (e.target.id === "mbG") $("mbGf").hidden = !e.target.checked; if (e.target.id === "mbQ") { mb.q = e.target.value; renderMembers(); } });
+  document.addEventListener("submit", function(e){ if (e.target.id !== "mbForm") return; e.preventDefault(); var s = $("mbS"), b = e.target.querySelector("[type=submit]"), ph = mb.open, m = mb.data.list.filter(function(x){ return x.phone === ph; })[0] || {}; b.disabled = true; s.className = "status"; s.textContent = "جاري الإرسال…";
+    var body = { pin: adminPin, phone: ph, title: $("mbT").value, body: $("mbB").value }; if ($("mbG").checked) body.gift = { value: Number($("mbV").value), min: Number($("mbM").value) || 0, days: Number($("mbD").value) };
+    api("/admin/member-send", body).then(function(j){ if (!j.ok) { b.disabled = false; s.className = "status err"; s.textContent = { daily_limit: "أرسلت له مرتين اليوم، كفاية عشان ما ينزعج", bad_gift: "راجع الخصم (١ إلى ١٠٠ ريال) والأيام (١ إلى ٦٠)", bad_message: "اكتب العنوان والرسالة" }[j.code] || opError(j); return; }
+      sToast(j.sent ? "وصله الإشعار، وتلقاه في «حسابي» عنده" : "انحفظت له في «حسابي»، بس ما عنده إشعارات"); api("/admin/members", { pin: adminPin, phone: ph }).then(function(x){ if (mb.open === ph) { mb.det = x; if (aTab === "members") renderMembers(); } }); }); });
   /* ---------- «وش كتبوا الزباين» (طلب المالك ٢٩ ديسمبر ٢٠٢٦): المكتوب في «ما لقيت غرضك؟» ومطابقته مع منتجاتنا (askFind في index.html) ---------- */
   var ak = { days: 30, f: "no", data: null, open: "" };
   function akGroups(j){

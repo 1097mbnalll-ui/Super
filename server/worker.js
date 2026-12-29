@@ -55,7 +55,7 @@ export default {
     if (request.method === "GET" && (path === "" || path === "/ping")) return reply(200, { ok: true, service: "ohod-admin" });
     // المخزون للزبائن: كم باقي من كل منتج عليه عدّ
     // أي عملية ممكن تغيّر المخزون (طلب، تعديل، إلغاء، حفظ) تفضّي ذاكرة المخزون؛ الاستعلامات الدورية (التتبع، قائمة المندوب…) ما تفضيها
-    if (request.method === "POST" && !/^\/(?:track|rate|ev|stats|mine|driver\/(?:orders|pending|loc|loc-off|cash|login|push)|admin\/(?:orders|alerts|today|stats|log|team|prep|pos-orders|openitems|driver-loc|staff|cash|day-report|settlement-requests))$/.test(path)) stockCache.at = 0;
+    if (request.method === "POST" && !/^\/(?:track|rate|me|me\/save|ev|stats|mine|driver\/(?:orders|pending|loc|loc-off|cash|login|push)|admin\/(?:orders|alerts|today|stats|log|team|prep|pos-orders|openitems|driver-loc|staff|cash|day-report|settlement-requests))$/.test(path)) stockCache.at = 0;
     if (request.method === "GET" && path === "/stock") {
       // كل زائر يسأل عن المخزون كل دقيقة؛ مع آلاف المنتجات نخزن النتيجة ١٥ ثانية بدل ما نقرأ القاعدة كل مرة
       if (!stockCache.body || Date.now() - stockCache.at > 15000) stockCache = { at: Date.now(), body: JSON.stringify({ ok: true, weigh: true, stock: env.DB ? await readShownStock(env) : {} }) };
@@ -453,6 +453,25 @@ export default {
       if (mineCache.size > 500) mineCache.clear();
       mineCache.set(dev, { at: now, body: out });
       return reply(200, out);
+    }
+    // «سجّل رقمك» (المالك ٢٩ ديسمبر ٢٠٢٦): الزبون يحط رقمه باختياره في التطبيق أو الموقع عشان توصله مزايا خاصة. الرقم مو متحقق منه (بدون SMS)،
+    // فما نرجع أي طلب ولا عنوان ولا رصيد بناء عليه. /me يرجع الرسائل والهدايا الخاصة برقم هالجهاز بس
+    if (path === "/me/save" || path === "/me") {
+      const dev = normDev(body.dev), now = Date.now();
+      if (!dev) return reply(400, { ok: false, code: "bad_request" });
+      if (!env.DB) return reply(503, { ok: false, code: "unavailable" });
+      if (await rateHit(env, (path === "/me" ? "me:" : "mesave:") + ip, path === "/me" ? 120 : 12, 3600)) return reply(429, { ok: false, code: "slow_down" });
+      if (path === "/me/save") {
+        if (body.off) { await env.DB.prepare("DELETE FROM members WHERE dev = ?").bind(dev).run(); return reply(200, { ok: true, off: true }); }
+        const phone = normPhone(body.phone); if (!phone) return reply(400, { ok: false, code: "bad_phone" });
+        await env.DB.prepare("INSERT INTO members (dev, phone, name, src, created, updated) VALUES (?1, ?2, ?3, ?4, ?5, ?5) ON CONFLICT(dev) DO UPDATE SET phone = ?2, name = CASE WHEN ?3 != '' THEN ?3 ELSE name END, updated = ?5")
+          .bind(dev, phone, String(body.name || "").replace(/[<>]/g, "").trim().slice(0, 40), /^(capacitor|ionic):|^https:\/\/localhost/.test(origin) ? "app" : "site", now).run();
+        return reply(200, { ok: true, phone });
+      }
+      const m = await env.DB.prepare("SELECT phone FROM members WHERE dev = ?").bind(dev).first();
+      if (!m) return reply(200, { ok: true, member: false, msgs: [] });
+      const rows = (await env.DB.prepare("SELECT m.title, m.body, m.at, m.code, c.kind, c.value, c.min, c.until, c.active, EXISTS (SELECT 1 FROM orders o WHERE o.phone = m.phone AND o.status != 'canceled' AND json_extract(o.data, '$.promo') = m.code) used FROM member_msgs m LEFT JOIN promo_codes c ON m.code != '' AND c.code = m.code WHERE m.phone = ? AND m.at > ? ORDER BY m.at DESC LIMIT 10").bind(m.phone, now - 45 * 864e5).all()).results || [];
+      return reply(200, { ok: true, member: true, msgs: rows.filter((r) => !r.code || (r.active && !r.used && (!r.until || r.until > now))).map((r) => ({ t: r.title, b: r.body, at: r.at, ...(r.code ? { code: r.code, value: r.value, min: r.min, until: r.until } : {}) })) });
     }
     // نبضة السلة من جهاز الزبون {dev, n}: عدد المنتجات بس (بدون محتواها). الجهاز يرسلها مرة كل ١٠ دقايق بالأكثر ولما تفضى السلة
     if (path === "/cart-ping") {
@@ -1170,6 +1189,42 @@ export default {
       return reply(200, { ok: true, ...(await readVisits(env, Number(body.days) || 7)) });
     }
     // مكافأة المندوب على طلبات التطبيق والموقع (المالك ٢٤ نوفمبر ٢٠٢٦): من الطلب رقم (الحد + ١) في اليوم، مبلغ لكل طلب. الاتصال والواتساب ما تنحسب
+    // المسجلين برقمهم: القائمة، تفاصيل زبون (وش يشتري)، ورسالة/هدية خاصة لرقم واحد
+    if (path === "/admin/members" || path === "/admin/member-send") {
+      if (!env.DB) return reply(500, { ok: false, code: "config", missing: "DB" });
+      await ensureSchema(env);
+      const phone = body.phone ? normPhone(body.phone) : "", now = Date.now();
+      if (body.phone && !phone) return reply(400, { ok: false, code: "bad_phone" });
+      const reach = "(SELECT COUNT(DISTINCT s.endpoint) FROM subs s WHERE s.role = 'promo' AND s.dev IN (SELECT dev FROM members x WHERE x.phone = m.phone))";
+      if (path === "/admin/member-send") {
+        const title = String(body.title || "").trim().slice(0, 60), text = String(body.body || "").trim().slice(0, 180);
+        if (!phone || !title || !text) return reply(400, { ok: false, code: "bad_message" });
+        if (!await env.DB.prepare("SELECT 1 x FROM members WHERE phone = ?").bind(phone).first()) return reply(404, { ok: false, code: "not_member" });
+        const day = now - ((now + 3 * 3600e3) % 864e5);
+        if (((await env.DB.prepare("SELECT COUNT(*) n FROM member_msgs WHERE phone = ? AND at >= ?").bind(phone, day).first()) || {}).n >= 2) return reply(429, { ok: false, code: "daily_limit", limit: 2 });
+        const ops = []; let code = "";
+        if (body.gift) {
+          const v = Number(body.gift.value), min = Number(body.gift.min || 0), days = Math.floor(Number(body.gift.days || 7));
+          if (!(v >= 1 && v <= 100) || !(min >= 0 && min <= 1000) || !(days >= 1 && days <= 60)) return reply(400, { ok: false, code: "bad_gift" });
+          code = "VIP" + randomHex(3).toUpperCase();
+          ops.push(env.DB.prepare("INSERT INTO promo_codes (code, kind, value, min, cap, until, max_uses, per_phone, active, note, created, who, src, phone) VALUES (?, 'amount', ?, ?, 0, ?, 1, 1, 1, ?, ?, ?, 'member', ?)").bind(code, v, min, now + days * 864e5, "هدية خاصة ····" + phone.slice(-4), now, staff(body) || "", phone));
+        }
+        ops.push(env.DB.prepare("INSERT INTO member_msgs (phone, at, who, title, body, code) VALUES (?, ?, ?, ?, ?, ?)").bind(phone, now, staff(body) || "", title, text, code), logStmt(env, staff(body), "member_send", "····" + phone.slice(-4), { title, gift: code ? Number(body.gift.value) : 0 }));
+        await env.DB.batch(ops);
+        const subs = (await env.DB.prepare("SELECT DISTINCT endpoint, p256dh, auth FROM subs WHERE role = 'promo' AND dev IN (SELECT dev FROM members WHERE phone = ?) LIMIT 10").bind(phone).all()).results || [];
+        const sent = subs.length ? await pushTo(env, subs.map((r) => ({ endpoint: r.endpoint, keys: { p256dh: r.p256dh, auth: r.auth } })), { title, body: text + (code ? "\nكودك: " + code : ""), url: "./?go=me", tag: "me" }).catch(() => 0) : 0;
+        if (sent) await env.DB.prepare("UPDATE member_msgs SET sent = ? WHERE phone = ? AND at = ?").bind(sent, phone, now).run();
+        return reply(200, { ok: true, code, reach: subs.length, sent });
+      }
+      if (phone) {
+        const items = (await env.DB.prepare("SELECT l.id, COUNT(DISTINCT l.no) n, SUM(l.qty) q FROM oline l JOIN orders o ON o.no = l.no WHERE o.phone = ? AND o.status != 'canceled' GROUP BY l.id ORDER BY n DESC, q DESC LIMIT 8").bind(phone).all()).results || [];
+        const last = (await env.DB.prepare("SELECT no, created, total, status FROM orders WHERE phone = ? ORDER BY no DESC LIMIT 5").bind(phone).all()).results || [];
+        const msgs = (await env.DB.prepare("SELECT m.at, m.title, m.body, m.code, m.sent, EXISTS (SELECT 1 FROM orders o WHERE o.phone = m.phone AND o.status != 'canceled' AND m.code != '' AND json_extract(o.data, '$.promo') = m.code) used FROM member_msgs m WHERE m.phone = ? ORDER BY m.at DESC LIMIT 5").bind(phone).all()).results || [];
+        return reply(200, { ok: true, phone, items, last: last.map((o) => ({ ...o, no: "#" + (1000 + o.no) })), msgs });
+      }
+      const rows = (await env.DB.prepare("SELECT m.phone, MAX(m.name) name, MIN(m.created) at, MAX(m.src) src, COUNT(*) devs, " + reach + " reach, (SELECT COUNT(*) FROM orders o WHERE o.phone = m.phone AND o.status != 'canceled') orders, (SELECT IFNULL(SUM(o.total), 0) FROM orders o WHERE o.phone = m.phone AND o.status != 'canceled') total, (SELECT MAX(o.created) FROM orders o WHERE o.phone = m.phone AND o.status != 'canceled') last FROM members m GROUP BY m.phone ORDER BY at DESC LIMIT 500").all()).results || [];
+      return reply(200, { ok: true, list: rows.map((r) => ({ ...r, total: round2(r.total) })) });
+    }
     if (path === "/admin/trial") {   // كود التجربة: قراءة، أو تشغيل ٣ ساعات {code}، أو إيقاف {off}
       if (!env.DB) return reply(500, { ok: false, code: "config", missing: "DB" });
       await ensureSchema(env);
@@ -1351,6 +1406,10 @@ async function ensureSchema(env) {
     "CREATE TABLE IF NOT EXISTS winback (ch TEXT PRIMARY KEY, at INTEGER NOT NULL, who TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 1)",
     "CREATE TABLE IF NOT EXISTS alog (id INTEGER PRIMARY KEY AUTOINCREMENT, at INTEGER NOT NULL, who TEXT NOT NULL, act TEXT NOT NULL, ref TEXT NOT NULL DEFAULT '', info TEXT NOT NULL DEFAULT '{}')",
     "CREATE INDEX IF NOT EXISTS alog_order_status ON alog(ref, act, at)",
+    "CREATE TABLE IF NOT EXISTS members (dev TEXT PRIMARY KEY, phone TEXT NOT NULL, name TEXT NOT NULL DEFAULT '', src TEXT NOT NULL DEFAULT '', created INTEGER NOT NULL, updated INTEGER NOT NULL)",
+    "CREATE INDEX IF NOT EXISTS members_phone ON members (phone)",
+    "CREATE TABLE IF NOT EXISTS member_msgs (id INTEGER PRIMARY KEY AUTOINCREMENT, phone TEXT NOT NULL, at INTEGER NOT NULL, who TEXT NOT NULL DEFAULT '', title TEXT NOT NULL, body TEXT NOT NULL, code TEXT NOT NULL DEFAULT '', sent INTEGER NOT NULL DEFAULT 0)",
+    "CREATE INDEX IF NOT EXISTS member_msgs_phone ON member_msgs (phone, at)",
     "CREATE TABLE IF NOT EXISTS asked_mark (k TEXT PRIMARY KEY, state TEXT NOT NULL, at INTEGER NOT NULL, who TEXT NOT NULL DEFAULT '')",
     "CREATE TABLE IF NOT EXISTS sg_replied (id INTEGER PRIMARY KEY, at INTEGER NOT NULL, who TEXT NOT NULL DEFAULT '')",
     "CREATE TABLE IF NOT EXISTS pay_checkouts (ref TEXT PRIMARY KEY, created INTEGER NOT NULL, body TEXT NOT NULL, amount INTEGER NOT NULL, state TEXT NOT NULL DEFAULT 'pending', pay_id TEXT NOT NULL DEFAULT '', order_no INTEGER, note TEXT NOT NULL DEFAULT '', updated INTEGER)",
@@ -1417,7 +1476,7 @@ async function ensureSchema(env) {
   const vcols = ((await env.DB.prepare("PRAGMA table_info(vprod)").all()).results || []).map((r) => r.name);
   if (vcols.length && !vcols.includes("n")) extra.push(env.DB.prepare("ALTER TABLE vprod ADD COLUMN n INTEGER NOT NULL DEFAULT 1"));
   const pcols = ((await env.DB.prepare("PRAGMA table_info(promo_codes)").all()).results || []).map((r) => r.name);
-  for (const [c, t] of [["dev", "TEXT"], ["need", "TEXT"], ["src", "TEXT"], ["pi", "INTEGER"]]) if (!pcols.includes(c)) extra.push(env.DB.prepare("ALTER TABLE promo_codes ADD COLUMN " + c + " " + t));
+  for (const [c, t] of [["dev", "TEXT"], ["need", "TEXT"], ["src", "TEXT"], ["pi", "INTEGER"], ["phone", "TEXT"]]) if (!pcols.includes(c)) extra.push(env.DB.prepare("ALTER TABLE promo_codes ADD COLUMN " + c + " " + t));
   extra.push(env.DB.prepare("CREATE INDEX IF NOT EXISTS promo_dev ON promo_codes (dev) WHERE dev IS NOT NULL"));
   const scols = ((await env.DB.prepare("PRAGMA table_info(subs)").all()).results || []).map((r) => r.name);
   if (!scols.includes("dev")) extra.push(env.DB.prepare("ALTER TABLE subs ADD COLUMN dev TEXT"));
@@ -1763,6 +1822,7 @@ async function promoCheck(env, code, phone, subtotal, dev, items) {
   if (r.until && Date.now() > r.until) return { error: "promo_expired" };
   // عرض الرجعة: كود شخصي لجهاز واحد، ومرة وحدة لكل جوال من كل عروض الرجعة، وبعضها يحتاج منتج معيّن بالسلة
   if (r.dev && r.dev !== dev) return { error: "promo_invalid" };
+  if (r.phone && phone && r.phone !== phone) return { error: "promo_invalid" };   // هدية خاصة لرقم واحد (/admin/member-send)
   const rule = { code, kind: r.kind, value: r.value, min: r.min, cap: r.cap, until: r.until, ...(r.need ? { need: r.need } : {}), ...(r.src ? { src: r.src } : {}) };
   if (r.need && items && !Object.keys(items).some((k) => String(k).split(":").pop().split("~")[0] === r.need)) return { error: "promo_need", need: r.need, rule };
   if (r.src && /^nudge/.test(r.src) && phone) { const u = await env.DB.prepare("SELECT 1 x FROM orders o WHERE o.phone = ? AND o.status != 'canceled' AND json_extract(o.data, '$.promo') IN (SELECT code FROM promo_codes WHERE src LIKE 'nudge%') LIMIT 1").bind(phone).first(); if (u) return { error: "promo_used" }; }
@@ -2774,7 +2834,7 @@ function median(a) { const s = a.slice().sort((x, y) => x - y), m = s.length >> 
 function devCountStmt(env, dev) {
   return env.DB.prepare("UPDATE devices SET orders_n = (SELECT COUNT(*) FROM orders WHERE dev = ?1 AND status != 'canceled'), last_order_at = (SELECT IFNULL(MAX(created), 0) FROM orders WHERE dev = ?1 AND status != 'canceled') WHERE dev = ?1").bind(dev);
 }
-const PROMO_SEGS = ["all", "cart", "never", "ordered", "lapsed", "loyal"];
+const PROMO_SEGS = ["all", "cart", "never", "ordered", "lapsed", "loyal", "members"];
 const CART_IDLE_MS = 2 * 3600e3;   // سلة متروكة: آخر تعديل قبل ساعتين وأكثر
 function segDays(x) { const d = Math.floor(Number(x) || 14); return Math.min(90, Math.max(3, d)); }
 // شرط الشريحة على subs s LEFT JOIN devices d. الاشتراكات القديمة بدون جهاز في «الكل» بس
@@ -2784,6 +2844,7 @@ function segSql(seg, now, days) {
   if (seg === "ordered") return { w: "d.orders_n >= 1", a: [] };
   if (seg === "lapsed") return { w: "d.orders_n >= 1 AND d.last_order_at < ?", a: [now - segDays(days) * 864e5] };
   if (seg === "loyal") return { w: "d.orders_n >= 3", a: [] };
+  if (seg === "members") return { w: "s.dev IN (SELECT dev FROM members)", a: [] };   // سجّلوا رقم جوالهم
   return { w: "1 = 1", a: [] };
 }
 // عدد المشتركين بكل شريحة: قراءة وحدة لكل اشتراك عروض + جهازه (بالمفتاح)
