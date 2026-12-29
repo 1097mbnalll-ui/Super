@@ -285,7 +285,8 @@
       '<div class="card openbox' + (draft.store.closed ? ' closed' : '') + '"><span class="ic">' + ic(draft.store.closed ? "lock" : "unlock") + '</span><span class="t"><b>' + (draft.store.closed ? 'استقبال طلبات التوصيل متوقف' : 'طلبات التوصيل مفتوحة') + '</b><span>' + (draft.store.minOrder ? 'أقل مبلغ للطلب ' + num(draft.store.minOrder) + ' ر.س' : 'بدون حد أدنى للطلب') + '</span></span><button class="btn ' + (draft.store.closed ? 'btn-brand' : 'btn-ghost') + '" type="button" id="aToggleOpen">' + (draft.store.closed ? 'افتح استقبال الطلبات' : 'أوقف الطلبات مؤقتًا') + '</button></div>' +
       '<div class="card"><h2>اختصارات</h2><div class="quick">' +
         '<button type="button" class="btn btn-brand" data-onew>+ طلب بالتلفون أو الواتساب</button>' + '<button type="button" class="btn btn-ghost" data-atab="prods">تعديل الأسعار</button><button type="button" class="btn btn-ghost" data-atab="offers">عرض اليوم والعروض</button>' +
-        '<button type="button" class="btn btn-ghost" data-atab="layout">ترتيب الصفحة الرئيسية</button><button type="button" class="btn btn-ghost" data-atab="look">الألوان واللغة</button></div>' +
+        '<button type="button" class="btn btn-ghost" data-atab="layout">ترتيب الصفحة الرئيسية</button><button type="button" class="btn btn-ghost" data-atab="look">الألوان واللغة</button></div></div>' +
+        (S.trialApi && !supervisorOnly() ? '<div class="card" id="aTrial"><h2>جرّب كأنك زبون</h2><p class="hint">تطلب من هالجوال بنفس الموقع والأسعار، والطلب ما يوصل العمال ولا ينحسب في المبيعات. يطلع شريط أصفر فوق وأنت تجرّب، وسلتك وطلباتك الحقيقية ترجع لما تطلع.</p><button type="button" class="btn btn-brand" data-trialgo>ابدأ التجربة</button></div>' : '') + '<div class="card">' +
         lowHTML() + (noEn ? '<p class="hint">فيه ' + noEn + ' منتج بدون اسم إنجليزي، ويطلعون بالعربي في النسخة الإنجليزية.</p>' : '') + '</div>';
     simplifyOverview(); a2Over();
     if (apiUrl()) { loadToday(); loadDrvLoc(); $("aDrvRe").addEventListener("click", function(){ loadDrvLoc(true); }); }
@@ -2235,6 +2236,10 @@
     var j0 = rt.data, x0 = j0 && (j0.suggestions || []).filter(function(y){ return String(y.id) === String(id); })[0];
     if (x0 && !x0.replied) setTimeout(function(){ sgMark(id, false); }, t.dataset.sgwa ? 600 : 1500);
   });
+  document.addEventListener("click", function(e){ if (mode !== "admin" || !e.target.closest || !e.target.closest("[data-trialgo]")) return;
+    if (dirty && !confirm("عندك تغييرات ما انحفظت وبتروح. تكمل؟")) return;
+    if (!trialStart()) { sToast("ما قدرنا نبدأ التجربة على هالجهاز"); return; }
+    dirty = false; location.replace(location.pathname + "?z=" + Date.now()); });
   /* ---------- «وش كتبوا الزباين» (طلب المالك ٢٩ ديسمبر ٢٠٢٦): المكتوب في «ما لقيت غرضك؟» ومطابقته مع منتجاتنا (askFind في index.html) ---------- */
   var ak = { days: 30, f: "no", data: null, open: "" };
   function akGroups(j){

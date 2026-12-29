@@ -1215,6 +1215,7 @@ html.zs body{zoom:.86}
 .howto{margin:12px 0 4px;padding:16px;border-radius:22px;background:#fff;box-shadow:0 2px 14px rgba(19,33,60,.08);display:grid;gap:8px}.howto>b{font-family:var(--display);font-size:18px}.howto ol{list-style:none;margin:0;padding:0;display:grid;gap:6px}.howto li{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600}.howto li i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--teal,#0E8A6A);color:#fff;display:grid;place-items:center;font-size:14px;flex:none}.howto p{margin:0;font-size:13px;color:var(--muted,#596171)}.howto-b{display:grid;grid-template-columns:1.4fr 1fr;gap:8px}.howto-b .btn{justify-content:center}
 .sg-box{display:grid;gap:8px}.sg-stars{display:flex;gap:6px;direction:ltr;justify-content:center}.sg-stars button{font-size:30px;line-height:1;background:none;border:0;color:rgba(255,255,255,.3);cursor:pointer;padding:2px}.sg-stars button[aria-pressed=true]{color:#FBBF24}.sg-box textarea{width:100%;box-sizing:border-box;border-radius:14px;border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:inherit;padding:10px;font:inherit;font-size:16px}.sg-box p{margin:0;opacity:.85;font-size:13px}
 .my-lines{display:grid;gap:6px}.my-lines summary{display:flex;justify-content:space-between;cursor:pointer;list-style:none}.my-lines summary span{opacity:.75;font-size:13px}.my-lines .r{font-size:13.5px}.my-lines small{opacity:.7}.my-free{margin-top:6px;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.08);font-size:13px;line-height:1.6}
+#trialBar{position:fixed;inset-inline:0;top:0;z-index:60;display:flex;align-items:center;gap:8px;padding:calc(6px + env(safe-area-inset-top,0px)) 14px 6px;background:#FFD43B;color:#17212B;font-size:12.5px;line-height:1.35}#trialBar span{flex:1;min-width:0}#trialBar b{display:block;font-size:14px}#trialBar button{min-height:38px;border:0;border-radius:999px;background:#17212B;color:#fff;font:inherit;font-weight:700;padding:0 14px;cursor:pointer}#trialBar button:disabled{opacity:.5}#trialBar .x{background:#fff;color:#17212B}html.trial body{padding-top:52px}
 .ask{display:grid;gap:8px;color:#17212B}.ask:empty{display:none}.fa-line{align-items:start}.fa-line .nm .ask-c p span{color:#0B6B50;font-size:13.5px;font-weight:700}.fa-line .nm .ask-n b{color:#17212B;font-size:13.5px}.fa-line .nm .ask-n small{color:#66707C}.ask-c{display:grid;gap:6px;background:#fff;border:1px solid #DDE6E0;border-radius:16px;padding:10px}.ask .ask-c p{margin:0;display:flex;gap:6px;align-items:center;font-size:13px;font-weight:700;color:#0B6B50;opacity:1}.ask-c p svg{width:16px;height:16px;flex:none}.ask-p{display:grid;grid-template-columns:44px minmax(0,1fr) auto auto;gap:8px;align-items:center;width:100%;min-height:52px;padding:4px 0;border:0;border-top:1px solid #EEF2EF;background:none;font:inherit;color:inherit;text-align:start;cursor:pointer}.ask-i{width:44px;height:44px;display:grid;place-items:center;overflow:hidden}.ask-i img{width:100%;height:100%;object-fit:contain}.ask-n{min-width:0}.ask-n b{display:block;font:inherit;font-size:13px;font-weight:700;line-height:1.35}.ask-n small{font-size:12px;color:#66707C}.ask-p strong{font-size:13.5px;white-space:nowrap}.ask-p em{font-style:normal;font-weight:700;font-size:13px;color:#fff;background:#0E8A6A;border-radius:999px;padding:7px 12px}.ask .ask-no{margin:0;font-size:12.5px;line-height:1.5;color:#66707C;opacity:1}.fa-more .ask .ask-no{color:inherit;opacity:.85}
 .fa-more{display:grid;gap:8px}.fa-more p{margin:0;font-size:13px;opacity:.85}.fa-more textarea{width:100%;box-sizing:border-box;border-radius:14px;border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:inherit;padding:10px;font:inherit;font-size:16px}.fa-was{font-weight:700}.fa-new{width:100%;text-align:start;border:1.5px dashed #9fd3b6!important;background:#F4FBF7!important;cursor:pointer;font:inherit}
 .fa-box{margin:14px 0 4px;padding:16px;border-radius:22px;background:#EAF6EF;display:grid;gap:8px}.fa-box b{font-family:var(--display);font-size:17px}.fa-box p{margin:0;font-size:13.5px;color:var(--muted,#596171)}.fa-box textarea{width:100%;box-sizing:border-box;border:1.5px solid #CFE6D8;border-radius:16px;padding:12px;font:inherit;font-size:16px;resize:vertical;background:#fff}.fa-box textarea.bad{border-color:#D9472B}.fa-box .btn{justify-content:center}
@@ -1912,6 +1913,16 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
   "use strict";
   var KEEP = Array.prototype.map.call(document.querySelectorAll("[data-keep]"), function(el){ return el.id === "store-data" ? null : el.outerHTML; });
   var HEAD = '<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>';
+  /* «وضع التجربة» (المالك ٢٩ ديسمبر ٢٠٢٦): ينفتح من الإدارة بس. الطلب يروح لخادم منفصل (store.trialApi، server/trial.js) وما يوصل المحل.
+     سلة الجهاز وطلباته الحقيقية تنحفظ جنب وترجع وقت الخروج، ويقفل لحاله بعد ٣ ساعات. */
+  var TRIAL = null; try { TRIAL = JSON.parse(localStorage.getItem("ohod-trial") || "null"); } catch(e){}
+  if (TRIAL && !(Date.now() - TRIAL.at < 108e5)) trialStop();
+  if (TRIAL && /[?&](embed|app)=/.test(location.search)) TRIAL = null;
+  function trialStop(){ try { var k = (TRIAL && TRIAL.keep) || {}; Object.keys(localStorage).forEach(function(x){ if (/^ohod-/.test(x)) localStorage.removeItem(x); }); Object.keys(k).forEach(function(x){ localStorage.setItem(x, k[x]); }); } catch(e){} TRIAL = null; }
+  function trialStart(){ var k = {}; try { Object.keys(localStorage).forEach(function(x){ if (/^ohod-/.test(x) && x !== "ohod-trial") k[x] = localStorage.getItem(x); });
+      localStorage.setItem("ohod-trial", JSON.stringify({ at: Date.now(), keep: k }));
+      ["cart","last","hist","ordn","free","askh","pay-pend","checkout-attempt","promo","offer","mine","hitq"].forEach(function(x){ localStorage.removeItem("ohod-" + x); }); return true;
+    } catch(e){ try { localStorage.removeItem("ohod-trial"); } catch(x){} return false; } }
   var D = JSON.parse(document.getElementById("store-data").textContent);
   // «الرئيسية الحية» داخل تطبيق الآيفون (١٣ نوفمبر ٢٠٢٦): ?embed=1&blocks=promos,catoffers يعرض أقسام الرئيسية هذي بس،
   // والضغطات تروح للتطبيق (يفتح المنتج أو القسم بشاشاته)، فأي بنر أو قسم جديد يطلع في التطبيق بدون تحديث
@@ -2759,12 +2770,12 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
   var trackTimer = null;
   function trackPoll(){
     clearInterval(trackTimer);
-    if (!lastOrder || !lastOrder.track || !S.api) return;
+    if (!lastOrder || !lastOrder.track || !apiUrl()) return;
     // الطلب وصل (وعرفنا حالة التقييم) أو انلغى: ما فيه شي نتابعه
     if ((lastOrder.status === "delivered" && lastOrder.rateKnown) || lastOrder.status === "canceled") return;
     var tick = function(){
       if (screen !== "sent" || mode !== "store") return clearInterval(trackTimer);
-      fetch(String(S.api).replace(/\/+$/, "") + "/track", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ no: lastOrder.no, phone: lastOrder.phone }) })
+      fetch(apiUrl() + "/track", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ no: lastOrder.no, phone: lastOrder.phone }) })
         .then(function(r){ return r.json(); }).then(function(j){ if (!j.ok) return; lastOrder.drv = j.driver || null;
           // الإدارة عدّلت الطلب أو سعّرت الأغراض المكتوبة: نحدّث الإجمالي والأغراض عند الزبون وننبّهه
           if (j.lines) { var sig = JSON.stringify([j.total, j.free, j.lines]), was = lastOrder.sig, tWas = lastOrder.total;
@@ -4805,7 +4816,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
     if (walletUseAmount && (!walletCustomer || walletCustomer.phone !== phone || walletUseAmount > t.all || walletUseAmount > walletCustomer.balance)) { sendErr('راجع رقم الجوال ورصيد المحفظة والمبلغ المستخدم.'); return; }
     if (zoneOut(form.lat, form.lng)) { sendErr(zoneMsg()); return; }
     var far0 = tooFar(form.lat, form.lng); if (far0) { sendErr(farMsg(far0)); return; }
-    if (!S.api) { sendErr(tr("استقبال الطلبات الأوتوماتيكي لسا ما تفعّل.", "Automatic order receiving is not set up yet."), true); return; }
+    if (!apiUrl()) { sendErr(tr("استقبال الطلبات الأوتوماتيكي لسا ما تفعّل.", "Automatic order receiving is not set up yet."), true); return; }
     var items = {}, sentCart = JSON.stringify(cart); Object.keys(cart).forEach(function(k){ var ao = autoOffer(k);
       if (ao && ao.b) { var pk = lineOf(k).p.id + "~" + ao.mo.i; items[pk] = (items[pk] || 0) + ao.b; if (ao.loose) items[k] = (items[k] || 0) + ao.loose; }
       else items[k] = (items[k] || 0) + cart[k]; });
@@ -4948,7 +4959,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
   // إضافات Capacitor (الإشعارات الأصلية، زر الرجوع، الاهتزاز): موجودة بس داخل تطبيق الآيفون/الأندرويد
   function nativePlug(n){ try { return (window.Capacitor && Capacitor.Plugins && Capacitor.Plugins[n]) || null; } catch(e){ return null; } }
   // أندرويد بدون google-services.json (Firebase) يطيح لو طلبنا رمز الجهاز، فنخفي الإشعارات لين ينبني التطبيق بالملف (علامة __FCM__ من build-www)
-  function pushCan(){ if (NATIVE) return !!apiUrl() && !!nativePlug("PushNotifications") && (window.__FCM__ || !(window.Capacitor && Capacitor.getPlatform && Capacitor.getPlatform() === "android")); return !!apiUrl() && "serviceWorker" in navigator && "PushManager" in window && "Notification" in window; }
+  function pushCan(){ if (TRIAL) return false; if (NATIVE) return !!apiUrl() && !!nativePlug("PushNotifications") && (window.__FCM__ || !(window.Capacitor && Capacitor.getPlatform && Capacitor.getPlatform() === "android")); return !!apiUrl() && "serviceWorker" in navigator && "PushManager" in window && "Notification" in window; }
   function pushOn(){ if (NATIVE) return pushCan() && PUSH_PREF; return pushCan() && Notification.permission === "granted"; }
   function pushWhy(){
     if (NATIVE) return tr("اسمح بالإشعارات للتطبيق من إعدادات الجوال، وجرّب مرة ثانية.", "Allow notifications for the app in your phone settings and try again.");
@@ -5475,7 +5486,21 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
   function ordersOnly(){ return !!(staffAuth && staffAuth.user.role === "orders"); }
   var SUP_TABS = ["over","olist","alerts","cust","bulk","rates","asked","otimes"];
   function supervisorOnly(){ return !!(staffAuth && staffAuth.user.role === "supervisor"); }
-  function apiUrl(){ return String(S.api || "").replace(/\/+$/, ""); }
+  // في وضع التجربة ما نرجع لخادم المحل أبداً (بدون trialApi = بدون خادم)
+  function apiUrl(){ return String((TRIAL && mode !== "admin" && mode !== "driver" ? S.trialApi : S.api) || "").replace(/\/+$/, ""); }
+  function trialBar(){
+    var b = $("trialBar"); if (!TRIAL || mode !== "store") { if (b) b.remove(); document.documentElement.classList.remove("trial"); return; }
+    document.documentElement.classList.add("trial");
+    if (!b) { b = document.createElement("div"); b.id = "trialBar"; document.body.appendChild(b); }
+    var st = lastOrder && screen === "sent" ? (lastOrder.status || "new") : "", nx = { "new": trialReady === (lastOrder && lastOrder.no) ? "المندوب طلع" : "المجهز خلّص", accepted: "المندوب طلع", onway: "وصل الطلب" }[st];
+    var h = '<span><b>وضع التجربة</b>طلبك ما يوصل المحل</span>' + (nx ? '<button type="button" data-trnext>' + nx + '</button>' : '') + '<button type="button" class="x" data-trexit>خروج</button>';
+    if (b.innerHTML !== h) b.innerHTML = h;
+  }
+  var trialReady = "";
+  if (TRIAL) { setInterval(trialBar, 700); document.addEventListener("click", function(e){ if (!e.target.closest) return;
+    if (e.target.closest("[data-trexit]")) { trialStop(); location.replace(location.pathname + "?z=" + Date.now()); return; }
+    var n = e.target.closest("[data-trnext]"); if (!n || !lastOrder) return; n.disabled = true;
+    fetchJSON(apiUrl() + "/trial/next", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ no: lastOrder.no, phone: lastOrder.phone }) }).then(function(j){ if (j && j.step === "ready") trialReady = lastOrder.no; sToast(j && j.ok ? "تم. الصفحة تتحدث خلال ثواني" : "ما تحرّك الطلب، جرّب مرة ثانية"); trialBar(); n.disabled = false; }).catch(function(){ sToast("ما فيه اتصال، جرّب مرة ثانية"); n.disabled = false; }); }); }
   var STAFF = ""; try { STAFF = localStorage.getItem("ohod-staff") || ""; } catch(e){}
   function asciiDigits(value){return String(value==null?'':value).replace(/[٠-٩۰-۹]/g,function(c){return String(c.charCodeAt(0)-(c<='٩'?0x660:0x6f0));});}
   function fetchJSON(url,options){

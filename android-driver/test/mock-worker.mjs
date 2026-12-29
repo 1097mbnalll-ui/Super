@@ -11,7 +11,7 @@ const DB = { prepare: mk1, async batch(l) { sq.exec('BEGIN'); try { const o = []
 const kv = new Map(); const LOCKS = { get: async (k, t) => { const v = kv.get(k); return v == null ? null : (t === 'json' ? JSON.parse(v) : v); }, put: async (k, v) => kv.set(k, v), delete: async (k) => { kvDeletes++; kv.delete(k); } };
 let kvDeletes = 0;
 const O = 'https://1097mbnalll-ui.github.io';
-const env = { GITHUB_TOKEN: 'x', ADMIN_PIN: '2468', SECRET: 's', REPO: 'o/r', BRANCH: 'gh-pages', ALLOWED_ORIGIN: O, LOCKS, DB };
+const env = { GITHUB_TOKEN: 'x', ADMIN_PIN: '2468', SECRET: 's', REPO: 'o/r', BRANCH: 'gh-pages', ALLOWED_ORIGIN: O, LOCKS, DB, ...(process.env.TRIAL ? { TRIAL: '1' } : {}) };
 const realFetch = globalThis.fetch;
 globalThis.fetch = githubMock(() => data, async (u, o = {}) => { u = String(u); if (u.includes('api.github.com') && !o.method) return new Response(JSON.stringify(data)); if (u.startsWith('http://127.0.0.1')) return realFetch(u, o); return new Response('{"ok":true}'); }, true);
 const port = Number(process.env.PORT || 8799);
