@@ -32,7 +32,13 @@ BOTTOM = 0.14
 
 
 def download_one(urls):
-    headers = {"User-Agent": "Mozilla/5.0 (compatible; OhodStorePhotos/1.0)"}
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+        ),
+        "Accept": "image/avif,image/webp,image/apng,image/*,*/*;q=0.8",
+    }
     last_err = None
     for url in urls:
         try:
@@ -148,7 +154,8 @@ def process_image(src_path, out_path, white_packaging=False):
     return os.path.getsize(out_path)
 
 
-def make_contact_sheets(items):
+def make_contact_sheets(items, quality_by_id=None):
+    quality_by_id = quality_by_id or {}
     per_sheet = 10
     for start in range(0, len(items), per_sheet):
         chunk = items[start : start + per_sheet]
@@ -161,9 +168,19 @@ def make_contact_sheets(items):
                 im = Image.open(raw_path).convert("RGB")
                 im.thumbnail((230, 230), Image.Resampling.LANCZOS)
                 sheet.paste(im, (15, y + 15))
-            dr.text((270, y + 25), f"#{start + idx + 1}  {it['id']}\nunit: {it['unit']}\nbc: {it['bc']}", fill=(0, 0, 0))
+            q = quality_by_id.get(it["id"], {})
+            size_txt = f"{q['size'][0]}x{q['size'][1]}" if q.get("size") else "?"
+            warn_txt = " | WARN: " + ", ".join(q["notes"]) if q.get("notes") else " | OK"
+            wp_txt = "white_bg" if it.get("white_packaging") else "cutout"
+            dr.text(
+                (270, y + 25),
+                f"#{start + idx + 1}  {it['id']}  (rk={it.get('rk', 0)})\n"
+                f"bc: {it['bc']}  |  {wp_txt}\n"
+                f"size: {size_txt}{warn_txt}",
+                fill=(0, 0, 0),
+            )
             dr.line([(0, y + 259), (760, y + 259)], fill=(200, 200, 200))
-        out = os.path.join(RAW_DIR, f"review_sheet_{start // per_sheet + 1}.png")
+        out = os.path.join(RAW_DIR, f"review_sheet_{start // per_sheet + 1:02d}.png")
         sheet.save(out)
         print("Review sheet saved:", out)
 
@@ -171,6 +188,7 @@ def make_contact_sheets(items):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--download", action="store_true", help="تنزيل الصور الحقيقية وفحص الجودة وتجهيز لوحات المراجعة")
+    ap.add_argument("--force-download", action="store_true", help="إعادة تنزيل الصور حتى لو كانت محفوظة مسبقاً في raw_dairy_50")
     ap.add_argument("--apply", action="store_true", help="معالجة الصور وربطها في data.json بعد التدقيق البصري")
     ap.add_argument("--only", default="", help="قائمة معرّفات مفصولة بفاصلة")
     ap.add_argument("--skip", default="", help="معرّفات مستثناة مفصولة بفاصلة")
@@ -186,22 +204,34 @@ def main():
     if args.download:
         report = []
         ok_items = []
+        quality_by_id = {}
         for it in items:
-            urls = [it["primary_url"]] + it.get("fallback_urls", [])
-            data, info = download_one(urls)
-            if not data:
-                print(f"FAIL  {it['id']:16s} | {it['name']} -> {info}")
-                report.append({"id": it["id"], "ok": False, "error": info})
-                continue
             raw_path = os.path.join(RAW_DIR, f"{it['id']}.img")
-            with open(raw_path, "wb") as f:
-                f.write(data)
+            used_url = "cached"
+            if not args.force_download and os.path.exists(raw_path) and os.path.getsize(raw_path) > 0:
+                try:
+                    with Image.open(raw_path) as im_chk:
+                        im_chk.verify()
+                except Exception:
+                    os.remove(raw_path)
+            if args.force_download or not os.path.exists(raw_path):
+                urls = [it["primary_url"]] + it.get("fallback_urls", [])
+                data, info = download_one(urls)
+                if not data:
+                    print(f"FAIL  {it['id']:16s} | {it['name']} -> {info}")
+                    report.append({"id": it["id"], "ok": False, "error": info})
+                    continue
+                with open(raw_path, "wb") as f:
+                    f.write(data)
+                used_url = info
             q = quality_check(Image.open(raw_path))
-            print(f"OK    {it['id']:16s} | {q['size']} | lum={q['lum']} sharp={q['sharp']} | {q['notes']} | {it['name']}")
-            report.append({"id": it["id"], "ok": True, "url": info, **q})
+            quality_by_id[it["id"]] = q
+            tag = "CACHE" if used_url == "cached" else "OK   "
+            print(f"{tag} {it['id']:16s} | {q['size']} | lum={q['lum']} sharp={q['sharp']} | {q['notes']} | {it['name']}")
+            report.append({"id": it["id"], "ok": True, "url": used_url, **q})
             ok_items.append(it)
         json.dump(report, open(os.path.join(RAW_DIR, "download_report.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-        make_contact_sheets(ok_items)
+        make_contact_sheets(ok_items, quality_by_id)
         print(f"\nDownloaded {len(ok_items)}/{len(items)} images. Review sheets in {RAW_DIR}")
 
     if args.apply:
