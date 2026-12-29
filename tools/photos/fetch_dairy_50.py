@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
-"""جلب ومعالجة صور منتجات الألبان والبيض الحقيقية وفق معيار متاجر أحد (tools/photos/STANDARD.md و process.py).
+"""جلب ومعالجة صور منتجات المتجر الحقيقية وفق معيار متاجر أحد (tools/photos/STANDARD.md و process.py).
+
+يدعم الأقسام المجهّزة:
+  - dairy  (الألبان والبيض: tools/photos/dairy_50_sources.json -> raw_dairy_50/)
+  - cheese (الأجبان:        tools/photos/cheese_sources.json   -> raw_cheese/)
+  - all    (جميع الأقسام المجهّزة معاً)
 
 الاستخدام:
   1) تنزيل الصور الحقيقية وفحص الجودة وتوليد لوحات المراجعة البصرية (بدون تعديل data.json):
-     python3 tools/photos/fetch_dairy_50.py --download
+     python3 tools/photos/fetch_dairy_50.py --sources all --download
   2) بعد التدقيق البصري (التأكد من الشركة + الوزن/الحجم + النكهة)، معالجة الصور المعتمدة وربطها:
-     python3 tools/photos/fetch_dairy_50.py --apply [--only id1,id2] [--skip id3]
+     python3 tools/photos/fetch_dairy_50.py --sources all --apply [--only id1,id2] [--skip id3]
 """
 import argparse
 import json
@@ -16,10 +21,19 @@ from collections import deque
 from io import BytesIO
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageOps, ImageStat
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-SOURCES = os.path.join(os.path.dirname(__file__), "dairy_50_sources.json")
-RAW_DIR = os.path.join(os.path.dirname(__file__), "raw_dairy_50")
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 DATA_JSON = os.path.join(ROOT, "data.json")
+SOURCE_CONFIGS = {
+    "dairy": {
+        "sources": os.path.join(HERE, "dairy_50_sources.json"),
+        "raw_dir": os.path.join(HERE, "raw_dairy_50"),
+    },
+    "cheese": {
+        "sources": os.path.join(HERE, "cheese_sources.json"),
+        "raw_dir": os.path.join(HERE, "raw_cheese"),
+    },
+}
 
 # معايير STANDARD.md و process.py
 MIN_PX = 450
@@ -154,7 +168,7 @@ def process_image(src_path, out_path, white_packaging=False):
     return os.path.getsize(out_path)
 
 
-def make_contact_sheets(items, quality_by_id=None):
+def make_contact_sheets(items, raw_dir, quality_by_id=None):
     quality_by_id = quality_by_id or {}
     per_sheet = 10
     for start in range(0, len(items), per_sheet):
@@ -162,7 +176,7 @@ def make_contact_sheets(items, quality_by_id=None):
         sheet = Image.new("RGB", (760, 260 * len(chunk)), (255, 255, 255))
         dr = ImageDraw.Draw(sheet)
         for idx, it in enumerate(chunk):
-            raw_path = os.path.join(RAW_DIR, f"{it['id']}.img")
+            raw_path = os.path.join(raw_dir, f"{it['id']}.img")
             y = idx * 260
             if os.path.exists(raw_path):
                 im = Image.open(raw_path).convert("RGB")
@@ -180,83 +194,109 @@ def make_contact_sheets(items, quality_by_id=None):
                 fill=(0, 0, 0),
             )
             dr.line([(0, y + 259), (760, y + 259)], fill=(200, 200, 200))
-        out = os.path.join(RAW_DIR, f"review_sheet_{start // per_sheet + 1:02d}.png")
+        out = os.path.join(raw_dir, f"review_sheet_{start // per_sheet + 1:02d}.png")
         sheet.save(out)
         print("Review sheet saved:", out)
 
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument(
+        "--sources",
+        choices=["dairy", "cheese", "all"],
+        default="dairy",
+        help="القسم المستهدف: dairy (الألبان والبيض) أو cheese (الأجبان) أو all (الكل)",
+    )
     ap.add_argument("--download", action="store_true", help="تنزيل الصور الحقيقية وفحص الجودة وتجهيز لوحات المراجعة")
-    ap.add_argument("--force-download", action="store_true", help="إعادة تنزيل الصور حتى لو كانت محفوظة مسبقاً في raw_dairy_50")
+    ap.add_argument("--force-download", action="store_true", help="إعادة تنزيل الصور حتى لو كانت محفوظة مسبقاً")
     ap.add_argument("--apply", action="store_true", help="معالجة الصور وربطها في data.json بعد التدقيق البصري")
     ap.add_argument("--only", default="", help="قائمة معرّفات مفصولة بفاصلة")
     ap.add_argument("--skip", default="", help="معرّفات مستثناة مفصولة بفاصلة")
     args = ap.parse_args()
 
-    items = json.load(open(SOURCES, encoding="utf-8"))
+    if not args.download and not args.apply:
+        ap.print_help()
+        return
+
     only = {x.strip() for x in args.only.split(",") if x.strip()}
     skip = {x.strip() for x in args.skip.split(",") if x.strip()}
-    items = [it for it in items if (not only or it["id"] in only) and it["id"] not in skip]
+    selected_keys = list(SOURCE_CONFIGS.keys()) if args.sources == "all" else [args.sources]
 
-    os.makedirs(RAW_DIR, exist_ok=True)
+    loaded_batches = []
+    for key in selected_keys:
+        cfg = SOURCE_CONFIGS[key]
+        raw_items = json.load(open(cfg["sources"], encoding="utf-8"))
+        filtered = [it for it in raw_items if (not only or it["id"] in only) and it["id"] not in skip]
+        loaded_batches.append((key, cfg["raw_dir"], filtered))
 
     if args.download:
-        report = []
-        ok_items = []
-        quality_by_id = {}
-        for it in items:
-            raw_path = os.path.join(RAW_DIR, f"{it['id']}.img")
-            used_url = "cached"
-            if not args.force_download and os.path.exists(raw_path) and os.path.getsize(raw_path) > 0:
-                try:
-                    with Image.open(raw_path) as im_chk:
-                        im_chk.verify()
-                except Exception:
-                    os.remove(raw_path)
-            if args.force_download or not os.path.exists(raw_path):
-                urls = [it["primary_url"]] + it.get("fallback_urls", [])
-                data, info = download_one(urls)
-                if not data:
-                    print(f"FAIL  {it['id']:16s} | {it['name']} -> {info}")
-                    report.append({"id": it["id"], "ok": False, "error": info})
-                    continue
-                with open(raw_path, "wb") as f:
-                    f.write(data)
-                used_url = info
-            q = quality_check(Image.open(raw_path))
-            quality_by_id[it["id"]] = q
-            tag = "CACHE" if used_url == "cached" else "OK   "
-            print(f"{tag} {it['id']:16s} | {q['size']} | lum={q['lum']} sharp={q['sharp']} | {q['notes']} | {it['name']}")
-            report.append({"id": it["id"], "ok": True, "url": used_url, **q})
-            ok_items.append(it)
-        json.dump(report, open(os.path.join(RAW_DIR, "download_report.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-        make_contact_sheets(ok_items, quality_by_id)
-        print(f"\nDownloaded {len(ok_items)}/{len(items)} images. Review sheets in {RAW_DIR}")
+        total_ok = 0
+        total_items = 0
+        for key, raw_dir, items in loaded_batches:
+            if not items:
+                continue
+            os.makedirs(raw_dir, exist_ok=True)
+            print(f"\n=== [{key}] Downloading {len(items)} products -> {raw_dir} ===")
+            report = []
+            ok_items = []
+            quality_by_id = {}
+            for it in items:
+                raw_path = os.path.join(raw_dir, f"{it['id']}.img")
+                used_url = "cached"
+                if not args.force_download and os.path.exists(raw_path) and os.path.getsize(raw_path) > 0:
+                    try:
+                        with Image.open(raw_path) as im_chk:
+                            im_chk.verify()
+                    except Exception:
+                        os.remove(raw_path)
+                if args.force_download or not os.path.exists(raw_path):
+                    urls = [it["primary_url"]] + it.get("fallback_urls", [])
+                    data, info = download_one(urls)
+                    if not data:
+                        print(f"FAIL  {it['id']:16s} | {it['name']} -> {info}")
+                        report.append({"id": it["id"], "ok": False, "error": info})
+                        continue
+                    with open(raw_path, "wb") as f:
+                        f.write(data)
+                    used_url = info
+                q = quality_check(Image.open(raw_path))
+                quality_by_id[it["id"]] = q
+                tag = "CACHE" if used_url == "cached" else "OK   "
+                print(f"{tag} {it['id']:16s} | {q['size']} | lum={q['lum']} sharp={q['sharp']} | {q['notes']} | {it['name']}")
+                report.append({"id": it["id"], "ok": True, "url": used_url, **q})
+                ok_items.append(it)
+            json.dump(report, open(os.path.join(raw_dir, "download_report.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+            make_contact_sheets(ok_items, raw_dir, quality_by_id)
+            total_ok += len(ok_items)
+            total_items += len(items)
+            print(f"[{key}] Downloaded {len(ok_items)}/{len(items)} images. Review sheets in {raw_dir}")
+        if len(loaded_batches) > 1:
+            print(f"\nTOTAL Downloaded {total_ok}/{total_items} images across {', '.join(selected_keys)}.")
 
     if args.apply:
         d = json.load(open(DATA_JSON, encoding="utf-8"))
         by_id = {p["id"]: p for p in d["products"]}
         linked = 0
-        for it in items:
-            raw_path = os.path.join(RAW_DIR, f"{it['id']}.img")
-            if not os.path.exists(raw_path):
+        for key, raw_dir, items in loaded_batches:
+            if not items:
                 continue
-            out_rel = f"p/{it['id']}-std.webp"
-            out_abs = os.path.join(ROOT, out_rel)
-            if os.path.exists(out_abs):
-                print("SKIP existing:", out_rel)
-                continue
-            sz = process_image(raw_path, out_abs, white_packaging=it.get("white_packaging", False))
-            if it["id"] in by_id:
-                by_id[it["id"]]["img"] = out_rel
-                linked += 1
-            print(f"LINK  {it['id']:16s} -> {out_rel} ({sz} bytes)")
+            print(f"\n=== [{key}] Applying {len(items)} products from {raw_dir} ===")
+            for it in items:
+                raw_path = os.path.join(raw_dir, f"{it['id']}.img")
+                if not os.path.exists(raw_path):
+                    continue
+                out_rel = f"p/{it['id']}-std.webp"
+                out_abs = os.path.join(ROOT, out_rel)
+                if os.path.exists(out_abs):
+                    print("SKIP existing:", out_rel)
+                    continue
+                sz = process_image(raw_path, out_abs, white_packaging=it.get("white_packaging", False))
+                if it["id"] in by_id:
+                    by_id[it["id"]]["img"] = out_rel
+                    linked += 1
+                print(f"LINK  {it['id']:16s} -> {out_rel} ({sz} bytes)")
         open(DATA_JSON, "w", encoding="utf-8").write(json.dumps(d, ensure_ascii=False, separators=(",", ":")))
         print(f"\nLinked {linked} products in data.json. Now run: python3 tools/photos/cutouts.py data.json")
-
-    if not args.download and not args.apply:
-        ap.print_help()
 
 
 if __name__ == "__main__":

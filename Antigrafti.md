@@ -1,9 +1,11 @@
-# Antigrafti — خطة وروابط الصور الحقيقية لقسم الألبان والبيض (`dairy`)
+# Antigrafti — خطة وروابط الصور الحقيقية للمنتجات (`dairy` + `cheese`)
 
 - **المستودع:** `1097mbnalll-ui/Super`
 - **الفرع:** `ag/dairy-50-images` (لم يُدمج في `main` أو `gh-pages` انتظاراً لأمر المالك «نزّله»)
 - **حالة الصور المولّدة السابقة:** **تم حذف جميع الـ 12 صورة المولّدة بالذكاء الاصطناعي بالكامل** واسترجاع `data.json` لنسخة `origin/main` الأصلية.
-- **المنتجات الجاهزة بروابط صور حقيقية مطابقة بالباركود:** **160 منتجاً** (تغطي **59.7%** من إجمالي 268 منتجاً بلا صورة في قسم الألبان والبيض؛ بزيادة **+103 منتجات جديدة** عن الدفعة الأولى البالغة 57 منتجاً، والمتبقي 108 منتجاً أغلبها أصناف محلية أو باركودات داخلية).
+- **إجمالي المنتجات الجاهزة بروابط صور حقيقية مطابقة بالباركود:** **239 منتجاً** عبر أعلى قسمين مبيعاً:
+  - **قسم الألبان والبيض (`dairy`):** **160 منتجاً** (**59.7%** من أصل 268 منتجاً بلا صورة؛ المتبقي 108 أغلبها أصناف محلية أو باركودات داخلية).
+  - **قسم الأجبان (`cheese`):** **79 منتجاً** (**67.5%** من أصل 117 منتجاً بلا صورة؛ المتبقي 38 تشمل أصنافاً محلية مثل الريع والعتش ومروج وكاكوفطيرة و5 أصناف بها تعارض بيانات موثّقة أدناه).
 - **تاريخ التحديث:** 2026-12-29
 
 ---
@@ -13,16 +15,16 @@
 1. **صور حقيقية فقط (لا توليد بالذكاء الاصطناعي):** جلب صور العبوات الرسمية الفعلية من المتاجر والمصانع السعودية مطابقة برقم الباركود (`bc`).
 2. **التدقيق البصري الإجباري قبل ربط أي صورة في `data.json`:**
    - مطابقة **اسم الشركة/العلامة التجارية**.
-   - مطابقة **الوزن / الحجم / العدد** (جم، كجم، مل، لتر، طبق 30 حبة).
-   - مطابقة **النكهة ومستوى الدسم** (كامل الدسم، قليل الدسم، خالي الدسم، شوكولاتة، فراولة، فانيليا، موز، تمر، مانجو، كفير...).
-   - التأكد أنها **صورة حبة واحدة** وليست كرتوناً أو عرض شدّة (إلا لو المنتج نفسه شدّة/ربطة مثل ربطة المراعي خالي اللاكتوز 4×1 لتر أو شدّة لونا 6×170 جم أو قشطة المراعي 6×170 جم).
+   - مطابقة **الوزن / الحجم / العدد** (جم، كجم، مل، لتر، طبق 30 حبة، عدد الشرائح أو المثلثات/المربعات).
+   - مطابقة **النكهة ومستوى الدسم** (كامل الدسم، قليل الدسم، خالي الدسم، شيدر، برجر، ساندويتش، زعتر، زيتون، شوكولاتة، فراولة...).
+   - التأكد أنها **صورة حبة واحدة** وليست كرتوناً أو عرض شدّة (إلا لو المنتج نفسه شدّة/ربطة مثل ربطة المراعي خالي اللاكتوز 4×1 لتر، أو شدّة المراعي شيدر 6×113 جم، أو عرض كرافت 2×870 جم، أو المراعي مربعات 3×6).
 3. **فحص الجودة (`STANDARD.md` / `process.py`):**
    - تُرفض الصورة إذا كان بُعد المنتج أقل من `450` بكسل (`MIN_PX = 450`)، أو مظلمة (`lum < 60`)، أو مهزوزة (`sharpness < 150`).
 4. **المعالجة والمقاس والتوسيط (`STANDARD.md` / `process.py` / كوميت `1bfadfc`):**
    - الحفظ بصيغة `p/<id>-std.webp` بمقاس `300×300` `RGBA WEBP` (لا نكتب فوق ملف موجود).
    - حجم المنتج داخل المربع: العرض حتى `84%` والطول حتى `78%`، متوسّط أفقياً ونازل قليلاً عن المنتصف (`BOTTOM = 0.14`).
    - صور الاستوديو (خلفية بيضاء أو شفافة) لا نرفع سطوعها (`gamma = 1.0`) حتى لا تبهت الألوان، مع تباين ولون `1.06` وحدة خفيفة.
-   - **العبوات البيضاء عند الحافة** (جالون حليب/لبن، علب زبادي بيضاء) تُحفظ على **خلفية بيضاء نقية** حتى لا يتآكل جسم العبوة، والعبوات الملونة/المعدنية/الشفافة تُفرّغ خلفيتها.
+   - **العبوات البيضاء عند الحافة** (جالون حليب/لبن، علب زبادي ولبنة وفيتا بيضاء، برطمانات جبن كريمي) تُحفظ على **خلفية بيضاء نقية** حتى لا يتآكل جسم العبوة، والعبوات الملونة/المعدنية/الشفافة تُفرّغ خلفيتها.
 5. **بعد ربط الصور المعتمدة:** تشغيل `python3 tools/photos/cutouts.py data.json` لتجهيز صور البنرات المقصوصة في `pc/`.
 6. **سياسة النشر:** العمل على فرع خاص `ag/dairy-50-images` فقط، وعدم الدمج في `main` أو `gh-pages` إلا بأمر صريح «نزّله».
 
@@ -32,24 +34,28 @@
 
 في هذه البيئة السحابية، الاتصال المباشر بالمواقع الخارجية محجوب عن الطرفية والمتصفح، بينما البحث بالباركود يعمل. لإكمال التنزيل والتدقيق البصري هنا مباشرة (أو من جهازك):
 
-- **الخيار أ (تشغيل من هنا مباشرة):** فعّل الوصول الخارجي (Turbo mode) أو أضف هذه النطاقات (31 نطاقاً) إلى `allowed_hosts` ثم أخبرني، وسأنزّل الصور الـ 160 وأفحصها بصرياً وحدة بوحدة وأعالجها وأرفعها على الفرع:
-  `alghoneim.com`, `almmedia.almarai.com`, `app-api.storeseco.com`, `assets.wuiltstore.com`, `bf1af2.akinoncloudcdn.com`, `buyzo.co`, `calories-mall.com`, `careem-catalog-media.media.careem.com`, `cdn.files.salla.network`, `cdn.mafrservices.com`, `cdn.salla.sa`, `durkignexzcpg.cloudfront.net`, `ecombe.nahdionline.com`, `ed0f1e.cdn.akinoncloud.com`, `hungerstation.dhmedia.io`, `images.matjrah.online`, `img.ananinja.com`, `img.fattuta.com`, `img.zid.store`, `maqadhe.com`, `market.hypermousa.com`, `masterpoint.tajer.es`, `media.mapp.sa`, `media.zid.store`, `mudha.net`, `nada.com.sa`, `storeseco.com`, `wadifatma.com.sa`, `waw.sa`, `www.mumzworld.com`, `www.nadec.com`
+- **الخيار أ (تشغيل من هنا مباشرة):** فعّل الوصول الخارجي (Turbo mode) أو أضف هذه النطاقات (37 نطاقاً) إلى `allowed_hosts` ثم أخبرني، وسأنزّل الصور الـ 239 وأفحصها بصرياً وحدة بوحدة وأعالجها وأرفعها على الفرع:
+  `alghoneim.com`, `almmedia.almarai.com`, `app-api.storeseco.com`, `assets.wuiltstore.com`, `bf1af2.akinoncloudcdn.com`, `buyzo.co`, `calories-mall.com`, `careem-catalog-media.media.careem.com`, `cdn.files.salla.network`, `cdn.mafrservices.com`, `cdn.moshtare.com`, `cdn.salla.sa`, `durkignexzcpg.cloudfront.net`, `ecombe.nahdionline.com`, `ed0f1e.cdn.akinoncloud.com`, `f.nooncdn.com`, `furdtk.com`, `hungerstation.dhmedia.io`, `images.matjrah.online`, `images.todoorstep.com`, `img.ananinja.com`, `img.fattuta.com`, `img.zid.store`, `maqadhe.com`, `market.hypermousa.com`, `masterpoint.tajer.es`, `mcprod.hyperone.com.eg`, `media.ansargallery.com`, `media.mapp.sa`, `media.zid.store`, `mudha.net`, `nada.com.sa`, `storeseco.com`, `wadifatma.com.sa`, `waw.sa`, `www.mumzworld.com`, `www.nadec.com`
 - **الخيار ب (تشغيل فوري من جهازك عبر السكربت الجاهز):**
   ```bash
   git checkout ag/dairy-50-images
-  python3 tools/photos/fetch_dairy_50.py --download
-  # راجع لوحات الصور في tools/photos/raw_dairy_50/review_sheet_*.png للتدقيق البصري
-  python3 tools/photos/fetch_dairy_50.py --apply
+  python3 tools/photos/fetch_dairy_50.py --sources all --download
+  # راجع لوحات الصور في:
+  #   tools/photos/raw_dairy_50/review_sheet_*.png
+  #   tools/photos/raw_cheese/review_sheet_*.png
+  python3 tools/photos/fetch_dairy_50.py --sources all --apply
   python3 tools/photos/cutouts.py data.json
   ```
+  (ويمكن تشغيل قسم واحد فقط عبر `--sources dairy` أو `--sources cheese`).
 
 الملفات الجاهزة على الفرع:
-- `tools/photos/dairy_50_sources.json` — قائمة الـ **160 منتجاً** بروابطها الحقيقية الأساسية والبديلة.
-- `tools/photos/fetch_dairy_50.py` — سكربت التنزيل (يدعم الاستئناف التلقائي عبر الكاش) وفحص الجودة وتوليد لوحات المراجعة والمعالجة حسب `STANDARD.md`.
+- `tools/photos/dairy_50_sources.json` — قائمة الـ **160 منتجاً** لقسم الألبان والبيض بروابطها الحقيقية الأساسية والبديلة.
+- `tools/photos/cheese_sources.json` — قائمة الـ **79 منتجاً** لقسم الأجبان بروابطها الحقيقية الأساسية والبديلة.
+- `tools/photos/fetch_dairy_50.py` — سكربت التنزيل (يدعم `--sources {dairy,cheese,all}` والاستئناف التلقائي عبر الكاش) وفحص الجودة وتوليد لوحات المراجعة والمعالجة حسب `STANDARD.md`.
 
 ---
 
-## 3) قائمة الـ 160 منتجاً الأعلى مبيعاً في قسم الألبان والبيض (روابط صور حقيقية بالباركود)
+## 3) قائمة الـ 160 منتجاً الأعلى مبيعاً في قسم الألبان والبيض (`dairy`)
 
 | # | المعرّف | الباركود | الاسم | الحجم | `rk` | عبوة بيضاء | رابط الصورة الحقيقية الأساسي |
 |---|---|---|---|---|---|---|---|
@@ -216,7 +222,95 @@
 
 ---
 
-## 4) ملاحظات تدقيق بيانات ومنتجات استُبعدت حفاظاً على الدقة
+## 4) قائمة الـ 79 منتجاً الأعلى مبيعاً في قسم الأجبان (`cheese`)
+
+| # | المعرّف | الباركود | الاسم | الحجم | `rk` | عبوة بيضاء | رابط الصورة الحقيقية الأساسي |
+|---|---|---|---|---|---|---|---|
+| 1 | `x6281007037181` | `6281007037181` | المراعي لبنة فاخرة | 180 جم | 188 | نعم | [رابط الصورة](https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/dc77d1ae-65ef-4853-88fb-36fd3302faf5.jpg) |
+| 2 | `x6281057015979` | `6281057015979` | نادك لبنة زيتون | 180 مل | 84 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69677e11093314255a95493a.png?width=1440&quality=75&webp=true) |
+| 3 | `x3073781142372` | `3073781142372` | أبو ولد جبنة سائل | 500 جم | 65 | نعم | [رابط الصورة](https://cdn.salla.sa/GYNEpb/29fd54cb-c021-4b89-876a-429c4841249a-1000x1000-vux7absQ6nOAloy6jVT6DLieWdn3aZDMDgPaY5ev.png) |
+| 4 | `x5711953164088` | `5711953164088` | بوك جبنة كاسات | 230 جم | 65 | نعم | [رابط الصورة](https://cdn.salla.sa/wpzly/psQcamztChFwQZUN0yXco7tgGX9mUWewaRvpcxGV.jpg) |
+| 5 | `x5711953181399` | `5711953181399` | بوك جبنة مثلثات | 480 جم | 65 | لا | [رابط الصورة](https://cdn.mafrservices.com/pim-content/SAU/media/product/755231/1759737042/755231_main.jpg) |
+| 6 | `x5711953200571` | `5711953200571` | بوك جبن سكوزي ضاغط قابل للدهن | 750 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/6a35b637-7bdb-446d-ae58-af66e4f29756-778.90625x1000-rvQXw8hyi0koYbR8wSpiBPYVL8NIWxsOqN8Zh3SR.jpg) |
+| 7 | `x5711953202483` | `5711953202483` | بوك جبنة شيدر مبشور مكس | 400 جم | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689b38a96d3b9e038bdf1692.jpg?width=1440&quality=75&webp=true) |
+| 8 | `x5711953202940` | `5711953202940` | بوك جبن شيدر مبشور | 180 جم | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689b38a96d3b9e038bdf1691.jpg?width=1440&quality=75&webp=true) |
+| 9 | `x5760466732567` | `5760466732567` | بوك جبنة كريم | 200 جم | 65 | نعم | [رابط الصورة](https://cdn.salla.sa/NNKNq/75d390a7-735f-4200-8fff-98b5cadfc05d-1000x1000-R2VROvoYvVOB14w33IGDLZEyZ5WZ0hrLIlWCG3s4.jpg) |
+| 10 | `x6281007021241` | `6281007021241` | المراعي لبنة كامل الدسم | 200 جم | 65 | نعم | [رابط الصورة](https://cdn.mafrservices.com/pim-content/SAU/media/product/404078/1755187203/404078_main.jpg) |
+| 11 | `x6281007023955` | `6281007023955` | المراعي جبنة | 6 قطع | 65 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/GLjHUExSQQ0u8VpYTbGwTlNkSZNSFhFmWytOqZzt.jpg) |
+| 12 | `x6281007023979` | `6281007023979` | المراعي جبن مربعات | 432 جم · 24 قطعة | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6aaf7c66268dfedd73001358.png?width=1440&quality=75&webp=true) |
+| 13 | `x6281007026017` | `6281007026017` | المراعي لبنة تركية فاخرة | 400 جم | 65 | نعم | [رابط الصورة](https://cdn.salla.sa/jROPm/3npZVxZT88c7ciRQI33J3cYW0BoAVS1glw9s7KYI.jpg) |
+| 14 | `x6281007026420` | `6281007026420` | المراعي جبن شرائح شيدر | 200 جم | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6866ae38d35f4cb21211d9cf.png?width=1440&quality=75&webp=true) |
+| 15 | `x6281007033053` | `6281007033053` | جبن شرائح المراعي قليل الدسم | 400 جم | 65 | لا | [رابط الصورة](https://bf1af2.akinoncloudcdn.com/products/2024/09/12/73728/7f8c9208-866e-43d1-bcc2-c43fa41bb599_size1920x1920.jpg) |
+| 16 | `x6281007033077` | `6281007033077` | المراعي جبن شرائح برجر المراعي | 400 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/67150419-ce1d-442c-bd93-4a23f8805794-1000x1000-Fc6SzOmdgM1LWjkBqZP1rmq9QqP9wMV3m1MVEOAu.jpg) |
+| 17 | `x6281007033091` | `6281007033091` | المراعي جبن شرائح شيدر | 400 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/60bd5ace-59ec-47ee-8791-451fd1739d49-1000x1000-JHrSSsfTKQJ1y3bmxqWSd8E5uKU41KnDn2G5gY1H.jpg) |
+| 18 | `x6281007037112` | `6281007037112` | المراعي جبنة مربعات 3 × 6 | 180 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/VEERq9WylH0gtqf3XxXlhEgTgG3PLxDFimC6dJ8M.jpg) |
+| 19 | `x6281007042499` | `6281007042499` | المراعي جبنة كريم | 120 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/2d5b0470-ffcc-478c-8b27-d02c46f72161-667.05882352941x1000-mXStehMcb16Fp8PSudtaqyUsfGAm0UjnFZAJFsen.jpg) |
+| 20 | `x6281007043359` | `6281007043359` | المراعي جبنة كريم | 200 جم | 65 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/26e85146-b5d2-4dd8-8476-cf2a3692a995.jpg) |
+| 21 | `x6281007058001` | `6281007058001` | المراعي جبنة شيدر كامل الدسم باكت | 250 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/ad3bef37-eaf8-4830-8d04-8df244f6cba1-1000x941.17647058824-nTUqKTrd1sc58dUk0XMiFI2JJpZpNW6eXvRYXo8F.jpg) |
+| 22 | `x6281007063135` | `6281007063135` | المراعي جبنة موزاريلا | 900 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/3a01528c-1587-48ac-86e8-1a1c4f7d0421-1000x1000-mjOzyYRLIhrZlTdDgrpZjFMXY4IEnMU3YA3w0FUa.png) |
+| 23 | `x6281007063265` | `6281007063265` | المراعي جبن شرائح ساندوتش | 400 جم | 65 | لا | [رابط الصورة](https://bf1af2.akinoncloudcdn.com/products/2024/09/12/73455/1da2b43e-b3fb-4149-bdb5-ae963a21e6e5_size1920x1920.jpg) |
+| 24 | `x6281007072687` | `6281007072687` | المراعي جبنة يونانية فيتا تروفوس كيس | 200 جم | 65 | نعم | [رابط الصورة](https://almmedia.almarai.com/Gallery/50138-Almarai_Trofos_Greek-Feta-200g-Vacuum-Top-&-Bottom-Labels-V7_3D107202571741AM.jpg) |
+| 25 | `x6281007072694` | `6281007072694` | المراعي جبنة يونانية فيتا تروفوس كيس | 400 جم | 65 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/699ef1194d2e6d458180bcbb.png?width=1440&quality=75&webp=true) |
+| 26 | `x6281007072700` | `6281007072700` | المراعي جبنة يونانية فيتا تروفوس علبة | 400 جم | 65 | نعم | [رابط الصورة](https://cdn.mafrservices.com/pim-content/SAU/media/product/753385/1758034805/753385_main.jpg) |
+| 27 | `x6281007073912` | `6281007073912` | المراعي شرائح جبن شيدر | 400 جم · 20 شريحة | 65 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/ebf4bc4d-9b74-46d3-a91d-e93eda0daa31-750x1000-TAbORpQYC5xnv9Ug9i6PY314GL764yIlh4SyuiYf.png) |
+| 28 | `x6281007073929` | `6281007073929` | المراعي شرائح جبن ساندويتش | 400 جم · 20 شريحة | 65 | لا | [رابط الصورة](https://cdn.mafrservices.com/sys-master-root/hfa/h57/52511828148254/709866_main.jpg) |
+| 29 | `x6281007167826` | `6281007167826` | المراعي جبنة معلبات | 200 جم | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/699ffc42bb0d09983d4c746f.png?width=1440&quality=75&webp=true) |
+| 30 | `x6281007169004` | `6281007169004` | المراعي جبن شرائح برجر | حبة | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68deb0b6e02071aa8759dc88.png?width=1440&quality=75&webp=true) |
+| 31 | `x6281007169202` | `6281007169202` | المراعي شرائح الجبن ساندوتش | حبة | 65 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/Banmaly/6281007169202_2.png) |
+| 32 | `x6281007184489` | `6281007184489` | المراعي جبنة شيدر شرائح الجبن قليلة الدسم | حبة | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68deb081e02071aa8759c324.png?width=1440&quality=75&webp=true) |
+| 33 | `x6281022166095` | `6281022166095` | الصافي جبنة فيتا | 500 جم | 65 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6979b5efb286d768806535bb.png?width=1440&quality=75&webp=true) |
+| 34 | `x6281022167016` | `6281022167016` | الصافي جبنة كريمة مطبوخة | 500 جم | 65 | نعم | [رابط الصورة](https://bf1af2.akinoncloudcdn.com/products/2025/06/17/79667/47ba1320-b9b8-4edb-9b69-eee3cdea5d12_size1920x1920.jpg) |
+| 35 | `x6281022167184` | `6281022167184` | الصافي جبنة فيتا | 250 جم | 65 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/686fdb2f1289c220eb1e726e.png?width=1440&quality=75&webp=true) |
+| 36 | `x6281022167306` | `6281022167306` | الصافي جبن قشقوان | 350 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/105c6602-7929-4d26-9adf-6caf72749c5f-1000x1000-pTmF3nVTKH6W8KqBmZJp4HIK4l9pRo4EqVLZntGN.jpg) |
+| 37 | `x6281022167368` | `6281022167368` | الصافي جبن موزاريلا | 200 جم | 65 | لا | [رابط الصورة](https://cdn.mafrservices.com/sys-master-root/h07/h14/26993935220766/620337_main.jpg) |
+| 38 | `x6281048100707` | `6281048100707` | بوك جبنة موزاريلا مبشورة | 400 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/NNKNq/e914d249-4d00-4275-a2a4-a99892856a97-1000x1000-nvQ8UFdmxgranhcHolvh4bQN4aScHdMDGA1NLemo.jpg) |
+| 39 | `x6281048100721` | `6281048100721` | بوك جبنة مبشورة موزاريلا | 900 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/XRVjV/a31ee9f9-67af-43f4-a54c-b3e823925f5f-1000x1000-5Q9UcqAR5lHONkwkVrfN4Z46MMBSqp4iQ9ro8rO5.png) |
+| 40 | `x6281048105580` | `6281048105580` | بوك جبنة مثلثات | 8 قطع | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/685d13c9e85118e9e57f449b.png?width=1440&quality=75&webp=true) |
+| 41 | `x6281048106938` | `6281048106938` | بوك جبنة | 240 جم · 16 قطعة | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68deafd1e02071aa875982d0.png?width=1440&quality=75&webp=true) |
+| 42 | `x6281048109458` | `6281048109458` | بوك جبنة شيداريلا | 180 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/2b17c5e9-32d3-4949-bfd2-4caa9eaaa9bf-852.12569316081x1000-bvYNY12ClAzhBiONWOhGBLK5IYyLOIL7seNv5Zdj.png) |
+| 43 | `x6281048114490` | `6281048114490` | بوك جبنة موزاريلا البقرات الثلاث | 900 جم | 65 | لا | [رابط الصورة](https://bf1af2.akinoncloudcdn.com/products/2025/11/25/320259/8e4d04c8-1f48-4904-8224-74c95aabc517_size1920x1920.jpg) |
+| 44 | `x6281057002115` | `6281057002115` | نادك جبنة موزاريلا | 200 جم | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/693ff774ee334f273f56a924.jpg?width=1440&quality=75&webp=true) |
+| 45 | `x6281057002122` | `6281057002122` | نادك جبنة موزاريلا | 500 جم | 65 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/81499e66-6c3b-4a0f-a5e0-39222aee1911_6281057002122-01.png?w=1080) |
+| 46 | `x6281057002528` | `6281057002528` | نادك جبن فيتا كامل الدسم | 500 جم | 65 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68af3017c97953c77462fbeb.png?width=1440&quality=75&webp=true) |
+| 47 | `x6281057002535` | `6281057002535` | نادك جبن فيتا كامل الدسم | 250 جم | 65 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68af2f9bc97953c77462ae5b.png?width=1440&quality=75&webp=true) |
+| 48 | `x6281057007318` | `6281057007318` | نادك جبن شرائح برجر | 400 جم | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689dfcaf8fefcf4041d9fe07.png?width=1440&quality=75&webp=true) |
+| 49 | `x6281057007400` | `6281057007400` | نادك جبن شرائح ساندويتش | 400 جم | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bcd0d5758be5c484fa6f.jpg?width=1440&quality=75&webp=true) |
+| 50 | `x6281057009077` | `6281057009077` | نادك لبنة فاخرة كامل الدسم | 180 جم | 65 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68af2f24c97953c77462619e.png?width=1440&quality=75&webp=true) |
+| 51 | `x6281057015986` | `6281057015986` | نادك لبنة بزعتر | 180 جم | 65 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/696752ab8db57a0b53b1b673.png?width=1440&quality=75&webp=true) |
+| 52 | `x6281057040001` | `6281057040001` | نادك جبنة فيتا بيضاء | 200 جم | 65 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6866ab90d35f4cb212119c0d.png?width=1440&quality=75&webp=true) |
+| 53 | `x6281057040025` | `6281057040025` | نادك جبنة فيتا ملح أقل كامل الدسم | 450 جم | 65 | نعم | [رابط الصورة](https://cdn.salla.sa/Rwzaq/40a171b3-0122-4f36-a444-893d0a51bd96-1000x1000-WmgoyHYc3NNh5jtyE4DIH2NxVlkSKsfulndFY5yg.jpg) |
+| 54 | `x6281057050017` | `6281057050017` | نادك جبنة كريم قابلة للدهن | 140 جم | 65 | نعم | [رابط الصورة](https://cdn.salla.sa/GYNEpb/75628c61-fe92-44c6-901a-50a9e9622bba-1000x1000-gc8bqZzbmelzPkMGqEYvPmsUSxXWjH5i3WtcSppt.png) |
+| 55 | `x6281057050024` | `6281057050024` | نادك جبنة كاسات شبيه الجبنة كريم | 240 جم | 65 | نعم | [رابط الصورة](https://alghoneim.com/Content/Images/20220703093710470_1831241.jpg) |
+| 56 | `x6281057050031` | `6281057050031` | نادك جبن كريم | 500 جم | 65 | نعم | [رابط الصورة](https://cdn.salla.sa/BrBYGy/5499d01f-f455-47d1-a4b3-21289ee9e3cf-1000x998.08429118774-gaYckbXOXJKXpQQLe7UvGERQeRz917ae1ZjGfoTA.png) |
+| 57 | `x6281057050246` | `6281057050246` | نادك جبن مثلثات | 120 جم · 8 قطع | 65 | لا | [رابط الصورة](https://cdn.salla.sa/wpzly/rqM86had5f6jMSNc5WmHlcZKR4CjIfmPz2ScHp4Q.png) |
+| 58 | `x6281057050253` | `6281057050253` | نادك جبن مثلثات | 240 جم · 16 قطع | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689e00e08fefcf4041dd36f1.png?width=1440&quality=75&webp=true) |
+| 59 | `x6281057062652` | `6281057062652` | نادك جبن شرائح | 200 جم | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68187934c3489b1613a885fa.jpg?width=1440&quality=75&webp=true) |
+| 60 | `x9009301000369` | `9009301000369` | بوك جبن شرائح شيدر | 200 جم | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689dfd88eca7e0ad0dd3ecf3.png?width=1440&quality=75&webp=true) |
+| 61 | `x9009301000376` | `9009301000376` | بوك جبن شرائح عادية | 200 جم | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6b0489a65f7919277b1088f7.png?width=1440&quality=75&webp=true) |
+| 62 | `x6281100500179` | `6281100500179` | فرسان موزاريلا مبشورة | حبة | 61 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/685d30ee2c3f1fd36a79e86c.png?width=1440&quality=75&webp=true) |
+| 63 | `x5033712451803` | `5033712451803` | الكبير أصابع جبنة الموزاريلا | 250 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/npGDvAUpPZtlXYZbamwo8bOTNphzeN59CMns07vf.jpg) |
+| 64 | `x5711953113567` | `5711953113567` | كرافت جبنة شرائح لايت 200 × 10 | حبة | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/856944f8-aef7-4d64-8d20-8fca9bda1e09-1000x1000-Z9kOS2mEHJMsUB13dG6oYh0tqLJ9rpiBUO9Cpp9z.png) |
+| 65 | `x6084012090390` | `6084012090390` | كرافت جبن ٨٧٠ جم × ٢ عرض | حبة | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68bead74817e686ce2b9d17b.png?width=1440&quality=75&webp=true) |
+| 66 | `x6084012090703` | `6084012090703` | كرافت جبن شيدر | 500 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69491633b64416af3a9b775c.png?width=1440&quality=75&webp=true) |
+| 67 | `x6223003771225` | `6223003771225` | داري بريزيدن جبنة بيضاء فيتا | 250 جم | 40 | نعم | [رابط الصورة](https://cdn.salla.sa/Rwzaq/f9d5abf1-6d89-4a9d-9d12-375ac4bdf99c-1000x1000-hBc79SLI93LJp5zaZ1KZ9SkmySCiouKhHNqGrs2o.jpg) |
+| 68 | `x6281007024457` | `6281007024457` | جبنة شيدر مطبوخة | حبة | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/690cb874bd0926dd48b79e10.png?width=1440&quality=75&webp=true) |
+| 69 | `x6281007026819` | `6281007026819` | جبنة فيتا مكعبات | 200 جم | 40 | نعم | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/6e13f16f-3185-4174-bba6-b41ff2b089aa.png) |
+| 70 | `x6281024010808` | `6281024010808` | برايد جبنة كامل الدسم | 200 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689dfe13eca7e0ad0dd43ce6.png?width=1440&quality=75&webp=true) |
+| 71 | `x6281051002265` | `6281051002265` | داري جبنة موزاريلا | 180 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/690867396c2c6e5a187818c5.jpg?width=1440&quality=75&webp=true) |
+| 72 | `x6281051004269` | `6281051004269` | داري جبن حلومي | 225 جم | 40 | نعم | [رابط الصورة](https://app-api.storeseco.com/storage/products/6281051004269.webp) |
+| 73 | `x6281051099333` | `6281051099333` | داري جبن كريمي | 500 جم | 40 | نعم | [رابط الصورة](https://cdn.salla.sa/QdydVV/93b2e0af-207d-4722-b581-83889d4ecb17-1000x1000-wZpwYl9N8zICMu8VROkuLk0GHRCh5u1MjPUxdtH9.png) |
+| 74 | `x6281102101237` | `6281102101237` | سالم جبنة شيدر | 113 جم | 40 | لا | [رابط الصورة](https://app-api.storeseco.com/storage/products/6281102101237.jpg) |
+| 75 | `x7622210624918` | `7622210624918` | كرافت جبنة فيلادلفيا | 280 جم | 40 | نعم | [رابط الصورة](https://careem-catalog-media.media.careem.com/catalogs/12dcb45bc0e65360f44b286a86f9e4cb.png) |
+| 76 | `x8690565003626` | `8690565003626` | بينار لبنة | 370 جم | 40 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6967b56a61f87bfc37326702.png?width=1440&quality=75&webp=true) |
+| 77 | `x8692971031569` | `8692971031569` | داري لبنة بريزيدن | 550 جم | 40 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bc9bd5758be5c484e4f4.jpg?width=1440&quality=75&webp=true) |
+| 78 | `x8692971031583` | `8692971031583` | داري لبنة بريزيدن تركية الكريمية | 275 جم | 40 | نعم | [رابط الصورة](https://cdn.salla.sa/wpzly/Y7A7A0KDA2b8EF7dDcF5XlkXzOxQLMZG2mrmj9vb.png) |
+| 79 | `x8718444725206` | `8718444725206` | الادام جبنة شرائح 6 طبقات | 150 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/685d1464e85118e9e57f6fe0.png?width=1440&quality=75&webp=true) |
+
+---
+
+## 5) ملاحظات تدقيق بيانات ومنتجات استُبعدت حفاظاً على الدقة
+
+### أ) قسم الألبان والبيض (`dairy`)
 
 | المعرّف | الباركود | الاسم في `data.json` | الحجم | سبب الاستبعاد / الملاحظة |
 |---|---|---|---|---|
@@ -227,3 +321,16 @@
 | `x6281007031103` | `6281007031103` | حليب المراعي بغطاء | 500 مل | لم تتوفر صورة مؤكدة لهذا الباركود |
 | `x6287042120949` / `0956` / `0963` | متفرقة | نادك حليب نوق (سادة/شوكولاتة/فراولة) | 230–310 مل | لم تتوفر روابط صور مباشرة مؤكدة في نتائج البحث |
 | `x6281007035095` | `6281007035095` | المراعي زبدة غير مملحة 100 جم × 10 | علبة | **مدرجة بالقائمة:** الباركود الرسمي مطابق تماماً لعبوة المراعي زبدة غير مملحة 100 قطعة × 10 جم (إجمالي 1000 جم بنفس السعر 60 ر.س) |
+
+### ب) قسم الأجبان (`cheese`)
+
+| المعرّف | الباركود | الاسم في `data.json` | الحجم | سبب الاستبعاد / الملاحظة |
+|---|---|---|---|---|
+| `x8692971032573` | `8692971032573` | أولكر لبنة تركية قليل الدسم | 275 جم | **تعارض علامة تجارية:** الباركود (بادئة `8692971`) يعود رسمياً لـ **بريزيدن لبنة تركية قليل الدسم 275 جم** وليس أولكر — استُبعدت لحين تصحيح الاسم |
+| `x8690504434733` | `8690504434733` | أولكر لبنة تركية صغير | 180 جم | **تعارض علامة تجارية:** العبوات المتداولة بهذا الباركود في السوق السعودي حالياً تحمل علامة **بريزيدن لبنة تركية 180 جم** (بعد استحواذ بريزيدن على خط لبنة أولكر) — استُبعدت لحين تأكيد العبوة الفعلية على الرف |
+| `x6281024010716` | `6281024010716` | برايد جبنة كامل الدسم | 400 جم | **تعارض مستوى الدسم:** الباركود يعود رسمياً لـ **برايد شرائح جبنة لايت (قليل الدسم) 400 جم** وليس كامل الدسم — استُبعدت لحين تصحيح الوصف |
+| `x6281024010907` | `6281024010907` | برايد جبنة ساندويتش | 400 جم | **تعارض الوزن:** الباركود والسعر (`8 ر.س`) يطابقان **برايد شرائح جبنة شيدر ساندويتش 200 جم** وليس `400 جم` — استُبعدت لحين تصحيح الوحدة |
+| `x6281100508809` | `6281100508809` | فرسانا جبنة لايت | 170 جم | **تعارض الصنف:** الباركود يظهر في المتاجر كـ **فرسانا شرائح شيدر 10 قطع** وليس جبنة لايت 170 جم — استُبعدت حفاظاً على الدقة |
+| `x6281007024457` | `6281007024457` | جبنة شيدر مطبوخة | حبة | **مدرجة بالقائمة:** الباركود والسعر (`25 ر.س`) يطابقان تماماً **المراعي جبنة شيدر معلبة شدّة 6×113 جم (5+1 مجاناً)** |
+| `x5711953113567` | `5711953113567` | كرافت جبنة شرائح لايت 200 × 10 | حبة | **مدرجة بالقائمة:** بادئة `5711953` (أرلا/بوك) هي المصنّع المعتمد لشرائح كرافت بالخليج والباركود مطابق 100% لشرائح كرافت لايت 200 جم |
+| أصناف محلية (الريع 8، العتش 7، مروج 2، كاكوفطيرة 2، مذاق الريع 1، و`xnf0f39fbb11` بلا باركود) | متفرقة | أصناف أجبان ولبنة محلية | متعددة | لا تتوفر لها صور رسمية مفهرسة بالباركود على الويب؛ يُفضّل تصويرها مباشرة من الرف ومعالجتها بـ `tools/photos/process.py` |
