@@ -1,11 +1,12 @@
-# Antigrafti — خطة وروابط الصور الحقيقية للمنتجات (`dairy` + `cheese`)
+# Antigrafti — خطة وروابط الصور الحقيقية للمنتجات (`dairy` + `cheese` + `drinks`)
 
 - **المستودع:** `1097mbnalll-ui/Super`
 - **الفرع:** `ag/dairy-50-images` (لم يُدمج في `main` أو `gh-pages` انتظاراً لأمر المالك «نزّله»)
 - **حالة الصور المولّدة السابقة:** **تم حذف جميع الـ 12 صورة المولّدة بالذكاء الاصطناعي بالكامل** واسترجاع `data.json` لنسخة `origin/main` الأصلية.
-- **إجمالي المنتجات الجاهزة بروابط صور حقيقية مطابقة بالباركود:** **239 منتجاً** عبر أعلى قسمين مبيعاً:
+- **إجمالي المنتجات الجاهزة بروابط صور حقيقية مطابقة بالباركود:** **405 منتجاً** عبر أعلى ثلاثة أقسام مبيعاً:
   - **قسم الألبان والبيض (`dairy`):** **160 منتجاً** (**59.7%** من أصل 268 منتجاً بلا صورة؛ المتبقي 108 أغلبها أصناف محلية أو باركودات داخلية).
   - **قسم الأجبان (`cheese`):** **79 منتجاً** (**67.5%** من أصل 117 منتجاً بلا صورة؛ المتبقي 38 تشمل أصنافاً محلية مثل الريع والعتش ومروج وكاكوفطيرة و5 أصناف بها تعارض بيانات موثّقة أدناه).
+  - **قسم المشروبات والمياه (`drinks`):** **166 منتجاً** (**58.2%** من أصل 285 منتجاً بلا صورة؛ المتبقي 119 تشمل 22 صنفاً مصنّفاً بالخطأ داخل القسم من أدوات وحلويات وشاي جاف + تعارضي بيانات موثّقين أدناه + أصناف محلية/محدودة الفهرسة).
 - **تاريخ التحديث:** 2026-12-29
 
 ---
@@ -16,15 +17,15 @@
 2. **التدقيق البصري الإجباري قبل ربط أي صورة في `data.json`:**
    - مطابقة **اسم الشركة/العلامة التجارية**.
    - مطابقة **الوزن / الحجم / العدد** (جم، كجم، مل، لتر، طبق 30 حبة، عدد الشرائح أو المثلثات/المربعات).
-   - مطابقة **النكهة ومستوى الدسم** (كامل الدسم، قليل الدسم، خالي الدسم، شيدر، برجر، ساندويتش، زعتر، زيتون، شوكولاتة، فراولة...).
-   - التأكد أنها **صورة حبة واحدة** وليست كرتوناً أو عرض شدّة (إلا لو المنتج نفسه شدّة/ربطة مثل ربطة المراعي خالي اللاكتوز 4×1 لتر، أو شدّة المراعي شيدر 6×113 جم، أو عرض كرافت 2×870 جم، أو المراعي مربعات 3×6).
+   - مطابقة **النكهة ومستوى الدسم أو السكر** (كامل/قليل/خالي الدسم، عادي/دايت/زيرو سكر، موهيتو، توت، حمضيات، شعير...).
+   - التأكد أنها **صورة حبة واحدة** وليست كرتوناً أو عرض شدّة (إلا لو المنتج نفسه شدّة/ربطة مثل ربطة المراعي خالي اللاكتوز 4×1 لتر، أو شدّة المراعي شيدر 6×113 جم، أو عرض كرافت 2×870 جم، أو كرتون مياه/عبوات محددة بالوحدة).
 3. **فحص الجودة (`STANDARD.md` / `process.py`):**
    - تُرفض الصورة إذا كان بُعد المنتج أقل من `450` بكسل (`MIN_PX = 450`)، أو مظلمة (`lum < 60`)، أو مهزوزة (`sharpness < 150`).
 4. **المعالجة والمقاس والتوسيط (`STANDARD.md` / `process.py` / كوميت `1bfadfc`):**
    - الحفظ بصيغة `p/<id>-std.webp` بمقاس `300×300` `RGBA WEBP` (لا نكتب فوق ملف موجود).
    - حجم المنتج داخل المربع: العرض حتى `84%` والطول حتى `78%`، متوسّط أفقياً ونازل قليلاً عن المنتصف (`BOTTOM = 0.14`).
    - صور الاستوديو (خلفية بيضاء أو شفافة) لا نرفع سطوعها (`gamma = 1.0`) حتى لا تبهت الألوان، مع تباين ولون `1.06` وحدة خفيفة.
-   - **العبوات البيضاء عند الحافة** (جالون حليب/لبن، علب زبادي ولبنة وفيتا بيضاء، برطمانات جبن كريمي) تُحفظ على **خلفية بيضاء نقية** حتى لا يتآكل جسم العبوة، والعبوات الملونة/المعدنية/الشفافة تُفرّغ خلفيتها.
+   - **العبوات البيضاء أو الشفافة ذات الحواف الفاتحة** (جالون حليب/لبن، علب زبادي ولبنة وفيتا بيضاء، برطمانات جبن كريمي، عبوات مياه شفافة أو علب بيضاء مثل دايت/مونستر ألترا أبيض) تُحفظ على **خلفية بيضاء نقية** حتى لا يتآكل جسم العبوة، والعبوات الملونة/المعدنية/الشفافة ذات أصل PNG شفاف تُفرّغ خلفيتها.
 5. **بعد ربط الصور المعتمدة:** تشغيل `python3 tools/photos/cutouts.py data.json` لتجهيز صور البنرات المقصوصة في `pc/`.
 6. **سياسة النشر:** العمل على فرع خاص `ag/dairy-50-images` فقط، وعدم الدمج في `main` أو `gh-pages` إلا بأمر صريح «نزّله».
 
@@ -34,8 +35,8 @@
 
 في هذه البيئة السحابية، الاتصال المباشر بالمواقع الخارجية محجوب عن الطرفية والمتصفح، بينما البحث بالباركود يعمل. لإكمال التنزيل والتدقيق البصري هنا مباشرة (أو من جهازك):
 
-- **الخيار أ (تشغيل من هنا مباشرة):** فعّل الوصول الخارجي (Turbo mode) أو أضف هذه النطاقات (37 نطاقاً) إلى `allowed_hosts` ثم أخبرني، وسأنزّل الصور الـ 239 وأفحصها بصرياً وحدة بوحدة وأعالجها وأرفعها على الفرع:
-  `alghoneim.com`, `almmedia.almarai.com`, `app-api.storeseco.com`, `assets.wuiltstore.com`, `bf1af2.akinoncloudcdn.com`, `buyzo.co`, `calories-mall.com`, `careem-catalog-media.media.careem.com`, `cdn.files.salla.network`, `cdn.mafrservices.com`, `cdn.moshtare.com`, `cdn.salla.sa`, `durkignexzcpg.cloudfront.net`, `ecombe.nahdionline.com`, `ed0f1e.cdn.akinoncloud.com`, `f.nooncdn.com`, `furdtk.com`, `hungerstation.dhmedia.io`, `images.matjrah.online`, `images.todoorstep.com`, `img.ananinja.com`, `img.fattuta.com`, `img.zid.store`, `maqadhe.com`, `market.hypermousa.com`, `masterpoint.tajer.es`, `mcprod.hyperone.com.eg`, `media.ansargallery.com`, `media.mapp.sa`, `media.zid.store`, `mudha.net`, `nada.com.sa`, `storeseco.com`, `wadifatma.com.sa`, `waw.sa`, `www.mumzworld.com`, `www.nadec.com`
+- **الخيار أ (تشغيل من هنا مباشرة):** فعّل الوصول الخارجي (Turbo mode) أو أضف هذه النطاقات (40 نطاقاً) إلى `allowed_hosts` ثم أخبرني، وسأنزّل الصور الـ 405 وأفحصها بصرياً وحدة بوحدة وأعالجها وأرفعها على الفرع:
+  `alghoneim.com`, `almmedia.almarai.com`, `app-api.storeseco.com`, `assets.wuiltstore.com`, `bf1af2.akinoncloudcdn.com`, `buyzo.co`, `calories-mall.com`, `careem-catalog-media.media.careem.com`, `cdn.files.salla.network`, `cdn.mafrservices.com`, `cdn.moshtare.com`, `cdn.salla.sa`, `d2j6dbq0eux0bg.cloudfront.net`, `durkignexzcpg.cloudfront.net`, `ecombe.nahdionline.com`, `ed0f1e.cdn.akinoncloud.com`, `f.nooncdn.com`, `furdtk.com`, `hungerstation.dhmedia.io`, `images.matjrah.online`, `images.todoorstep.com`, `img.ananinja.com`, `img.fattuta.com`, `img.zid.store`, `maqadhe.com`, `market.hypermousa.com`, `masterpoint.tajer.es`, `mcprod.hyperone.com.eg`, `media.ansargallery.com`, `media.mapp.sa`, `media.zid.store`, `mubarkiah.fra1.cdn.digitaloceanspaces.com`, `mudha.net`, `nada.com.sa`, `storeseco.com`, `wadifatma.com.sa`, `wave-grocery.s3.eu-central-1.amazonaws.com`, `waw.sa`, `www.mumzworld.com`, `www.nadec.com`
 - **الخيار ب (تشغيل فوري من جهازك عبر السكربت الجاهز):**
   ```bash
   git checkout ag/dairy-50-images
@@ -43,15 +44,17 @@
   # راجع لوحات الصور في:
   #   tools/photos/raw_dairy_50/review_sheet_*.png
   #   tools/photos/raw_cheese/review_sheet_*.png
+  #   tools/photos/raw_drinks/review_sheet_*.png
   python3 tools/photos/fetch_dairy_50.py --sources all --apply
   python3 tools/photos/cutouts.py data.json
   ```
-  (ويمكن تشغيل قسم واحد فقط عبر `--sources dairy` أو `--sources cheese`).
+  (ويمكن تشغيل قسم واحد فقط عبر `--sources dairy` أو `--sources cheese` أو `--sources drinks`).
 
 الملفات الجاهزة على الفرع:
 - `tools/photos/dairy_50_sources.json` — قائمة الـ **160 منتجاً** لقسم الألبان والبيض بروابطها الحقيقية الأساسية والبديلة.
 - `tools/photos/cheese_sources.json` — قائمة الـ **79 منتجاً** لقسم الأجبان بروابطها الحقيقية الأساسية والبديلة.
-- `tools/photos/fetch_dairy_50.py` — سكربت التنزيل (يدعم `--sources {dairy,cheese,all}` والاستئناف التلقائي عبر الكاش) وفحص الجودة وتوليد لوحات المراجعة والمعالجة حسب `STANDARD.md`.
+- `tools/photos/drinks_sources.json` — قائمة الـ **166 منتجاً** لقسم المشروبات والمياه بروابطها الحقيقية الأساسية والبديلة.
+- `tools/photos/fetch_dairy_50.py` — سكربت التنزيل (يدعم `--sources {dairy,cheese,drinks,all}` والاستئناف التلقائي عبر الكاش) وفحص الجودة وتوليد لوحات المراجعة والمعالجة حسب `STANDARD.md`.
 
 ---
 
@@ -308,7 +311,180 @@
 
 ---
 
-## 5) ملاحظات تدقيق بيانات ومنتجات استُبعدت حفاظاً على الدقة
+## 5) قائمة الـ 166 منتجاً الأعلى مبيعاً في قسم المشروبات والمياه (`drinks`)
+
+| # | المعرّف | الباركود | الاسم | الحجم | `rk` | عبوة بيضاء | رابط الصورة الحقيقية الأساسي |
+|---|---|---|---|---|---|---|---|
+| 1 | `x12000057267` | `12000057267` | حمضيات علب | 240 مل | 462 | لا | [رابط الصورة](https://cdn.salla.sa/onBjjB/ZqpUh52ywm86sPpdgHTkSin963UjyIIFderIg3mN.png) |
+| 2 | `x12000057427` | `12000057427` | ديو | 320 مل | 358 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/products/Dme91yJab8WvFlHryzlfGkq1Af1el8KKpp3zkUrt.png) |
+| 3 | `x12000002311` | `12000002311` | بيبسي دايت عائلي | 2 لتر | 264 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ad4bfa730fa8afde457346d.png?width=1440&quality=75&webp=true) |
+| 4 | `x12000048098` | `12000048098` | بيبسي | 250 مل | 264 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/1faa629f-31c2-4ce2-98a6-6b43672685cb-1000x1000-ZqaRK8F7lCsx9WMwY7lneSqisiKUaNBrV2QnwUuO.jpg) |
+| 5 | `x12000057298` | `12000057298` | ديو علب | 240 مل | 262 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/6XwCKJCWhpTp6L8tUbqVuSzQ7UkILCLx3yNnuwle.png) |
+| 6 | `x6287042953370` | `6287042953370` | ريتا جيمي كولا حمضيات | 240 مل | 216 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/4c563303-b4ea-4edf-a856-d252ade5d6f9-906.51085141903x1000-OKLlHk8BJdvkRNg2sozIQUNMzMagR42aU9eq3rL1.jpg) |
+| 7 | `x5061013944113` | `5061013944113` | منستر الترا وايت | 500 مل | 197 | نعم | [رابط الصورة](https://cdn.salla.sa/GYNEpb/a881bc01-cf7f-4cdf-9af3-f2a24713f571-1000x1000-xIOMsVoUplnHVAet11sSx8tR2mXtjZx43899SgU8.png) |
+| 8 | `x12000800344` | `12000800344` | سفن اب عائلي | 2 - 2.25 لتر | 196 | لا | [رابط الصورة](https://cdn.salla.sa/wpzly/CqOuyMsr2w3FaPBpHcOI1Iz3vZWZP9vQXTeCZ7LM.png) |
+| 9 | `x12000057465` | `12000057465` | شاني | 320 مل | 167 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/f89704e4-337d-4242-a3a4-710723e27cba-1000x1000-KTCnzqalK4szcm6iJpR9bo7Y0qlWIgTbpkJSGuGh.png) |
+| 10 | `x6281060030112` | `6281060030112` | بايسن | 250 مل | 137 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/91bhv17YoxTF9meBrRJAarugbLM0Ns2iY6pnk3Na.jpg) |
+| 11 | `x5061013945653` | `5061013945653` | منستر انرجي | 500 مل | 136 | لا | [رابط الصورة](https://cdn.salla.sa/jKRaK/3e8ff156-e72e-48be-b748-b9064b2b1b25-1000x1000-cLyEeMMA99qdJcUJ6x91sfSzOMzjwsBF6crMkLog.jpg) |
+| 12 | `x5061013945684` | `5061013945684` | منستر مانجو لوكو | 500 مل | 136 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ad4c01c30fa8afde4576dc9.png?width=1440&quality=75&webp=true) |
+| 13 | `x12000057397` | `12000057397` | ميرندا حمضيات | 320 مل | 121 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/72d9cc74-ad94-4b9d-b031-4076a61c7d06-1000x1000-pZG0RQ5TrcMMXDsSWO2gPKZriiZcJsBSClpMfJFM.jpg) |
+| 14 | `x12000069413` | `12000069413` | بيبسي نايت | 320 مل | 121 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/261015a4-3342-4196-8014-0e3bc74de5c3-1000x1000-LknbPUXIvEYREshM5tTM53mh50CHCvRRh4fe5sjL.png) |
+| 15 | `x12000800306` | `12000800306` | ديو | 330 مل | 121 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/148c5b7b-d6c6-438c-86c3-4db07cd406e7.png) |
+| 16 | `x12000804571` | `12000804571` | ميرندا حمضيات زجاج | 250 مل | 120 | لا | [رابط الصورة](https://cdn.salla.sa/wpzly/JQRYRb1CtgUnCXIw3vyFuKVaBeH7POZPnAN7F7oP.jpg) |
+| 17 | `x12000051821` | `12000051821` | ميرندا برتقال | 325 مل | 112 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bc5fd5758be5c484ccb3.jpg) |
+| 18 | `x6281035000188` | `6281035000188` | نوفا مياه شرب | 12 لتر | 111 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bc3ed5758be5c484c99d.jpg?width=1440&quality=75&webp=true) |
+| 19 | `x5449000043382` | `5449000043382` | كوكا كولا علبة | 355 مل | 108 | لا | [رابط الصورة](https://market.hypermousa.com/8160-large_default/%D9%83%D9%88%D9%83%D8%A7%D9%83%D9%88%D9%84%D8%A7-%D9%83%D8%A7%D9%86%D8%B2-355-%D9%85%D9%84-%D8%B2%D9%8A%D8%A7%D8%AF%D9%87-10-%D9%85%D8%B4%D8%B1%D9%88%D8%A8%D8%A7%D8%AA-%D8%BA%D8%A7%D8%B2%D9%8A%D9%87-%D9%88%D8%B7%D8%A7%D9%82%D9%87.jpg) |
+| 20 | `x5449000155337` | `5449000155337` | شويبس سودا مياه | 250 مل | 103 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68ff6192796fbfd64b7f2012.png?width=1440&quality=75&webp=true) |
+| 21 | `x6287008230224` | `6287008230224` | نقي مياه شرب قطرة | 200 مل | 103 | نعم | [رابط الصورة](https://cdn.salla.sa/jROPm/CEnOngKHMA0FxQWmciropl3ARUPoN7KVLbx32aSM.png) |
+| 22 | `x12000057373` | `12000057373` | سفن اب دايت | 320 مل | 95 | نعم | [رابط الصورة](https://mudha.net/wp-content/uploads/2024/08/%D9%84%D9%82%D8%B7%D8%A9-%D8%A7%D9%84%D8%B4%D8%A7%D8%B4%D8%A9-2024-11-12-171644.png) |
+| 23 | `x12000066351` | `12000066351` | سفن اب موهيتو | 320 مل | 95 | لا | [رابط الصورة](https://img.zid.store/img/w=512,h=512,q=90,fit=pad,background=white/https://media.zid.store/969aaff4-b667-4f28-be4e-713e1977b550/ffc38e53-3536-4b6d-acd9-e304d56cc72f.png) |
+| 24 | `x12000069390` | `12000069390` | بيبسي نايت طويل | 240 مل | 95 | لا | [رابط الصورة](https://img.zid.store/img/w=600,q=82,f=webp/https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/8e70a870-6187-490b-8e50-0bf34720557f.webp) |
+| 25 | `x6281035000348` | `6281035000348` | نوفا مياه شرب | 550 مل | 95 | نعم | [رابط الصورة](https://mubarkiah.fra1.cdn.digitaloceanspaces.com/10304/1718888506537-%D9%86%D9%88%D9%81%D8%A7-%D9%85%D9%8A%D8%A7%D8%A9-550-%D9%85%D9%84.webp) |
+| 26 | `x12000063022` | `12000063022` | ميرندا بلس تفاح | 300 مل | 91 | لا | [رابط الصورة](https://cdn.salla.sa/wpzly/564e49b7-0fa2-4ddd-940c-3517e3b066eb-1000x1000-G9EteYofkmMVqnk5CWjvsW4nChVE1sQoEoEik1Jn.jpg) |
+| 27 | `x12000048111` | `12000048111` | ميرندا برتقال بلاستيك | 250 مل | 88 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/HElm2b3y3xj85ayz5JgxTIWIRfHVWCrb4M9YRxn7.jpg) |
+| 28 | `x12000057212` | `12000057212` | بيبسي علبة | 240 مل | 88 | لا | [رابط الصورة](https://cdn.salla.sa/wpzly/d89d42a2-2744-4907-a234-d77de506e65f-1000x1000-07LT2RLcBI0DD3lZ9voNz8TskpUH8j3O2Auzwn8t.png) |
+| 29 | `x12000057243` | `12000057243` | سفن اب زيرو علبة | 240 مل | 88 | نعم | [رابط الصورة](https://cdn.salla.sa/GYNEpb/6ec6fde5-1354-43c4-bea4-12f63912d89b-1000x1000-N3zVCVK3N8jvuZ9cT6QXSQBfgXIl7mc3PSNmB14m.png) |
+| 30 | `x12000057250` | `12000057250` | ميرندا برتقال علبة | 240 مل | 88 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/693915cd0f00ff1ed7df07c2.png?width=1440&quality=75&webp=true) |
+| 31 | `x12000057359` | `12000057359` | بيبسي دايت | 320 مل | 88 | نعم | [رابط الصورة](https://cdn.salla.sa/GYNEpb/products/pVsh0i6t71da8EL2l7y3dlZNWU2jsjKtjAve5CnR.png) |
+| 32 | `x12000057380` | `12000057380` | ميرندا برتقال | 320 مل | 88 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/products/hjpRoSMlAPmyysYXrEKYDFbcO380JJGhRBTBpRwb.png) |
+| 33 | `x12000057403` | `12000057403` | ميرندا فراولة | 320 مل | 88 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/b94d0a43-2c40-49d5-9df2-0758ce41b626.png) |
+| 34 | `x12000060342` | `12000060342` | بيبسي ماكس | 320 مل | 88 | لا | [رابط الصورة](https://media.zid.store/cdn-cgi/image/w=1000,q=85,f=webp/https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/53ab0abb-9103-4947-8a56-f8a3c15ae89b.webp) |
+| 35 | `x12000060830` | `12000060830` | بيبسي زيرو علبة | 240 مل | 88 | لا | [رابط الصورة](https://cdn.salla.sa/wWZjln/ff88d0f8-b555-4e6e-9763-72ed9b225b0b-1000x1000-h4P4zcna4hIxrK0eWriS4ZvmOHYwLxtrmTDYwJQP.png) |
+| 36 | `x12000063466` | `12000063466` | ميرندا حمضيات زيرو | 150 مل | 88 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/c983067e-2cbc-47bc-91af-ab08783725e9-500x500-NYEbig1cSSJsza8Q21NVDEgdbhOQEmjARLPqgv2I.jpg) |
+| 37 | `x12000070365` | `12000070365` | بيبسي كريم صودا | 330 مل | 88 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/e37ed5d8-9724-421f-88fb-ab9388c84ca7.webp) |
+| 38 | `x12000070389` | `12000070389` | بيبسي زيرو فراولة | 240 مل | 88 | لا | [رابط الصورة](https://media.zid.store/cdn-cgi/image/w=1000,q=85,f=webp/https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/9a209fa2-4d5d-4029-9a87-7fba063fc0fe.webp) |
+| 39 | `x12000801891` | `12000801891` | بيبسي دايت | 150 مل | 88 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/685d1308e85118e9e57f0be2.png?width=1440&quality=75&webp=true) |
+| 40 | `x12000802805` | `12000802805` | ميرندا برتقال زجاج | 250 مل | 88 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/47ebacd4-4535-4be6-9af8-cf4ad77da8fa.png) |
+| 41 | `x50112142` | `50112142` | فانتا فراولة | 250 مل | 88 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/RyehACZrpuaX3IUNUjx23z2AlfYDvmDSzwRebBdp.png) |
+| 42 | `x5449000045812` | `5449000045812` | فانتا حمضيات | 250 مل | 88 | لا | [رابط الصورة](https://cdn.salla.sa/zvlWQP/73414e01-a3fa-44fb-8865-7721bdb482be-1000x1000-PZ2Rwis7ES1YGTUfXBTlbhasqkBVAiQQIErjKWPY.jpg) |
+| 43 | `x5449000222299` | `5449000222299` | شويبس رمان | 250 مل | 88 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68af2dc4c97953c77461748c.png?width=1440&quality=75&webp=true) |
+| 44 | `x5449000255310` | `5449000255310` | شويبس تونيك | 250 مل | 88 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68deb0aae02071aa8759d562.png?width=1440&quality=75&webp=true) |
+| 45 | `x5449000275813` | `5449000275813` | شويبس موهيتو | 250 مل | 88 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69fa5d9749e38ea9aacd36fc.png?width=1440&quality=75&webp=true) |
+| 46 | `x5449000295026` | `5449000295026` | فانتا برتقال | 320 مل | 88 | لا | [رابط الصورة](https://market.hypermousa.com/7007-large_default/%D9%81%D8%A7%D9%86%D8%AA%D8%A7-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84-%D9%83%D8%A7%D9%86%D8%B2-320-%D9%85%D9%84%D9%84%D9%89-%D9%85%D8%B4%D8%B1%D9%88%D8%A8%D8%A7%D8%AA-%D8%BA%D8%A7%D8%B2%D9%8A%D9%87-%D9%88%D8%B7%D8%A7%D9%82%D9%87.jpg) |
+| 47 | `x5449000295033` | `5449000295033` | فانتا فراولة | 320 مل | 88 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689dfbb8eca7e0ad0dd2cc9f.png?width=1440&quality=75&webp=true) |
+| 48 | `x5449000333933` | `5449000333933` | سبرايت حمضيات ونعناع | 320 مل | 88 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/000c190f-fec8-434c-b35a-a18c71e2261e.png) |
+| 49 | `x54491014` | `54491014` | كوكاكولا كويتي | 150 مل | 88 | لا | [رابط الصورة](https://waw.sa/sites/default/files/styles/height380/public/2019/02/28/15513831021499646790-54491014.jpg?itok=1caCJJIY) |
+| 50 | `x6281026165346` | `6281026165346` | الربيع شراب كولا | 125 مل | 88 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69673323093314255a952c33.jpg) |
+| 51 | `x6281057015610` | `6281057015610` | نادك موهيتو فراولة | 180 مل | 88 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/0a963a6f-8309-4a4a-a48c-69ecd021aca4-1000x1000-qGMgQdIvRf96q9CfxVC2kSXMeV5ea3Tce8l2pXWP.jpg) |
+| 52 | `x90338120` | `90338120` | كوكا كولا زيرو زجاج | 250 مل | 88 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/da879eac-2711-44f6-9220-e6f86b23cdc6.webp) |
+| 53 | `x12000038839` | `12000038839` | ميرندا تفاح | 1 لتر | 87 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/694d521d63f6ba54c4801931.jpg?width=1440&quality=75&webp=true) |
+| 54 | `x5060517887230` | `5060517887230` | مشروب مونستر الترا | 250 مل | 87 | نعم | [رابط الصورة](https://cdn.salla.sa/jROPm/7d8ad4cf-a38e-4b35-a984-16b742b40f47-874.28101889893x1000-zCjj0DH6yRPse43OwwcJvGJ1vfqDEidY1gt1vQ29.jpg) |
+| 55 | `x12000002953` | `12000002953` | بيبسي دايت | 1 لتر | 80 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/b1e34d18-1f51-44ef-ae37-f7176b1d15ed.jpg) |
+| 56 | `x12000005459` | `12000005459` | ميرندا برتقال عائلي | 2 - 2.25 لتر | 80 | لا | [رابط الصورة](https://cdn.salla.sa/BErKw/e5391009-b1ee-4544-bd06-155b42cc5155-932.12669683258x1000-MaDaZ3B2clj4LrLvuNXQk9dDdIJ8bhAgO27RN4pY.jpg) |
+| 57 | `x12000039812` | `12000039812` | بيبسي | 2.20 لتر | 80 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/2bf5ba82-43de-4590-be18-100fc4d4cb94-1000x1000-kvksbyo9FsWI8bK3vfpZDvZQIqOeZVeLyrgjwlVF.jpg) |
+| 58 | `x12000057649` | `12000057649` | بيبسي زيرو بلاستيك | 400 مل | 80 | لا | [رابط الصورة](https://cdn.salla.sa/wWZjln/991fe342-6730-4da1-a84c-e1c14d083fe2-673.52666043031x1000-w7forfuDz3QjVxTQVIlkB8LsL1kly7TBUuLXuhi0.jpg) |
+| 59 | `x12000060090` | `12000060090` | سفن اب زيرو عائلي | 2 لتر | 80 | نعم | [رابط الصورة](https://cdn.salla.sa/AzAbWD/fwUDy5xgx0dFf9Bz2sTiS9fCxQ6O3rlvKegC9Ztq.jpg) |
+| 60 | `x12000061417` | `12000061417` | بيبسي ماكس | 1 لتر | 80 | لا | [رابط الصورة](https://cdn.salla.sa/dPNRyP/DWxYzP0Ea9pZPoWIoArz0a5sB7jehVnwhLspoaR3.png) |
+| 61 | `x12000062858` | `12000062858` | بيبسي زيرو | 2 لتر | 80 | لا | [رابط الصورة](https://cdn.salla.sa/zvXnEg/96ed7d56-bad7-4b11-83d5-223d61ec7b7e-1000x1000-Cw2lrgGplqGrND1wtZDGstkXYgIYsVDc1re4ked8.jpg) |
+| 62 | `x12000063046` | `12000063046` | ميرندا بلس ليمون ونعناع | 300 مل | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69d4b2770f57e12273131b5c.jpg?width=1440&quality=75&webp=true) |
+| 63 | `x12000063060` | `12000063060` | ميرندا بلس مانجو وخوخ | 300 مل | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69d4b23c0f57e12273131b27.jpg?width=1440&quality=75&webp=true) |
+| 64 | `x12000063121` | `12000063121` | ميرندا بلس تروبيكال مندرينا | 300 مل | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69d4b3250f57e12273131b6d.jpg?width=1440&quality=75&webp=true) |
+| 65 | `x12000063145` | `12000063145` | ميرندا بلس مندرين برتقال | 300 مل | 80 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/9d9e60c3-b814-4141-b629-3b4a39040ea2-1000x1000-3PrRakDhTiKtUxTb4XnZvlK0PCXbVVf1EWbJpb6p.png) |
+| 66 | `x12000063435` | `12000063435` | ميرندا زيرو سكر حمضيات | 325 مل | 80 | لا | [رابط الصورة](https://cdn.salla.sa/wWZjln/a1017f4f-6357-4fe3-a231-b7a6ab67863b-1000x1000-Orbhon7h5vLWeiZmNNWZoPcdCab1peGlcVkVQnIh.jpg) |
+| 67 | `x12000063480` | `12000063480` | ميرندا حمضيات زيرو | 1 لتر | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bdc1d5758be5c48542d2.jpg?width=1440&quality=75&webp=true) |
+| 68 | `x12000063497` | `12000063497` | ميرندا حمضيات زيرو | 2 لتر | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69d4c232d96dc80c4048d526.jpg?width=1440&quality=75&webp=true) |
+| 69 | `x12000070006` | `12000070006` | ميرندا برتقال | 2.25 لتر | 80 | لا | [رابط الصورة](https://cdn.salla.sa/wWZjln/DubTkKHMs0AH6TlmvFJOfWa9JwKKkGz0QDipHA1B.jpg) |
+| 70 | `x12000108037` | `12000108037` | سفن اب قارورة | 500 مل | 80 | لا | [رابط الصورة](https://waw.sa/sites/default/files/styles/height380/public/2019/02/28/15513831241686040216-012000108037.jpg?itok=7Ul8s__o) |
+| 71 | `x12000801754` | `12000801754` | بيبسي بلاستيك | 500 مل | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6866ab21d35f4cb21211747b.png?width=1440&quality=75&webp=true) |
+| 72 | `x12000802843` | `12000802843` | ميرندا قارورة | 500 مل | 80 | لا | [رابط الصورة](https://waw.sa/sites/default/files/styles/height380/public/2019/02/28/1551383126368415131-012000802843.jpg?itok=mPGd7nd2) |
+| 73 | `x12000803024` | `12000803024` | ميرندا فراولة | 1 لتر | 80 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/596dad4e-b65c-4452-9683-16d0e344b990-1000x1000-3TY1B3AOgiVVo1jW97juTOMJdgwxbceA5xUGCrf2.jpg) |
+| 74 | `x12000804465` | `12000804465` | بيبسي دايت | 400 مل | 80 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/4P8IKjtHl77lDo4MGIwJiLRcZ3JChJXoBX8B3EhG.jpg) |
+| 75 | `x12000805233` | `12000805233` | ميرندا برتقال بلاستيك | 400 مل | 80 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/rzWfRw4UQSJUXqueQualSAAbeOpVVSBKbKTsiBE3.jpg) |
+| 76 | `x12000805257` | `12000805257` | بيبسي بلاستيك | 400 مل | 80 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/OxSaxdfL389XqmQdHG5UuJlkvaqlPImLNBWw9iTX.jpg) |
+| 77 | `x12000805332` | `12000805332` | سفن اب بلاستيك | 400 مل | 80 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/3f7d721e-97ee-4d79-8245-620e7f2d7e71-855.9670781893x1000-yNiMfi6xYxOacLMdoN5XndoUfGIo7TiTXoWSXDeP.jpg) |
+| 78 | `x5000112510362` | `5000112510362` | سبرايت زيرو كالوري | 245 مل | 80 | نعم | [رابط الصورة](https://cdn.salla.sa/QdydVV/860d87ab-d7c3-4ac4-9500-2a1289ca4611-1000x1000-3kLZlBvT78p865KZqFVYRk52BeBcTnwGAUy75NVT.png) |
+| 79 | `x5000112674057` | `5000112674057` | كوكاكولا زيرو سكر | 185 مل | 80 | لا | [رابط الصورة](https://cdn.salla.sa/QdydVV/6bfb190d-64f0-4586-b1bf-c90e802342bc-1000x1000-3n4aABc9EEZukUAVqexvnFvrAaFFo2yARdLRXWkM.png) |
+| 80 | `x5449000019950` | `5449000019950` | كوكا كولا زيرو | 400 مل | 80 | لا | [رابط الصورة](https://cdn.salla.sa/zvXnEg/e343f4c3-8a17-41a6-b7bd-036c0fe98ccf-500x500-iVIfm3iEnVpiDKabZuSelUvdM7MQKRDZDMlqlr4J.jpg) |
+| 81 | `x5449000043245` | `5449000043245` | فانتا حمضيات | 1 لتر | 80 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/1769781c-f554-4eef-ba9b-2a32a1f51e89-1000x1000-DMNPcEaLzu0KcxRLDIQzurrtqr7PbUNOONVO51oB.jpg) |
+| 82 | `x5449000065247` | `5449000065247` | فانتا فراولة | 1 لتر | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/685d14dae85118e9e57f9405.png?width=1440&quality=75&webp=true) |
+| 83 | `x5449000133328` | `5449000133328` | كوكا كولا زيرو | 1 لتر | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6af56c3659e0f9d81734e075.png) |
+| 84 | `x5449000183163` | `5449000183163` | كوكاكولا زيرو | 2.20 لتر | 80 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/ES3xHwpmdQBgDRXlXMqbgQQTZRD27Nq3q9gncMJ3.jpg) |
+| 85 | `x5449000185556` | `5449000185556` | فانتا برتقال | 185 مل | 80 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/HbbShEY31IHNI9Y2eKnVmudaGBvTTTDYYXCIWuqJ.jpg) |
+| 86 | `x5449000285850` | `5449000285850` | فانتا برتقال | 2.25 لتر | 80 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/97ee3399-9258-4d44-9210-2f90dcd9db04.png) |
+| 87 | `x5449000285867` | `5449000285867` | سبرايت | 2.20 لتر | 80 | لا | [رابط الصورة](https://cdn.salla.sa/wWPlEB/ex5Z5xidmE9H1n5Ha1PuDVZ6S5yjOX7ijC6rjqdU.jpg) |
+| 88 | `x5449000291516` | `5449000291516` | سبرايت زيرو سكر | 185 مل | 80 | نعم | [رابط الصورة](https://cdn.salla.sa/AzAbWD/d4ZmwJtPcfbKxAKp4WFGZriSj4CEWCNv6X9Bz34i.jpg) |
+| 89 | `x5449000304148` | `5449000304148` | فانتا فراولة | 2.25 لتر | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689df877eca7e0ad0dd0c609.png?width=1440&quality=75&webp=true) |
+| 90 | `x5449000337382` | `5449000337382` | كوكا كولا زيرو | 350 مل | 80 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/QmYzF5Qr3Kx66fZ6CdSkQKxBsav4Nt79OUfMdr5j.jpg) |
+| 91 | `x5449000339188` | `5449000339188` | كوكا كولا لايت | 350 مل | 80 | نعم | [رابط الصورة](https://cdn.salla.sa/dPNRyP/URV44g8zlc9dtZLo6jgxDsqkPoPK7A3sLExrwBEB.png) |
+| 92 | `x5449000339195` | `5449000339195` | سبرايت | 350 مل | 80 | لا | [رابط الصورة](https://cdn.salla.sa/wWZjln/6eb620e3-f128-47f1-a336-35da253b3d20-1000x1000-PSza82dAHubxoRC8RuPvY1jDSOxK5M5UZ7aWuW2S.jpg) |
+| 93 | `x5449000339218` | `5449000339218` | فانتا برتقال علبة | 350 مل | 80 | لا | [رابط الصورة](https://cdn.salla.sa/onBjjB/OLBlaQz6YglmFhGSfOkSZ5RpSQPsSwAnJGuemNkj.png) |
+| 94 | `x5449000339348` | `5449000339348` | فانتا فراولة علبة | 350 مل | 80 | لا | [رابط الصورة](https://cdn.salla.sa/onBjjB/b644c4c5-dd12-477d-b74f-4c7bce9c3231-500x500-BxOwhiJMRbtvYpJXU7q6JSat8Dg9aO9VuqI9jVwJ.png) |
+| 95 | `x5449000343468` | `5449000343468` | سبرايت حمضيات ونعناع | 2.20 لتر | 80 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/l6Ui8CmCNdlTrFAR25t0NKvaHWKbdcBGzfipejaP.jpg) |
+| 96 | `x6281057015603` | `6281057015603` | نادك موهيتو فراولة | 1.3 مل | 80 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/f2b0b86f-da8e-42e1-a412-ba017175d7f2-1000x1000-FFwLwZ63F6Tpk4MJjSPssXHgUsi6267gPvL94WjQ.jpg) |
+| 97 | `x12000048333` | `12000048333` | أكوافينا مياه فوارة | 250 مل | 78 | نعم | [رابط الصورة](https://media.zid.store/cdn-cgi/image/w=1000,q=85,f=webp/https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/fb92e16a-2480-4e39-a029-a48b4b8da9c7.webp) |
+| 98 | `x6281100063001` | `6281100063001` | صفاء مكة مياه شرب | 330 مل | 78 | نعم | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/d1185849-3ff9-408c-9dbd-bc3264373ec6.png) |
+| 99 | `x90370465` | `90370465` | أروى مياه شرب زيرو | 330 مل | 78 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/686fdb6c1289c220eb1e8468.png?width=1440&quality=75&webp=true) |
+| 100 | `x12000063428` | `12000063428` | حمضيات دايت | 240 مل | 74 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/bb515930-11f4-4042-921f-ef1283a73857-1000x1000-wEGF1AYaEaSY2kn76eyEmrB1MfOMNdAc4BnjkGUh.png) |
+| 101 | `x12000002090` | `12000002090` | أكوافينا مياه شرب | 1.5 لتر | 70 | نعم | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/c785c161-0f79-438c-aeb5-9367a1d255f3.jpg) |
+| 102 | `x3179730013134` | `3179730013134` | بيرييه مياه غازية كبير | 750 مل | 70 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/8f349604-2895-4e05-b9a0-335c1bf30b12-1000x1000-BZtB7uKKR1mKSbiDOBgE1ehhmM1hVynN0Cx0Xvbq.jpg) |
+| 103 | `x5449000084071` | `5449000084071` | أروى مياه شرب | 1.5 لتر | 70 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bc60d5758be5c484ccdc.jpg?width=1440&quality=75&webp=true) |
+| 104 | `x6281100780090` | `6281100780090` | هناء مياه شرب | 5 لتر | 70 | نعم | [رابط الصورة](https://cdn.salla.sa/wpzly/04e0fea5-4d24-4223-8bbe-0a885130ef9f-1000x1000-K7Q13UJlv8NENvxs3k9pApZUmzgnEpLULrQziVbl.jpg) |
+| 105 | `x12000057335` | `12000057335` | شاني علب | 240 مل | 63 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/691c2326264a061906f13afa.png?width=1440&quality=75&webp=true) |
+| 106 | `x12000063411` | `12000063411` | حمضيات زيرو | 320 مل | 63 | لا | [رابط الصورة](https://media.zid.store/cdn-cgi/image/w=1000,q=85,f=webp/https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/7c0a68ba-ec72-42bd-927d-a13782810948.webp) |
+| 107 | `x12000066740` | `12000066740` | ماونتن ديو زيرو | 240 مل | 63 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/fe3f579f-782c-4b5f-8135-4ff33e789215.webp) |
+| 108 | `x12000803055` | `12000803055` | شاني كويتي | 150 مل | 63 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/5vBxcGk1z5699CA8BBsDN29fAuuyG2JJjlQQjcR5.png) |
+| 109 | `x12000803123` | `12000803123` | شاني زجاج | 250 مل | 63 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/e32d168e-ee15-456d-9104-1f8e343a80a4.png) |
+| 110 | `x5449000294982` | `5449000294982` | كولا زيرو | 320 مل | 63 | لا | [رابط الصورة](https://cdn.salla.sa/QdydVV/fc2f2839-24f0-4848-a774-bc9abe9c0584-1000x1000-hipt7AuXTtFQI50Zf4bhLJ7ss7UtSxtUMdzD8I4V.png) |
+| 111 | `x6281012034670` | `6281012034670` | سن كولا علبة | 240 مل | 63 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/3b8f31a5-6d88-47b2-a233-7c2326c950e3-835.9375x1000-zpHUhBc41J7jIPNhKE6NMzUxuBPvztrHnWSEnd9z.jpg) |
+| 112 | `x6281034001087` | `6281034001087` | راني عصير فيمتو مصاص | 250 مل | 63 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/685d1327e85118e9e57f14a4.png?width=1440&quality=75&webp=true) |
+| 113 | `x6281034904456` | `6281034904456` | بربيكان رمان | 330 مل | 63 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69f9d3d1814bf578b7685775.png?width=1440&quality=75&webp=true) |
+| 114 | `x6281034907822` | `6281034907822` | بربيكان عنب | 330 مل | 63 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/xpvtZiPBKLssWY4a9HDneGzAGShMbLpOBRgVdJHy.jpg) |
+| 115 | `x6281034908607` | `6281034908607` | راني عصير فيمتو توت أزرق | 250 مل | 63 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6af18e7a831a3cdc14a38878.png?width=1440&quality=75&webp=true) |
+| 116 | `x6281034910471` | `6281034910471` | فيمتو تيترا التوت الأزرق | 125 مل | 63 | لا | [رابط الصورة](https://cdn.salla.sa/wWZjln/9c8eb6e7-4eb8-425f-9e5f-32ad10a3c4df-1000x1000-ERt5RaH4dEEuGSuEplO2YgBIq2iHff1bTPzqWlOX.jpg) |
+| 117 | `x6281034913731` | `6281034913731` | بربيكان تيربو شراب شعير كيوي لايم | 240 مل | 63 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/0ebe1e47-99fa-4e32-b568-1d1e32f5935e.jpeg) |
+| 118 | `x6281034915438` | `6281034915438` | فيمتو قوارير | 200 مل | 63 | لا | [رابط الصورة](https://cdn.salla.sa/wWZjln/90089da7-4752-430b-b941-970c24e345d5-751x1000-8KI63KYQtBjJP3x9mGdumHRmlqleGTHRUnRNFaJW.png) |
+| 119 | `x6281034915575` | `6281034915575` | بربيكان مشروب شعير نكهة التوت المثلج | 330 مل | 63 | لا | [رابط الصورة](https://app-api.storeseco.com/storage/products/6281034915575.webp) |
+| 120 | `x6281034915605` | `6281034915605` | بربيكان مشروب شعير نكهة البرتقال | 330 مل | 63 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/I7D6fXOghv4CqFluh7wcOyRYwz3ouwsjAxddULf0.jpg) |
+| 121 | `x6281034916527` | `6281034916527` | راني فيمتو توت بري | 250 مل | 63 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/00e66984-b0d0-40ed-ad4e-5adb499f5a00-1000x1000-eIcEHaIFB2BnB5wVOAehIkuHGYavoQtT37Z0DwZ4.png) |
+| 122 | `x6281034917258` | `6281034917258` | عصير فيمتو رضاعة كرز وتوت | 250 مل | 63 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/8541b430-5618-4d24-ab23-c1438fb1cdc5-1000x1000-JGe1N2UMaW9y07sNG7rWfxcZLMjNux6IpBbUAa3n.jpg) |
+| 123 | `x6281058000943` | `6281058000943` | فيفا برتقال | 320 مل | 63 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/9cbe3a12-8650-43e8-8cc1-f41761041326-1000x1000-qAhATEjGpuvGUGnYlwMskKAWFGg24DqNOB5Xt6mk.png) |
+| 124 | `x6281058102104` | `6281058102104` | فيفا حمضيات | 250 مل | 63 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/98c71596-5df7-4821-ba41-51fd8e224830.jpg) |
+| 125 | `x6285572002087` | `6285572002087` | ريتا رد بدون سكر | 240 مل | 63 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/90076b8b-96bc-4af4-8b28-c60eae978433-1000x1000-o6coPMtL1mTm7b04odVe6qYA66OM69Rgx9QS6dGd.jpg) |
+| 126 | `x6287034100010` | `6287034100010` | كينزا كولا | 250 مل | 63 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=770,height=770/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/027a375a-7b0d-4cc0-8a6a-a24fea451b9f.webp) |
+| 127 | `x6287042956449` | `6287042956449` | ريتا بطيخ | 240 مل | 63 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6af9d80cdaee73f95cddfacc.png?width=1440&quality=75&webp=true) |
+| 128 | `x12000002977` | `12000002977` | ماونتن ديو | 1 لتر | 55 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/xcntMl1oax13DJtwHaxVmY58ZkOhJ3NCtfl4QuBG.jpg) |
+| 129 | `x12000039843` | `12000039843` | ماونتن ديو عائلي | 2 - 2.25 لتر | 55 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/products/88b3YZjorfg6TsKEhHGIimBX59zuqfBq0ElSNww5.png) |
+| 130 | `x12000067532` | `12000067532` | ديو افز زيرو | 1 لتر | 55 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/HHdJq0ga2eQoj3TGYnZsyKrYIaHGjBIzQ7j4yXRe.jpg) |
+| 131 | `x12000805240` | `12000805240` | حمضيات بلاستيك | 400 مل | 55 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/npp1z1Fq7MKLpBclYcEFenYADZdmoGG8BPSehnvo.jpg) |
+| 132 | `x12000805318` | `12000805318` | ماونتن ديو بلاستيك | 400 مل | 55 | لا | [رابط الصورة](https://cdn.salla.sa/wWZjln/c4c93cae-17e8-49da-be72-a0681a1f5f33-778.7610619469x1000-GINkZC8GaiEE56XzBFnxLkbQFRXt6rIsCnXooW56.webp) |
+| 133 | `x6281034912635` | `6281034912635` | فيمتو زيرو | 710 مل | 55 | لا | [رابط الصورة](https://media.zid.store/cdn-cgi/image/w=1000,q=85,f=webp/https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/bc6cc70a-0e6d-43d7-87c7-5e31029ff08f.webp) |
+| 134 | `x6281034917289` | `6281034917289` | راني فيمتو أصلي بلاستيك | 1 لتر | 55 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/6c2e1750-2674-424c-9232-ad88f30eb5be-1000x1000-UW6pMdEZo1EAvuUsR6w9vGsbUV8NyumEbdGlSNtT.jpg) |
+| 135 | `x6281034917296` | `6281034917296` | راني فيمتو فراولة بلاستيك | 1 لتر | 55 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/9c150c27-418b-4d02-9992-60cdfada2b8a-1000x1000-0wruZZ75PcfIhAOqDe73vPiEl4BLfiyDE5iZjVdX.jpg) |
+| 136 | `x6281034917302` | `6281034917302` | راني فيمتو توت بري | 1 لتر | 55 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/95357432-3257-413e-928c-7d91bad982e5-1000x1000-gUAXpddpy8lahHd7T2Vy2CqAoVAWoEkTC6AtOxZz.jpg) |
+| 137 | `x6281058099374` | `6281058099374` | السي كولا حمضيات | 185 مل | 55 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/373aaebe-8ae0-4771-9f49-868ba6676d9d-1000x1000-aborzgQ1krtL4iRfb1yE1wesj3WLkO9Z1ocBTrE5.png) |
+| 138 | `x6281058107260` | `6281058107260` | ستريم | 185 مل | 55 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/products/S8I1j8FJcwtnE5sKdNsmhMbeTWddblv5KknZ4Rn7.png) |
+| 139 | `x6281058164362` | `6281058164362` | السي كولا برتقال | 185 مل | 55 | لا | [رابط الصورة](https://cdn.salla.sa/BErKw/60f4b447-a6c9-4931-bed7-7e95239420bd-1000x1000-F8L1pTv7QaDYPlEQl7KlaHSRhgvy7k3ThjRFf5Dr.png) |
+| 140 | `x6281058292638` | `6281058292638` | كود ريد موهيتو | 205 مل | 55 | لا | [رابط الصورة](https://media.zid.store/cdn-cgi/image/w=1000,q=85,f=webp/https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/e62e5cda-896f-4f0b-8a3b-6898cff855ae.webp) |
+| 141 | `x6281060102819` | `6281060102819` | كادية أحمر بينك زجاج | 300 مل | 55 | لا | [رابط الصورة](https://cdn.salla.sa/BrBYGy/503fed21-d1af-488e-a183-2d93a3e2e635-1000x1000-YCeua0t6d2uusjoVOGBUzQnDB9EScPPuXAXf51xH.jpg) |
+| 142 | `x6281060139143` | `6281060139143` | كادية يوسفندي | 300 مل | 55 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/6a1bd46b-1619-4328-b188-be6e253e0554-1000x1000-rbByWxoC5mTDUBbIGA3d7r15G5djTay2H50XiQb5.jpg) |
+| 143 | `x6285572000250` | `6285572000250` | مشروب ريتا بلو توت | 275 مل | 55 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/jsetTC6GDQ8hRAr9OHqTOowq8thT8L1MZN6zRckQ.jpg) |
+| 144 | `x6281007068055` | `6281007068055` | المراعي آيس تي ليمون وزهرة البيلسان | 240 مل | 53 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/46ddfb11-0183-4178-b32c-d2c5e1e61ad8-750x1000-UXoVrJUXNRfipm6DbNPDmjgvkcTZJyl2b7y7Iix2.png) |
+| 145 | `x6281007076210` | `6281007076210` | المراعي آيس تي خوخ زيرو | 315 مل | 45 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/vS7NmujaWAc6fKsv4ctZGJSLY70EoW9q1icoAMHO.jpg) |
+| 146 | `x98000010655` | `98000010655` | ليبتون آيس تي مانجو تانجو زيرو سكر | 240 مل | 35 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/d90f4f21-6adb-4478-8684-6f8db4093b5f.webp) |
+| 147 | `x12000047466` | `12000047466` | ستينج رد | 240 مل | 33 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/83d9c559-913b-45e3-b68c-31222f35080f.jpg) |
+| 148 | `x6281058290276` | `6281058290276` | كود رد لايت | 250 مل | 33 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/ibMd4n1FzFk3vXXKIiRPOBgpJbGKsxqXjAhU57pS.jpg) |
+| 149 | `x6285572000687` | `6285572000687` | ريتا بلو علبة | 240 مل | 33 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68af2c31c97953c7746083fb.png?width=1440&quality=75&webp=true) |
+| 150 | `x8855790000554` | `8855790000554` | كارباو مشروب طاقة | 250 مل | 33 | لا | [رابط الصورة](https://cdn.salla.sa/wWpggR/6aaa3842-30c1-4e19-8cc9-124e4d7a5b3a-1000x1000-20lJfIF166wOwcYt8N8lYwQKJj6pcQjsYtgTgPBB.jpg) |
+| 151 | `x9008442000948` | `9008442000948` | باور هورس | 330 مل | 33 | لا | [رابط الصورة](https://cdn.salla.sa/dPNRyP/05ec8hEz9Z3xbTQEZ9RGHABnjYyfRpgmOU9rlXS2.png) |
+| 152 | `x6285572000915` | `6285572000915` | ريتا بلو علب | 185 مل | 32 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ae1b12da97f8a615ad7c1cb.png?width=1440&quality=75&webp=true) |
+| 153 | `x12000061264` | `12000061264` | ليبتون فواكه زيرو | 320 مل | 28 | لا | [رابط الصورة](https://cdn.salla.sa/dPNRyP/TMnH8OMRWzPpwM0YsTzJgaR5ueGf51WtzcyXRZjJ.png) |
+| 154 | `x12000061271` | `12000061271` | ليبتون آيس تي زيرو | 240 مل | 28 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/a20a15bf-d621-4e3f-a456-8d075cbe6f67-1000x1000-vgVsV032LPENnCLi5pZOfffvYHVC0DZfj0LW3Pdd.png) |
+| 155 | `x6281000010303` | `6281000010303` | شاي مثلج زوي بنكهة التوت الازرق | 320 مل | 28 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/15310ae1-86a7-4f77-8f33-8ceaf6342b08.webp) |
+| 156 | `x6281168001359` | `6281168001359` | ليبتون آيس تي كوكتيل فواكه | 320 مل | 28 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69f0bf73413f3eee1f51271d.png?width=1440&quality=75&webp=true) |
+| 157 | `x6281168002257` | `6281168002257` | آيس تي ليمون | 240 مل | 28 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/3370fb7f-b34f-4e77-9f97-27006e206911.webp) |
+| 158 | `x98000010099` | `98000010099` | ليبتون آيس تي تروبيكال | 320 مل | 28 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/9ea7306c-3541-4a9c-a7d4-39f10ba1fcab-1000x1000-7GsqiHxHSdUnVCJjELa5OfI9qBpQZXpb30LWgljx.png) |
+| 159 | `x12000069277` | `12000069277` | ستينج | 185 مل | 25 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/98217574-c2cc-4718-a079-bced4a7577c9-1000x1000-Auf6VUUllfZBNIGldWj8omwPgUaNAUSgLUrsfMPx.png) |
+| 160 | `x6281060100051` | `6281060100051` | بايسن زجاج | 300 مل | 25 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/2b473958-4b54-4b08-b6ad-8cc6fbb6b53b.png) |
+| 161 | `x6281060781960` | `6281060781960` | بايسن توت ذهبي صغير جولد | 185 مل | 25 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/c9fefe83-8453-4c3d-93bb-8077132d1883-1000x1000-8JDl4A1BZoj2LwEGu1mnMkbXf78NAS3X0GzRUgos.png) |
+| 162 | `x6285572000267` | `6285572000267` | ريتا بلو توت بري | 275 مل | 25 | لا | [رابط الصورة](https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,onerror=redirect,format=auto,width=800/wpzly/0OuULYYzMAKB8Rahqa6N8q0jHEr5t7VfEFSHLA38.png) |
+| 163 | `x12000059490` | `12000059490` | آيس تي خوخ بدون سكر زيرو | حبة | 20 | لا | [رابط الصورة](https://media.zid.store/cdn-cgi/image/w=1000,q=85,f=webp/https://media.zid.store/4db7f442-f30a-4d15-9b40-9d70eb3cfa7c/fb194e6c-3018-4531-833c-9629df6e81ed.png) |
+| 164 | `x12000061288` | `12000061288` | ليبتون آيس تي زيرو كوكتيل فواكه | 315 مل | 20 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/gDreUHm7g91PHr5YA7cZKNrZnS5MLCD1igs8xIRG.jpg) |
+| 165 | `x6281168003124` | `6281168003124` | ليبتون آيس تي خوخ | 315 مل | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/Xlm5Mn5cCgV1UcaS9Wb7pj7WfTkaH9MkT7Azq5tT.jpg) |
+| 166 | `x6281168003162` | `6281168003162` | ليبتون آيس تي فواكه | 315 مل | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/a9fd7232-1dd6-4bcf-93b2-31d149814f22-1000x1000-BrySKSquqvvsfj9vxZ1GQRrfM4neOKfSmjpty6U9.png) |
+
+---
+
+## 6) ملاحظات تدقيق بيانات ومنتجات استُبعدت حفاظاً على الدقة
 
 ### أ) قسم الألبان والبيض (`dairy`)
 
@@ -334,3 +510,14 @@
 | `x6281007024457` | `6281007024457` | جبنة شيدر مطبوخة | حبة | **مدرجة بالقائمة:** الباركود والسعر (`25 ر.س`) يطابقان تماماً **المراعي جبنة شيدر معلبة شدّة 6×113 جم (5+1 مجاناً)** |
 | `x5711953113567` | `5711953113567` | كرافت جبنة شرائح لايت 200 × 10 | حبة | **مدرجة بالقائمة:** بادئة `5711953` (أرلا/بوك) هي المصنّع المعتمد لشرائح كرافت بالخليج والباركود مطابق 100% لشرائح كرافت لايت 200 جم |
 | أصناف محلية (الريع 8، العتش 7، مروج 2، كاكوفطيرة 2، مذاق الريع 1، و`xnf0f39fbb11` بلا باركود) | متفرقة | أصناف أجبان ولبنة محلية | متعددة | لا تتوفر لها صور رسمية مفهرسة بالباركود على الويب؛ يُفضّل تصويرها مباشرة من الرف ومعالجتها بـ `tools/photos/process.py` |
+
+### ج) قسم المشروبات والمياه (`drinks`)
+
+| المعرّف | الباركود | الاسم في `data.json` | الحجم / السعر | سبب الاستبعاد / الملاحظة |
+|---|---|---|---|---|
+| `x12000022777` | `12000022777` | سفن اب زيرو دايت | 150 مل · `2 ر.س` | **تعارض بيانات:** المتاجر السعودية تفهرس الباركود `012000022777` كـ **سفن اب عادي 150 مل** وليس زيرو دايت — استُبعدت لحين مراجعة الباركود |
+| `x12000066924` | `12000066924` | ديو افز | `8 ر.س` | **تعارض حجم/سعر:** السعر `8 ر.س` يوحي بعبوة عائلية بينما فهرسة المتاجر تشير لعبوة 1 لتر زيرو — استُبعدت احتياطاً لحين تأكيد العبوة على الرف |
+| `x22135454`, `x1700108000009`, `x1629231568906`, `x6923549433525`, `x22229`, `x4016188137052`, `x6902425203032`, `x26-2030`, `x3550190501414`, `x442016919264`, `x985855`, `x4895239145808`, `x4895239145815`, `x6905615210940`, `x6905615485102`, `xndde5c855cb`, `x2203704000002`, `x6934770124359`, `xn44da132d8f`, `x8087340039879` | متفرقة (18 صنفاً) | أدوات ومستلزمات منزلية (مفك بيبسي، كاسات ماء، شفاط/بخاخ/طرمبة/مضخة/بمب/قربة ماء، خضاض كابتشينو، سطل 25 لتر، مصفة شاي) | متعددة | **تصنيف خاطئ في `data.json`:** ليست مشروبات ويجب نقلها إلى قسم الأدوات المنزلية |
+| `x6281102740863`, `x8690997022042`, `x8850632606918`, `x6253505460341` | متفرقة (4 أصناف) | كاكو كورسون برونتو ديو (كرواسون)، جيمي حامض بيج كولا (حلوى)، سورزنك ميني كولا حلاوة جلي (حلوى)، شاي الكبوس 100 جم (شاي جاف) | متعددة | **تصنيف خاطئ في `data.json`:** تنتمي لأقسام المخبوزات والحلويات والشاي الجاف وليس المشروبات |
+| `x54491014`, `x12000108037`, `x12000802843` | 3 أصناف | كوكاكولا كويتي / سفن اب قارورة / ميرندا قارورة | متفرقة | **تنبيه دقة (مدرجة للمراجعة):** الرابط الأساسي من `waw.sa` بارتفاع `380px` (أقل من `MIN_PX = 450`) وسيُنبّه عنه سكربت الفحص تلقائياً عند التنزيل لتأكيده أو استبداله بصورة أعلى دقة |
+| أصناف مياه/مشروبات محلية وبلا باركود قياسي (`xn3f88c6be0d` ثلج الصيعري، `xn735f7faf28` ماء أبيض، مياه محلية محدودة الفهرسة) | متفرقة | أصناف محلية وداخلية | متعددة | لا تتوفر لها صور رسمية مفهرسة بالباركود على الويب؛ يُفضّل تصويرها من الرف ومعالجتها بـ `tools/photos/process.py` |
