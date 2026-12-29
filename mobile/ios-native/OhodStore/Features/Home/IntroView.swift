@@ -5,7 +5,12 @@ import SwiftUI
 struct IntroView: View {
     let done: () -> Void
     @Environment(CatalogStore.self) private var catalog
+    @Environment(OrderCenter.self) private var orders
     @State private var page = 0
+    @State private var phone = ""
+    @State private var error: String?
+    @FocusState private var typing: Bool
+    private var asksPhone: Bool { !catalog.store.isOff("member") && !MemberCenter.shared.registered }
 
     /// يطلع لأول فتحة بس: مو للي فتح التطبيق قبل (سؤال الإشعارات انسأل) أو عنده طلبات، ولا مع التصوير الآلي (-screen، -seed…، -no-push)
     static func shouldShow(hasOrders: Bool) -> Bool {
@@ -17,11 +22,13 @@ struct IntroView: View {
 
     private var cards: [(icon: String?, title: String, text: String)] {
         let s = catalog.store
-        return [
+        var out: [(icon: String?, title: String, text: String)] = [
             (nil, "حيّاك في \(s.name)", "بقالة ومخبز الحي، نوصل طلبك لين باب بيتك داخل \(s.area)" + (s.eta.isEmpty ? "." : " خلال \(s.eta).")),
             ("cart.fill", "اطلب في دقيقة", "اختر أغراضك، وحدد بيتك على الخريطة، وأرسل. بدون تسجيل ولا كلمة سر."),
             ("box.truck.fill", "ادفع عند الاستلام", "كاش أو شبكة لما يوصلك المندوب، وتتابعه على الخريطة لحظة بلحظة."),
         ]
+        if asksPhone { out.append(("phone.fill", "سجّل رقمك وتوصلك مزايا خاصة", MemberSheet.note)) }
+        return out
     }
 
     var body: some View {
@@ -53,10 +60,14 @@ struct IntroView: View {
                         Text(tv: c.text).font(.ui(size: 16)).foregroundStyle(Theme.muted)
                             .multilineTextAlignment(.center).lineSpacing(4)
                             .frame(maxWidth: 320)
+                        if asksPhone, i == cards.count - 1 {
+                            MemberField(phone: $phone, error: error).focused($typing).frame(maxWidth: 320)
+                                .onChange(of: phone) { _, _ in error = nil }
+                        }
                     }
                     .padding(.horizontal, 28)
                     .tag(i)
-                    .accessibilityElement(children: .combine)
+                    .accessibilityElement(children: asksPhone && i == cards.count - 1 ? .contain : .combine)
                 }
             }
             .tabViewStyle(.page(indexDisplayMode: .never))
@@ -71,15 +82,24 @@ struct IntroView: View {
             .padding(.bottom, 18)
 
             Button {
-                if page >= cards.count - 1 { finish() } else { withAnimation(.smooth) { page += 1 } }
+                if page >= cards.count - 1 { if asksPhone { savePhone() } else { finish() } } else { withAnimation(.smooth) { page += 1 } }
             } label: {
-                Text(tv: page >= cards.count - 1 ? "يلا نتسوّق" : "التالي").frame(maxWidth: .infinity)
+                Text(tv: page < cards.count - 1 ? "التالي" : asksPhone ? "احفظ رقمي" : "يلا نتسوّق").frame(maxWidth: .infinity)
             }
             .buttonStyle(PrimaryButtonStyle())
+            .disabled(MemberCenter.shared.busy)
             .padding(.horizontal, 20).padding(.bottom, 16)
         }
         .background(LinearGradient(colors: [Theme.mint.opacity(0.6), .white], startPoint: .top, endPoint: .center).ignoresSafeArea())
         .onAppear { UserDefaults.standard.set(true, forKey: "intro.seen") }
+    }
+
+    private func savePhone() {
+        typing = false
+        Task {
+            error = await MemberCenter.shared.save(phone, orders: orders, api: catalog.apiBase)
+            if error == nil { finish() } else { Haptics.warning() }
+        }
     }
 
     private func finish() {
