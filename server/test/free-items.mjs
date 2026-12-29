@@ -128,4 +128,15 @@ r = await call('/order', { items: { pantry0: 3 }, phone: '0557100013', ...loc })
 const al = await call('/admin/alerts', A); const ao = (al.orders || []).find((o) => o.no === r.orderNo);
 ok(r.ok && al.ok && !ao, 'طلب جديد برقم قديم ما ينحسب متأخر: ' + JSON.stringify(ao ? [ao.no, ao.waitingMinutes] : 'مو متأخر'));
 const v2 = await call('/admin/verify', A); ok(v2.ok && v2.clean, 'التحليل مطابق بعد كل شي');
+// ١٠) «وش كتبوا الزباين»: النص الأصلي يبقى بعد ما الموظف يشيل المكتوب، والإضافة تنحسب، واللي لقاه متوفر
+r = await call('/order', { items: { pantry0: 1 }, free: 'اسفنج مواعين', askHits: [{ t: 'رز', id: 'pantry0' }, { t: 'غلط', id: 'مو-بالطلب' }], phone: '0557100099', ...loc }); ok(r.ok, 'طلب بالكتابة ' + (r.code || ''));
+const an = r.orderNo; ok((await call('/order-add', { no: an, phone: '0557100099', text: 'ثوم' })).ok, 'إضافة بعد الطلب');
+const ln = rec(an).lines.map((l) => ({ id: l.id, qty: l.qty, price: l.price })); const edA = await call('/admin/order-edit', { ...A, no: an, lines: ln, free: '' }); ok(edA.ok && !rec(an).free, 'الموظف سعّر وشال المكتوب ' + (edA.code || ''));
+let as = await call('/admin/asked', { ...A, days: 30 }), ax = as.list && as.list.find((x) => x.no === an);
+ok(ax && ax.texts.join('|') === 'اسفنج مواعين|ثوم', 'النص الأصلي باقي: ' + JSON.stringify(ax));
+ok(ax && ax.hits.length === 1 && ax.hits[0].id === 'pantry0', 'اللي لقاه متوفر (والمنتج اللي مو بالطلب ينرفض)');
+ok(!JSON.stringify(as).includes('0557100099'), 'بدون جوال الزبون');
+ok((await call('/admin/asked', { ...A, mark: 'ثوم', state: 'done' })).ok && (await call('/admin/asked', A)).marks.some((m) => m.k === 'ثوم' && m.state === 'done'), 'وفّرناه');
+ok((await call('/admin/asked', { ...A, mark: 'ثوم', state: '' })).ok && !(await call('/admin/asked', A)).marks.length, 'رجّعه');
+ok(!(await call('/admin/asked', { ...A, mark: 'x', state: 'zz' })).ok && !(await call('/admin/asked', { pin: '0000' })).ok, 'حالة غلط ورقم غلط ينرفضون');
 console.log(fails ? fails + ' فشل' : 'كل الفحوص نجحت'); process.exit(fails ? 1 : 0);

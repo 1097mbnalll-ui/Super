@@ -1215,6 +1215,7 @@ html.zs body{zoom:.86}
 .howto{margin:12px 0 4px;padding:16px;border-radius:22px;background:#fff;box-shadow:0 2px 14px rgba(19,33,60,.08);display:grid;gap:8px}.howto>b{font-family:var(--display);font-size:18px}.howto ol{list-style:none;margin:0;padding:0;display:grid;gap:6px}.howto li{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600}.howto li i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--teal,#0E8A6A);color:#fff;display:grid;place-items:center;font-size:14px;flex:none}.howto p{margin:0;font-size:13px;color:var(--muted,#596171)}.howto-b{display:grid;grid-template-columns:1.4fr 1fr;gap:8px}.howto-b .btn{justify-content:center}
 .sg-box{display:grid;gap:8px}.sg-stars{display:flex;gap:6px;direction:ltr;justify-content:center}.sg-stars button{font-size:30px;line-height:1;background:none;border:0;color:rgba(255,255,255,.3);cursor:pointer;padding:2px}.sg-stars button[aria-pressed=true]{color:#FBBF24}.sg-box textarea{width:100%;box-sizing:border-box;border-radius:14px;border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:inherit;padding:10px;font:inherit;font-size:16px}.sg-box p{margin:0;opacity:.85;font-size:13px}
 .my-lines{display:grid;gap:6px}.my-lines summary{display:flex;justify-content:space-between;cursor:pointer;list-style:none}.my-lines summary span{opacity:.75;font-size:13px}.my-lines .r{font-size:13.5px}.my-lines small{opacity:.7}.my-free{margin-top:6px;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.08);font-size:13px;line-height:1.6}
+.ask{display:grid;gap:8px;color:#17212B}.ask:empty{display:none}.fa-line{align-items:start}.fa-line .nm .ask-c p span{color:#0B6B50;font-size:13.5px;font-weight:700}.fa-line .nm .ask-n b{color:#17212B;font-size:13.5px}.fa-line .nm .ask-n small{color:#66707C}.ask-c{display:grid;gap:6px;background:#fff;border:1px solid #DDE6E0;border-radius:16px;padding:10px}.ask .ask-c p{margin:0;display:flex;gap:6px;align-items:center;font-size:13px;font-weight:700;color:#0B6B50;opacity:1}.ask-c p svg{width:16px;height:16px;flex:none}.ask-p{display:grid;grid-template-columns:44px minmax(0,1fr) auto auto;gap:8px;align-items:center;width:100%;min-height:52px;padding:4px 0;border:0;border-top:1px solid #EEF2EF;background:none;font:inherit;color:inherit;text-align:start;cursor:pointer}.ask-i{width:44px;height:44px;display:grid;place-items:center;overflow:hidden}.ask-i img{width:100%;height:100%;object-fit:contain}.ask-n{min-width:0}.ask-n b{display:block;font:inherit;font-size:13px;font-weight:700;line-height:1.35}.ask-n small{font-size:12px;color:#66707C}.ask-p strong{font-size:13.5px;white-space:nowrap}.ask-p em{font-style:normal;font-weight:700;font-size:13px;color:#fff;background:#0E8A6A;border-radius:999px;padding:7px 12px}.ask .ask-no{margin:0;font-size:12.5px;line-height:1.5;color:#66707C;opacity:1}.fa-more .ask .ask-no{color:inherit;opacity:.85}
 .fa-more{display:grid;gap:8px}.fa-more p{margin:0;font-size:13px;opacity:.85}.fa-more textarea{width:100%;box-sizing:border-box;border-radius:14px;border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:inherit;padding:10px;font:inherit;font-size:16px}.fa-was{font-weight:700}.fa-new{width:100%;text-align:start;border:1.5px dashed #9fd3b6!important;background:#F4FBF7!important;cursor:pointer;font:inherit}
 .fa-box{margin:14px 0 4px;padding:16px;border-radius:22px;background:#EAF6EF;display:grid;gap:8px}.fa-box b{font-family:var(--display);font-size:17px}.fa-box p{margin:0;font-size:13.5px;color:var(--muted,#596171)}.fa-box textarea{width:100%;box-sizing:border-box;border:1.5px solid #CFE6D8;border-radius:16px;padding:12px;font:inherit;font-size:16px;resize:vertical;background:#fff}.fa-box textarea.bad{border-color:#D9472B}.fa-box .btn{justify-content:center}
 .as-sheet{align-items:center!important}.as-box{max-width:360px;margin:0 auto;text-align:center;display:grid;gap:10px;justify-items:center;padding:26px 20px 20px!important;border-radius:28px!important}
@@ -2461,7 +2462,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
     // «ما لقيت غرضك؟» (الافتتاح التجريبي): أي غرض مو موجود بالموقع يكتبه الزبون وينضاف للسلة كطلب بالكتابة
     if (!freeList && !freeEdit) return EMBED ? "" : '<button type="button" class="line fa-new" data-freenew><span class="plate" style="background:#EAF6EF;font-size:24px;display:grid;place-items:center">✍️</span><span class="nm"><b>' + tr("ما لقيت غرضك؟ اكتبه", "Can't find it? Write it") + '</b><span>' + tr("أي غرض مو موجود بالموقع، بالوزن أو العدد، ونجيبه لك", "Any item not listed, by weight or count") + '</span></span></button>';
     return '<div class="line fa-line"><span class="plate" style="background:#EAF6EF;font-size:26px;display:grid;place-items:center">✍️</span><span class="nm"><b>' + tr("طلب بالكتابة", "Your written list") + '<span class="ltag day">' + tr("يتحدد سعره عند التجهيز", "Priced when prepared") + '</span></b>' +
-      (freeEdit ? '<textarea id="cfText" rows="4" maxlength="' + FREE_MAX + '">' + esc(freeList) + '</textarea>' : '<span class="fa-text">' + esc(freeList) + '</span>') +
+      (freeEdit ? '<textarea id="cfText" rows="4" maxlength="' + FREE_MAX + '">' + esc(freeList) + '</textarea>' : '<span class="fa-text">' + esc(freeList) + '</span>') + '<span class="ask" data-askbox="cfText">' + askHTML(freeList, "cart") + '</span>' +
       '<span class="fa-acts">' + (freeEdit ? '<button type="button" class="btn btn-teal" data-freesave>' + tr("احفظ", "Save") + '</button>' : '<button type="button" class="btn btn-soft" data-freeedit>' + tr("عدّل", "Edit") + '</button>') +
       '<button type="button" class="btn btn-soft" data-freedel style="color:var(--sale)">' + tr("شيل", "Remove") + '</button></span></span></div>';
   }
@@ -3881,7 +3882,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
     var v = freeAskText == null ? freeList : freeAskText;
     return '<div class="wrap"><div class="fa-box"><b>' + tr("اطلب " + nm(c) + " بالكتابة", "Order " + nm(c) + " by text") + '</b>' +
       '<p>' + tr("اكتب كل غرض بسطر مع الوزن أو العدد، ويوصلك مع طلبك. السعر يتحدد عند التجهيز.", "Write each item on a line with weight or count; it comes with your order and is priced when prepared.") + '</p>' +
-      '<textarea id="faText" rows="5" maxlength="' + FREE_MAX + '" placeholder="' + tr("مثال:\nطماط ٢ كيلو\nخيار ١ كيلو\nليمون ١٠ حبات\nموز درزن", "Example:\nTomatoes 2 kg\nCucumber 1 kg\nLemons 10") + '">' + esc(v) + '</textarea>' +
+      '<textarea id="faText" rows="5" maxlength="' + FREE_MAX + '" placeholder="' + tr("مثال:\nطماط ٢ كيلو\nخيار ١ كيلو\nليمون ١٠ حبات\nموز درزن", "Example:\nTomatoes 2 kg\nCucumber 1 kg\nLemons 10") + '">' + esc(v) + '</textarea><div class="ask" data-askbox="faText">' + askHTML(v, "cart") + '</div>' +
       '<button class="btn btn-teal" type="button" data-freeask>' + ic("cart") + (freeList ? tr("حدّث أغراضي في السلة", "Update my list in the cart") : tr("أضف للسلة", "Add to cart")) + '</button></div></div>';
   }
   document.addEventListener("input", function(e){ if (e.target && e.target.id === "faText") freeAskText = e.target.value; });
@@ -4052,7 +4053,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
     });
     // نية القسم: كلمة تطابق اسم قسم ترفع منتجاته
     var catHit = {}; D.cats.forEach(function(c){ var n = " " + normAr(nm(c)).split(/\s+/).map(stripAl).join(" ") + " "; alts.forEach(function(a){ a.forEach(function(x){ if (x.length >= 3 && n.indexOf(x) > -1) catHit[c.id] = 1; }); }); });
-    var out = [], miss;
+    var out = [], miss, full = 0;
     for (var i = 0; i < D.products.length; i++) {
       var h = searchIx[i], nmh = searchNm[i], p = D.products[i], sc = 0, ok = true; miss = 0;
       if (p.print) continue;
@@ -4075,9 +4076,73 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
       if (catHit[p.cat]) sc += 3;
       // الأكثر طلباً أول (مراجعة ١٥ نوفمبر: «حليب» كان يطلّع نيدو بودرة ١٨٠٠ جم قبل الحليب اللي ينطلب كل يوم)
       if (avail(p)) sc += 50; if (hasPic(p.img)) sc += 2; if (isOffer(p)) sc += 1; sc += Math.min(8, (Number(p.rk) || 0) / 15);
+      if (!miss && avail(p)) full++;
       out.push({ p: p, s: sc, l: String(p.name).length });
     }
-    return out.sort(function(a, b){ return b.s - a.s || a.l - b.l; }).map(function(x){ return x.p; });
+    var res = out.sort(function(a, b){ return b.s - a.s || a.l - b.l; }).map(function(x){ return x.p; });
+    res.full = full;   // كم منتج متوفر فيه كل الكلمات (يستخدمها فاحص «ما لقيت غرضك؟»)
+    return res;
+  }
+  /* «ما لقيت غرضك؟» الذكي (طلب المالك ٢٩ ديسمبر ٢٠٢٦): الزبون يكتب غرضه، ولو هو موجود بالمتجر يطلع له «متوفر عندنا» ويضيفه بسعره بدل ما يبقى مكتوب.
+     ونفس الفاحص يستخدمه تبويب «وش كتبوا الزباين» في الإدارة. */
+  var ASK_NOTE = /^(اتصل|كلم|استعجل|بسرعه|صرف|الصرف|الحساب|حساب|الدفع|الرجاء|رجاء|لا |بدون كيس|رن |دق |الباب|عند الباب|شكرا|مشكور|ok$)/;
+  var ASK_DROP = " ابي ابغي ابغا اريد نبي ممكن لو سمحت سمحتو سمحتوا فضلا اضافه اضافي اضافيه اضيف جيب جيبوا جيبو هات اذا كان فيه في اللي الي سعرها سعره بسعر حق حقت مع بعض عرض العرض حبه حبات حبتين الحبتين حبيت علبه علب علبتين كيلو كيلوات نص نصف ربع درزن كيس كيسين ربطه واحد واحده اثنين ثنين ثلاثه اربعه خمسه سته ثاني ثانيه جديد جديده صغير صغيره كبير كبيره طويل طويله وسط متوسط ابو ام فيه كرتون الكرتون طازج فريش ريال ريالين وريالين ونص بريال بريالين هلله sr sar بس فقط لونه مقاس من على او و الاصليه الاصلي نوع شي شوي هذا هذي نفس حجم الحجم ";
+  var ASK_VEG = " فراوله مانجا مانجو مانقا مانقو موز تفاح برتقال عنب توت ليمون رمان بطيخ جح شمام كيوي خوخ مشمش اناناس كمثري جزر خيار طماط طماطم بصل ثوم بطاط كوسه باذنجان فلفل خس جرجير نعناع كزبره كسبره بقدونس شبت سبانخ ملفوف زهره ذره فطر قرع ";
+  var ASK_C = {}, ASK_OF = null, ASK_PICK = {}, ASK_HITS = [];
+  try { ASK_HITS = JSON.parse(localStorage.getItem("ohod-askh") || "[]"); if (!Array.isArray(ASK_HITS)) ASK_HITS = []; } catch(e){}
+  function askHitSave(){ try { if (ASK_HITS.length) localStorage.setItem("ohod-askh", JSON.stringify(ASK_HITS)); else localStorage.removeItem("ohod-askh"); } catch(e){} }
+  // to: cart = ينضاف للسلة بسعره وينشال من المكتوب · text = الطلب انرسل قبل، فيتبدل السطر باسم المنتج وسعره
+  function askHTML(text, to){
+    if ((S.app || {}).ask === false) return "";
+    var L = askLines(text).slice(0, 8), h = "", no = [];
+    L.forEach(function(x){ if (ASK_PICK[x]) return; var r = askFind(x); if (r.note || !r.q) return;
+      if (!r.ok) { no.push(x); return; }
+      h += '<div class="ask-c"><p>' + ic("check") + '<span>' + tr("«" + esc(x) + "» متوفر عندنا", "“" + esc(x) + "” is available") + '</span></p>' + r.hits.map(function(p){
+        return '<button type="button" class="ask-p" ' + (to === "cart" && isW(p) ? 'data-open' : 'data-askadd') + '="' + esc(p.id) + '" data-askto="' + to + '" data-askl="' + esc(x) + '"><span class="ask-i">' + imgTag(p.img, "") + '</span><span class="ask-n"><b>' + esc(nm(p)) + '</b><small>' + esc(un(p)) + '</small></span><strong>' + rial(p.price) + '</strong><em>' + (to === "cart" ? isW(p) ? tr("اختر الوزن", "Pick weight") : tr("أضفه", "Add") : tr("هذا هو", "This one")) + '</em></button>'; }).join("") + '</div>'; });
+    if (no.length) h += '<p class="ask-no">' + tr("ما لقيناه بالموقع: " + esc(no.join("، ")) + ". خلّه مكتوب ونشوفه لك في المحل.", "Not listed: " + esc(no.join(", ")) + ". Keep it written and we will check in store.") + '</p>';
+    return h;
+  }
+  var askT = 0;
+  document.addEventListener("input", function(e){ var id = e.target && e.target.id; if (id !== "cfText" && id !== "faText" && id !== "amText") return;
+    clearTimeout(askT); askT = setTimeout(function(){ var t = $(id), b = t && document.querySelector('[data-askbox="' + id + '"]'); if (b) b.innerHTML = askHTML(t.value, id === "amText" ? "text" : "cart"); }, 450); });
+  document.addEventListener("click", function(e){
+    var b = e.target.closest && e.target.closest("[data-askadd]"); if (!b) return;
+    var p = byId(b.dataset.askadd), line = b.dataset.askl; if (!p) return;
+    var box = b.closest("[data-askbox]"), src = box ? $(box.dataset.askbox) : null, text = src ? src.value : freeList;
+    // السطر الأصلي بالأرقام العربية: نقارن بعد نفس التنظيف
+    var parts = String(text).split(/(\n|➕|،|؛|\s+و\s+)/), i = parts.findIndex(function(x){ var a = askLines(x); return a.length === 1 && a[0] === line; });
+    if (b.dataset.askto === "text") { var nw = p.name + (p.unit && p.unit !== "حبة" && p.name.indexOf(p.unit) < 0 ? " " + p.unit : ""); askLines(nw).forEach(function(x){ ASK_PICK[x] = 1; });
+      if (i < 0) parts.push("\n" + nw); else parts[i] = nw; if (src) { src.value = parts.join(""); box.innerHTML = askHTML(src.value, "text"); src.focus(); } return; }
+    if (!canAddProduct(p.id, stepOf(p))) { sToast(tr("وصلت للحد المسموح من هذا المنتج", "This product reached its purchase limit")); return; }
+    cart[p.id] = Math.round(((cart[p.id] || 0) + stepOf(p)) * 1000) / 1000; evAdd("c", p.id);
+    ASK_HITS = ASK_HITS.concat([{ t: line.slice(0, 80), id: p.id }]).slice(-10); askHitSave();
+    if (i >= 0) { parts.splice(i ? i - 1 : 0, 2); }
+    var left1 = freeClean(parts.join("")); if (src && src.id === "faText") { freeAskText = left1 || null; if (freeList) setFree(left1); } else { setFree(left1); if (!left1) freeEdit = false; }
+    saveCart(); refresh(); sToast(tr("انضاف «" + nm(p) + "» للسلة بسعره", "Added to cart"));
+  });
+  function askLines(t){ var out = []; asciiDigits(String(t || "")).split(/[\n➕+،؛;]|,(?!\d)|\s+و\s+|\s+-\s+/).forEach(function(x){ x = x.replace(/^[\s\-•*.\d/)]+(?=[^\d\s])/, function(m){ return /\d\s*$/.test(m) ? m : ""; }).trim(); if (x.length > 1) out.push(x); }); return out; }
+  function askFind(line){
+    if (ASK_OF !== D.products) { ASK_OF = D.products; ASK_C = {}; }
+    if (ASK_C[line]) return ASK_C[line];
+    var t = normAr(asciiDigits(line)).replace(/[^\u0600-\u06FFa-z0-9.\s]/g, " ").replace(/\s+/g, " ").trim(), r = { line: line, hits: [], ok: false, note: ASK_NOTE.test(t) || /شبكه|كاش|يتاخر|التواصل/.test(t) };
+    if (r.note) return (ASK_C[line] = r);
+    var size = (t.match(/(\d+(?:\.\d+)?)\s*(?:مل|لتر|جم|ج|جرام|غرام|كجم|ml|g|l)(?=\s|$)/) || [])[1];
+    var words = t.replace(/ب?\d+(?:\.\d+)?\s*(?:ريال|ر\.?س|sr|مل|لتر|جم|ج|جرام|غرام|كجم|كيلو|ml|kg|g|l|حبه|حبات|علبه|علب)?(?=\s|$)/g, " ").split(/\s+/).filter(function(w){ return w.length > 1 && ASK_DROP.indexOf(" " + w + " ") < 0; });
+    if (!words.length) return (ASK_C[line] = r); r.q = words.join(" ");
+    var go = function(w){ return searchProducts(w.join(" ")); }, res = go(words);
+    if (!res.full && /^و/.test(words[0]) && words[0].length > 3) { var res2 = go([words[0].slice(1)].concat(words.slice(1))); if (res2.full) res = res2; }
+    var nmOf = function(p){ return " " + normAr(asciiDigits(p.name + " " + (p.kw || ""))).split(/\s+/).map(stripAl).join(" ") + " "; }, W = words.map(stripAl);
+    var top = res.filter(function(p){ return avail(p) && !soonP(p); }), full = top.slice(0, res.full);
+    // الكلمة القصيرة (موس) لازم تجي كاملة، والفاكهة أو الخضرة لحالها تنحسب من قسم الخضار بس (مو فانتا فراولة)
+    full = full.filter(function(p){ var n = nmOf(p); return W.every(function(w){ return w.length > 3 || n.indexOf(" " + w + " ") > -1 || synOf(w).some(function(x){ return n.indexOf(" " + x) > -1; }); }); });
+    if (words.length === 1 && ASK_VEG.indexOf(" " + W[0] + " ") > -1) full = full.filter(function(p){ return p.cat === "veg"; });
+    // اللي فيه نفس الكلمة قبل المرادف والتصحيح
+    var sc = function(p){ var n = nmOf(p), t = n.split(" "); return W.reduce(function(a, w){ return a + (n.indexOf(w) > -1 ? 2 : t.some(function(x){ return near1(w, x); }) ? 1 : 0); }, 0); };
+    full = full.slice(0, 60).map(function(p, i){ return [sc(p), i, p]; }).sort(function(a, b){ return b[0] - a[0] || a[1] - b[1]; }).map(function(x){ return x[2]; });
+    r.ok = full.length > 0; r.n = full.length; top = r.ok ? full : top.slice(0, 3);
+    if (size && r.ok) { var re = new RegExp("[^\\d.]" + size.replace(".", "\\.") + "\\s*[^\\d.\\s]"), hs = function(p){ return re.test(" " + asciiDigits(p.name + " " + (p.unit || ""))) ? 0 : 1; }; top = top.map(function(p, i){ return [hs(p), i, p]; }).sort(function(a, b){ return a[0] - b[0] || a[1] - b[1]; }).map(function(x){ return x[2]; }); }
+    r.hits = top.slice(0, 3);
+    return (ASK_C[line] = r);
   }
   function searchHTML(){
     return '<div class="wrap"><div class="kq-stop"><button class="sq" type="button" data-nav="back" aria-label="' + tr("رجوع", "Back") + '">' + ic("back") + '</button>' +
@@ -4218,7 +4283,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
   function addMoreHTML(o){
     if (!o || !o.no || !o.phone || !o.track || ["new", "accepted"].indexOf(o.status || "new") < 0) return "";   // بعد ما يطلع المندوب ما ينفع نضيف
     return '<div class="card fa-more"><b>' + tr("نسيت شي؟ أضفه لطلبك", "Forgot something? Add it") + '</b><p>' + tr("اكتب الغرض والوزن أو العدد، ويوصل المحل مع طلبك نفسه.", "Write the item with weight or count; it joins this order.") + '</p>' +
-      '<textarea id="amText" rows="2" maxlength="600" placeholder="' + tr("مثال: خبز ٢، حليب ١ لتر", "e.g. Bread 2, Milk 1L") + '"></textarea>' +
+      '<textarea id="amText" rows="2" maxlength="600" placeholder="' + tr("مثال: خبز ٢، حليب ١ لتر", "e.g. Bread 2, Milk 1L") + '"></textarea><div class="ask" data-askbox="amText" aria-live="polite"></div>' +
       '<button class="btn btn-teal" type="button" data-addmore>' + tr("أضف لطلبي", "Add to my order") + '</button><span class="status" id="amMsg" aria-live="polite"></span></div>';
   }
   document.addEventListener("click", function(e){
@@ -4747,7 +4812,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
     var pnote = printNote(), fullNote = pnote ? pnote + (form.note ? "\n" + form.note : "") : form.note;
     // القائمة المكتوبة: تنرسل free، ونسخة منها في الملاحظات (الخادم القديم يتجاهل free؛ الجديد يشيل النسخة)
     var sentFree = freeList; if (sentFree) fullNote = ((fullNote ? fullNote + "\n" : "") + "🥬 " + sentFree).slice(0, 300);
-    if(form.pay==="online"&&!payReady())form.pay="cash";var payload={items:items,phone:phone,name:form.name,details:form.details,note:fullNote,pay:form.pay,sub:form.sub||'call',lat:form.lat,lng:form.lng,walletAmount:walletCustomer&&form.pay!=="online"?walletUseAmount:0};if(promoRule&&promoAmt(promoRule,t.s)>0)payload.promo=promoRule.code;if(sentFree)payload.free=sentFree;if(form.to)payload.to={name:form.to.name,phone:form.to.phone,msg:form.to.msg||''};
+    if(form.pay==="online"&&!payReady())form.pay="cash";var payload={askHits:ASK_HITS.filter(function(x){return items[x.id]>0;}),items:items,phone:phone,name:form.name,details:form.details,note:fullNote,pay:form.pay,sub:form.sub||'call',lat:form.lat,lng:form.lng,walletAmount:walletCustomer&&form.pay!=="online"?walletUseAmount:0};if(promoRule&&promoAmt(promoRule,t.s)>0)payload.promo=promoRule.code;if(sentFree)payload.free=sentFree;if(form.to)payload.to={name:form.to.name,phone:form.to.phone,msg:form.to.msg||''};
     var signature=JSON.stringify(payload);
     if(checkoutAttempt&&checkoutAttempt.signature!==signature){
       if(!confirm('عندك طلب سابق ما تأكدت نتيجته. بنعيد تأكيد نفس الطلب السابق أولًا قبل إرسال أي طلب جديد. تبي تكمل؟'))return;
@@ -4771,7 +4836,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
           if (EMBED) toApp({ t: "order", no: String(j.orderNo), total: Number(j.total) || 0, phone: phone, pay: payload.pay, items: items, lat: payload.lat, lng: payload.lng, track: !!j.track });
           if (payload.promo && OFFER && OFFER.code === payload.promo) offerDrop(payload.promo);
           if(!EMBED){CP.n=0;cpSave();}   // الخادم فضّى عدّ السلة مع الطلب
-          if(sentCart&&JSON.stringify(cart)===sentCart)cart={};if(payload.free&&freeList===payload.free){setFree("");freeEdit=false;}saveCart(); form.note = ""; saveForm(); stack = []; screen = "sent"; try { var hp = nativePlug("Haptics"); if (hp && hp.notification) hp.notification({ type: "SUCCESS" }); } catch(e){} render(); loadStock(); window.scrollTo(0, 0); return;
+          if(sentCart&&JSON.stringify(cart)===sentCart)cart={};ASK_HITS=[];askHitSave();if(payload.free&&freeList===payload.free){setFree("");freeEdit=false;}saveCart(); form.note = ""; saveForm(); stack = []; screen = "sent"; try { var hp = nativePlug("Haptics"); if (hp && hp.notification) hp.notification({ type: "SUCCESS" }); } catch(e){} render(); loadStock(); window.scrollTo(0, 0); return;
         }
         var c = j.code;
         if((c==='network'||c==='timeout'||j.status>=500)&&checkoutAttempt){checkoutAttempt.uncertain=true;saveCheckoutAttempt(checkoutAttempt);}
@@ -5408,7 +5473,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
     staffAuth = j; adminPin = "staff-session"; aTab = "over"; canEdit = true; go("admin");
   }
   function ordersOnly(){ return !!(staffAuth && staffAuth.user.role === "orders"); }
-  var SUP_TABS = ["over","olist","alerts","cust","bulk","rates","otimes"];
+  var SUP_TABS = ["over","olist","alerts","cust","bulk","rates","asked","otimes"];
   function supervisorOnly(){ return !!(staffAuth && staffAuth.user.role === "supervisor"); }
   function apiUrl(){ return String(S.api || "").replace(/\/+$/, ""); }
   var STAFF = ""; try { STAFF = localStorage.getItem("ohod-staff") || ""; } catch(e){}
@@ -5952,13 +6017,13 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
   var ADMIN_SECTIONS=[
     {name:'المتابعة اليومية',primary:true,items:[['over','اليوم'],['olist','الطلبات'],['alerts','الطلبات المتأخرة'],['settlement','حساب المناديب']]},
     {name:'المنتجات والعروض',items:[['prods','المنتجات والأسعار'],['cats','الأقسام'],['kit','الوصفات والميزات'],['offers','العروض'],['codes','أكواد الخصم'],['costs','التكاليف ومستشار العروض']]},
-    {name:'العملاء والمحافظ',items:[['cust','التواصل مع العملاء'],['bulk','رسالة جماعية بالواتساب'],['rates','التقييمات والاقتراحات'],['wallets','المحافظ والكاش باك']]},
+    {name:'العملاء والمحافظ',items:[['cust','التواصل مع العملاء'],['bulk','رسالة جماعية بالواتساب'],['rates','التقييمات والاقتراحات'],['asked','وش كتبوا الزباين'],['wallets','المحافظ والكاش باك']]},
     {name:'التقارير والمتابعة',items:[['visits','الزوار والتحويل'],['feats','أداء الميزات'],['otimes','أوقات الطلبات'],['stats','تحليل المبيعات'],['log','سجل التعديلات']]},
     {name:'شكل المتجر والطباعة',items:[['layout','ترتيب الصفحة الرئيسية'],['bans','البنرات والمنتجات المقترحة'],['look','الألوان واللغة'],['sign','طباعة ورقة عرض']]},
     {name:'الإعدادات والموظفون',items:[['store','بيانات المتجر والتوصيل'],['orders','المناديب والإشعارات'],['staff','الموظفون والصلاحيات']]}
   ];
-  var ADMIN_HINTS={kit:'أضف وصفة أو مربع أو صفحة جديدة، وشغّل أو طفّ أي ميزة في الموقع والتطبيق.',feats:'كل ميزة أضفناها: مين شافها، مين استخدمها، وكم طلب جابت.',bulk:'الصق أرقام الزبائن واكتب الرسالة، وكل ضغطة تفتح واتساب للرقم التالي.',otimes:'كل طلب كم أخذ عند المجهز، وكم لين المندوب استلمه، وكم أخذ التوصيل.',visits:'كم زبون زار الموقع، ومن وين جا، ووين يوقف قبل الطلب.',codes:'أكواد خصم يكتبها الزبون في صفحة الدفع.',rates:'رأي الزبائن بعد التوصيل، وابدأ بالتقييمات المنخفضة.',over:'تابع الطلبات وابدأ المهمة اللي تحتاجها.',olist:'ابحث عن الطلب وافتحه لمتابعته أو تعديله.',prep:'راجع الأصناف، وسجّل الناقص، ثم سلّم الطلب للمندوب.',pos:'راجع طلب التوصيل واطبع إيصالًا بأسعاره المعتمدة.',alerts:'ابدأ بالطلبات المتأخرة وتابع سبب التأخير.',settlement:'راجع الكاش عند كل مندوب وأكّد المبلغ الذي استلمته فعلًا.',prods:'عدّل الاسم أو السعر أو الصورة، ثم احفظ تغييرات المتجر.',cats:'رتّب أقسام المتجر وسمِّها بشكل واضح.',offers:'اختر المنتجات والأسعار، ثم احفظ لتظهر العروض للزبائن.',cust:'ابحث عن العملاء وتواصل معهم عند الحاجة.',wallets:'ابدأ برقم العميل، ثم اختر العملية المطلوبة لمحفظته.',stats:'راجع نتائج الفترة وافتح التفاصيل التي تحتاجها.',log:'اعرف من عدّل البيانات ومتى.',layout:'غيّر ترتيب أقسام الصفحة الرئيسية ثم احفظ.',bans:'عدّل البنرات والاقتراحات التي تظهر في المتجر ثم احفظ.',look:'اختر الألوان واللغة ثم احفظ.',sign:'اختر المنتج والتصميم، ثم اطبع ورقة العرض.',store:'بيانات التواصل والتوصيل واستقبال الطلبات في مكان واحد.',orders:'الوصول لتطبيق المندوب وإعداد الإشعارات.',staff:'أضف العامل وحدّد دوره. الحسابات الإضافية للوحة الإدارة موجودة أسفل الصفحة.'};
-  var ADMIN_NAV_WORDS={kit:'وصفة وصفات طبخة ميزة ميزات خدمة خدمات صفحة صفحات تطبيق اضافة إضافة تشغيل إيقاف',feats:'ميزة ميزات جديدة أداء اداء تحليل استخدام قائمة مشترياتي لبيتك',bulk:'رسالة رسائل جماعية جماعي واتساب ارسال إرسال أرقام ارقام زبائن اعلان إعلان',otimes:'وقت أوقات مدة سرعة تجهيز توصيل مندوب تأخير',visits:'زوار زيارات زائر تحويل مصدر دقة',codes:'كود كوبون خصم برومو تخفيض',over:'الرئيسية متابعة',olist:'طلب طلبات شراء فاتورة',prep:'عامل تجهيز ناقص نواقص',pos:'كاشير فاتورة فواتير ايصال إيصال طباعة',alerts:'متأخر تأخير تنبيه',settlement:'مندوب مناديب كاش حساب تسوية استلام فلوس',prods:'سعر أسعار اسعار صنف أصناف بضاعة مخزون كمية صور صورة',cats:'قسم تصنيف',offers:'عرض عروض خصم تخفيض',cust:'عميل زبون جوال اتصال واتساب',rates:'تقييم تقييمات نجوم رأي شكوى شكاوي ملاحظات',wallets:'محفظة محفظ رصيد عميل كاشباك كاش باك',stats:'تحليل مبيعات ربح أرباح تقرير تقارير',log:'سجل عمليات تعديل موظف',layout:'تصميم شكل ترتيب رئيسية',bans:'بنر اعلان إعلان مقترح اقتراح',look:'لون ألوان لغة انجليزي إنجليزي',sign:'ورقة طباعة عرض تصميم',store:'محل متجر توصيل هاتف جوال ضريبة دوام اوقات أوقات ساعات رسوم',orders:'مندوب مناديب كاشير تطبيق تحميل اشعار إشعار',staff:'موظف موظفين عامل عمال فريق صلاحية صلاحيات رقم سري دخول حساب'};
+  var ADMIN_HINTS={asked:'كل اللي كتبه الزباين في «ما لقيت غرضك؟»، وهل هو متوفر عندنا أو لا.',kit:'أضف وصفة أو مربع أو صفحة جديدة، وشغّل أو طفّ أي ميزة في الموقع والتطبيق.',feats:'كل ميزة أضفناها: مين شافها، مين استخدمها، وكم طلب جابت.',bulk:'الصق أرقام الزبائن واكتب الرسالة، وكل ضغطة تفتح واتساب للرقم التالي.',otimes:'كل طلب كم أخذ عند المجهز، وكم لين المندوب استلمه، وكم أخذ التوصيل.',visits:'كم زبون زار الموقع، ومن وين جا، ووين يوقف قبل الطلب.',codes:'أكواد خصم يكتبها الزبون في صفحة الدفع.',rates:'رأي الزبائن بعد التوصيل، وابدأ بالتقييمات المنخفضة.',over:'تابع الطلبات وابدأ المهمة اللي تحتاجها.',olist:'ابحث عن الطلب وافتحه لمتابعته أو تعديله.',prep:'راجع الأصناف، وسجّل الناقص، ثم سلّم الطلب للمندوب.',pos:'راجع طلب التوصيل واطبع إيصالًا بأسعاره المعتمدة.',alerts:'ابدأ بالطلبات المتأخرة وتابع سبب التأخير.',settlement:'راجع الكاش عند كل مندوب وأكّد المبلغ الذي استلمته فعلًا.',prods:'عدّل الاسم أو السعر أو الصورة، ثم احفظ تغييرات المتجر.',cats:'رتّب أقسام المتجر وسمِّها بشكل واضح.',offers:'اختر المنتجات والأسعار، ثم احفظ لتظهر العروض للزبائن.',cust:'ابحث عن العملاء وتواصل معهم عند الحاجة.',wallets:'ابدأ برقم العميل، ثم اختر العملية المطلوبة لمحفظته.',stats:'راجع نتائج الفترة وافتح التفاصيل التي تحتاجها.',log:'اعرف من عدّل البيانات ومتى.',layout:'غيّر ترتيب أقسام الصفحة الرئيسية ثم احفظ.',bans:'عدّل البنرات والاقتراحات التي تظهر في المتجر ثم احفظ.',look:'اختر الألوان واللغة ثم احفظ.',sign:'اختر المنتج والتصميم، ثم اطبع ورقة العرض.',store:'بيانات التواصل والتوصيل واستقبال الطلبات في مكان واحد.',orders:'الوصول لتطبيق المندوب وإعداد الإشعارات.',staff:'أضف العامل وحدّد دوره. الحسابات الإضافية للوحة الإدارة موجودة أسفل الصفحة.'};
+  var ADMIN_NAV_WORDS={asked:'مكتوب كتابة كتبوا ناقص مو موجود غرضك متوفر نواقص',kit:'وصفة وصفات طبخة ميزة ميزات خدمة خدمات صفحة صفحات تطبيق اضافة إضافة تشغيل إيقاف',feats:'ميزة ميزات جديدة أداء اداء تحليل استخدام قائمة مشترياتي لبيتك',bulk:'رسالة رسائل جماعية جماعي واتساب ارسال إرسال أرقام ارقام زبائن اعلان إعلان',otimes:'وقت أوقات مدة سرعة تجهيز توصيل مندوب تأخير',visits:'زوار زيارات زائر تحويل مصدر دقة',codes:'كود كوبون خصم برومو تخفيض',over:'الرئيسية متابعة',olist:'طلب طلبات شراء فاتورة',prep:'عامل تجهيز ناقص نواقص',pos:'كاشير فاتورة فواتير ايصال إيصال طباعة',alerts:'متأخر تأخير تنبيه',settlement:'مندوب مناديب كاش حساب تسوية استلام فلوس',prods:'سعر أسعار اسعار صنف أصناف بضاعة مخزون كمية صور صورة',cats:'قسم تصنيف',offers:'عرض عروض خصم تخفيض',cust:'عميل زبون جوال اتصال واتساب',rates:'تقييم تقييمات نجوم رأي شكوى شكاوي ملاحظات',wallets:'محفظة محفظ رصيد عميل كاشباك كاش باك',stats:'تحليل مبيعات ربح أرباح تقرير تقارير',log:'سجل عمليات تعديل موظف',layout:'تصميم شكل ترتيب رئيسية',bans:'بنر اعلان إعلان مقترح اقتراح',look:'لون ألوان لغة انجليزي إنجليزي',sign:'ورقة طباعة عرض تصميم',store:'محل متجر توصيل هاتف جوال ضريبة دوام اوقات أوقات ساعات رسوم',orders:'مندوب مناديب كاشير تطبيق تحميل اشعار إشعار',staff:'موظف موظفين عامل عمال فريق صلاحية صلاحيات رقم سري دخول حساب'};
   function adminSearchTerm(text){return String(text||'').normalize('NFKD').replace(/[\u064B-\u065F\u0670]/g,'').replace(/ى/g,'ي').replace(/ة/g,'ه').toLowerCase();}
   var adminNavMedia=null,adminSaveObserver=null;
   function fullAdminRoot(){return document.querySelector('.adm[data-simple-admin]');}

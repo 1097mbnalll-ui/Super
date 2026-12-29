@@ -24,7 +24,7 @@
     if (staffAuth && staffAuth.user.role === "preparer") { preparerShell(); return; }
     if (ordersOnly()) { ordersShell(); return; }
     draft = JSON.parse(JSON.stringify(D)); dirty = false;
-    var TABS = [["over","نظرة عامة","home"],["olist","الطلبات","cart"],["cust","استرجاع الزبائن","user"],["rates","التقييمات والاقتراحات","spark"],["sign","ورقة عرض للمحل","tag"],["visits","الزوار والتحويل","user"],["feats","أداء الميزات","spark"],["otimes","أوقات الطلبات","chart"],["bulk","رسالة جماعية","user"],["stats","التحليل","chart"],["prods","المنتجات","box"],["cats","الأقسام","grid"],["kit","الوصفات والميزات","spark"],["offers","العروض","tag"],["codes","أكواد الخصم","tag"],["costs","التكاليف ومستشار العروض","chart"],["layout","ترتيب الواجهة","layers"],["bans","البنرات و«لك»","spark"],["look","المظهر واللغة","palette"],["store","بيانات المحل","store"],["orders","المندوب والإشعارات","truck"],["log","سجل العمليات","layers"]];
+    var TABS = [["over","نظرة عامة","home"],["olist","الطلبات","cart"],["cust","استرجاع الزبائن","user"],["rates","التقييمات والاقتراحات","spark"],["asked","وش كتبوا الزباين","box"],["sign","ورقة عرض للمحل","tag"],["visits","الزوار والتحويل","user"],["feats","أداء الميزات","spark"],["otimes","أوقات الطلبات","chart"],["bulk","رسالة جماعية","user"],["stats","التحليل","chart"],["prods","المنتجات","box"],["cats","الأقسام","grid"],["kit","الوصفات والميزات","spark"],["offers","العروض","tag"],["codes","أكواد الخصم","tag"],["costs","التكاليف ومستشار العروض","chart"],["layout","ترتيب الواجهة","layers"],["bans","البنرات و«لك»","spark"],["look","المظهر واللغة","palette"],["store","بيانات المحل","store"],["orders","المندوب والإشعارات","truck"],["log","سجل العمليات","layers"]];
     app.innerHTML = '<div class="adm">' +
       '<aside class="adm-side"><div class="adm-brand"><img class="logo" src="' + D.imgs.logo + '" alt=""><div><b>' + esc(D.store.name) + '</b><span>لوحة الإدارة</span></div></div>' +
       '<nav class="adm-nav" aria-label="أقسام الإدارة">' + TABS.map(function(x){ return '<button type="button" data-atab="' + x[0] + '"' + (x[0] === aTab ? ' aria-current="page"' : '') + '>' + ic(x[2]) + '<span>' + x[1] + '</span>' + (x[0] === "prods" ? '<em class="n">' + draft.products.length + '</em>' : x[0] === "cats" ? '<em class="n">' + draft.cats.length + '</em>' : '') + '</button>'; }).join("") + '</nav>' +
@@ -42,6 +42,7 @@
       '<section class="adm-panel" data-panel="log" id="aLog"></section>' +
       '<section class="adm-panel" data-panel="cust" id="aCust"></section>' +
       '<section class="adm-panel" data-panel="rates" id="aRates"></section>' +
+      '<section class="adm-panel" data-panel="asked" id="aAsked"></section>' +
       '<section class="adm-panel" data-panel="sign" id="aSign"></section>' +
       '<section class="adm-panel" data-panel="bans" id="aBans"></section>' +
       '<section class="adm-panel" data-panel="prods"><div class="card" id="aDrafts" hidden></div><div class="card" id="aImport"></div><div class="card" id="openItems" hidden></div><div class="card"><div class="adm-tools"><input class="search" id="aQ" type="search" placeholder="ابحث بالاسم أو الباركود…" aria-label="بحث في المنتجات"><select id="aCat" aria-label="فلتر القسم"></select><button class="btn btn-soft" type="button" id="offProds">🔥 منتجات العروض</button><button class="btn btn-brand" type="button" id="addProd">+ منتج جديد</button></div>' +
@@ -184,6 +185,7 @@
     if (id === "log") renderLog();
     if (id === "cust") renderWinback();
     if (id === "rates") renderRatings(true);
+    if (id === "asked") { ak.data = null; renderAsked(); }
     if (id === "sign") renderSign();
     if (id === "orders") { renderCash(); renderStaff(); if ($("apkCopy")) $("apkCopy").onclick = function(){ var u = new URL("driver-app.apk", location.href).href, m = $("apkMsg"); (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(function(){ m.className = "status"; m.textContent = "اننسخ الرابط. أرسله للمندوب بالواتساب."; }, function(){ m.className = "status"; m.textContent = u; }); }; }
     if (id === "bans") renderBans();
@@ -2232,6 +2234,44 @@
     // بعد الإرسال أو النسخ: ينتقل لـ«تم الرد عليها» (بعد لحظة عشان يمديه يلصق)
     var j0 = rt.data, x0 = j0 && (j0.suggestions || []).filter(function(y){ return String(y.id) === String(id); })[0];
     if (x0 && !x0.replied) setTimeout(function(){ sgMark(id, false); }, t.dataset.sgwa ? 600 : 1500);
+  });
+  /* ---------- «وش كتبوا الزباين» (طلب المالك ٢٩ ديسمبر ٢٠٢٦): المكتوب في «ما لقيت غرضك؟» ومطابقته مع منتجاتنا (askFind في index.html) ---------- */
+  var ak = { days: 30, f: "no", data: null, open: "" };
+  function akGroups(j){
+    var G = {}, marks = {}; (j.marks || []).forEach(function(m){ marks[m.k] = m.state; });
+    j.list.forEach(function(o){ var seen = {}; o.texts.forEach(function(t){ askLines(t).forEach(function(l){ var r = askFind(l); if (!r.note && !r.q) return; var k = r.note ? normAr(l).slice(0, 120) : r.q.slice(0, 120); if (seen[k]) return; seen[k] = 1;
+      var g = G[k] || (G[k] = { k: k, line: l, r: r, o: [] }); g.o.push({ no: o.no, at: o.at, line: l }); }); }); });
+    return Object.keys(G).map(function(k){ var g = G[k]; g.mark = marks[k] || ""; g.t = g.mark ? "done" : g.r.note ? "note" : g.r.ok ? "yes" : "no"; return g; }).sort(function(a, b){ return b.o.length - a.o.length || b.o[0].at - a.o[0].at; });
+  }
+  function renderAsked(){
+    var box = $("aAsked"); if (!box) return;
+    if (!$("akCss")) { var st = document.createElement("style"); st.id = "akCss"; st.textContent = [
+      ".ak-k{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}.ak-k div{border-radius:14px;background:#F4F5F7;padding:12px;display:grid;gap:2px}.ak-k b{font-size:24px;line-height:1.2;font-variant-numeric:tabular-nums}.ak-k span{font-size:12.5px;color:#4A5560;line-height:1.4}",
+      ".ak-f{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}.ak-f button{min-height:40px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font:inherit;font-weight:700;font-size:13px;padding:0 14px;cursor:pointer}.ak-f button[aria-pressed=true]{background:#17212B;color:#fff;border-color:#17212B}",
+      ".ak-r{border-top:1px solid var(--line);padding:14px 0;display:grid;gap:8px}.ak-r:first-child{border-top:0;padding-top:0}.ak-h{display:flex;gap:8px;align-items:flex-start;justify-content:space-between}.ak-h b{font-size:15.5px;line-height:1.45}.ak-s{flex:none;font-size:12.5px;font-weight:700;border-radius:999px;padding:4px 10px;white-space:nowrap}.ak-s.yes{background:#E3F4EC;color:#0B6B50}.ak-s.no{background:#FDEBE7;color:#A8321C}.ak-s.note,.ak-s.done{background:#EEF0F3;color:#4A5560}",
+      ".ak-m{font-size:12.5px;color:#5B6672;margin:0;line-height:1.6}.ak-ps{display:grid;gap:6px}.ak-pr{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;align-items:center;font-size:13.5px}.ak-pr i{width:44px;height:44px;display:block}.ak-pr img{width:100%;height:100%;object-fit:contain}.ak-pr small{display:block;color:#66707C}.ak-pr strong{white-space:nowrap}",
+      ".ak-a{display:flex;gap:8px;flex-wrap:wrap}.ak-a .btn{min-height:40px;padding:0 14px;font-size:13px}"].join("\n"); document.head.appendChild(st); }
+    var chips = function(a, key){ return '<div class="ak-f" role="group">' + a.map(function(x){ return '<button type="button" data-ak="' + key + ':' + x[0] + '" aria-pressed="' + (String(ak[key]) === String(x[0])) + '">' + x[1] + '</button>'; }).join("") + '</div>'; };
+    var head = '<div class="card"><h2>وش كتبوا الزباين</h2><p class="hint">كل غرض انكتب في «ما لقيت غرضك؟» أو «نسيت شي؟»، ونقارنه بمنتجاتنا على طول.</p>' + chips([[7, "7 أيام"], [30, "30 يوم"], [90, "3 شهور"]], "days");
+    if (!ak.data) { box.innerHTML = head + '<p class="status">جاري التحميل…</p></div>'; api("/admin/asked", { pin: adminPin, days: ak.days }).then(function(j){ ak.data = j; if (aTab === "asked") renderAsked(); }); return; }
+    var j = ak.data; if (!j.ok) { box.innerHTML = head + '<p class="status err">' + (j.code === "not_found" ? "هذي الشاشة تحتاج تحديث الخادم." : opError(j)) + '</p></div>'; return; }
+    var G = akGroups(j), by = function(t){ return G.filter(function(g){ return g.t === t; }); }, yes = by("yes"), no = by("no"), hits = j.list.reduce(function(a, o){ return a.concat(o.hits); }, []);
+    var L = ak.f === "all" ? G : by(ak.f), day = function(t){ return new Date(t).toLocaleDateString("ar-SA-u-ca-gregory-nu-latn", { day: "numeric", month: "long", timeZone: "Asia/Riyadh" }); }, LB = { yes: "✓ متوفر", no: "مو موجود", note: "ملاحظة", done: "" };
+    box.innerHTML = head + '<div class="ak-k"><div><b>' + num(no.length) + '</b><span>ما لقيناه بمنتجاتنا</span></div><div><b>' + num(yes.length) + '</b><span>متوفر، والزبون ما لقاه</span></div><div><b>' + num(hits.length) + '</b><span>كتبه وطلع له متوفر وأضافه</span></div></div>' +
+      chips([["no", "مو موجود (" + num(no.length) + ")"], ["yes", "متوفر (" + num(yes.length) + ")"], ["note", "ملاحظات (" + num(by("note").length) + ")"], ["done", "خلصت (" + num(by("done").length) + ")"], ["all", "الكل"]], "f") + '</div>' +
+      '<div class="card">' + (L.length ? L.map(function(g){
+        return '<div class="ak-r"><div class="ak-h"><b>' + esc(g.line) + '</b><span class="ak-s ' + g.t + '">' + (g.mark === "done" ? "وفّرناه" : g.mark === "skip" ? "متجاهل" : LB[g.t]) + '</span></div>' +
+          '<p class="ak-m">' + (g.o.length > 1 ? 'انكتب ' + num(g.o.length) + ' مرات · ' : '') + 'آخرها ' + day(g.o[0].at) + ' · ' + g.o.slice(0, 5).map(function(o){ return '<button type="button" class="linkbtn" data-akopen="' + esc(o.no) + '" dir="ltr">' + esc(o.no) + '</button>'; }).join(" ") + '</p>' +
+          (g.r.hits.length ? (g.t === "yes" ? '' : '<p class="ak-m">أقرب شي عندنا:</p>') + '<div class="ak-ps">' + g.r.hits.slice(0, g.t === "yes" ? 3 : 2).map(function(p){ return '<div class="ak-pr"><i>' + imgTag(p.img, "") + '</i><span>' + esc(p.name) + '<small>' + esc(p.unit || "") + '</small></span><strong>' + mny(p.price) + ' ر.س</strong></div>'; }).join("") + '</div>' : '') +
+          '<div class="ak-a">' + (g.mark ? '<button type="button" class="btn btn-soft" data-akm="" data-k="' + esc(g.k) + '">رجّعه للقائمة</button>' : (g.t === "no" ? '<button type="button" class="btn btn-teal" data-akm="done" data-k="' + esc(g.k) + '">وفّرناه</button>' : '') + '<button type="button" class="btn btn-soft" data-akm="skip" data-k="' + esc(g.k) + '">' + (g.t === "no" ? "تجاهل" : "خلصت منه") + '</button>') + '</div></div>'; }).join("") : '<p class="empty">ما فيه شي هنا بهالمدة.</p>') + '</div>' +
+      '<div class="card"><h2>كيف يعرف؟</h2><p class="hint">يقارن الكلام بأسماء منتجاتنا ويتسامح مع الأخطاء الإملائية. ممكن يغلط أحياناً، فشوف المنتج اللي طلّعه قبل ما تعتمد عليه.</p></div>';
+  }
+  document.addEventListener("click", function(e){
+    if (mode !== "admin" || !draft || aTab !== "asked") return;
+    var t = e.target.closest("[data-ak]"); if (t) { var k = t.dataset.ak.split(":"); if (k[0] === "days") { ak.days = Number(k[1]); ak.data = null; } else ak.f = k[1]; renderAsked(); return; }
+    if ((t = e.target.closest("[data-akopen]"))) { oState.q = t.dataset.akopen.replace(/\D/g, ""); oState.f = "all"; oState.range = 0; showTab("olist"); return; }
+    if ((t = e.target.closest("[data-akm]"))) { t.disabled = true; var key = t.dataset.k, stt = t.dataset.akm; api("/admin/asked", { pin: adminPin, mark: key, state: stt }).then(function(j){ if (!j.ok) { t.disabled = false; sToast("ما انحفظ، جرّب مرة ثانية"); return; }
+      ak.data.marks = ak.data.marks.filter(function(m){ return m.k !== key; }); if (stt) ak.data.marks.push({ k: key, state: stt }); renderAsked(); }); }
   });
   function renderRatings(force){
     var box = $("aRates"); if (!box) return;

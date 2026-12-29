@@ -292,7 +292,7 @@ export default {
       const free = (was ? was + "\n➕ " : "") + add;
       if (free.length > 1800) return reply(409, { ok: false, code: "too_long" });
       await env.DB.batch([
-        env.DB.prepare("UPDATE orders SET data = json_set(data, '$.free', ?), updated = ? WHERE no = ?").bind(free, Date.now(), n),
+        env.DB.prepare("UPDATE orders SET data = json_set(data, '$.free', ?, '$.ask', json(?)), updated = ? WHERE no = ?").bind(free, JSON.stringify((Array.isArray(rec.ask) ? rec.ask : was ? [was] : []).concat([add]).slice(-20)), Date.now(), n),
         logStmt(env, "الزبون", "order_add", "#" + (1000 + n), { add: add.slice(0, 200) }),
       ]);
       later((async () => {
@@ -918,6 +918,24 @@ export default {
       else await env.DB.prepare("INSERT INTO sg_replied (id, at, who) VALUES (?, ?, ?) ON CONFLICT(id) DO NOTHING").bind(id, Date.now(), String(staff(body) || "").slice(0, 30)).run();
       return reply(200, { ok: true });
     }
+    // «وش كتبوا الزباين» (طلب المالك ٢٩ ديسمبر ٢٠٢٦): كل المكتوب في «ما لقيت غرضك؟» و«نسيت شي؟». المطابقة مع المنتجات تصير في الإدارة
+    if (path === "/admin/asked") {
+      if (!env.DB) return reply(500, { ok: false, code: "config", missing: "DB" });
+      await ensureSchema(env);
+      if (body.mark !== undefined) {
+        const k = String(body.mark || "").trim().slice(0, 120), st = body.state;
+        if (!k || !["done", "skip", ""].includes(st)) return reply(400, { ok: false, code: "bad_request" });
+        if (st) await env.DB.prepare("INSERT INTO asked_mark (k, state, at, who) VALUES (?, ?, ?, ?) ON CONFLICT(k) DO UPDATE SET state = excluded.state, at = excluded.at, who = excluded.who").bind(k, st, Date.now(), String(staff(body) || "").slice(0, 30)).run();
+        else await env.DB.prepare("DELETE FROM asked_mark WHERE k = ?").bind(k).run();
+        return reply(200, { ok: true });
+      }
+      const days = Math.min(365, Math.max(1, Math.floor(Number(body.days) || 30))), cut = Date.now() - days * 864e5;
+      const rows = (await env.DB.prepare(`SELECT no, created, status, json_extract(data, '$.via') via, json_extract(data, '$.ask') ask, json_extract(data, '$.free') free, json_extract(data, '$.askHits') hits
+        FROM orders WHERE created >= ? AND (json_extract(data, '$.ask') IS NOT NULL OR COALESCE(json_extract(data, '$.free'), '') != '' OR json_extract(data, '$.askHits') IS NOT NULL) ORDER BY no DESC LIMIT 1000`).bind(cut).all()).results || [];
+      const marks = (await env.DB.prepare("SELECT k, state, at FROM asked_mark").all()).results || [];
+      return reply(200, { ok: true, days, marks, list: rows.map((r) => { const a = r.ask ? safeJson(r.ask) : null, h = r.hits ? safeJson(r.hits) : null;
+        return { no: "#" + (1000 + r.no), at: r.created, status: r.status, via: r.via || "", texts: Array.isArray(a) ? a.map(String) : r.free ? [String(r.free)] : [], hits: Array.isArray(h) ? h : [] }; }) });
+    }
     if (path === "/admin/ratings") {
       if (!env.DB) return reply(500, { ok: false, code: "config", missing: "DB" });
       await ensureSchema(env);
@@ -1301,6 +1319,7 @@ async function ensureSchema(env) {
     "CREATE TABLE IF NOT EXISTS winback (ch TEXT PRIMARY KEY, at INTEGER NOT NULL, who TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 1)",
     "CREATE TABLE IF NOT EXISTS alog (id INTEGER PRIMARY KEY AUTOINCREMENT, at INTEGER NOT NULL, who TEXT NOT NULL, act TEXT NOT NULL, ref TEXT NOT NULL DEFAULT '', info TEXT NOT NULL DEFAULT '{}')",
     "CREATE INDEX IF NOT EXISTS alog_order_status ON alog(ref, act, at)",
+    "CREATE TABLE IF NOT EXISTS asked_mark (k TEXT PRIMARY KEY, state TEXT NOT NULL, at INTEGER NOT NULL, who TEXT NOT NULL DEFAULT '')",
     "CREATE TABLE IF NOT EXISTS sg_replied (id INTEGER PRIMARY KEY, at INTEGER NOT NULL, who TEXT NOT NULL DEFAULT '')",
     "CREATE TABLE IF NOT EXISTS pay_checkouts (ref TEXT PRIMARY KEY, created INTEGER NOT NULL, body TEXT NOT NULL, amount INTEGER NOT NULL, state TEXT NOT NULL DEFAULT 'pending', pay_id TEXT NOT NULL DEFAULT '', order_no INTEGER, note TEXT NOT NULL DEFAULT '', updated INTEGER)",
     "CREATE TABLE IF NOT EXISTS drv_dev (drv TEXT PRIMARY KEY, dev TEXT NOT NULL, at INTEGER NOT NULL)",
@@ -1403,6 +1422,13 @@ function toOf(x) {
   const clean = (v, n) => String(v || "").replace(/[<>\u0000-\u0009\u000b-\u001f]/g, "").trim().slice(0, n), name = clean(x.name, 40), phone = normPhone(x.phone);
   return name && phone ? { name, phone, msg: clean(x.msg, 120) } : false;
 }
+// «ما لقيت غرضك؟»: ask = النص الأصلي مثل ما كتبه الزبون (يبقى حتى لو الموظف سعّره وشال المكتوب)، askHits = كتبه ولقاه متوفر وأضافه
+function askHitsOf(v, o) {
+  if (!Array.isArray(v)) return {};
+  const ids = new Set(o.lines.map((l) => String(l.p.id).split("~")[0]));
+  const l = v.slice(0, 10).filter((x) => x && ids.has(String(x.id))).map((x) => ({ t: freeText(x.t).slice(0, 80), id: String(x.id) })).filter((x) => x.t);
+  return l.length ? { askHits: l } : {};
+}
 function orderRecord(o, body) {
   const to = toOf(body.to);
   return {
@@ -1410,7 +1436,7 @@ function orderRecord(o, body) {
     lines: o.lines.map((l) => ({ id: l.p.id, name: l.p.name, unit: l.p.unit, qty: l.qty, price: l.price, regularPrice: Math.max(Number(l.price), Number(l.p.price)||0, Number(l.p.old)||0), tag: l.tag || "", ...(l.p.per ? { per: l.p.per } : {}) })),
     subtotal: o.subtotal, fee: o.fee, ...(o.gift > 0 ? { gift: o.gift } : {}), ...(o.promo ? { promo: o.promo, promoAmt: o.promoAmt, promoRule: o.promoRule } : {}), total: o.total, count: o.count, phone: o.phone,
     name: String(body.name || "").slice(0, 60), details: String(body.details || "").slice(0, 200), note: noteOf(body, o.free),
-    ...(o.free ? { free: o.free } : {}),
+    ...(o.free ? { free: o.free, ask: [o.free] } : {}), ...askHitsOf(body.askHits, o),
     pay: body.pay === "card" ? "card" : body.pay === "online" && body.paid ? "online" : "cash", lat: Number(body.lat), lng: Number(body.lng), map: mapsUrl(body.lat, body.lng),
     ...(body.pay === "online" && body.paid ? { paid: body.paid } : {}),   // الدفع الإلكتروني (ميسّر): رقم العملية والمبلغ والطريقة
     st: 1, // انحسب في التحليل
@@ -3616,7 +3642,7 @@ function staffMay(role, path, body) {
   // المشرف (المالك ١٩ نوفمبر ٢٠٢٦): متابعة الطلبات والتواصل مع العملاء بس. لا أسعار ولا حفظ ولا كاش ولا أرباح ولا حسابات
   // قارئ المكتب (المالك ٢٥ نوفمبر ٢٠٢٦): حساب لمراقب «مكتب متاجر أحد». يقرأ بس، ما يعدّل أي شي، ويشوف التكاليف عشان ينبه على البيع بخسارة
   if (role === 'reader') return ['/admin/alerts', '/admin/stock', '/admin/today'].includes(path) || (path === '/admin/cash' && body.add == null);
-  if (role === 'supervisor') return ['/login', '/admin/catalog', '/admin/orders', '/admin/alerts', '/admin/assign', '/admin/team', '/admin/driver-loc', '/driver/status', '/driver/pending', '/driver/orders', '/admin/today', '/admin/winback', '/admin/winback-mark', '/admin/ratings', '/admin/order-times'].includes(path);
+  if (role === 'supervisor') return ['/login', '/admin/catalog', '/admin/orders', '/admin/alerts', '/admin/assign', '/admin/team', '/admin/driver-loc', '/driver/status', '/driver/pending', '/driver/orders', '/admin/today', '/admin/winback', '/admin/winback-mark', '/admin/ratings', '/admin/asked', '/admin/order-times'].includes(path);
   return role === 'orders' && ['/login', '/admin/orders', '/admin/alerts', '/driver/status', '/driver/pending', '/admin/assign', '/admin/team', '/pos/login', '/pos/sale', '/pos/shift', '/pos/close', '/pos/delivery-orders', '/pos/delivery-receipt', '/pos/delivery-issue'].includes(path);
 }
 function withoutCosts(value) {
