@@ -1152,24 +1152,35 @@ export default {
       const reason = String(body.reason || "").replace(/\s+/g, " ").trim().slice(0, 140);
       if (!(price >= 0 && price < 100000) || !(qty > 0 && qty <= 500)) return reply(400, { ok: false, code: "bad_line" });
       if (!reason) return reply(400, { ok: false, code: "reason" });
-      if (price === Number(line.price) && qty === Number(line.qty)) return reply(400, { ok: false, code: "same" });
+      // fix: السعر الجديد ينزل في المتجر على طول (المالك ٣٠ ديسمبر ٢٠٢٦). لو سعر الطلب نفسه ما تغيّر، يتعدل المتجر بس
+      if (price === Number(line.price) && qty === Number(line.qty)) {
+        if (!body.fix) return reply(400, { ok: false, code: "same" });
+        const fixed = await fixStorePrice(env, line.id, price);
+        if (!fixed.ok) return reply(fixed.code === "same" ? 400 : 502, { ok: false, code: fixed.code === "same" ? "same" : "fix_" + fixed.code });
+        const w = staff(body);
+        await logStmt(env, w, "price_fix", line.id, { name: fixed.name, from: fixed.from, to: fixed.to, reason, no: 1000 + n }).run();
+        later(notifyRole(env, "admin", null, { title: "🏷️ تغيّر سعر في الموقع", body: (fixed.name + ": " + fixed.from + " ← " + fixed.to + " · السبب: " + reason).slice(0, 160), url: "./", tag: "pf" + Date.now() }).catch(() => {}));
+        return reply(200, { ok: true, fix: fixed, order: { ...rec } });
+      }
       let data; try { data = await loadData(env); } catch { return reply(502, { ok: false, code: "data" }); }
       const lines = L.map((l, i) => { const t = i === k ? { qty, price } : { qty: l.qty, price: l.price }; return l.custom || /^c:/.test(String(l.id)) ? { custom: true, name: l.name, unit: l.unit, ...t } : { id: l.id, name: l.name, ...t }; });
       const who = staff(body);
       let r; try { r = await editOrder(env, data, { no: body.no, lines, fee: rec.fee, free: rec.free || "" }, who); } catch { return reply(502, { ok: false, code: "db" }); }
       if (r.error) return reply(400, { ok: false, code: r.error });
       const ch = { at: Date.now(), who, name: line.name, unit: line.unit || "", from: { price: Number(line.price), qty: Number(line.qty) }, to: { price, qty }, reason, before: Number(rec.total || 0), after: r.order.total };
+      const fix = body.fix && price !== Number(line.price) ? await fixStorePrice(env, line.id, price) : null;
+      if (fix && fix.ok) ch.store = { from: fix.from, to: fix.to };
       const cur = await env.DB.prepare("SELECT data FROM orders WHERE no = ?").bind(n).first(), nd = safeJson(cur && cur.data) || {};
       nd.pedits = (nd.pedits || []).concat([ch]).slice(-30);
-      await env.DB.batch([env.DB.prepare("UPDATE orders SET data = ? WHERE no = ?").bind(JSON.stringify(nd), n), logStmt(env, who, "prep_edit", "#" + (1000 + n), ch)]);
+      await env.DB.batch([env.DB.prepare("UPDATE orders SET data = ? WHERE no = ?").bind(JSON.stringify(nd), n), logStmt(env, who, "prep_edit", "#" + (1000 + n), ch), ...(fix && fix.ok ? [logStmt(env, who, "price_fix", line.id, { name: fix.name, from: fix.from, to: fix.to, reason, no: 1000 + n })] : [])]);
       later((async () => {
         const parts = []; if (ch.from.price !== price) parts.push("السعر " + ch.from.price + " ← " + price); if (ch.from.qty !== qty) parts.push("الكمية " + ch.from.qty + " ← " + qty);
-        const title = "✏️ المجهز عدّل الطلب #" + (1000 + n), text = line.name + ": " + parts.join(" · ") + " · السبب: " + reason + " · الإجمالي " + ch.before + " ← " + ch.after;
+        const title = "✏️ المجهز عدّل الطلب #" + (1000 + n), text = line.name + ": " + parts.join(" · ") + " · السبب: " + reason + " · الإجمالي " + ch.before + " ← " + ch.after + (fix && fix.ok ? " · وتغيّر سعره في الموقع" : "");
         await notifyRole(env, "admin", null, { title, body: text.slice(0, 160), url: "./", tag: "pe" + n + "_" + ch.at }).catch(() => {});
         const chat = env.TELEGRAM_BOT_TOKEN && env.LOCKS ? await env.LOCKS.get("tg_chat") : null;
         if (chat) await tgSend(env, chat, "✏️ <b>" + esc(title) + "</b>\n" + esc(text) + "\n" + esc(who)).catch(() => {});
       })());
-      return reply(200, { ok: true, order: { ...r.order, pedits: nd.pedits } });
+      return reply(200, { ok: true, order: { ...r.order, pedits: nd.pedits }, ...(fix ? { fix } : {}) });
     }
     if (path === "/admin/order-edit") {
       if (!env.DB) return reply(500, { ok: false, code: "config", missing: "DB" });
@@ -2155,6 +2166,27 @@ async function readCatalog(env) {
   }
   const bytes=Uint8Array.from(atob(content.replace(/\s/g,'')),c=>c.charCodeAt(0));
   return {url,sha:file.sha,data:JSON.parse(new TextDecoder().decode(bytes))};
+}
+// يغيّر سعر منتج واحد (أو خيار كرتون/علبة id~i) في data.json الأحدث، بدون ما يلمس أي شي ثاني. تعارض = يقرأ من جديد
+async function fixStorePrice(env, id, price) {
+  if (env.IS_TRIAL) return { ok: false, code: 'trial' };
+  const m = /^([^~:]+)(?:~(\d+))?$/.exec(String(id || ''));
+  if (!m || !(price > 0)) return { ok: false, code: 'product' };
+  try {
+    for (let i = 0; i < 3; i++) {
+      const current = await readCatalog(env), p = (current.data.products || []).find((x) => x.id === m[1]), o = p && (m[2] == null ? p : (p.packs || [])[Number(m[2])]);
+      if (!o || !(Number(o.price) > 0)) return { ok: false, code: 'product' };
+      const from = Number(o.price); if (from === price) return { ok: false, code: 'same' };
+      if (price > from * 4 || price < from / 4) return { ok: false, code: 'far' };
+      o.price = price; if (m[2] == null && p.old && price >= Number(p.old)) delete p.old;
+      const response = await fetch(current.url, { method: 'PUT', headers: { ...githubHeaders(env), 'Content-Type': 'application/json' }, body: JSON.stringify({ message: 'سعر منتج من شاشة التجهيز', content: toBase64(JSON.stringify(current.data)), branch: env.BRANCH, sha: current.sha }) });
+      if (response.status === 409) continue;
+      if (!response.ok) return { ok: false, code: 'github' };
+      dataCache = { at: 0, data: null };
+      return { ok: true, id, name: p.name + (m[2] == null ? '' : ' · ' + (o.u || '')), from, to: price };
+    }
+  } catch {}
+  return { ok: false, code: 'github' };
 }
 async function saveToGitHub(env, file, text, message, baseVersion) {
   const current=await readCatalog(env);

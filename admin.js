@@ -2078,7 +2078,7 @@
 
   /* ---------- activity log ---------- */
   var LOGROLE = { supervisor: "مشرف", manager: "مدير", orders: "موظف طلبات", preparer: "مجهّز", cashier: "كاشير توصيل", driver: "مندوب" };
-  var LOGACT = { trial_on: "شغّل كود التجربة", trial_off: "وقّف كود التجربة", member_send: "أرسل رسالة خاصة لزبون",
+  var LOGACT = { price_fix: function(i){ return 'غيّر سعر <b>' + esc(i.name || "") + '</b> في الموقع من ' + num(i.from) + ' إلى ' + num(i.to) + ' ر.س' + (i.reason ? ' · ' + esc(i.reason) : ''); }, prep_edit: function(i, r){ return 'عدّل <b>' + esc(i.name || "") + '</b> في الطلب ' + esc(r) + ' من شاشة التجهيز' + (i.reason ? ' · ' + esc(i.reason) : ''); }, trial_on: "شغّل كود التجربة", trial_off: "وقّف كود التجربة", member_send: "أرسل رسالة خاصة لزبون",
     staff_account: function(i, r){ return 'حفظ حساب الموظف <b>' + esc(i.name || r) + '</b> · ' + (i.active ? 'مفعّل' : 'موقوف') + ' · ' + (LOGROLE[i.role] || 'موظف') + (i.pin ? ' · رقم سري جديد' : ''); },
     staff_add: function(i){ return 'أضاف ' + (LOGROLE[i.role] || 'موظف') + ' <b>' + esc(i.name || "") + '</b>'; },
     staff_edit: function(i){ return 'عدّل ' + (LOGROLE[i.role] || 'موظف') + ' <b>' + esc(i.name || "") + '</b> · ' + (i.active ? 'مفعّل' : 'موقوف') + (i.pin ? ' · رقم سري جديد' : ''); },
