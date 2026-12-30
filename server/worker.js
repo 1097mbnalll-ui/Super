@@ -495,7 +495,7 @@ export default {
       const row = await env.DB.prepare("SELECT status FROM orders WHERE no = ? AND phone = ?").bind(n, phone).first();
       if (!row) return reply(404, { ok: false, code: "not_found" });
       if (!(await saveSub(env, body.sub, "customer", String(n), body.dev))) return reply(400, { ok: false, code: "bad_sub" });
-      later(pushTo(env, [normSub(body.sub)], { title: "تم تفعيل الإشعارات", body: "سنبلغك فور تغيّر حالة طلبك #" + (1000 + n), url: "./", tag: "order" + n }));
+      later(pushTo(env, [normSub(body.sub)], { title: "تم تفعيل الإشعارات", body: "بنبلغك أول ما تتغير حالة طلبك #" + (1000 + n), url: "./", tag: "order" + n }));
       return reply(200, { ok: true });
     }
     // الزبون يشترك في إشعارات العروض (الموقع أو التطبيق): {sub, off?}. بدون حذف تلقائي مثل اشتراكات الطلب
@@ -666,7 +666,7 @@ export default {
             const ins = await env.DB.prepare("INSERT OR IGNORE INTO onear (no, at) VALUES (?, ?)").bind(r.no, now).run();
             if (ins.meta && ins.meta.changes) {
               near.push("#" + (1000 + r.no));
-              later(notifyRole(env, "customer", String(r.no), { title: "المندوب قريب منك", body: "طلبك #" + (1000 + r.no) + " سيصلك خلال دقائق. كن مستعدًا لاستلامه.", url: "./", tag: "order" + r.no }));
+              later(notifyRole(env, "customer", String(r.no), { title: "المندوب قريب منك", body: "طلبك #" + (1000 + r.no) + " بيوصلك خلال دقايق. جهّز نفسك.", url: "./", tag: "order" + r.no }));
             }
           }
         }
@@ -1223,7 +1223,7 @@ export default {
         ops.push(env.DB.prepare("INSERT INTO member_msgs (phone, at, who, title, body, code) VALUES (?, ?, ?, ?, ?, ?)").bind(phone, now, staff(body) || "", title, text, code), logStmt(env, staff(body), "member_send", "····" + phone.slice(-4), { title, gift: code ? Number(body.gift.value) : 0 }));
         await env.DB.batch(ops);
         const subs = (await env.DB.prepare("SELECT DISTINCT endpoint, p256dh, auth FROM subs WHERE role = 'promo' AND dev IN (SELECT dev FROM members WHERE phone = ?) LIMIT 10").bind(phone).all()).results || [];
-        const sent = subs.length ? await pushTo(env, subs.map((r) => ({ endpoint: r.endpoint, keys: { p256dh: r.p256dh, auth: r.auth } })), { title, body: text + (code ? "\nرمزك: " + code : ""), url: "./?go=me", tag: "me" }).catch(() => 0) : 0;
+        const sent = subs.length ? await pushTo(env, subs.map((r) => ({ endpoint: r.endpoint, keys: { p256dh: r.p256dh, auth: r.auth } })), { title, body: text + (code ? "\nكودك: " + code : ""), url: "./?go=me", tag: "me" }).catch(() => 0) : 0;
         if (sent) await env.DB.prepare("UPDATE member_msgs SET sent = ? WHERE phone = ? AND at = ?").bind(sent, phone, now).run();
         return reply(200, { ok: true, code, reach: subs.length, sent });
       }
@@ -1699,7 +1699,7 @@ async function prepSub(env, body, who, later) {
     try { r = await editOrder(env, data, { no: body.no, fee: rec.fee, lines }, who); } catch { return { code: "db", status: 502 }; }
     if (r.error) return { code: r.error, status: 400 };
     await withdrawLine();
-    later(notifyRole(env, "customer", String(n), { title: "تعديل على طلبك #" + (1000 + n), body: `«${line.name}» لم يكن متوفرًا فأزلناه من طلبك. الإجمالي الجديد ${money(r.order.total)}`, url: "./", tag: "order" + n }));
+    later(notifyRole(env, "customer", String(n), { title: "تعديل على طلبك #" + (1000 + n), body: `«${line.name}» ما كان متوفر وشلناه من طلبك. الإجمالي الجديد ${money(r.order.total)}`, url: "./", tag: "order" + n }));
     return { ok: true, removed: true, total: r.order.total };
   }
   const toP = (data.products || []).find((p) => p.id === String(body.to || ""));
@@ -1712,7 +1712,7 @@ async function prepSub(env, body, who, later) {
     try { r = await editOrder(env, data, { no: body.no, fee: rec.fee, lines }, who); } catch { return { code: "db", status: 502 }; }
     if (r.error) return { code: r.error, status: 400 };
     await withdrawLine();
-    later(notifyRole(env, "customer", String(n), { title: "تعديل على طلبك #" + (1000 + n), body: `«${line.name}» لم يكن متوفرًا، فاستبدلناه بـ «${toP.name}» (بناءً على اختيارك وقت الطلب للاستبدال بمنتج مشابه). الإجمالي الجديد ${money(r.order.total)}`, url: "./", tag: "order" + n }));
+    later(notifyRole(env, "customer", String(n), { title: "تعديل على طلبك #" + (1000 + n), body: `«${line.name}» ما كان متوفر، وبدّلناه بـ «${toP.name}» (اخترت وقت الطلب نبدّل بمشابه). الإجمالي الجديد ${money(r.order.total)}`, url: "./", tag: "order" + n }));
     return { ok: true, applied: true, total: r.order.total };
   }
   const pending = (await env.DB.prepare("SELECT COUNT(*) c FROM sub_offers WHERE no = ? AND state = 'pending'").bind(n).first()).c;
@@ -1721,7 +1721,7 @@ async function prepSub(env, body, who, later) {
     env.DB.prepare("INSERT INTO sub_offers (no, line_id, to_id, state, created, who) VALUES (?, ?, ?, 'pending', ?, ?)").bind(n, id, toP.id, Date.now(), who),
     logStmt(env, who, "sub_propose", "#" + (1000 + n), { from: line.name, to: toP.name })]);
   const diff = round2((Number(toP.price) - Number(line.price)) * line.qty);
-  later(notifyRole(env, "customer", String(n), { title: "بديل مقترح لطلبك #" + (1000 + n), body: `«${line.name}» غير متوفر. نقترح «${toP.name}»${diff ? " (" + (diff > 0 ? "+" : "") + money(diff) + ")" : ""}. افتح طلبك للموافقة أو الرفض.`, url: "./", tag: "sub" + n }));
+  later(notifyRole(env, "customer", String(n), { title: "بديل مقترح لطلبك #" + (1000 + n), body: `«${line.name}» مو متوفر. نقترح «${toP.name}»${diff ? " (" + (diff > 0 ? "+" : "") + money(diff) + ")" : ""}. افتح طلبك ووافق أو ارفض.`, url: "./", tag: "sub" + n }));
   return { ok: true, pending: true };
 }
 
@@ -2260,10 +2260,10 @@ async function checkoutResult(env, checkout) {
 
 // ---------- المخزون ----------
 const STATUS_MSG = {
-  accepted: "قُبل طلبك وجارٍ تجهيزه",
-  onway: "خرج المندوب إليك وهو في الطريق 🚚",
-  delivered: "وصل طلبك. نتمنى لك تجربة طيبة!",
-  canceled: "أُلغي طلبك. للاستفسار يُرجى الاتصال بالمتجر.",
+  accepted: "انقبل طلبك وجاري تجهيزه",
+  onway: "المندوب طلع لك وفي الطريق 🚚",
+  delivered: "وصل طلبك. بالعافية عليك!",
+  canceled: "انلغى طلبك. للاستفسار اتصل على المحل.",
 };
 function needOf(rec) {
   const need = {};
@@ -2947,31 +2947,31 @@ const PROMO_SCHED_DEFAULT = {
   on: false,
   slots: [
     { id: "s1", at: "11:30", seg: "all", msgs: [
-      { t: "ماذا سيكون غداؤك اليوم؟ 🍽️", b: "دجاج ولحوم طازجة وخبز ساخن، اطلب الآن ليصلك حتى بابك.", go: "" },
-      { t: "الخبز الساخن جاهز الآن 🥖", b: "صامولي وتوست طازج من المخبز، اطلبه قبل النفاد.", go: "" },
-      { t: "الغداء علينا 🍗", b: "دجاج وأرز وجميع مستلزمات الغداء في مكان واحد، مع متابعة المندوب على الخريطة.", go: "" },
-      { t: "هل ينقصك شيء للغداء؟ 🛒", b: "صلصات وبهارات وزيت وكل ما تحتاجه، اطلبه من جوالك في دقيقة.", go: "" },
-      { t: "عروض اليوم بدأت 🔥", b: "تصفح خصومات اليوم قبل نفاد الكمية.", go: "offers" },
-      { t: "لا ترهق نفسك بالطبخ 😅", b: "اطلب مشترياتك الآن، وسيصلك المندوب حتى الباب.", go: "" },
-      { t: "ألبان وأجبان طازجة 🧀", b: "حليب ولبن وجبن وزبادي بأسعار المتجر، تصلك باردة.", go: "" },
+      { t: "وش غداك اليوم؟ 🍽️", b: "دجاج ولحوم طازجة وخبز حار، اطلب الحين ويوصلك لين بابك.", go: "" },
+      { t: "الخبز الحار وصل 🥖", b: "صامولي وتوست طازج من المخبز، اطلبه قبل لا يخلص.", go: "" },
+      { t: "الغدا علينا 🍗", b: "فروج وأرز وكل مقاضي الغدا بمكان واحد، وتتابع المندوب على الخريطة.", go: "" },
+      { t: "ناقصك شي للغدا؟ 🛒", b: "صلصات وبهارات وزيت وكل اللي تحتاجه، اطلبه من جوالك بدقيقة.", go: "" },
+      { t: "عروض اليوم نزلت 🔥", b: "شوف خصومات اليوم قبل لا تخلص الكمية.", go: "offers" },
+      { t: "لا تطبخ وانت تعبان 😅", b: "اطلب مقاضيك الحين، والمندوب يجيك للباب.", go: "" },
+      { t: "ألبان وجبن طازجة 🧀", b: "حليب ولبن وجبن وزبادي بأسعار المحل، وتوصلك باردة.", go: "" },
     ] },
     { id: "s2", at: "15:00", seg: "all", msgs: [
-      { t: "عصرية مميزة ☕", b: "قهوة وشاي وبسكويت وحلويات، اطلب ودع التوصيل على المندوب.", go: "" },
-      { t: "وجبات خفيفة للجلسة 🍿", b: "رقائق بطاطس وفشار ومكسرات ومشروبات باردة، كل ما يكمل الجلسة.", go: "" },
-      { t: "هل تشعر بالجوع عصرًا؟ 😋", b: "لدينا شطائر ومخبوزات وحلويات، اطلبها الآن.", go: "" },
-      { t: "عروض العصرية 🔥", b: "خصومات على الحلويات والمشروبات، تصفحها قبل النفاد.", go: "offers" },
-      { t: "مشروباتك الباردة ❄️", b: "عصائر ومشروبات غازية ومياه بأسعار المتجر، تصلك حتى البيت.", go: "" },
-      { t: "اطلب وأنت مرتاح 🛋️", b: "من جوالك في دقيقة، دون اتصال ودون انتظار على الخط.", go: "" },
-      { t: "شاي وحلويات 🍰", b: "كعك وبسكويت وشوكولاتة تكمل ضيافتك اليوم.", go: "" },
+      { t: "عصرية حلوة ☕", b: "قهوة وشاي وبسكويت وحلويات، اطلب وخلّ المندوب يوصّل.", go: "" },
+      { t: "سناكس الجلسة 🍿", b: "شيبس وفشار ومكسرات ومشروبات باردة، كل اللي يكمّل الجلسة.", go: "" },
+      { t: "جوعان العصر؟ 😋", b: "عندنا ساندويتشات ومخبوزات وحلويات، اطلبها الحين.", go: "" },
+      { t: "عروض العصرية 🔥", b: "خصومات على الحلويات والمشروبات، شوفها قبل لا تخلص.", go: "offers" },
+      { t: "مشروباتك الباردة ❄️", b: "عصيرات وغازيات ومويه بأسعار المحل، وتوصلك لين البيت.", go: "" },
+      { t: "اطلب وانت مرتاح 🛋️", b: "من جوالك بدقيقة، بدون اتصال وبدون انتظار على الخط.", go: "" },
+      { t: "شاي وحلا 🍰", b: "كيك وبسكويت وشوكولاتة تكمّل ضيافتك اليوم.", go: "" },
     ] },
     { id: "s3", at: "18:45", seg: "all", msgs: [
-      { t: "عشاؤك علينا 🌙", b: "مستلزمات العشاء من الخبز والجبن إلى الفول، اطلبها الآن.", go: "" },
-      { t: "مشتريات البيت 🏠", b: "لا تغادر المنزل، اطلب كل ما ينقصك وسيوصله المندوب إليك.", go: "" },
-      { t: "عروض المساء 🔥", b: "خصومات الليلة على منتجات مختارة، تصفحها قبل النفاد.", go: "offers" },
-      { t: "وصل حديثًا 🆕", b: "منتجات جديدة توفرت اليوم، كن أول من يجرّبها.", go: "" },
-      { t: "هل نسيت شيئًا؟ 🤔", b: "سلتك أسرع من الاتصال، اطلب ما ينقصك عبر التطبيق.", go: "" },
-      { t: "سهرة هنيئة 🍫", b: "شوكولاتة ومكسرات وعصائر للسهرة، كل شيء يصلك حتى بابك.", go: "" },
-      { t: "توصيل حتى بابك 🛵", b: "اطلب الآن وتابع المندوب على الخريطة حتى يصل إليك.", go: "" },
+      { t: "عشاك علينا 🌙", b: "مقاضي العشاء من الخبز للجبن للفول، اطلبها الحين.", go: "" },
+      { t: "مقاضي البيت 🏠", b: "لا تنزل من البيت، اطلب كل اللي ناقصك ويوصلك المندوب.", go: "" },
+      { t: "عروض المساء 🔥", b: "خصومات الليلة على منتجات مختارة، شوفها قبل لا تخلص.", go: "offers" },
+      { t: "وصلنا جديد 🆕", b: "منتجات جديدة نزلت اليوم، أول من يجرّبها.", go: "" },
+      { t: "ما نسيت شي؟ 🤔", b: "سلّتك أسرع من الاتصال، اطلب ناقصك من التطبيق.", go: "" },
+      { t: "سهرة حلوة 🍫", b: "شوكولاتة ومكسرات وعصيرات للسهرة، يوصلك كل شي.", go: "" },
+      { t: "توصيل لين بابك 🛵", b: "اطلب الحين وتابع المندوب على الخريطة لين يوصلك.", go: "" },
     ] },
   ],
 };
@@ -3083,7 +3083,7 @@ async function cartRemindCheck(env, force) {
   const subs = (await env.DB.prepare("SELECT endpoint, p256dh, auth, dev FROM subs WHERE role = 'promo' AND dev IN (" + won.map(() => "?").join(",") + ")").bind(...won.map((r) => r.dev)).all()).results || [];
   const counts = await Promise.all(Object.keys(nOf).map((dev) => {
     const list = subs.filter((s) => s.dev === dev).slice(0, 2).map((s) => ({ endpoint: s.endpoint, keys: { p256dh: s.p256dh, auth: s.auth } }));
-    return list.length ? pushTo(env, list, { title: "🛒 سلتك تنتظرك", body: "تبقى فيها " + nOf[dev] + " منتج 👀 أكمل طلبك قبل نفاد الكمية.", url: "./?go=cart", tag: "cart" }) : 0;
+    return list.length ? pushTo(env, list, { title: "🛒 سلتك تنتظرك", body: "باقي فيها " + nOf[dev] + " منتج 👀 كمّل طلبك قبل لا تخلص الكمية.", url: "./?go=cart", tag: "cart" }) : 0;
   }));
   const sent = counts.reduce((x, y) => x + y, 0);
   await logStmt(env, "الخادم", "cart_remind", "", { devices: won.length, sent }).run();
