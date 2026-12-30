@@ -23,7 +23,7 @@
   /* ---------- الحفظ التلقائي (المالك ٣٠ ديسمبر ٢٠٢٦: «إذا بتعدل شي يقول احفظ التغيرات، نظامها معقد وغير سلس») ----------
      كل تعديل ينحفظ لحاله (/save-patch: التعديل بس مو الملف كامل) ومعه «تراجع». وهو يكتب ننتظر لين يطلع من الخانة.
      منتج جديد بدون اسم أو سعر يستنى لين يكمل. الرقم السري والاستيراد والنسخة الاحتياطية تحتاج ضغطة (asHold). */
-  var as = { t: 0, busy: null, typed: null, last: 0, tries: 0, hold: "", old: false, undo: null, back: false, re: false, st: "", msg: "", wait: [], hide: 0, now: false }, AS_GAP = 12000;
+  var as = { t: 0, busy: null, typed: null, last: 0, tries: 0, hold: "", old: false, undo: null, back: false, re: false, st: "", msg: "", wait: [], hide: 0, now: false }, AS_GAP = 6000;
   function asField(el){ return !!(el && el.matches && el.matches("textarea,input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]):not([type=file])")); }
   function asTyping(){ return as.typed && document.activeElement === as.typed ? as.typed : null; }
   function asMay(){ return !supervisorOnly() && !ordersOnly() && !(staffAuth && staffAuth.user.role !== "manager"); }
@@ -92,7 +92,7 @@
       base[key].forEach(function(x, i){ if (c.set && c.set[x.id]) r.set[x.id] = obj(x, c.set[x.id]); if (gone[x.id]) r.add.push({ o: x, after: i ? base[key][i - 1].id : null }); });
       if (c.order) r.order = base[key].map(function(x){ return x.id; }); });
     return asClone(inv); }
-  function asSay(st, msg){ as.st = st; as.msg = msg || ""; clearTimeout(as.hide); if (st === "ok") as.hide = setTimeout(function(){ if (as.st === "ok") { as.st = ""; as.undo = null; asUi(); } }, as.big ? 20000 : 8000); asUi(); }
+  function asSay(st, msg){ as.st = st; as.msg = msg || ""; clearTimeout(as.hide); if (st === "ok") as.hide = setTimeout(function(){ if (as.st === "ok") { as.st = ""; as.undo = null; asUi(); } }, 20000); asUi(); }
   function asUi(){ var bar = document.querySelector(".adm2 .a2-savebar"); if (!bar) return; var h = asHold(), manual = dirty && (h || !catalogSaveAvailable()), st = manual ? "hold" : as.st, sp = bar.querySelector("span"), b = bar.querySelectorAll("button"),
       T = { hold: h === "pin" ? "رمز سري جديد غير محفوظ" : h === "import" ? "الأصناف المستوردة لم تُنشر في الموقع" : h === "restore" ? "النسخة الاحتياطية لم تُنشر في الموقع" : "لديك تغييرات غير محفوظة", type: "يُحفظ تلقائيًا فور انتهائك", save: "جارٍ الحفظ…", ok: as.msg || "تم الحفظ", wait: as.msg, err: as.msg },
       A = { hold: h === "pin" ? "احفظ الرمز" : h === "import" || h === "restore" ? "انشرها في الموقع" : "احفظ", ok: as.undo ? "تراجع" : "", err: "حاول الآن" };
@@ -141,17 +141,18 @@
   // وش تغيّر: «كان كذا وصار كذا» بعد كل حفظ، وعلامة على المنتج نفسه لين تنقفل الإدارة (المالك ٣٠ ديسمبر ٢٠٢٦)
   var AS_F = { price: "السعر", old: "السعر قبل الخصم", name: "الاسم", unit: "الوحدة", cat: "القسم", sub: "القسم الفرعي", bc: "الباركود", max: "الحد الأقصى لكل طلب", loc: "موقعه", badge: "الشارة", qty: "المخزون", cost: "سعر الشراء" },
     AS_S = { fee: "رسوم التوصيل", freeOver: "التوصيل المجاني فوق", minOrder: "الحد الأدنى للطلب", maxKm: "أقصى مسافة", name: "اسم المتجر", phone: "الجوال", wa: "واتساب", openAt: "وقت الفتح", closeAt: "وقت الإغلاق", hours: "ساعات العمل", eta: "مدة التوصيل" };
-  as.first = {};
+  as.first = {}; as.raw = {};   // raw = القيمة قبل أول تعديل في هالجلسة، لزر «تراجع» اللي على المنتج نفسه
   function asVal(f, v){ if (v == null || v === "") return "فارغ"; if (f === "cat") { var c = (draft.cats || []).filter(function(x){ return x.id === v; })[0]; return "«" + (c ? c.name : v) + "»"; } if (typeof v === "number") return f === "qty" ? num(v) : mny(v); v = String(v); return "«" + (v.length > 40 ? v.slice(0, 40) + "…" : v) + "»"; }
   function asLine(f, a, b){ return f === "stock" ? (b ? "أصبح متوفرًا" : "أصبح غير متوفر") : f === "img" ? "تغيّرت الصورة" : f === "packs" ? "تغيّرت خيارات البيع" : !AS_F[f] ? "تعدّلت بياناته" : f === "old" && b == null ? "أُزيل الخصم (كان " + mny(a) + ")" : AS_F[f] + " كان " + asVal(f, a) + " وأصبح " + asVal(f, b); }
   function asTell(P, base, stock, wasQ, costs, wasC){
     var by = {}, L = [], c = P.products || {}, put = function(id, f, a, b){ (by[id] = by[id] || []).push([f, a, b]); }, nm = {};
     if (c.set) base.products.forEach(function(p){ var x = c.set[p.id]; if (!x) return; var xs = x.set || {}, on = function(k, v, c){ return k === "sub" ? subName(c, v) || null : v; };   // نفس رقم الفرعي يتكرر بأكثر من قسم: ناخذ الاسم من قسمه
+      var rw = as.raw[p.id] = as.raw[p.id] || {}; Object.keys(xs).concat(x.del || []).forEach(function(k){ if (!asOwn(rw, k)) rw[k] = p[k] == null ? null : asClone(p[k]); });
       Object.keys(xs).forEach(function(k){ put(p.id, k, on(k, p[k], p.cat), on(k, xs[k], xs.cat || p.cat)); }); (x.del || []).forEach(function(k){ put(p.id, k, on(k, p[k], p.cat), null); }); });
-    Object.keys(stock).forEach(function(id){ put(id, "qty", wasQ[id], stock[id]); }); Object.keys(costs).forEach(function(id){ put(id, "cost", wasC[id], costs[id]); });
+    [[stock, wasQ, "qty"], [costs, wasC, "cost"]].forEach(function(z){ Object.keys(z[0]).forEach(function(id){ var rw = as.raw[id] = as.raw[id] || {}; if (!asOwn(rw, z[2])) rw[z[2]] = z[1][id] == null ? null : z[1][id]; put(id, z[2], z[1][id], z[0][id]); }); });
     draft.products.forEach(function(p){ if (by[p.id]) nm[p.id] = p.name; });
     Object.keys(by).forEach(function(id){ var F = as.first[id] = as.first[id] || {}, T = []; by[id].forEach(function(x){ if (!asOwn(F, x[0])) F[x[0]] = [x[1]]; F[x[0]][1] = x[2]; });
-      Object.keys(F).forEach(function(k){ if (JSON.stringify(F[k][0] == null ? null : F[k][0]) === JSON.stringify(F[k][1] == null ? null : F[k][1])) delete F[k]; }); if (!Object.keys(F).length) delete as.first[id];
+      Object.keys(F).forEach(function(k){ if (JSON.stringify(F[k][0] == null ? null : F[k][0]) === JSON.stringify(F[k][1] == null ? null : F[k][1])) { delete F[k]; if (as.raw[id]) delete as.raw[id][k]; } }); if (!Object.keys(F).length) delete as.first[id];
       by[id].forEach(function(x){ var t = asLine(x[0], x[1], x[2]); if (T.indexOf(t) < 0) T.push(t); }); L.push("«" + (nm[id] || "منتج") + "»: " + T.slice(0, 2).join("، ") + (T.length > 2 ? "، و" + num(T.length - 2) + " غيرها" : "")); asMark(id); });
     (c.add || []).forEach(function(a){ L.push("أُضيف منتج جديد «" + a.o.name + "» بسعر " + mny(a.o.price)); });
     (c.del || []).forEach(function(id){ var p = base.products.filter(function(x){ return x.id === id; })[0]; L.push("حُذف «" + (p ? p.name : id) + "»"); });
@@ -162,7 +163,18 @@
     Object.keys(AS_S).forEach(function(k){ if (asOwn(s, k) || sd.indexOf(k) > -1) L.push(AS_S[k] + " كان " + asVal(k, b[k]) + " وأصبح " + asVal(k, s[k])); });
     var mk = Object.keys(by), mc = {}, nt = sel.note || ""; sel.note = ""; if (mk.length > 1 && L.length === mk.length && mk.every(function(id){ return by[id].every(function(x){ if (x[0] === "cat") mc[x[2]] = 1; return x[0] === "cat" || x[0] === "sub"; }); })) { var kc = Object.keys(mc); return "نُقل " + prodsN(mk.length) + (kc.length === 1 ? " إلى «" + catName(kc[0]) + "»" : " بين الأقسام") + nt; }
     return !L.length ? "" : L.length === 1 ? L[0] : "حُفظت " + num(L.length) + " تعديلات. " + L[0]; }
-  function asMarkHTML(id){ var F = as.first[id], T = F ? Object.keys(F).map(function(k){ return asLine(k, F[k][0], F[k][1]); }).filter(function(x, i, a){ return a.indexOf(x) === i; }) : []; return T.length ? '<p class="a2-chg">' + ic("check") + '<span>' + esc(T.join("، ")) + '</span></p>' : ""; }
+  function asMarkHTML(id){ var F = as.first[id], T = F ? Object.keys(F).map(function(k){ return asLine(k, F[k][0], F[k][1]); }).filter(function(x, i, a){ return a.indexOf(x) === i; }) : []; return T.length ? '<p class="a2-chg">' + ic("check") + '<span>' + esc(T.join("، ")) + '</span>' + (as.raw[id] && Object.keys(as.raw[id]).length ? '<button type="button" data-asrev="' + esc(id) + '">تراجع</button>' : '') + '</p>' : ""; }
+  // يبان التغيير على المنتج لحظة ما يطلع من الخانة، قبل ما يرد الخادم
+  function asPend(id){ var p = dById(id), b = adminCatalogBase && adminCatalogBase.products.filter(function(x){ return x.id === id; })[0], r = document.querySelector('#aProds [data-row="' + id + '"]'); if (!p || !b || !r || !asAuto()) return;
+    var T = []; if (p.price > 0 && Number(p.price) !== Number(b.price)) T.push(asLine("price", b.price, p.price)); if (!!p.stock !== !!b.stock) T.push(asLine("stock", b.stock, p.stock));
+    var o = r.querySelector(".a2-chg"); if (!T.length) { if (o && o.classList.contains("wait")) { o.remove(); asMark(id); } return; } if (o) o.remove();
+    var h = '<p class="a2-chg wait"><span>' + esc(T.join("، ")) + ' · جارٍ الحفظ…</span></p>', hd = r.querySelector(".a2-fullhead"); if (hd) hd.insertAdjacentHTML("afterend", h); else r.insertAdjacentHTML("beforeend", h); }
+  function asRevert(id){ var p = dById(id), w = as.raw[id]; if (!p || !w) return; Object.keys(w).forEach(function(k){ var v = w[k]; if (k === "qty") stockEdit[id] = v; else if (k === "cost") costEdit[id] = v; else if (v == null) delete p[k]; else p[k] = asClone(v); });
+    as.back = true; markDirty(); renderAProds(); renderACats(); asFlush(true); }
+  document.addEventListener("click", function(e){ var t = e.target.closest && e.target.closest("[data-asrev]"); if (t && mode === "admin" && draft) { t.disabled = true; asRevert(t.dataset.asrev); } });
+  document.addEventListener("change", function(e){ var t = e.target, r = mode === "admin" && draft && t.dataset && (t.dataset.f === "price" || t.dataset.f === "stock") && t.closest("#aProds [data-row]"); if (r) asPend(r.dataset.row); });
+  // أول لمسة على السعر تحدده كله: يكتب الجديد على طول بدون مسح
+  document.addEventListener("focusin", function(e){ var t = e.target; if (mode === "admin" && t.dataset && t.dataset.f === "price" && t.closest("#aProds")) setTimeout(function(){ try { if (document.activeElement === t) t.select(); } catch(x){} }, 0); });
   function asMark(id){ var r = document.querySelector('#aProds [data-row="' + id + '"]'); if (!r) return; var o = r.querySelector(".a2-chg"); if (o) o.remove(); var h = asMarkHTML(id); if (!h) return; var hd = r.querySelector(".a2-fullhead"); if (hd) hd.insertAdjacentHTML("afterend", h); else r.insertAdjacentHTML("beforeend", h); }
   function asUndo(){ var u = as.undo; if (!u || !draft) return; as.undo = null; asApply(draft, u.p); Object.assign(stockEdit, u.stock); Object.assign(costEdit, u.costs); as.back = true; as.re = true; dirty = true; asFlush(true); }
   document.addEventListener("focusout", function(e){ if (as.typed && e.target === as.typed) { as.typed = null; if (dirty) asPlan(); } });
@@ -3107,7 +3119,7 @@
     /* شريط الحفظ العائم */
     ".adm2 .a2-savebar{position:fixed;z-index:31;inset-inline:calc(248px + 24px) 24px;margin-inline:auto;width:fit-content;max-width:min(520px,calc(100% - 24px));bottom:calc(16px + var(--sa-bottom,0px));background:var(--a2-ink);color:#fff;border-radius:14px;padding:6px 8px 6px 14px;padding-inline:14px 8px;min-height:44px;box-sizing:border-box;display:flex;align-items:center;gap:8px;box-shadow:0 8px 24px rgba(20,32,43,.22)}.adm2 .a2-savebar[hidden]{display:none}",
     ".adm2 .a2-savebar span{font-weight:600;font-size:14px;line-height:1.5;padding-inline-end:6px}.adm2 .a2-savebar button{flex:none;min-height:36px;border:0;border-radius:10px;background:rgba(255,255,255,.16);color:#fff;font:inherit;font-size:14px;font-weight:700;padding:0 14px;cursor:pointer}.adm2 .a2-savebar button[hidden]{display:none}.adm2 .a2-savebar button:disabled{opacity:.6}",
-    ".adm2 .a2-chg{grid-column:1/-1;display:flex;align-items:flex-start;gap:6px;margin:8px 0 0;padding:7px 10px;border-radius:9px;background:#E7F5EF;color:#0B5B43;font-size:13px;font-weight:600;line-height:1.5}.adm2 .a2-chg svg{width:16px;height:16px;flex:none;margin-top:2px}.adm2 .a2-chg span{min-width:0;overflow-wrap:anywhere}",
+    ".adm2 .a2-chg{grid-column:1/-1;display:flex;align-items:flex-start;gap:6px;margin:8px 0 0;padding:7px 10px;border-radius:9px;background:#E7F5EF;color:#0B5B43;font-size:13px;font-weight:600;line-height:1.5}.adm2 .a2-chg svg{width:16px;height:16px;flex:none;margin-top:2px}.adm2 .a2-chg span{min-width:0;flex:1;overflow-wrap:anywhere}.adm2 .a2-chg.wait{background:#F2F4F6;color:var(--a2-muted)}.adm2 .a2-chg button{flex:none;align-self:center;font:inherit;font-weight:700;min-height:36px;margin:-3px 0;padding:0 14px;border:1px solid #9FD3BF;border-radius:9px;background:#fff;color:#0B5B43;cursor:pointer}.adm2 .a2-chg button:disabled{opacity:.5}",
     ".adm2 .a2-savebar[data-st=hold] button:not(.no){background:var(--a2-hot)}.adm2 .a2-savebar[data-st=err]{background:#9B1C1C}.adm2 .a2-savebar button:focus-visible{outline:3px solid #fff;outline-offset:1px}",
     /* الشريط السفلي (جوال) */
     ".adm2 .a2-tabs{display:none}",
