@@ -24,7 +24,7 @@ const seen = {}; catalog.products.forEach((p) => { const s = SUBS[p.cat]; if (s)
 const dairy = catalog.products.filter((p) => p.cat === 'dairy'); delete dairy[0].sub; delete dairy[1].sub; dairy[2].sub = 'ghost'; // اثنين بدون فرعي وواحد فرعيه مو موجود
 const make = (word, n, at) => Array.from({ length: n }, (_, i) => { const [cat, sub] = at[i % at.length]; return { id: `t_${word}_${i}`.replace('زمرد', 'z').replace('ياقوت', 'y').replace('مرجان', 'm').replace('حشو', 'h'), name: `${word} ${i + 1}`, unit: 'حبة', price: 2 + i % 9, cat, img: '', stock: i % 5 !== 0, ...(sub ? { sub } : {}) }; });
 const Z = make('زمرد', 18, [['sweets', 'choco'], ['clean'], ['pantry', 'rice'], ['misc']]), Y = make('ياقوت', 5, [['sweets', 'chips'], ['care']]), M = make('مرجان', 320, [['sweets', 'choco'], ['misc'], ['dairy', 'laban']]);
-catalog.products.splice(200, 0, ...Z, ...M); catalog.products.push(...Y, ...make('حشو', Number(process.env.PAD) || 0, [['misc']]));
+catalog.products.splice(200, 0, ...Z, ...M); catalog.products.push(...Y, { id: 'pr_1', name: 'خدمة تصوير', unit: 'حبة', price: 1, cat: 'print', img: '', stock: true }, ...make('حشو', Number(process.env.PAD) || 0, [['misc']]));
 const ids = (L) => L.map((p) => p.id), live = (id) => catalog.products.find((x) => x.id === id), snap = () => structuredClone(catalog.products), inCat = (c, f = () => true) => catalog.products.filter((p) => p.cat === c && f(p));
 
 globalThis.fetch = githubMock(() => catalog, async () => Response.json({ ok: true }), true);
@@ -46,7 +46,7 @@ const poll = async (f, m) => { let v; for (let i = 0; i < 50; i++) { v = await f
 const count = (p, n, m) => poll(async () => { const s = await p.locator('.a2-selbar [data-selcount]').innerText(); return hasNum(s, n) || (n === 0 && !/[1-9]/.test(digits(s))) || s; }, `العداد لازم ${n}: ${m}`);
 const find = (p, q) => p.fill('#aQ', q), sel = (p, s) => p.locator('.a2-selbar ' + s), selRow = (p, id) => p.locator(`#aProds [data-selrow="${id}"]`);
 const enter = async (p) => { await p.locator('[data-selmode]').first().click(); await p.locator('.a2-selbar').waitFor(); };
-const leave = async (p) => { if (await p.locator('.a2-selbar').isVisible()) await sel(p, '[data-selexit]').click(); await p.locator('.a2-selbar').waitFor({ state: 'hidden' }); };
+const leave = async (p) => { if (await p.locator('.a2-selbar').isVisible()) { await sel(p, '[data-selexit]').click(); if (await p.locator('.a2-selbar').isVisible()) await sel(p, '[data-selexit]').click(); } await p.locator('.a2-selbar').waitFor({ state: 'hidden' }); };
 const all = (p) => p.locator('[data-selall]').first().click();
 // ما فيه عرض زايد: الصفحة، وشريط التحديد والنافذة وأزرارهم داخل الشاشة
 const fits = async (p, m) => { const r = await p.evaluate(() => ({ w: document.documentElement.scrollWidth, v: innerWidth, out: [...document.querySelectorAll('.a2-selbar,.a2-selbar button,.a2-savebar,.a2-savebar button,.mvs,.mvs [data-mvcat],.mvs [data-mvsub]')].filter((e) => { const b = e.getBoundingClientRect(); return b.width && (b.left < -1 || b.right > innerWidth + 1); }).map((e) => e.outerHTML.slice(0, 90)) })); assert.ok(r.w <= r.v, `عرض زايد (${m}): ${r.w} من ${r.v}`); assert.deepEqual(r.out, [], 'طالع برّا الشاشة: ' + m); };
@@ -97,8 +97,8 @@ async function filters() {
   await chip('milk'); await p.selectOption('#aCat', 'pantry'); await p.locator('#aSubs [data-asub=rice]').waitFor(); assert.ok(!(await chips()).includes('__none'), '«بدون فرعي» ما يطلع لو كلها مصنفة'); await all(p); await count(p, inCat('pantry').length, 'القسم الجديد كامل'); await p.selectOption('#aCat', 'drinks'); await poll(async () => (await chips()).length === 0, 'قسم بدون فرعي ما له فلاتر'); await leave(p);
   // نموذج المنتج الواحد: الفرعي القديم ما يبقى مع قسم ثاني
   const z = Z[0], q = '#aProds .a2-full [data-f=', flush = () => p.evaluate(() => document.dispatchEvent(new Event('visibilitychange'))); await p.selectOption('#aCat', 'all'); await find(p, z.name); await p.locator(`#aProds .a2-pn[data-a2open="${z.id}"]`).click(); await p.locator(q + 'cat]').waitFor(); assert.equal(await p.locator(q + 'sub]').inputValue(), 'choco');
-  await p.selectOption(q + 'cat]', 'dairy'); await p.locator(q + 'sub] option[value=laban]').waitFor({ state: 'attached' }); assert.notEqual(await p.locator(q + 'sub]').inputValue(), 'choco'); assert.equal(await p.locator(q + 'sub] option[value=choco]').count(), 0, 'فرعي القسم القديم مو بالقائمة'); await flush(); await until(() => live(z.id).cat === 'dairy', 'القسم انحفظ'); assert.notEqual(live(z.id).sub, 'choco', 'الفرعي القديم ما ينحفظ');
-  await p.selectOption(q + 'sub]', 'laban'); await flush(); await until(() => live(z.id).sub === 'laban', 'الفرعي الجديد انحفظ'); await fits(p, 'نموذج المنتج'); await shot(p, 'bm-form');
+  await p.selectOption(q + 'cat]', 'dairy'); await p.locator(q + 'sub] option[value=laban]').waitFor({ state: 'attached' }); assert.notEqual(await p.locator(q + 'sub]').inputValue(), 'choco'); assert.equal(await p.locator(q + 'sub] option[value=choco]').count(), 0, 'فرعي القسم القديم مو بالقائمة'); await flush(); await poll(async () => { const t = await p.locator('.a2-savebar').innerText(); return t.includes('القسم الفرعي') || t; }, 'يطلب الفرعي'); assert.equal(live(z.id).cat, 'sweets', 'ما ينتقل لين يختار الفرعي');
+  await p.selectOption(q + 'sub]', 'laban'); await flush(); await until(() => live(z.id).sub === 'laban', 'الفرعي الجديد انحفظ'); assert.equal(live(z.id).cat, 'dairy'); await poll(async () => { const t = await p.locator('.a2-savebar').innerText(); return t.includes('«اللبن»') || t; }, 'اسم الفرعي من قسمه'); await fits(p, 'نموذج المنتج'); await shot(p, 'bm-form');
   await p.selectOption(q + 'cat]', 'drinks'); await poll(async () => (await p.locator(q + 'sub]').count()) === 0 || !(await p.locator(q + 'sub]').isVisible()), 'قسم بدون فرعي ما له خانة'); await flush(); await until(() => live(z.id).cat === 'drinks', 'قسم بدون فرعي'); assert.ok(!('sub' in live(z.id)), 'الفرعي انشال'); assert.equal(live(z.id).price, z.price); assert.deepEqual(p.errs, []); await p.context().close(); console.log('✓ فلاتر الفرعي ونموذج المنتج الواحد'); }
 
 async function sections() {
@@ -111,6 +111,17 @@ async function sections() {
   // بعد الخروج القسم المحدد ما يعلق مع التحديد العادي
   await leave(p); await enter(p); await find(p, 'ياقوت'); await selRow(p, Y[2].id).click(); await sel(p, '[data-selmove]').click(); await p.locator('.mvs [data-mvcat=misc]').waitFor(); assert.deepEqual(p.errs, []); await p.context().close(); console.log('✓ من تبويب الأقسام: افتح، وأضف منتجات'); }
 
+async function fixes() {
+  const p = await open(); await tab(p, 'prods'); await p.selectOption('#aCat', 'sweets'); await enter(p); await find(p, 'زمرد'); await selRow(p, Z[0].id).click(); const was = snap(), k = saves.length;
+  await sel(p, '[data-selmove]').click(); await p.locator('.mvs [data-mvcat=clean]').click(); await check(p, was, k, [Z[0].id], 'clean', undefined, 'منتج واحد');
+  // بعد «تراجع» البحث يبقى مكتوب مثل ما القائمة مفلترة
+  await p.locator('.a2-savebar button').first().click(); await until(() => live(Z[0].id).cat === 'sweets', 'رجع'); await p.waitForTimeout(500); assert.equal(await p.locator('#aQ').inputValue(), 'زمرد', 'البحث باقي بعد التراجع');
+  // خدمات الطباعة ما تنتقل من مكانها
+  await p.selectOption('#aCat', 'all'); await find(p, 'خدمة تصوير'); await p.locator('#aProds .empty').waitFor(); assert.equal(await p.locator('[data-selrow]').count(), 0, 'الطباعة ما تنتحدد');
+  // الخروج ومعه تحديد: يتأكد أول
+  await find(p, 'زمرد'); await selRow(p, Z[1].id).click(); await sel(p, '[data-selexit]').click(); assert.ok(await p.locator('.a2-selbar').isVisible(), 'يتأكد قبل يمسح التحديد'); await sel(p, '[data-selexit]').click(); await p.locator('.a2-selbar').waitFor({ state: 'hidden' });
+  assert.deepEqual(p.errs, []); await p.context().close(); console.log('✓ التراجع والبحث، الطباعة، والخروج'); }
+
 // كل جزء يشتغل حتى لو اللي قبله طاح، عشان تطلع كل المشاكل مرة وحدة
 const first = structuredClone(catalog); // كل جزء يبدأ من نفس البيانات
-try { for (const f of [select, big, filters, sections]) try { Object.assign(catalog, structuredClone(first)); await f(); } catch (e) { console.error('✗', f.name, e.stack); process.exitCode = 1; } if (!process.exitCode) console.log('اختبار نقل المنتجات بين الأقسام: كله تمام'); } finally { await browser.close(); server.close(); }
+try { for (const f of [select, big, filters, sections, fixes]) try { Object.assign(catalog, structuredClone(first)); await f(); } catch (e) { console.error('✗', f.name, e.stack); process.exitCode = 1; } if (!process.exitCode) console.log('اختبار نقل المنتجات بين الأقسام: كله تمام'); } finally { await browser.close(); server.close(); }
