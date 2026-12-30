@@ -113,7 +113,7 @@ const e = r.eco; ok(Math.abs(e.contribution - (e.gmOrder + e.fee - e.varOrder)) 
 ok(e.breakEvenOrders === Math.ceil(e.fixedMonthly / e.contribution), 'نقطة التعادل: ' + e.breakEvenOrders + ' طلب شهرياً');
 const d2 = r.current.find((x) => x.id === 'drinks2'); ok(d2 && d2.kind === 'deal' && d2.unitNet < 0 && d2.verdict === 'bait', 'منتج تكلفته فوق ٠٫٩٥ بقليل: خسارة صغيرة تدخل ميزانية جلب الزبون (bait)');
 const d3 = r.current.find((x) => x.id === 'dairy3' && x.kind === 'deal'); ok(d3 && d3.verdict === 'loss', 'منتج تكلفته أضعاف سعر العرض = خسارة تتعدى الميزانية');
-ok(r.dealSummary && r.dealSummary.covered === false && r.warnings.some((w) => /خطر/.test(w)), 'ملخص العرض الموحد: أسوأ طلب أكبر من ربح الحد الأدنى + تحذير');
+ok(r.dealSummary && r.dealSummary.covered === false && r.warnings.some((w) => /محفوف بالمخاطر/.test(w)), 'ملخص العرض الموحد: أسوأ طلب أكبر من ربح الحد الأدنى + تحذير');
 ok(r.safe.length > 0 && r.safe.every((x) => x.offer < x.price && x.unitNet >= 0), 'العروض الآمنة المقترحة كلها بصافي موجب (' + r.safe.length + ')');
 ok(r.strong.every((x) => x.offer <= x.breakEven && x.offer >= 0.25), 'العروض القوية المقترحة سعرها تحت التعادل');
 ok(r.freeDelivery && r.freeDelivery.minBasket > 0 && r.freeDelivery.suggested >= r.freeDelivery.minBasket, 'تحليل التوصيل المجاني: أقل سلة ' + r.freeDelivery.minBasket);

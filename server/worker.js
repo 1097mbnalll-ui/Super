@@ -240,7 +240,7 @@ export default {
       }
       if (chat) {
         const sent = await tgSend(env, chat, orderText(data, priced, body, orderNo), {
-          inline_keyboard: [[{ text: "افتح الموقع في قوقل ماب", url: mapsUrl(body.lat, body.lng) }]],
+          inline_keyboard: [[{ text: "افتح الموقع في خرائط جوجل", url: mapsUrl(body.lat, body.lng) }]],
         });
         if (!sent.ok && !env.DB) return reply(502, { ok: false, code: "telegram" });
       }
@@ -315,7 +315,7 @@ export default {
         logStmt(env, "الزبون", "order_add", "#" + (1000 + n), { add: add.slice(0, 200) }),
       ]);
       later((async () => {
-        const title = "➕ الزبون أضاف لطلبه #" + (1000 + n);
+        const title = "➕ أضاف الزبون إلى طلبه #" + (1000 + n);
         await notifyRole(env, "admin", null, { title, body: add.slice(0, 140), url: "./", tag: "add" + n }).catch(() => {});
         await notifyRole(env, "driver", null, { title, body: add.slice(0, 140), url: "./#driver", tag: "add" + n }).catch(() => {});
         const chat = env.TELEGRAM_BOT_TOKEN && env.LOCKS ? await env.LOCKS.get("tg_chat") : null;
@@ -348,7 +348,7 @@ export default {
         env.DB.prepare("UPDATE sub_offers SET state = 'withdrawn', answered = ? WHERE no = ? AND state = 'pending'").bind(Date.now(), n),
         logStmt(env, "الزبون", "cancel_order", "#" + (1000 + n), { reason, from: row.status }),
       ]);
-      later(notifyRole(env, "driver", null, { title: "الزبون ألغى الطلب #" + (1000 + n), body: reason ? "السبب: " + reason : "", url: "./#driver", tag: "cancel" + n }));
+      later(notifyRole(env, "driver", null, { title: "ألغى الزبون الطلب #" + (1000 + n), body: reason ? "السبب: " + reason : "", url: "./#driver", tag: "cancel" + n }));
       return reply(200, { ok: true });
     }
     // الزبون يرد على بديل اقترحه المندوب: يوافق (ينبدل المنتج) أو يرفض (ينشال المنتج من الطلب)
@@ -380,7 +380,7 @@ export default {
       try { r = await editOrder(env, data, { no: body.no, fee: rec.fee, lines }, "الزبون"); } catch { return reply(502, { ok: false, code: "db" }); }
       if (r.error) return reply(409, { ok: false, code: r.error });
       await env.DB.prepare("UPDATE sub_offers SET state = ?, answered = ? WHERE id = ?").bind(done ? "accepted" : "rejected", Date.now(), oid).run();
-      later(notifyRole(env, "admin", null, { title: (done ? "الزبون وافق على البديل" : "الزبون رفض البديل") + " · #" + (1000 + n), body: done ? `«${line.name}» ← «${toP.name}»` : `«${line.name}» انشال من الطلب`, url: "./", tag: "sub" + n }));
+      later(notifyRole(env, "admin", null, { title: (done ? "وافق الزبون على البديل" : "رفض الزبون البديل") + " · #" + (1000 + n), body: done ? `«${line.name}» ← «${toP.name}»` : `«${line.name}» أُزيل من الطلب`, url: "./", tag: "sub" + n }));
       return reply(200, { ok: true, order: { total: r.order.total } });
     }
 
@@ -495,7 +495,7 @@ export default {
       const row = await env.DB.prepare("SELECT status FROM orders WHERE no = ? AND phone = ?").bind(n, phone).first();
       if (!row) return reply(404, { ok: false, code: "not_found" });
       if (!(await saveSub(env, body.sub, "customer", String(n), body.dev))) return reply(400, { ok: false, code: "bad_sub" });
-      later(pushTo(env, [normSub(body.sub)], { title: "تم تفعيل الإشعارات", body: "بنبلغك أول ما تتغير حالة طلبك #" + (1000 + n), url: "./", tag: "order" + n }));
+      later(pushTo(env, [normSub(body.sub)], { title: "تم تفعيل الإشعارات", body: "سنبلغك فور تغيّر حالة طلبك #" + (1000 + n), url: "./", tag: "order" + n }));
       return reply(200, { ok: true });
     }
     // الزبون يشترك في إشعارات العروض (الموقع أو التطبيق): {sub, off?}. بدون حذف تلقائي مثل اشتراكات الطلب
@@ -600,7 +600,7 @@ export default {
       if (path === "/driver/push") {
         if (!env.LOCKS) return reply(404, { ok: false, code: "no_push" });
         if (!(await saveSub(env, body.sub, "driver", me.role === "driver" ? me.id : ""))) return reply(400, { ok: false, code: "bad_sub" });
-        later(pushTo(env, [body.sub], { title: "تم تفعيل إشعارات المندوب", body: "بيوصلك تنبيه مع كل طلب جديد، حتى لو الصفحة مقفلة.", url: "./#driver", tag: "test" }));
+        later(pushTo(env, [body.sub], { title: "تم تفعيل إشعارات المندوب", body: "سيصلك تنبيه مع كل طلب جديد، حتى لو كانت الصفحة مغلقة.", url: "./#driver", tag: "test" }));
         return reply(200, { ok: true });
       }
       if (path === "/driver/orders") {
@@ -666,7 +666,7 @@ export default {
             const ins = await env.DB.prepare("INSERT OR IGNORE INTO onear (no, at) VALUES (?, ?)").bind(r.no, now).run();
             if (ins.meta && ins.meta.changes) {
               near.push("#" + (1000 + r.no));
-              later(notifyRole(env, "customer", String(r.no), { title: "المندوب قريب منك", body: "طلبك #" + (1000 + r.no) + " بيوصلك خلال دقايق. جهّز نفسك.", url: "./", tag: "order" + r.no }));
+              later(notifyRole(env, "customer", String(r.no), { title: "المندوب قريب منك", body: "طلبك #" + (1000 + r.no) + " سيصلك خلال دقائق. كن مستعدًا لاستلامه.", url: "./", tag: "order" + r.no }));
             }
           }
         }
@@ -877,7 +877,7 @@ export default {
         if (!sub) test = { status: 0, reason: "no_device" };
         else {
           await env.LOCKS.delete("apns_last"); apnsLastSeen = null;
-          let st = 0; try { st = await apnsPush(env, sub.endpoint.slice(5), { title: "تجربة إشعار ✓", body: "إشعارات متاجر أحد شغّالة", url: "./", tag: "test" }); } catch (e) { await apnsNote(env, { status: 0, reason: "error: " + String(e && e.message || e).slice(0, 200) }); }
+          let st = 0; try { st = await apnsPush(env, sub.endpoint.slice(5), { title: "تجربة إشعار ✓", body: "إشعارات متاجر أحد تعمل بنجاح", url: "./", tag: "test" }); } catch (e) { await apnsNote(env, { status: 0, reason: "error: " + String(e && e.message || e).slice(0, 200) }); }
           const last = await env.LOCKS.get("apns_last", "json");
           test = st >= 200 && st < 300 ? { status: st, reason: "" } : (last || { status: st, reason: "" });
         }
@@ -1078,7 +1078,7 @@ export default {
         env.DB.prepare("UPDATE orders SET drv = ?, status = ?, updated = ? WHERE no = ?").bind(to || null, status, now, n),
         logStmt(env, who, "assign", "#" + (1000 + n), { from: await staffName(env, row.drv), to: d ? d.name : "", status }),
       ]);
-      if (d) later(notifyRole(env, "driver", d.id, { title: "طلب لك #" + (1000 + n), body: (await prepMode(env)) ? "الإدارة حوّلت لك هالطلب. بيوصلك تنبيه أول ما يصير جاهز." : "الإدارة حوّلت لك هالطلب. افتح التطبيق وابدأ التجهيز.", url: "./#driver", tag: "assign" + n }));
+      if (d) later(notifyRole(env, "driver", d.id, { title: "طلب لك #" + (1000 + n), body: (await prepMode(env)) ? "حوّلت الإدارة إليك هذا الطلب. سيصلك تنبيه فور جاهزيته." : "حوّلت الإدارة إليك هذا الطلب. افتح التطبيق وابدأ التجهيز.", url: "./#driver", tag: "assign" + n }));
       return reply(200, { ok: true, state: status, drv: to });
     }
     // أصناف انباعت في المحل وهي مو مسجلة في المتجر (باركود جديد)
@@ -1175,7 +1175,7 @@ export default {
       await env.DB.batch([env.DB.prepare("UPDATE orders SET data = ? WHERE no = ?").bind(JSON.stringify(nd), n), logStmt(env, who, "prep_edit", "#" + (1000 + n), ch), ...(fix && fix.ok ? [logStmt(env, who, "price_fix", line.id, { name: fix.name, from: fix.from, to: fix.to, reason, no: 1000 + n })] : [])]);
       later((async () => {
         const parts = []; if (ch.from.price !== price) parts.push("السعر " + ch.from.price + " ← " + price); if (ch.from.qty !== qty) parts.push("الكمية " + ch.from.qty + " ← " + qty);
-        const title = "✏️ المجهز عدّل الطلب #" + (1000 + n), text = line.name + ": " + parts.join(" · ") + " · السبب: " + reason + " · الإجمالي " + ch.before + " ← " + ch.after + (fix && fix.ok ? " · وتغيّر سعره في الموقع" : "");
+        const title = "✏️ عدّل المجهّز الطلب #" + (1000 + n), text = line.name + ": " + parts.join(" · ") + " · السبب: " + reason + " · الإجمالي " + ch.before + " ← " + ch.after + (fix && fix.ok ? " · وتغيّر سعره في الموقع" : "");
         await notifyRole(env, "admin", null, { title, body: text.slice(0, 160), url: "./", tag: "pe" + n + "_" + ch.at }).catch(() => {});
         const chat = env.TELEGRAM_BOT_TOKEN && env.LOCKS ? await env.LOCKS.get("tg_chat") : null;
         if (chat) await tgSend(env, chat, "✏️ <b>" + esc(title) + "</b>\n" + esc(text) + "\n" + esc(who)).catch(() => {});
@@ -1223,7 +1223,7 @@ export default {
         ops.push(env.DB.prepare("INSERT INTO member_msgs (phone, at, who, title, body, code) VALUES (?, ?, ?, ?, ?, ?)").bind(phone, now, staff(body) || "", title, text, code), logStmt(env, staff(body), "member_send", "····" + phone.slice(-4), { title, gift: code ? Number(body.gift.value) : 0 }));
         await env.DB.batch(ops);
         const subs = (await env.DB.prepare("SELECT DISTINCT endpoint, p256dh, auth FROM subs WHERE role = 'promo' AND dev IN (SELECT dev FROM members WHERE phone = ?) LIMIT 10").bind(phone).all()).results || [];
-        const sent = subs.length ? await pushTo(env, subs.map((r) => ({ endpoint: r.endpoint, keys: { p256dh: r.p256dh, auth: r.auth } })), { title, body: text + (code ? "\nكودك: " + code : ""), url: "./?go=me", tag: "me" }).catch(() => 0) : 0;
+        const sent = subs.length ? await pushTo(env, subs.map((r) => ({ endpoint: r.endpoint, keys: { p256dh: r.p256dh, auth: r.auth } })), { title, body: text + (code ? "\nرمزك: " + code : ""), url: "./?go=me", tag: "me" }).catch(() => 0) : 0;
         if (sent) await env.DB.prepare("UPDATE member_msgs SET sent = ? WHERE phone = ? AND at = ?").bind(sent, phone, now).run();
         return reply(200, { ok: true, code, reach: subs.length, sent });
       }
@@ -1298,7 +1298,7 @@ export default {
       if (!env.DB || !env.LOCKS) return reply(404, { ok: false, code: "no_push" });
       const prepRole = principal && principal.role === "preparer";
       if (!(await saveSub(env, body.sub, prepRole ? "prep" : "admin", ""))) return reply(400, { ok: false, code: "bad_sub" });
-      later(pushTo(env, [body.sub], prepRole ? { title: "تم تفعيل إشعارات التجهيز", body: "بيوصلك تنبيه مع كل طلب جديد يحتاج تجهيز.", url: "./", tag: "test" } : { title: "تم تفعيل إشعارات الإدارة", body: "بيوصلك تنبيه مع كل طلب جديد، ولما منتج يقرب يخلص أو يخلص.", url: "./", tag: "test" }));
+      later(pushTo(env, [body.sub], prepRole ? { title: "تم تفعيل إشعارات التجهيز", body: "سيصلك تنبيه مع كل طلب جديد يحتاج إلى تجهيز.", url: "./", tag: "test" } : { title: "تم تفعيل إشعارات الإدارة", body: "سيصلك تنبيه مع كل طلب جديد، وعند اقتراب نفاد منتج أو نفاده.", url: "./", tag: "test" }));
       return reply(200, { ok: true });
     }
     if (path === "/push/status") {
@@ -1311,7 +1311,7 @@ export default {
     }
     if (path === "/push/test") {
       if (!env.DB || !env.LOCKS) return reply(404, { ok: false, code: "no_push" });
-      const sent = await notifyRole(env, body.role === "driver" ? "driver" : "admin", null, { title: "رسالة تجربة ✅", body: "الإشعارات شغالة على هذا الجهاز.", url: "./", tag: "test" });
+      const sent = await notifyRole(env, body.role === "driver" ? "driver" : "admin", null, { title: "رسالة تجريبية ✅", body: "الإشعارات تعمل على هذا الجهاز.", url: "./", tag: "test" });
       return reply(200, { ok: true, sent });
     }
 
@@ -1336,14 +1336,14 @@ export default {
       const title = c.title || [c.first_name, c.last_name].filter(Boolean).join(" ") || c.username || String(c.id);
       await env.LOCKS.put("tg_chat", String(c.id));
       await env.LOCKS.put("tg_title", title);
-      await tgSend(env, String(c.id), "تم ربط طلبات متاجر أحد هنا ✅\nأي طلب جديد من الموقع بيوصل في هذي المحادثة.");
+      await tgSend(env, String(c.id), "تم ربط طلبات متاجر أحد هنا ✅\nسيصل أي طلب جديد من الموقع إلى هذه المحادثة.");
       return reply(200, { ok: true, title });
     }
 
     if (path === "/tg-test") {
       const chat = env.LOCKS ? await env.LOCKS.get("tg_chat") : null;
       if (!chat || !env.TELEGRAM_BOT_TOKEN) return reply(400, { ok: false, code: "not_linked" });
-      const s = await tgSend(env, chat, "رسالة تجربة من صفحة الإدارة ✅ الطلبات بتوصل هنا.");
+      const s = await tgSend(env, chat, "رسالة تجريبية من صفحة الإدارة ✅ ستصل الطلبات إلى هنا.");
       return reply(s.ok ? 200 : 502, { ok: !!s.ok });
     }
 
@@ -1699,7 +1699,7 @@ async function prepSub(env, body, who, later) {
     try { r = await editOrder(env, data, { no: body.no, fee: rec.fee, lines }, who); } catch { return { code: "db", status: 502 }; }
     if (r.error) return { code: r.error, status: 400 };
     await withdrawLine();
-    later(notifyRole(env, "customer", String(n), { title: "تعديل على طلبك #" + (1000 + n), body: `«${line.name}» ما كان متوفر وشلناه من طلبك. الإجمالي الجديد ${money(r.order.total)}`, url: "./", tag: "order" + n }));
+    later(notifyRole(env, "customer", String(n), { title: "تعديل على طلبك #" + (1000 + n), body: `«${line.name}» لم يكن متوفرًا فأزلناه من طلبك. الإجمالي الجديد ${money(r.order.total)}`, url: "./", tag: "order" + n }));
     return { ok: true, removed: true, total: r.order.total };
   }
   const toP = (data.products || []).find((p) => p.id === String(body.to || ""));
@@ -1712,7 +1712,7 @@ async function prepSub(env, body, who, later) {
     try { r = await editOrder(env, data, { no: body.no, fee: rec.fee, lines }, who); } catch { return { code: "db", status: 502 }; }
     if (r.error) return { code: r.error, status: 400 };
     await withdrawLine();
-    later(notifyRole(env, "customer", String(n), { title: "تعديل على طلبك #" + (1000 + n), body: `«${line.name}» ما كان متوفر، وبدّلناه بـ «${toP.name}» (اخترت وقت الطلب نبدّل بمشابه). الإجمالي الجديد ${money(r.order.total)}`, url: "./", tag: "order" + n }));
+    later(notifyRole(env, "customer", String(n), { title: "تعديل على طلبك #" + (1000 + n), body: `«${line.name}» لم يكن متوفرًا، فاستبدلناه بـ «${toP.name}» (بناءً على اختيارك وقت الطلب للاستبدال بمنتج مشابه). الإجمالي الجديد ${money(r.order.total)}`, url: "./", tag: "order" + n }));
     return { ok: true, applied: true, total: r.order.total };
   }
   const pending = (await env.DB.prepare("SELECT COUNT(*) c FROM sub_offers WHERE no = ? AND state = 'pending'").bind(n).first()).c;
@@ -1721,7 +1721,7 @@ async function prepSub(env, body, who, later) {
     env.DB.prepare("INSERT INTO sub_offers (no, line_id, to_id, state, created, who) VALUES (?, ?, ?, 'pending', ?, ?)").bind(n, id, toP.id, Date.now(), who),
     logStmt(env, who, "sub_propose", "#" + (1000 + n), { from: line.name, to: toP.name })]);
   const diff = round2((Number(toP.price) - Number(line.price)) * line.qty);
-  later(notifyRole(env, "customer", String(n), { title: "بديل مقترح لطلبك #" + (1000 + n), body: `«${line.name}» مو متوفر. نقترح «${toP.name}»${diff ? " (" + (diff > 0 ? "+" : "") + money(diff) + ")" : ""}. افتح طلبك ووافق أو ارفض.`, url: "./", tag: "sub" + n }));
+  later(notifyRole(env, "customer", String(n), { title: "بديل مقترح لطلبك #" + (1000 + n), body: `«${line.name}» غير متوفر. نقترح «${toP.name}»${diff ? " (" + (diff > 0 ? "+" : "") + money(diff) + ")" : ""}. افتح طلبك للموافقة أو الرفض.`, url: "./", tag: "sub" + n }));
   return { ok: true, pending: true };
 }
 
@@ -2028,7 +2028,7 @@ function esc(s) { return String(s == null ? "" : s).replace(/[&<>]/g, (c) => ({ 
 function money(n) { return (Math.round(n * 100) / 100).toFixed(2).replace(/\.00$/, "") + " ر.س"; }
 
 function orderText(data, o, body, orderNo) {
-  const pay = body.pay === "card" ? "شبكة عند الاستلام" : "كاش عند الاستلام";
+  const pay = body.pay === "card" ? "الدفع بالبطاقة عند الاستلام" : "الدفع النقدي عند الاستلام";
   const lines = o.lines.map((l) => `• ${esc(l.p.name)} (${esc(l.p.unit)}) × ${l.qty} = ${money(l.qty * l.price)}${l.tag ? " [" + esc(l.tag) + "]" : ""}`).join("\n");
   const note = noteOf(body, o.free);
   const t = new Date(Date.now() + 3 * 3600e3).toISOString().slice(11, 16);
@@ -2038,18 +2038,18 @@ function orderText(data, o, body, orderNo) {
     lines || null,
     o.free ? `🥬 <b>طلب بالكتابة</b> (يتحدد سعره عند التجهيز):\n${esc(o.free)}` : null,
     "",
-    `المنتجات: ${money(o.subtotal)}${o.free ? " + الأغراض المكتوبة" : ""}`,
+    `المنتجات: ${money(o.subtotal)}${o.free ? " + الأصناف المكتوبة" : ""}`,
     `التوصيل: ${o.fee ? money(o.fee) : "مجاني"}`,
     o.gift ? `🎁 هدية اعتذار: −${money(o.gift)}` : null,
-    o.promoAmt ? `🏷️ كود خصم ${esc(o.promo)}: −${money(o.promoAmt)}` : null,
+    o.promoAmt ? `🏷️ رمز خصم ${esc(o.promo)}: −${money(o.promoAmt)}` : null,
     `<b>الإجمالي: ${money(o.total)}</b>`,
     `الدفع: ${pay}`,
     "",
     `📞 الجوال: ${esc(o.phone)}`,
     body.name ? `الاسم: ${esc(String(body.name).slice(0, 60))}` : null,
-    toOf(body.to) ? `🎁 يوصل لـ: ${esc(toOf(body.to).name)} · ${esc(toOf(body.to).phone)}${toOf(body.to).msg ? `\nرسالة مع الطلب: «${esc(toOf(body.to).msg)}»` : ""}` : null,
+    toOf(body.to) ? `🎁 يُوصَّل إلى: ${esc(toOf(body.to).name)} · ${esc(toOf(body.to).phone)}${toOf(body.to).msg ? `\nرسالة مع الطلب: «${esc(toOf(body.to).msg)}»` : ""}` : null,
     `📍 الموقع: ${mapsUrl(body.lat, body.lng)}`,
-    body.details ? `🏠 تفاصيل البيت: ${esc(String(body.details).slice(0, 200))}` : null,
+    body.details ? `🏠 تفاصيل المنزل: ${esc(String(body.details).slice(0, 200))}` : null,
     note ? `📝 ملاحظات: ${esc(note)}` : null,
   ].filter((x) => x !== null).join("\n");
 }
@@ -2260,10 +2260,10 @@ async function checkoutResult(env, checkout) {
 
 // ---------- المخزون ----------
 const STATUS_MSG = {
-  accepted: "انقبل طلبك وجاري تجهيزه",
-  onway: "المندوب طلع لك وفي الطريق 🚚",
-  delivered: "وصل طلبك. بالعافية عليك!",
-  canceled: "انلغى طلبك. للاستفسار اتصل على المحل.",
+  accepted: "قُبل طلبك وجارٍ تجهيزه",
+  onway: "خرج المندوب إليك وهو في الطريق 🚚",
+  delivered: "وصل طلبك. نتمنى لك تجربة طيبة!",
+  canceled: "أُلغي طلبك. للاستفسار يُرجى الاتصال بالمتجر.",
 };
 function needOf(rec) {
   const need = {};
@@ -2341,7 +2341,7 @@ async function lateCheck(env, force) {
   for (const r of rs) {
     const ins = await env.DB.prepare("INSERT OR IGNORE INTO late_alerts (no, at) VALUES (?, ?)").bind(r.no, now).run();
     if (!(ins.meta && ins.meta.changes)) continue;
-    const mins = Math.round((now - r.created) / 60000), msg = { title: "طلب متأخر #" + (1000 + r.no), body: "ينتظر التجهيز من " + mins + " دقيقة" + (safeJson(r.data).name ? " · " + safeJson(r.data).name : ""), url: "./", tag: "late" + r.no };
+    const mins = Math.round((now - r.created) / 60000), msg = { title: "طلب متأخر #" + (1000 + r.no), body: "بانتظار التجهيز منذ " + mins + " دقيقة" + (safeJson(r.data).name ? " · " + safeJson(r.data).name : ""), url: "./", tag: "late" + r.no };
     await Promise.all([notifyRole(env, "admin", null, msg), notifyRole(env, "prep", null, msg)]);
   }
   if (Math.random() < 0.02) await env.DB.prepare("DELETE FROM late_alerts WHERE at < ?").bind(now - 3 * 864e5).run().catch(() => {});
@@ -2353,7 +2353,7 @@ async function afterOrder(env, data, rec, orderNo, before, quiet) {
   if (!env.LOCKS) return;
   const n = Number(String(orderNo).replace(/\D/g, ""));
   if (!quiet) {
-  const msg = { title: "طلب جديد " + ({ phone: "(اتصال) ", whatsapp: "(واتساب) ", store: "(من المحل) " }[rec.source] || "") + orderNo, body: (rec.count ? rec.count + " منتج" + (rec.free ? " + طلب بالكتابة" : "") : "طلب بالكتابة 🥬") + " · " + money(rec.total) + " · " + (rec.pay === "card" ? "شبكة" : "كاش") + (rec.name ? " · " + rec.name : ""), url: "./#driver", tag: "new" + n };
+  const msg = { title: "طلب جديد " + ({ phone: "(اتصال) ", whatsapp: "(واتساب) ", store: "(من المتجر) " }[rec.source] || "") + orderNo, body: (rec.count ? rec.count + " منتج" + (rec.free ? " + طلب بالكتابة" : "") : "طلب بالكتابة 🥬") + " · " + money(rec.total) + " · " + (rec.pay === "card" ? "بطاقة بنكية" : "نقدي") + (rec.name ? " · " + rec.name : ""), url: "./#driver", tag: "new" + n };
   const pm = env.DB ? await prepMode(env) : false;
   await Promise.all([notifyRole(env, "admin", null, msg), pm ? notifyRole(env, "prep", null, { ...msg, title: "طلب جديد للتجهيز " + orderNo, tag: "prep" + orderNo }) : notifyRole(env, "driver", null, msg)]);
   }
@@ -2364,8 +2364,8 @@ async function afterOrder(env, data, rec, orderNo, before, quiet) {
   for (const id of Object.keys(need)) {
     if (before[id] == null) continue;
     const was = before[id], now = Math.max(0, was - need[id]);
-    if (now === 0) alerts.push({ title: "نفد: " + (names[id] || id), body: "المنتج خلص من المخزون وصار يطلع «نفد» للزبائن.", url: "./", tag: "stock-" + id });
-    else if (now <= lowAt && was > lowAt) alerts.push({ title: "قرب يخلص: " + (names[id] || id), body: "باقي " + now + " بس في المخزون.", url: "./", tag: "stock-" + id });
+    if (now === 0) alerts.push({ title: "نفد: " + (names[id] || id), body: "نفد المنتج من المخزون وأصبح يظهر «نفد» للزبائن.", url: "./", tag: "stock-" + id });
+    else if (now <= lowAt && was > lowAt) alerts.push({ title: "أوشك على النفاد: " + (names[id] || id), body: "تبقى " + now + " فقط في المخزون.", url: "./", tag: "stock-" + id });
   }
   for (const a of alerts) await notifyRole(env, "admin", null, a);
 }
@@ -2550,7 +2550,7 @@ async function nudgeFor(env, dev) {
     const cs = await costOf(cart.map((r) => r.id));
     const room = cart.reduce((sum, r) => sum + nudgeRoom(byId[r.id].price, cs[r.id], cfg), 0);
     const cap = Math.floor(Math.min(cfg.cart.cap, room));
-    if (cap >= 2) return make("cart", { kind: "percent", value: cfg.cart.pct, cap, min: 0 }, cfg.cart.hours, "عرض رجعة: سلة متروكة");
+    if (cap >= 2) return make("cart", { kind: "percent", value: cfg.cart.pct, cap, min: 0 }, cfg.cart.hours, "عرض عودة: سلة متروكة");
   }
   // ٢) المنتج اللي يبغاه أكثر شي (شافه أيام أكثر / أضافه للسلة أكثر) من يوم قبل وما اشتراه
   const seen = Object.values(want).filter((w) => w.old && okP(byId[w.id])).sort((x, y) => score(y) - score(x) || y.at - x.at);
@@ -2565,14 +2565,14 @@ async function nudgeFor(env, dev) {
       if (Math.abs(np - Math.round(np)) < 1e-9) np = price - (np - 0.05) <= maxOff + 1e-9 ? np - 0.05 : np + 0.95;
       np = Math.round(np * 100) / 100;
       const off = Math.round((price - np) * 100) / 100;
-      if (np > 0 && np < price && off >= 0.5 && off <= maxOff + 1e-9) return make("view", { kind: "amount", value: off, min: 0, need: r.id }, cfg.view.hours, "عرض رجعة: " + String(p.name || "").slice(0, 40));
+      if (np > 0 && np < price && off >= 0.5 && off <= maxOff + 1e-9) return make("view", { kind: "amount", value: off, min: 0, need: r.id }, cfg.view.hours, "عرض عودة: " + String(p.name || "").slice(0, 40));
     }
   }
   // ٣) يزورنا كثير وما طلب: عجلة الهدايا (الجائزة من الخادم)
   if (cfg.wheel.on && pre.days >= cfg.wheel.visits) {
     const P = cfg.wheel.prizes, tot = P.reduce((a, x) => a + x.w, 0); let x = crypto.getRandomValues(new Uint32Array(1))[0] / 4294967296 * tot, pi = 0;
     for (; pi < P.length - 1; pi++) { x -= P[pi].w; if (x < 0) break; }
-    const z = P[pi]; return make("wheel", { kind: z.kind, value: z.value, cap: z.cap, min: z.min, pi }, cfg.wheel.hours, "عرض رجعة: عجلة الهدايا");
+    const z = P[pi]; return make("wheel", { kind: z.kind, value: z.value, cap: z.cap, min: z.min, pi }, cfg.wheel.hours, "عرض عودة: عجلة الهدايا");
   }
   return null;
 }
@@ -2947,31 +2947,31 @@ const PROMO_SCHED_DEFAULT = {
   on: false,
   slots: [
     { id: "s1", at: "11:30", seg: "all", msgs: [
-      { t: "وش غداك اليوم؟ 🍽️", b: "دجاج ولحوم طازجة وخبز حار، اطلب الحين ويوصلك لين بابك.", go: "" },
-      { t: "الخبز الحار وصل 🥖", b: "صامولي وتوست طازج من المخبز، اطلبه قبل لا يخلص.", go: "" },
-      { t: "الغدا علينا 🍗", b: "فروج وأرز وكل مقاضي الغدا بمكان واحد، وتتابع المندوب على الخريطة.", go: "" },
-      { t: "ناقصك شي للغدا؟ 🛒", b: "صلصات وبهارات وزيت وكل اللي تحتاجه، اطلبه من جوالك بدقيقة.", go: "" },
-      { t: "عروض اليوم نزلت 🔥", b: "شوف خصومات اليوم قبل لا تخلص الكمية.", go: "offers" },
-      { t: "لا تطبخ وانت تعبان 😅", b: "اطلب مقاضيك الحين، والمندوب يجيك للباب.", go: "" },
-      { t: "ألبان وجبن طازجة 🧀", b: "حليب ولبن وجبن وزبادي بأسعار المحل، وتوصلك باردة.", go: "" },
+      { t: "ماذا سيكون غداؤك اليوم؟ 🍽️", b: "دجاج ولحوم طازجة وخبز ساخن، اطلب الآن ليصلك حتى بابك.", go: "" },
+      { t: "الخبز الساخن جاهز الآن 🥖", b: "صامولي وتوست طازج من المخبز، اطلبه قبل النفاد.", go: "" },
+      { t: "الغداء علينا 🍗", b: "دجاج وأرز وجميع مستلزمات الغداء في مكان واحد، مع متابعة المندوب على الخريطة.", go: "" },
+      { t: "هل ينقصك شيء للغداء؟ 🛒", b: "صلصات وبهارات وزيت وكل ما تحتاجه، اطلبه من جوالك في دقيقة.", go: "" },
+      { t: "عروض اليوم بدأت 🔥", b: "تصفح خصومات اليوم قبل نفاد الكمية.", go: "offers" },
+      { t: "لا ترهق نفسك بالطبخ 😅", b: "اطلب مشترياتك الآن، وسيصلك المندوب حتى الباب.", go: "" },
+      { t: "ألبان وأجبان طازجة 🧀", b: "حليب ولبن وجبن وزبادي بأسعار المتجر، تصلك باردة.", go: "" },
     ] },
     { id: "s2", at: "15:00", seg: "all", msgs: [
-      { t: "عصرية حلوة ☕", b: "قهوة وشاي وبسكويت وحلويات، اطلب وخلّ المندوب يوصّل.", go: "" },
-      { t: "سناكس الجلسة 🍿", b: "شيبس وفشار ومكسرات ومشروبات باردة، كل اللي يكمّل الجلسة.", go: "" },
-      { t: "جوعان العصر؟ 😋", b: "عندنا ساندويتشات ومخبوزات وحلويات، اطلبها الحين.", go: "" },
-      { t: "عروض العصرية 🔥", b: "خصومات على الحلويات والمشروبات، شوفها قبل لا تخلص.", go: "offers" },
-      { t: "مشروباتك الباردة ❄️", b: "عصيرات وغازيات ومويه بأسعار المحل، وتوصلك لين البيت.", go: "" },
-      { t: "اطلب وانت مرتاح 🛋️", b: "من جوالك بدقيقة، بدون اتصال وبدون انتظار على الخط.", go: "" },
-      { t: "شاي وحلا 🍰", b: "كيك وبسكويت وشوكولاتة تكمّل ضيافتك اليوم.", go: "" },
+      { t: "عصرية مميزة ☕", b: "قهوة وشاي وبسكويت وحلويات، اطلب ودع التوصيل على المندوب.", go: "" },
+      { t: "وجبات خفيفة للجلسة 🍿", b: "رقائق بطاطس وفشار ومكسرات ومشروبات باردة، كل ما يكمل الجلسة.", go: "" },
+      { t: "هل تشعر بالجوع عصرًا؟ 😋", b: "لدينا شطائر ومخبوزات وحلويات، اطلبها الآن.", go: "" },
+      { t: "عروض العصرية 🔥", b: "خصومات على الحلويات والمشروبات، تصفحها قبل النفاد.", go: "offers" },
+      { t: "مشروباتك الباردة ❄️", b: "عصائر ومشروبات غازية ومياه بأسعار المتجر، تصلك حتى البيت.", go: "" },
+      { t: "اطلب وأنت مرتاح 🛋️", b: "من جوالك في دقيقة، دون اتصال ودون انتظار على الخط.", go: "" },
+      { t: "شاي وحلويات 🍰", b: "كعك وبسكويت وشوكولاتة تكمل ضيافتك اليوم.", go: "" },
     ] },
     { id: "s3", at: "18:45", seg: "all", msgs: [
-      { t: "عشاك علينا 🌙", b: "مقاضي العشاء من الخبز للجبن للفول، اطلبها الحين.", go: "" },
-      { t: "مقاضي البيت 🏠", b: "لا تنزل من البيت، اطلب كل اللي ناقصك ويوصلك المندوب.", go: "" },
-      { t: "عروض المساء 🔥", b: "خصومات الليلة على منتجات مختارة، شوفها قبل لا تخلص.", go: "offers" },
-      { t: "وصلنا جديد 🆕", b: "منتجات جديدة نزلت اليوم، أول من يجرّبها.", go: "" },
-      { t: "ما نسيت شي؟ 🤔", b: "سلّتك أسرع من الاتصال، اطلب ناقصك من التطبيق.", go: "" },
-      { t: "سهرة حلوة 🍫", b: "شوكولاتة ومكسرات وعصيرات للسهرة، يوصلك كل شي.", go: "" },
-      { t: "توصيل لين بابك 🛵", b: "اطلب الحين وتابع المندوب على الخريطة لين يوصلك.", go: "" },
+      { t: "عشاؤك علينا 🌙", b: "مستلزمات العشاء من الخبز والجبن إلى الفول، اطلبها الآن.", go: "" },
+      { t: "مشتريات البيت 🏠", b: "لا تغادر المنزل، اطلب كل ما ينقصك وسيوصله المندوب إليك.", go: "" },
+      { t: "عروض المساء 🔥", b: "خصومات الليلة على منتجات مختارة، تصفحها قبل النفاد.", go: "offers" },
+      { t: "وصل حديثًا 🆕", b: "منتجات جديدة توفرت اليوم، كن أول من يجرّبها.", go: "" },
+      { t: "هل نسيت شيئًا؟ 🤔", b: "سلتك أسرع من الاتصال، اطلب ما ينقصك عبر التطبيق.", go: "" },
+      { t: "سهرة هنيئة 🍫", b: "شوكولاتة ومكسرات وعصائر للسهرة، كل شيء يصلك حتى بابك.", go: "" },
+      { t: "توصيل حتى بابك 🛵", b: "اطلب الآن وتابع المندوب على الخريطة حتى يصل إليك.", go: "" },
     ] },
   ],
 };
@@ -3083,7 +3083,7 @@ async function cartRemindCheck(env, force) {
   const subs = (await env.DB.prepare("SELECT endpoint, p256dh, auth, dev FROM subs WHERE role = 'promo' AND dev IN (" + won.map(() => "?").join(",") + ")").bind(...won.map((r) => r.dev)).all()).results || [];
   const counts = await Promise.all(Object.keys(nOf).map((dev) => {
     const list = subs.filter((s) => s.dev === dev).slice(0, 2).map((s) => ({ endpoint: s.endpoint, keys: { p256dh: s.p256dh, auth: s.auth } }));
-    return list.length ? pushTo(env, list, { title: "🛒 سلتك تنتظرك", body: "باقي فيها " + nOf[dev] + " منتج 👀 كمّل طلبك قبل لا تخلص الكمية.", url: "./?go=cart", tag: "cart" }) : 0;
+    return list.length ? pushTo(env, list, { title: "🛒 سلتك تنتظرك", body: "تبقى فيها " + nOf[dev] + " منتج 👀 أكمل طلبك قبل نفاد الكمية.", url: "./?go=cart", tag: "cart" }) : 0;
   }));
   const sent = counts.reduce((x, y) => x + y, 0);
   await logStmt(env, "الخادم", "cart_remind", "", { devices: won.length, sent }).run();
@@ -3319,7 +3319,7 @@ function safeJson(t) { try { return JSON.parse(t); } catch { return {}; } }
 // ---------- تقييم الطلبات ----------
 // اختيارات التقييم السريعة (نفس المفاتيح في الموقع والتطبيق)
 const RATE_TAGS = ["driver", "fast", "fresh", "packing", "late", "missing", "wrong", "damaged"];
-const RATE_TAG_AR = { driver: "المندوب ممتاز", fast: "وصل بسرعة", fresh: "المنتجات طازجة", packing: "تغليف مرتب", late: "تأخر", missing: "منتج ناقص", wrong: "منتج غلط", damaged: "منتج تالف" };
+const RATE_TAG_AR = { driver: "المندوب ممتاز", fast: "وصل بسرعة", fresh: "المنتجات طازجة", packing: "تغليف مرتب", late: "تأخر", missing: "منتج ناقص", wrong: "منتج غير صحيح", damaged: "منتج تالف" };
 const RATE_EDIT_MS = 24 * 3600e3, RATE_WINDOW_MS = 7 * 864e5;
 const rateTags = (r) => { const a = safeJson(r && r.tags); return Array.isArray(a) ? a : []; };
 function ratingOut(r) { return { stars: r.stars, tags: rateTags(r), note: r.note || "", at: r.created, updated: r.updated, until: r.created + RATE_EDIT_MS }; }
@@ -3346,8 +3346,8 @@ async function drvDevOf(env, drv) {
 const DELIVERY_CODE = false;
 const DELIVER_FAR_M = 300;
 async function deliverAlert(env, n, who, d) {
-  const title = "تسليم يحتاج مراجعة · #" + (1000 + n);
-  const text = [who, d.skip ? "بدون رمز الاستلام (" + d.skip + ")" : "", d.dist != null && d.dist > DELIVER_FAR_M ? "سلّم على بعد " + (d.dist >= 1000 ? (d.dist / 1000).toFixed(1) + " كم" : d.dist + " م") + " من بيت الزبون" : ""].filter(Boolean).join(" · ");
+  const title = "تسليم يحتاج إلى مراجعة · #" + (1000 + n);
+  const text = [who, d.skip ? "بدون رمز الاستلام (" + d.skip + ")" : "", d.dist != null && d.dist > DELIVER_FAR_M ? "سُلِّم على بُعد " + (d.dist >= 1000 ? (d.dist / 1000).toFixed(1) + " كم" : d.dist + " م") + " من منزل الزبون" : ""].filter(Boolean).join(" · ");
   await notifyRole(env, "admin", null, { title, body: text.slice(0, 140), url: "./", tag: "dlv" + n }).catch(() => {});
   const chat = env.TELEGRAM_BOT_TOKEN && env.LOCKS ? await env.LOCKS.get("tg_chat") : null;
   if (chat) await tgSend(env, chat, "⚠️ <b>" + esc(title) + "</b>\n" + esc(text)).catch(() => {});
@@ -3378,7 +3378,7 @@ async function refundOnline(env, n, who) {
   const ok = await moyasarRefund(env, rec.paid.id, Number(rec.paid.amount)).catch(() => false);
   if (ck) await env.DB.prepare("UPDATE pay_checkouts SET state = ?, updated = ? WHERE ref = ?").bind(ok ? "refunded" : "refund_failed", Date.now(), ck.ref).run();
   await logStmt(env, who, "pay_refund", "#" + (1000 + n), { amount: Number(rec.paid.amount), ok }).run().catch(() => {});
-  if (!ok) await notifyRole(env, "admin", null, { title: "⚠️ رجّع مبلغ الطلب #" + (1000 + n) + " يدوي", body: "الطلب انلغى وهو مدفوع إلكترونياً، والترجيع التلقائي ما نجح. رجّعه من لوحة ميسّر.", url: "./", tag: "refund" + n }).catch(() => {});
+  if (!ok) await notifyRole(env, "admin", null, { title: "⚠️ أعد مبلغ الطلب #" + (1000 + n) + " يدويًا", body: "أُلغي الطلب وهو مدفوع إلكترونيًا، ولم ينجح الاسترداد التلقائي. أعده من لوحة ميسّر.", url: "./", tag: "refund" + n }).catch(() => {});
 }
 async function payFinish(env, ref, pid, order, later) {
   const ck = await env.DB.prepare("SELECT * FROM pay_checkouts WHERE ref = ?").bind(ref).first();
@@ -3396,7 +3396,7 @@ async function payFinish(env, ref, pid, order, later) {
   // انخصم من الزبون وما انسجل الطلب (خلص المنتج، المحل قفل...): نرجّع المبلغ كامل على طول
   const back = await moyasarRefund(env, pid, Number(ck.amount)).catch(() => false);
   await env.DB.prepare("UPDATE pay_checkouts SET state = ?, note = ?, updated = ? WHERE ref = ?").bind(back ? "refunded" : "refund_failed", String(r.code || ""), Date.now(), ref).run();
-  later(notifyRole(env, "admin", null, { title: back ? "رجّعنا مبلغ دفع إلكتروني" : "⚠️ دفع إلكتروني يحتاج ترجيع يدوي", body: (Number(ck.amount) / 100).toFixed(2) + " ر.س · السبب: " + (r.code || "?") + " · " + pid, url: "./", tag: "pay" + ref }).catch(() => {}));
+  later(notifyRole(env, "admin", null, { title: back ? "أعدنا مبلغ دفع إلكتروني" : "⚠️ دفع إلكتروني يحتاج إلى استرداد يدوي", body: (Number(ck.amount) / 100).toFixed(2) + " ر.س · السبب: " + (r.code || "?") + " · " + pid, url: "./", tag: "pay" + ref }).catch(() => {}));
   return { ok: false, code: r.code || "order_failed", refunded: back, status: 409 };
 }
 function logStmt(env, who, act, ref, info) {
@@ -3491,12 +3491,12 @@ async function dailyReport(env) {
   const profit = d.cost > 0 ? round2(d.revenue - d.cost) : null;
   const chg = lw.revenue ? Math.round((d.revenue - lw.revenue) / lw.revenue * 100) : null;
   const lines = [
-    `${d.orders} طلب · ${money(d.revenue)}` + (chg != null ? ` (${chg >= 0 ? "+" : ""}${chg}٪ عن الأسبوع اللي طاف)` : ""),
+    `${d.orders} طلب · ${money(d.revenue)}` + (chg != null ? ` (${chg >= 0 ? "+" : ""}${chg}٪ مقارنة بالأسبوع الماضي)` : ""),
     profit != null ? `الربح التقريبي: ${money(profit)}` : null,
-    t.cashBalance > 0 ? `كاش عند المندوب: ${money(t.cashBalance)}` : null,
+    t.cashBalance > 0 ? `المبلغ النقدي لدى المندوب: ${money(t.cashBalance)}` : null,
     d.canceled ? `ملغي: ${d.canceled}` : null,
     topName ? `الأكثر طلبًا: ${topName}` : null,
-    low ? `${low} منتج قرب يخلص` : null,
+    low ? `${low} منتج أوشك على النفاد` : null,
   ].filter(Boolean);
   const msg = { title: "تقرير اليوم · " + day, body: lines.join("\n"), url: "./", tag: "daily" };
   await notifyRole(env, "admin", null, msg);
@@ -3666,13 +3666,13 @@ async function readShift(env, cid, all) {
 
 // ---------- التكاليف التشغيلية ومستشار العروض ----------
 const OPEX_FIELDS = [
-  { k: "rent", g: "fixed", n: "إيجار المحل (شهرياً)" }, { k: "salaries", g: "fixed", n: "رواتب الموظفين والمناديب الثابتة (شهرياً)" },
-  { k: "utilities", g: "fixed", n: "كهرباء وماء وإنترنت (شهرياً)" }, { k: "vehicles", g: "fixed", n: "سيارات: وقود وصيانة وتأمين (شهرياً)" },
-  { k: "marketing", g: "fixed", n: "تسويق وإعلانات (شهرياً)" }, { k: "software", g: "fixed", n: "اشتراكات: دومين، خادم، تطبيقات (شهرياً)" },
-  { k: "other", g: "fixed", n: "مصروفات أخرى: تراخيص، صيانة، متفرقات (شهرياً)" },
-  { k: "driverPerOrder", g: "order", n: "تكلفة توصيل الطلب الواحد (أجرة مندوب، وقود)" }, { k: "packPerOrder", g: "order", n: "تغليف الطلب الواحد (أكياس، ثلج)" },
-  { k: "cardFeePct", g: "pct", n: "عمولة الشبكة (% من مبلغ الدفع بالشبكة)" }, { k: "wastePct", g: "pct", n: "تلف وهالك (% من المبيعات)" },
-  { k: "expectedOrders", g: "plan", n: "عدد الطلبات المتوقع شهرياً" }, { k: "expectedBasket", g: "plan", n: "متوسط قيمة الطلب المتوقع (ر.س)" },
+  { k: "rent", g: "fixed", n: "إيجار المتجر (شهريًا)" }, { k: "salaries", g: "fixed", n: "رواتب الموظفين والمندوبين الثابتة (شهريًا)" },
+  { k: "utilities", g: "fixed", n: "الكهرباء والماء والإنترنت (شهريًا)" }, { k: "vehicles", g: "fixed", n: "السيارات: الوقود والصيانة والتأمين (شهريًا)" },
+  { k: "marketing", g: "fixed", n: "التسويق والإعلانات (شهريًا)" }, { k: "software", g: "fixed", n: "الاشتراكات: النطاق، والخادم، والتطبيقات (شهريًا)" },
+  { k: "other", g: "fixed", n: "مصروفات أخرى: التراخيص، والصيانة، ومتفرقات (شهريًا)" },
+  { k: "driverPerOrder", g: "order", n: "تكلفة توصيل الطلب الواحد (أجرة المندوب، الوقود)" }, { k: "packPerOrder", g: "order", n: "تغليف الطلب الواحد (أكياس، ثلج)" },
+  { k: "cardFeePct", g: "pct", n: "عمولة البطاقة البنكية (% من مبلغ الدفع بالبطاقة)" }, { k: "wastePct", g: "pct", n: "التلف والهالك (% من المبيعات)" },
+  { k: "expectedOrders", g: "plan", n: "عدد الطلبات المتوقع شهريًا" }, { k: "expectedBasket", g: "plan", n: "متوسط قيمة الطلب المتوقع (ر.س)" },
 ];
 function cleanOpex(src) {
   if (!src || typeof src !== "object") return null;
@@ -3702,21 +3702,21 @@ async function offersAdvice(env, data, o) {
   const stock = await readStock(env), sold = {}; for (const l of lines) sold[l.id] = l;
   const hist = agg.n >= 15, warnings = [], assumptions = [];
   const fixed = opexFixed(o), ordersMonth = hist ? agg.n : o.expectedOrders;
-  assumptions.push(hist ? `الطلبات: ${agg.n} آخر ٣٠ يوم (من سجل الطلبات)` : `الطلبات: ${o.expectedOrders} شهرياً (توقعك؛ السجل أقل من ١٥ طلب)`);
+  assumptions.push(hist ? `الطلبات: ${agg.n} آخر ٣٠ يومًا (من سجل الطلبات)` : `الطلبات: ${o.expectedOrders} شهريًا (توقعك؛ السجل أقل من ١٥ طلبًا)`);
   const fee = hist ? agg.fees / agg.n : Number(S0.fee) || 0;
   let basket = hist ? Math.max(1, (agg.rev - agg.fees) / agg.n) : o.expectedBasket;
   assumptions.push(hist ? `متوسط السلة ${money(round2(basket))} (فعلي)` : `متوسط السلة ${money(round2(basket))} (توقعك)`);
   const withCost = lines.filter((l) => l.cost > 0), revAll = lines.reduce((s, l) => s + l.rev, 0), revCost = withCost.reduce((s, l) => s + l.rev, 0);
   let gmPct;
-  if (hist && revAll > 0 && revCost / revAll >= 0.5) { gmPct = 1 - withCost.reduce((s, l) => s + l.cost, 0) / revCost; assumptions.push(`هامش الربح الإجمالي ${(gmPct * 100).toFixed(1)}٪ (فعلي)`); if (revCost / revAll < 0.9) warnings.push("تكلفة بعض المنتجات المباعة ناقصة، فالهامش الفعلي ممكن يكون أقل."); }
+  if (hist && revAll > 0 && revCost / revAll >= 0.5) { gmPct = 1 - withCost.reduce((s, l) => s + l.cost, 0) / revCost; assumptions.push(`هامش الربح الإجمالي ${(gmPct * 100).toFixed(1)}٪ (فعلي)`); if (revCost / revAll < 0.9) warnings.push("تكلفة بعض المنتجات المباعة ناقصة، لذلك قد يكون الهامش الفعلي أقل."); }
   else {
     const ms = (data.products || []).filter((p) => cost[p.id] > 0 && Number(p.price) > 0).map((p) => 1 - cost[p.id] / Number(p.price));
     if (!ms.length) return { ok: false, error: "no_costs" };
     ms.sort((a, b) => a - b); gmPct = ms[Math.floor(ms.length / 2)];
-    assumptions.push(`هامش الربح ${(gmPct * 100).toFixed(1)}٪ (وسيط هوامش منتجاتك، ما فيه سجل كافي)`);
+    assumptions.push(`هامش الربح ${(gmPct * 100).toFixed(1)}٪ (وسيط هوامش منتجاتك، لا يوجد سجل كافٍ)`);
   }
   const cardShare = hist && agg.rev > 0 ? agg.card / agg.rev : 0.5;
-  assumptions.push(`طلبات الشبكة ${(cardShare * 100).toFixed(0)}٪${hist ? " (فعلي)" : " (افتراض)"}`);
+  assumptions.push(`طلبات البطاقة البنكية ${(cardShare * 100).toFixed(0)}٪${hist ? " (فعلي)" : " (افتراض)"}`);
   const items = hist && agg.items > 0 ? agg.items / agg.n : 8;
   const pctVar = (o.cardFeePct / 100) * cardShare + o.wastePct / 100, fixedVarOrder = o.driverPerOrder + o.packPerOrder;
   const varOrder = fixedVarOrder + pctVar * (basket + fee);
@@ -3761,9 +3761,9 @@ async function offersAdvice(env, data, o) {
   // التوصيل المجاني: أقل سلة تغطي تكلفة التوصيل بدون رسوم
   const den = gmPct - pctVar, minFree = den > 0 ? round2(fixedVarOrder / den) : null;
   const free = { freeOver: Number(S0.freeOver) || 0, fee: Number(S0.fee) || 0, minBasket: minFree, safe: minFree != null && (Number(S0.freeOver) || 0) >= minFree, suggested: minFree != null ? Math.ceil((minFree * 1.15) / 5) * 5 : null };
-  if (net < 0) warnings.push(`حالياً كل طلب يخسر ${money(round2(-net))} بعد المصروفات الثابتة. تحتاج ${eco.breakEvenOrders == null ? "رفع الهامش" : "تقريباً " + eco.breakEvenOrders + " طلب شهرياً"} عشان تغطي مصروفاتك، فركّز على عروض آمنة بس.`);
-  if (S0.freeOver > 0 && minFree != null && S0.freeOver < minFree) warnings.push(`التوصيل المجاني فوق ${S0.freeOver} ر.س يخسر: أقل سلة تغطي التوصيل بدون رسوم حوالي ${money(minFree)}.`);
-  if (dealSummary && !dealSummary.covered) warnings.push(`عرض «كل منتج بـ ${dealSummary.price}» خطر: أسوأ طلب يخسر ${money(dealSummary.worstLoss)} وربح الحد الأدنى للسلة (${dealSummary.minBasket} ر.س) ${money(dealSummary.marginAtMin)} بس.`);
+  if (net < 0) warnings.push(`حاليًا يخسر كل طلب ${money(round2(-net))} بعد المصروفات الثابتة. تحتاج إلى ${eco.breakEvenOrders == null ? "رفع الهامش" : "تقريبًا " + eco.breakEvenOrders + " طلب شهريًا"} لتغطية مصروفاتك، فركّز على العروض الآمنة فقط.`);
+  if (S0.freeOver > 0 && minFree != null && S0.freeOver < minFree) warnings.push(`التوصيل المجاني فوق ${S0.freeOver} ر.س يحقق خسارة: أقل سلة تغطي التوصيل بدون رسوم تبلغ نحو ${money(minFree)}.`);
+  if (dealSummary && !dealSummary.covered) warnings.push(`عرض «كل منتج بـ ${dealSummary.price}» محفوف بالمخاطر: أسوأ طلب يخسر ${money(dealSummary.worstLoss)} وربح الحد الأدنى للسلة (${dealSummary.minBasket} ر.س) ${money(dealSummary.marginAtMin)} فقط.`);
   return { eco, assumptions, warnings, current: cur, safe, strong, freeDelivery: free, dealSummary };
 }
 
@@ -3892,7 +3892,7 @@ async function cashbackStatements(env,no,rec,payment,delivered,who,firstDelivery
   const base=Math.max(0,payment.cash+payment.card-(moneyCents(rec.fee)||0));
   const target=delivered?Math.min(cap,Math.floor(base*rate/10000)):0;
   const delta=target-(prior?.amount||0), statements=[];
-  if(delta)statements.push(...walletMove(env,phone,delta,delta>0?'cashback':'cashback_reversal',no,who,'تسوية كاش باك',randomHex(16),true));
+  if(delta)statements.push(...walletMove(env,phone,delta,delta>0?'cashback':'cashback_reversal',no,who,'تسوية استرداد نقدي',randomHex(16),true));
   statements.push(env.DB.prepare('INSERT INTO cashback_awards(no,amount,phone,basis_points,cap) VALUES(?,?,?,?,?) ON CONFLICT(no) DO UPDATE SET amount=excluded.amount').bind(no,target,phone,rate,cap));return statements;
 }
 async function statusFinance(env,no,oldStatus,newStatus,rec,who,now){
