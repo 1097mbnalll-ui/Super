@@ -4376,7 +4376,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
   // «سجّل رقمك» (المالك ٢٩ ديسمبر ٢٠٢٦): اختياري، من تعريف أول زيارة أو «حسابي». الرسائل والهدايا الخاصة من /me. إيقافه: store.memberOff = true
   var MEMBER = null, MEMSG = null; try { MEMBER = JSON.parse(localStorage.getItem("ohod-member") || "null"); } catch(e){}
   function memOn(){ return !!apiUrl() && !S.memberOff; }
-  function memNote(){ return tr("نستخدم رقمك عشان نحفظه لطلباتك ونرسل لك عروض وهدايا خاصة داخل الموقع والتطبيق. تقدر تحذفه متى ما تبغى.", "We use your number to pre-fill orders and send you special offers and gifts in the site and app. Remove it any time."); }
+  function memTitle(){ return tr("سجّل رقمك عشان توصلك أقوى عروضنا", "Add your number to get our best offers"); }
   function memField(id){ return '<input id="' + id + '" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" maxlength="16" placeholder="05XXXXXXXX" aria-label="' + tr("رقم الجوال", "Mobile number") + '" value="' + esc(form.phone || "") + '">'; }
   function memSave(raw, msg, done){
     var p = normPhone(raw); if (!p) { msg.textContent = tr("اكتب رقم جوال سعودي صحيح، مثل 05XXXXXXXX", "Enter a valid Saudi mobile, like 05XXXXXXXX"); msg.hidden = false; return; }
@@ -4389,10 +4389,10 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
   function memLoad(){ if (!MEMBER || MEMSG || !memOn()) return; MEMSG = []; fetchJSON(apiUrl() + "/me", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ dev: devId() }) }).then(function(j){ if (j && j.ok) { MEMSG = j.msgs || []; if (screen === "more" && MEMSG.length) render(); } }).catch(function(){ MEMSG = null; }); }
   function memBox(){
     if (!memOn()) return '';
-    if (!MEMBER) return '<div class="box mem"><b>' + tr("سجّل رقمك وتوصلك مزايا خاصة", "Add your number for special perks") + '</b><p class="hint">' + memNote() + '</p><form class="mem-f" id="memForm">' + memField("memIn") + '<button class="btn btn-teal" type="submit">' + tr("احفظ رقمي", "Save") + '</button></form><p class="pushmsg" id="memMsg" role="status" hidden></p></div>';
+    if (!MEMBER) return '<div class="box mem"><b>' + memTitle() + '</b><form class="mem-f" id="memForm">' + memField("memIn") + '<button class="btn btn-teal" type="submit">' + tr("احفظ رقمي", "Save") + '</button></form><p class="pushmsg" id="memMsg" role="status" hidden></p></div>';
     memLoad();
     return '<div class="box mem"><div class="mem-h"><span><b>' + tr("رقمك محفوظ", "Your number is saved") + '</b><span dir="ltr">' + esc(MEMBER.phone) + '</span></span><button type="button" class="btn btn-soft" data-memoff>' + tr("احذفه", "Remove") + '</button></div>' +
-      (MEMSG && MEMSG.length ? MEMSG.map(function(m){ return '<div class="mem-m"><b>' + esc(m.t) + '</b><p>' + esc(m.b) + '</p>' + (m.code ? '<div><span dir="ltr">' + esc(m.code) + '</span><em>' + tr("خصم ", "Save ") + rial(m.value) + (m.min > 0 ? tr(" على طلب ", " on orders from ") + rial(m.min) : "") + '</em><button type="button" class="btn btn-teal" data-memcode="' + esc(m.code) + '">' + tr("استخدمه", "Use it") + '</button></div>' : '') + '</div>'; }).join("") : '<p class="hint">' + tr("أي عرض أو هدية خاصة لك بتطلع هنا.", "Your special offers and gifts will show here.") + '</p>') + '</div>';
+      (MEMSG && MEMSG.length ? MEMSG.map(function(m){ return '<div class="mem-m"><b>' + esc(m.t) + '</b><p>' + esc(m.b) + '</p>' + (m.code ? '<div><span dir="ltr">' + esc(m.code) + '</span><em>' + tr("خصم ", "Save ") + rial(m.value) + (m.min > 0 ? tr(" على طلب ", " on orders from ") + rial(m.min) : "") + '</em><button type="button" class="btn btn-teal" data-memcode="' + esc(m.code) + '">' + tr("استخدمه", "Use it") + '</button></div>' : '') + '</div>'; }).join("") : '<p class="hint">' + tr("عروضك الخاصة تطلع هنا.", "Your offers show here.") + '</p>') + '</div>';
   }
   document.addEventListener("submit", function(e){ if (e.target.id !== "memForm") return; e.preventDefault(); memSave($("memIn").value, $("memMsg"), function(){ sToast(tr("انحفظ رقمك", "Number saved")); render(); }); });
   document.addEventListener("click", function(e){ if (!e.target.closest) return; var c = e.target.closest("[data-memcode]");
@@ -6258,10 +6258,9 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
       { i: ic("cart"), h: tr("اطلب في دقيقة", "Order in a minute"), p: tr("اختر أغراضك، وحدد بيتك على الخريطة، وأرسل. بدون تسجيل ولا كلمة سر.", "Pick your items, set your home on the map and send. No sign-up, no password.") },
       { i: ic("truck"), h: tr("ادفع عند الاستلام", "Pay on delivery"), p: tr("كاش أو شبكة لما يوصلك المندوب، وتتابعه على الخريطة لحظة بلحظة.", "Cash or card when the driver arrives, and you can follow the driver live on the map.") }
     ];
-    if (memOn() && !MEMBER) C.push({ i: ic("phone"), h: tr("سجّل رقمك وتوصلك مزايا خاصة", "Add your number for special perks"), p: memNote() + '<span class="mem-f">' + memField("introPhone") + '</span><span class="pushmsg" id="introMsg" role="status" hidden></span>' });
+    if (memOn() && !MEMBER) C.push({ i: ic("phone"), h: memTitle(), p: '<span class="mem-f">' + memField("introPhone") + '</span><span class="pushmsg" id="introMsg" role="status" hidden></span>' });
     var w = document.createElement("div");
     w.innerHTML = '<div class="sheet intro" id="introSheet" role="dialog" aria-modal="true" aria-label="' + tr("تعريف بالمتجر", "About the store") + '"><div class="intro-card" tabindex="-1">' +
-      '<button type="button" class="intro-skip" data-introclose>' + tr("تخطّي", "Skip") + '</button>' +
       '<div class="intro-track" id="introTrack">' + C.map(function(c, i){ return '<section class="intro-s" aria-label="' + num(i + 1) + tr(" من ", " of ") + num(C.length) + '"><div class="intro-ic">' + c.i + '</div><h2>' + c.h + '</h2><p>' + c.p + '</p></section>'; }).join("") + '</div>' +
       '<div class="intro-dots" aria-hidden="true">' + C.map(function(c, i){ return '<i' + (i ? '' : ' class="on"') + '></i>'; }).join("") + '</div>' +
       '<button type="button" class="btn btn-teal intro-next" id="introNext">' + tr("التالي", "Next") + '</button></div></div>';
@@ -6273,7 +6272,6 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
     var key = function(e){ if (e.key === "Escape") close(); };
     var busy = 0; tk.addEventListener("scroll", function(){ if (Date.now() > busy) requestAnimationFrame(function(){ dots(at()); }); }, { passive: true });
     nx.onclick = function(){ if (cur >= C.length - 1 && $("introPhone")) { memSave($("introPhone").value, $("introMsg"), function(){ close(); sToast(tr("انحفظ رقمك", "Number saved")); }); return; } if (cur >= C.length - 1) { close(); return; } var s2 = tk.children[cur + 1]; busy = Date.now() + 600; if (s2) s2.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "start" }); dots(cur + 1); };
-    el.querySelector("[data-introclose]").onclick = close;
     el.addEventListener("click", function(e){ if (e.target === el) close(); });
     document.addEventListener("keydown", key);
     setTimeout(function(){ var cd = el.querySelector(".intro-card"); if (cd) cd.focus({ preventScroll: true }); }, 50);
