@@ -57,7 +57,7 @@ const root=path.resolve(__dirname,'../..');
   const one=await context.newPage(),two=await context.newPage();await ownerLogin(one);await ownerLogin(two);
   assert.equal(await one.locator('#aPOS,#aPreparation').count(),0);
   await nav(one,'prods');await nav(two,'prods');const first=one.locator('#aProds [data-f=price]').first(),second=two.locator('#aProds [data-f=price]').first();await first.fill('11.25');await second.fill('12.25');await two.locator('#aSave').click();await two.waitForFunction(()=>document.querySelector('#aSave').disabled);
-  await one.locator('#aSave').click();await one.locator('#aStatus').filter({hasText:'جهاز ثاني'}).waitFor();assert.equal(await first.inputValue(),'11.25');assert.equal(await one.locator('#aSave').isEnabled(),true);
+  await one.locator('#aSave').click();await one.locator('#aStatus').filter({hasText:'جهاز آخر'}).waitFor();assert.equal(await first.inputValue(),'11.25');assert.equal(await one.locator('#aSave').isEnabled(),true);
   await second.fill('13.25');await two.locator('#aSave').click();await two.waitForFunction(()=>document.querySelector('#aSave').disabled);
   console.log('PASS stale second editor is rejected with its draft preserved; fresh saves update their baseline');
   // A missing catalogue route must not hide the whole admin or bypass save protection.
@@ -82,8 +82,8 @@ const root=path.resolve(__dirname,'../..');
   console.log('PASS legacy fallback cannot enable an unprotected save by removing its API URL');
   const latest=await (await fetch('http://127.0.0.1:'+port+'/admin/catalog',{method:'POST',headers:{Origin:'https://1097mbnalll-ui.github.io','content-type':'application/json'},body:JSON.stringify({pin:'2468'})})).json();assert.equal(latest.ok,true);publicCatalogueData=latest.data;
   catalogMode='legacy';const draftRecovery=await context.newPage();await ownerLogin(draftRecovery);await nav(draftRecovery,'prods');const pendingPrice=draftRecovery.locator('#aProds [data-f=price]').first();await pendingPrice.fill('17.25');assert.equal(await draftRecovery.locator('#aSave').isEnabled(),true);
-  catalogMode='modern';await draftRecovery.locator('#aSave').click();await draftRecovery.locator('#aStatus').filter({hasText:'انحفظ'}).waitFor();assert.equal(await pendingPrice.inputValue(),'17.25');assert.equal(saves.length,before+2);assert.ok(saves.at(-1).baseVersion);assert.equal(await draftRecovery.locator('#adminCompatibilityNotice').count(),0);
-  await legacy.locator('#checkAdminCompatibility').click();await legacy.locator('#aStatus').filter({hasText:'جهاز ثاني'}).waitFor();assert.equal(await legacyPrice.inputValue(),'9.75');assert.equal(saves.length,before+2);publicCatalogueData=undefined;
+  catalogMode='modern';await draftRecovery.locator('#aSave').click();await draftRecovery.locator('#aStatus').filter({hasText:'تم الحفظ'}).waitFor();assert.equal(await pendingPrice.inputValue(),'17.25');assert.equal(saves.length,before+2);assert.ok(saves.at(-1).baseVersion);assert.equal(await draftRecovery.locator('#adminCompatibilityNotice').count(),0);
+  await legacy.locator('#checkAdminCompatibility').click();await legacy.locator('#aStatus').filter({hasText:'جهاز آخر'}).waitFor();assert.equal(await legacyPrice.inputValue(),'9.75');assert.equal(saves.length,before+2);publicCatalogueData=undefined;
   console.log('PASS Save recovers protection and publishes an unchanged-baseline draft; newer remote edits never get overwritten');
   for(const [i,role] of ['manager','orders','preparer','cashier'].entries()){
    const loginPin='88000'+i;const result=await (await fetch('http://127.0.0.1:'+port+'/admin/staff-save',{method:'POST',headers:{Origin:'https://1097mbnalll-ui.github.io','content-type':'application/json'},body:JSON.stringify({pin:'2468',name:'اختبار '+role,role,loginPin})})).json();assert.equal(result.ok,true);
