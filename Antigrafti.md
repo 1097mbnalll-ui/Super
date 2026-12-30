@@ -1,15 +1,16 @@
-# Antigrafti — خطة وروابط الصور الحقيقية للمنتجات (`dairy` + `cheese` + `drinks` + `juice` + `snacks` + `pantry`)
+# Antigrafti — خطة وروابط الصور الحقيقية للمنتجات (`dairy` + `cheese` + `drinks` + `juice` + `snacks` + `pantry` + `sweets`)
 
 - **المستودع:** `1097mbnalll-ui/Super`
 - **الفرع:** `ag/dairy-50-images` (لم يُدمج في `main` أو `gh-pages` انتظاراً لأمر المالك «نزّله»)
 - **حالة الصور المولّدة السابقة:** **تم حذف جميع الـ 12 صورة المولّدة بالذكاء الاصطناعي بالكامل** واسترجاع `data.json` لنسخة `origin/main` الأصلية.
-- **إجمالي المنتجات الجاهزة بروابط صور حقيقية مطابقة بالباركود:** **1327 منتجاً** عبر أعلى الأقسام مبيعاً:
+- **إجمالي المنتجات الجاهزة بروابط صور حقيقية مطابقة بالباركود:** **1722 منتجاً** عبر أعلى الأقسام مبيعاً:
   - **قسم الألبان والبيض (`dairy`):** **160 منتجاً** (**59.7%** من أصل 268 منتجاً بلا صورة؛ المتبقي 108 أغلبها أصناف محلية أو باركودات داخلية).
   - **قسم الأجبان (`cheese`):** **79 منتجاً** (**67.5%** من أصل 117 منتجاً بلا صورة؛ المتبقي 38 تشمل أصنافاً محلية مثل الريع والعتش ومروج وكاكوفطيرة و5 أصناف بها تعارض بيانات موثّقة أدناه).
   - **قسم المشروبات والمياه (`drinks`):** **166 منتجاً** (**58.2%** من أصل 285 منتجاً بلا صورة؛ المتبقي 119 تشمل 22 صنفاً مصنّفاً بالخطأ داخل القسم من أدوات وحلويات وشاي جاف + تعارضي بيانات موثّقين أدناه + أصناف محلية/محدودة الفهرسة).
   - **قسم العصائر (`juice`):** **200 منتجاً** (**66.7%** من إجمالي 300 منتج بلا صورة، و**72.5%** من أصل 276 مشروباً فعلياً بعد استبعاد **24 صنفاً مصنّفاً بالخطأ** من جوارب وعناية شخصية وأدوات ومعلبات موثّقة أدناه).
   - **قسم المقرمشات والتسالي (`snacks`):** **233 منتجاً** (**64.5%** من أصل 361 منتجاً بلا صورة؛ المتبقي 128 أغلبها أصناف محلية/صغيرة وبلا فهرسة بالباركود، مع توثيق أصناف المجمدات والمخبوزات والحلويات المصنّفة داخل القسم وتعارض بيانات واحد أدناه).
   - **قسم المعلبات والمطبخ (`pantry`):** **489 منتجاً** (**61.0%** من أصل 802 منتجاً بلا صورة؛ المتبقي أغلبها أصناف محلية/تعبئة متجر أو باركودات غير مفهرسة وأصناف بها ملاحظات تدقيق موثّقة أدناه).
+  - **قسم الحلويات والشوكولاتة (`sweets`):** **395 منتجاً** (**48.2%** من أصل 819 منتجاً بلا صورة؛ المتبقي أغلبها أصناف محلية/أكياس وزن أو باركودات غير مفهرسة وأصناف بها ملاحظات تدقيق موثّقة أدناه).
 - **تاريخ التحديث:** 2026-12-30
 
 ---
@@ -38,8 +39,8 @@
 
 في هذه البيئة السحابية، الاتصال المباشر بالمواقع الخارجية محجوب عن الطرفية والمتصفح، بينما البحث بالباركود يعمل. لإكمال التنزيل والتدقيق البصري هنا مباشرة (أو من جهازك):
 
-- **الخيار أ (تشغيل من هنا مباشرة):** فعّل الوصول الخارجي (Turbo mode) أو أضف هذه النطاقات (80 نطاقاً) إلى `allowed_hosts` ثم أخبرني، وسأنزّل الصور الـ 1327 وأفحصها بصرياً وحدة بوحدة وأعالجها وأرفعها على الفرع:
-  `abyati-warehouse.valantica.com`, `alghoneim.com`, `aljouf.com`, `almmedia.almarai.com`, `api.grocerjy.com`, `app-api.storeseco.com`, `arkhasalasaar.com`, `assets.wuiltstore.com`, `baja.com.sa`, `bf1af2.akinoncloudcdn.com`, `biofood.sa`, `buyzo.co`, `c8n.tradeling.com`, `calories-mall.com`, `careem-catalog-media.media.careem.com`, `cdn.files.salla.network`, `cdn.mafrservices.com`, `cdn.moshtare.com`, `cdn.salla.sa`, `cdn.sheeel.com`, `cdn.suppy.app`, `cdn.taw9eel.com`, `cdn276-fc.wadialnahilgroup.com`, `cloudinary.images-iherb.com`, `cstore-egy.com`, `d1c124wpoew66.cloudfront.net`, `d2j6dbq0eux0bg.cloudfront.net`, `deemah.com`, `doos-cdn-v2.imgix.net`, `durkignexzcpg.cloudfront.net`, `ecombe.nahdionline.com`, `ed0f1e.cdn.akinoncloud.com`, `exportaj.com`, `f.bflcdn.com`, `f.nooncdn.com`, `fazco.co`, `feshfashfood.com`, `furdtk.com`, `homeutensils.com.sa`, `hungerstation.dhmedia.io`, `images.arla.com`, `images.matjrah.online`, `images.todoorstep.com`, `img.ananinja.com`, `img.fattuta.com`, `img.zid.store`, `maqadhe.com`, `market.ghithak.com.sa`, `market.hypermousa.com`, `masterpoint.tajer.es`, `mcprod.hyperone.com.eg`, `media.ansargallery.com`, `media.mapp.sa`, `media.zid.store`, `meem.market`, `mkhzin-produc.s3.ap-south-1.amazonaws.com`, `mubarkiah.fra1.cdn.digitaloceanspaces.com`, `mudha.net`, `nada.com.sa`, `pinoyhyper.com`, `sallatyoo.com`, `shofankom.com`, `shop.alamer-market.com`, `shop.jx.sa`, `shuyukhcoffee.com`, `starrymart.co.uk`, `storeseco.com`, `taha.bawasiq.com`, `tajerlink.com`, `wadifatma.com.sa`, `wave-grocery.s3.eu-central-1.amazonaws.com`, `waw.sa`, `www.alghoneim.com`, `www.jx.sa`, `www.mumzworld.com`, `www.nadec.com`, `www.sadafco.com`, `www.sweetstore-kw.com`, `www.thefreshmarketdubai.com`, `yassin-store.com`
+- **الخيار أ (تشغيل من هنا مباشرة):** فعّل الوصول الخارجي (Turbo mode) أو أضف هذه النطاقات (89 نطاقاً) إلى `allowed_hosts` ثم أخبرني، وسأنزّل الصور الـ 1722 وأفحصها بصرياً وحدة بوحدة وأعالجها وأرفعها على الفرع:
+  `abyati-warehouse.valantica.com`, `alghoneim.com`, `aljouf.com`, `almmedia.almarai.com`, `api.grocerjy.com`, `app-api.storeseco.com`, `arkhasalasaar.com`, `assets.wuiltstore.com`, `baja.com.sa`, `bf1af2.akinoncloudcdn.com`, `biofood.sa`, `buyzo.co`, `c8n.tradeling.com`, `calories-mall.com`, `careem-catalog-media.media.careem.com`, `cdn.files.salla.network`, `cdn.mafrservices.com`, `cdn.moshtare.com`, `cdn.salla.sa`, `cdn.sheeel.com`, `cdn.suppy.app`, `cdn.taw9eel.com`, `cdn276-fc.wadialnahilgroup.com`, `cloudinary.images-iherb.com`, `cstore-egy.com`, `d1c124wpoew66.cloudfront.net`, `d2j6dbq0eux0bg.cloudfront.net`, `deemah.com`, `doos-cdn-v2.imgix.net`, `durkignexzcpg.cloudfront.net`, `ecombe.nahdionline.com`, `ed0f1e.cdn.akinoncloud.com`, `exportaj.com`, `f.bflcdn.com`, `f.nooncdn.com`, `fazco.co`, `feshfashfood.com`, `files.grocerjy.com`, `floriamarket.com`, `furdtk.com`, `homeutensils.com.sa`, `hungerstation.dhmedia.io`, `images.arla.com`, `images.matjrah.online`, `images.todoorstep.com`, `img.ananinja.com`, `img.fattuta.com`, `img.zid.store`, `maqadhe.com`, `market.ghithak.com.sa`, `market.hypermousa.com`, `masterpoint.tajer.es`, `mcprod.hyperone.com.eg`, `media.ansargallery.com`, `media.mapp.sa`, `media.zid.store`, `meem.market`, `mkhzin-produc.s3.ap-south-1.amazonaws.com`, `mubarkiah.fra1.cdn.digitaloceanspaces.com`, `mudha.net`, `nada.com.sa`, `pinoyhyper.com`, `prod-spinneys-cdn-new.azureedge.net`, `sallatyoo.com`, `shofankom.com`, `shop.alamer-market.com`, `shop.jx.sa`, `shuyukhcoffee.com`, `starrymart.co.uk`, `storeseco.com`, `sweetartstore.com`, `taha.bawasiq.com`, `tajerlink.com`, `verde.care`, `wadifatma.com.sa`, `wave-grocery.s3.eu-central-1.amazonaws.com`, `waw.sa`, `www.alghoneim.com`, `www.hajatelbait.com`, `www.jx.sa`, `www.mumzworld.com`, `www.nadec.com`, `www.sadafco.com`, `www.sharjahcoop.ae`, `www.sweetstore-kw.com`, `www.thefreshmarketdubai.com`, `xbckakcpwkblubiuswvn.supabase.co`, `xzonemalta.com`, `yassin-store.com`
 - **الخيار ب (تشغيل فوري من جهازك عبر السكربت الجاهز):**
   ```bash
   git checkout ag/dairy-50-images
@@ -51,10 +52,11 @@
   #   tools/photos/raw_juice/review_sheet_*.png
   #   tools/photos/raw_snacks/review_sheet_*.png
   #   tools/photos/raw_pantry/review_sheet_*.png
+  #   tools/photos/raw_sweets/review_sheet_*.png
   python3 tools/photos/fetch_dairy_50.py --sources all --apply
   python3 tools/photos/cutouts.py data.json
   ```
-  (ويمكن تشغيل قسم واحد فقط عبر `--sources dairy` أو `--sources cheese` أو `--sources drinks` أو `--sources juice` أو `--sources snacks` أو `--sources pantry`).
+  (ويمكن تشغيل قسم واحد فقط عبر `--sources dairy` أو `--sources cheese` أو `--sources drinks` أو `--sources juice` أو `--sources snacks` أو `--sources pantry` أو `--sources sweets`).
 
 الملفات الجاهزة على الفرع:
 - `tools/photos/dairy_50_sources.json` — قائمة الـ **160 منتجاً** لقسم الألبان والبيض بروابطها الحقيقية الأساسية والبديلة.
@@ -63,7 +65,8 @@
 - `tools/photos/juice_sources.json` — قائمة الـ **200 منتجاً** لقسم العصائر بروابطها الحقيقية الأساسية والبديلة.
 - `tools/photos/snacks_sources.json` — قائمة الـ **233 منتجاً** لقسم المقرمشات والتسالي بروابطها الحقيقية الأساسية والبديلة.
 - `tools/photos/pantry_sources.json` — قائمة الـ **489 منتجاً** لقسم المعلبات والمطبخ بروابطها الحقيقية الأساسية والبديلة.
-- `tools/photos/fetch_dairy_50.py` — سكربت التنزيل (يدعم `--sources {dairy,cheese,drinks,juice,snacks,pantry,all}` والاستئناف التلقائي عبر الكاش) وفحص الجودة وتوليد لوحات المراجعة والمعالجة حسب `STANDARD.md`.
+- `tools/photos/sweets_sources.json` — قائمة الـ **395 منتجاً** لقسم الحلويات والشوكولاتة بروابطها الحقيقية الأساسية والبديلة.
+- `tools/photos/fetch_dairy_50.py` — سكربت التنزيل (يدعم `--sources {dairy,cheese,drinks,juice,snacks,pantry,sweets,all}` والاستئناف التلقائي عبر الكاش) وفحص الجودة وتوليد لوحات المراجعة والمعالجة حسب `STANDARD.md`.
 
 ---
 
@@ -1436,7 +1439,409 @@
 
 ---
 
-## 9) ملاحظات تدقيق بيانات ومنتجات استُبعدت حفاظاً على الدقة
+## 9) قائمة الـ 395 منتجاً الأعلى مبيعاً في قسم الحلويات والشوكولاتة (`sweets`)
+
+| # | المعرّف | الباركود | الاسم | الحجم | `rk` | عبوة بيضاء | رابط الصورة الحقيقية الأساسي |
+|---|---|---|---|---|---|---|---|
+| 1 | `x6281102740023` | `6281102740023` | كاكوفطيرة بالشوكولاتة | 70 جم | 205 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/57f0e3d3-a124-48cf-bcbb-884b35c010d7) |
+| 2 | `x6281100089056` | `6281100089056` | فطيرة بالشوكولاتة لوزين | حبة | 200 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68deb097e02071aa8759cdbf.png?width=1440&quality=75&webp=true) |
+| 3 | `x6281022134070` | `6281022134070` | الصافي يوبرو بروتين شوكولاتة | 250 مل | 73 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/37a2ea8c-b683-40fe-afc5-84724698202e-1000x1000-993OItk3GqGr67BH0VRrI02C5NEhIXWQGZN6xOrP.png) |
+| 4 | `x6221134031225` | `6221134031225` | جواهر جالكسي | 200 جم | 72 | لا | [رابط الصورة](https://cdn.salla.sa/ydoxvD/c75ea99b-0846-499d-9380-eda41a757fa6-1000x1000-S9DPlbfiTsdDNxuDl39lTm6tki2yPJ4EwGusjMne.jpg) |
+| 5 | `x6221134031249` | `6221134031249` | جالكسي جواهر | 650 جم | 72 | لا | [رابط الصورة](https://cdn.salla.sa/wpzly/tshuH96uNAsc12WnJO5uirVZjHCSlL5NiEyckiRj.png) |
+| 6 | `x6294001810490` | `6294001810490` | جالكسي كراميلا | 20 جم | 72 | لا | [رابط الصورة](https://cdn.salla.sa/wWpggR/a83f16a3-0ec2-478a-a72c-a65aa858bd82-1000x1000-G8ZQT9XASk3KOV6a7vjmAhu5we3sUOhVzH3BT5CS.jpg) |
+| 7 | `x5000159558914` | `5000159558914` | سنكرز جالكسي أكياس منيستر | 150 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/afd481fd-b221-4b8a-b3fe-e8568bd7a20e-1000x1000-O29216K6M2B7VbdjLI7l7aegGp3rPOltQzsDQdFv.jpg) |
+| 8 | `x5000159560979` | `5000159560979` | جالكسي مشكل أخضر أكياس | 500 جم | 65 | لا | [رابط الصورة](https://mkhzin-produc.s3.ap-south-1.amazonaws.com/image/1775601755927-32138.webp) |
+| 9 | `x5000159561068` | `5000159561068` | جالكسي مشكل أحمر | 500 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/wWpggR/75daa942-837e-4f34-89c4-b7b5ff523a7a-1000x877.77777777778-mfQPOmFbSNPJtCBCx4M0TPx3RTa3DjTdFJhy0tGb.png) |
+| 10 | `x5000159561204` | `5000159561204` | جالكسي مشكل أخضر | 400 جم | 65 | لا | [رابط الصورة](https://xbckakcpwkblubiuswvn.supabase.co/storage/v1/object/public/product-images/5000159561204.webp) |
+| 11 | `x5000159561266` | `5000159561266` | جالكسي شوكولاتة أكياس مشكل | 400 جم | 65 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/restaurants/nby445ycw28thrk7bpqrmtpo6nrs/1200wx1200h-00000-5000159561266-001-1-.jpg?w=1080&q=75) |
+| 12 | `x5900951000270` | `5900951000270` | جالكسي مينسترتس | 42 جم | 65 | لا | [رابط الصورة](https://images.todoorstep.com/product/100208466/Ar.jpg?t=1787574352) |
+| 13 | `x6221134002638` | `6221134002638` | جالكسي فلوتز | 45 جم | 65 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/a14764ab-f3e9-474f-8da3-1557e6f8802a?w=1080) |
+| 14 | `x6221134004922` | `6221134004922` | جالكسي سادة كبير بالحليب | 6 × 20 + 4 × 36 جم | 65 | لا | [رابط الصورة](https://mubarkiah.fra1.cdn.digitaloceanspaces.com/10304/1718720947904-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%B4%D9%88%D9%83%D9%88%D9%84%D8%A7%D8%AA%D8%A9-%D8%AD%D9%84%D9%8A%D8%A8-36-%D8%AC%D8%B1%D8%A7%D9%85.jpg) |
+| 15 | `x6221134004953` | `6221134004953` | جالكسي بندق | 36 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/wWpggR/a1a66f92-7921-41dc-b2aa-e8f467b60dc0-1000x1000-sESrSmdwCUfljO1BkHrn7fieeq3jtO8U6kjTHhJC.jpg) |
+| 16 | `x6221134013870` | `6221134013870` | جالكسي أكياس كراميل | 162 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/e0a6edd5-ba41-41b0-8272-0d76c23bc4a0-881.640625x1000-tPKCOrdCGeRNjdwxTJ16AKjeeMDtwVlofIrOlI6m.jpg) |
+| 17 | `x6221134014860` | `6221134014860` | جالكسي أكياس كراميل ميني | 154 جم | 65 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/531715cb-62f5-4dbc-bccd-e130c8c245a2?w=1080) |
+| 18 | `x6221134030327` | `6221134030327` | جالكسي مكسرات | 30 جم | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bbb9d5758be5c484ad05.jpg?width=1440&quality=75&webp=true) |
+| 19 | `x6221134031188` | `6221134031188` | جالكسي جواهر | 400 جم | 65 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/fef2743d-5b4e-44a2-8f64-4ccb1b79606d.webp) |
+| 20 | `x6221134031218` | `6221134031218` | جالكسي جواهر | 900 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/wpzly/dbZw67s2j9XVl4ke3rzWyz1sFmUW3LyHR1fLznte.jpg) |
+| 21 | `x6221134032963` | `6221134032963` | سنيكرز بالقهوة | 40 جم | 65 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/6e7e7518-c378-4d7a-80aa-bb445ea37d9c?w=1080) |
+| 22 | `x6281016192741` | `6281016192741` | تيشوب أبو ولد بكريمة الشوكولاتة | 30 جم | 65 | لا | [رابط الصورة](https://durkignexzcpg.cloudfront.net/media/products/1761_RURBbhf.png.webp) |
+| 23 | `x6281039720211` | `6281039720211` | السعودية باربكيو | 525 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/8kMv58KwyhLBoa193nkHwYSjNQUII5Ff2TeiLw8j.jpg) |
+| 24 | `x6281057220908` | `6281057220908` | نادك كابتن بودي شوكولاتة | حبة | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69a55dc6c7df185247cfc5a4.png?width=1440&quality=75&webp=true) |
+| 25 | `x6285835000171` | `6285835000171` | جالكسي قطعة بالفراولة | 36 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/BErKw/d3943ba7-4c60-410c-b5ae-60f140d8cb59-1000x1000-XNCtXnwbvsRHxanAcdrlLtOCCPr0klBuPnoxJv4L.png) |
+| 26 | `x6285835001109` | `6285835001109` | جالكسي كراميل | 18 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/products/rnH9Uk88x1oA7hXCUHENoaM4zSWbj2Z7UQ1k9OLP.png) |
+| 27 | `x6285835001215` | `6285835001215` | جالكسي شوكولاتة | 16 جم | 65 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/a63cc2d3-f62a-43a1-9181-bbc0761bbbd3.png) |
+| 28 | `x6285835001536` | `6285835001536` | جالكسي أكياس بندق | 162 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/fSdFm7FOUNqr8NxMcFkb7MTFQeLkGz4Xdl8G5MCL.jpg) |
+| 29 | `x6285835001611` | `6285835001611` | جالكسي فراولة كيس | 137.5 جم | 65 | لا | [رابط الصورة](https://images.todoorstep.com/product/162500112/Ar.jpg?t=1770289509) |
+| 30 | `x6294001800019` | `6294001800019` | جالكسي كريسبي | 16 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/wpzly/psUm1XcgHYKbI66XpZGSw4r7lYSZCeWkHmrDEVIZ.png) |
+| 31 | `x6294001800279` | `6294001800279` | جالكسي كريسبي | 36 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/TsCwPPzPDvQwyZk9CpR6qrpfJJsgtaV5e2DBti9X.jpg) |
+| 32 | `x6294001800828` | `6294001800828` | جالكسي سادة بالحليب صغير | 18 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/ehyPYvbw8gKtkLUX6J2pbSySZCVXnNTF7HrAdi0F.jpg) |
+| 33 | `x6294001821670` | `6294001821670` | جالكسي كراميل | حبة | 65 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69fa5d9249e38ea9aacd34b4.png?width=1440&quality=75&webp=true) |
+| 34 | `x6294001832591` | `6294001832591` | جالكسي سادة أكياس 13 قطعة | 162.5 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/I1yeuoeBepBIDCtltJ9aiW4QjO53Iamn1iWtYsp4.jpg) |
+| 35 | `x6294003583071` | `6294003583071` | كيت كات التوت | 19 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/g34q9hvv6CMlkD695JvaPweBKjBkS7zEHBkTTOzw.jpg) |
+| 36 | `x6294017128725` | `6294017128725` | نستله توله شوكولاتة 2 أصبع | 31 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/60d05925-895f-45e5-9af8-0e1ab804d614-1000x1000-aplxqJggjOcWp6TWI82sJJNz2UIwwaxuvEo4wwU1.jpg) |
+| 37 | `x80177616` | `80177616` | كندر أبو ولد شوكولاتة | 100 جم | 65 | لا | [رابط الصورة](https://cdn.salla.sa/OZbXg/dea9e47c-f46c-4015-85f4-37d67910abe6-1000x1000-19jMTgWTlEGZBZdjwn8LKBCa6wr6hemY9JqeVkZT.png) |
+| 38 | `x8445290568069` | `8445290568069` | كيت كات أبيض كبير اربع أصابع | 41.5 جم | 65 | نعم | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/0ffb858b-9a24-4eb6-b55d-c42f211d89a8) |
+| 39 | `x8445291523906` | `8445291523906` | كيت كات شريط 2 أصبع | 6 × 20.7 جم × 20 | 65 | لا | [رابط الصورة](https://cdn.salla.sa/EZGPrG/17ef2ad1-a302-4563-b488-36fca1734d6e-1000x1000-1b43SrJYVcbCLPg9zxrv19YWQl261phHIClw5j70.jpg) |
+| 40 | `x8445291524620` | `8445291524620` | كيت كات قصدير 18 × 20 جم | ربطة | 65 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/9979f546-22f8-429d-b205-eee2b7f2a9bb-1000x1000-6sBWhi6uIcpSnw19ys4ENn1lPvCaoVzYNMcPNbVX.png) |
+| 41 | `x6281183000023` | `6281183000023` | سفن دايز شوكولاتة لوزين | 55 جم | 61 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/DDT6ItBrpaCwTmdQyfoI5U7cjdfXCkehnkWY5reK.jpg) |
+| 42 | `x6285602014158` | `6285602014158` | ديمة كرميل مملح | 700 جم | 52 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689e00cb8fefcf4041dd26a4.png) |
+| 43 | `x4008400404127` | `4008400404127` | نوتيلا كبير | 750 جم | 47 | لا | [رابط الصورة](https://cdn.salla.sa/EZGPrG/95b5dcb6-4d9d-4b64-9a07-18d1fff2fbd8-1000x687-Y8KACoNzdOv4nwWV5Eg2oZmLeFEnEhuk0Bcb9dps.jpg) |
+| 44 | `x6281100357780` | `6281100357780` | شوكولاتة بالحليب والبندق والقشطة سوربريز | علبة | 47 | لا | [رابط الصورة](https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,onerror=redirect,format=auto,width=800/wpzly/Xm6QQ52YZaLcaCI5quwpAIBOER7f1nLUZqSi0SCB.png) |
+| 45 | `x753854500065` | `753854500065` | هيرشي كوكي شوكولاتة | 40 جم | 47 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/404067d2-880b-471c-bc35-a7461d9705cb-1000x1000-0CAUKdEymm6RQ5Ala0D4hY2gXWhLNVKd9YkNK4T5.jpg) |
+| 46 | `x4100290056162` | `4100290056162` | بوك بروتين بودنق كراميل مملح | 200 جم | 45 | لا | [رابط الصورة](https://bf1af2.akinoncloudcdn.com/products/2025/04/04/358163/51478c7a-e92d-4cea-b402-c8fb0ea48313_size1920x1920.jpg) |
+| 47 | `x6281022112115` | `6281022112115` | الصافي دانيت كراميل | 75 جم | 45 | لا | [رابط الصورة](https://cdn.salla.sa/xPdma/sd2HJZyRKK21nt0jqAXmMKXiw5Dp232wO7Ya5gFH.jpg) |
+| 48 | `x6281100303947` | `6281100303947` | بورقا حلاوة مصاص سكيري شيري | حبة | 45 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/DUItWjtbcHNwYbAP1eAw7pKffyQITi7nG0vQkjAU.png) |
+| 49 | `x6285602013519` | `6285602013519` | ديمة حلاوة توفي بالحليب كيس 700 جم | كيس | 45 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/d1da7dcd-a97c-474e-a057-971e7da7716c) |
+| 50 | `x6285602013533` | `6285602013533` | ديمة حلاوة فروتي كيس 700 جم | كيس | 45 | لا | [رابط الصورة](https://media.zid.store/dd19dc15-199c-40fb-b4d9-4fd65aa99c1d/95759374-8d31-41e9-9d2b-cb061516e5ec.jpeg) |
+| 51 | `x6285602013953` | `6285602013953` | ديمة حلوى جوسي فراولة | 32 جم | 45 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/darkstores/nv-global-catalog/sa/90ec5313-9553-49b1-879f-9994ca2f127f.png) |
+| 52 | `x6285602013984` | `6285602013984` | ديمة حلوى أصابع جوسي كولا | 32 جم | 45 | لا | [رابط الصورة](https://cdn.salla.sa/dPNRyP/eopBSEKYEhbv5M9qe1BfMeVOmfa4G7b8xeLVlEFj.png) |
+| 53 | `x6285602014356` | `6285602014356` | ديمة حلوى مصاص | 500 جم | 45 | لا | [رابط الصورة](https://cdn.salla.sa/wpzly/8e7b8aae-d7c8-4542-b3f1-0c725b08a43f-750x1000-ooLnlmPgnvb7MTWrzx7O0DoCPIqp2mqWjlRBIZG4.webp) |
+| 54 | `x6285602014363` | `6285602014363` | ديمة حلوى مصاص | 250 جم | 45 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/ab0f6b91-0879-48ca-8f0d-8270356007fd-1000x1000-NVgG89jK8SO6lGqUcfarF4SwXKMba1i8024zD9C8.jpg) |
+| 55 | `x6285602014370` | `6285602014370` | ديمة حلوىمصاص كرز | 250 جم | 45 | لا | [رابط الصورة](https://cdn.salla.sa/EZGPrG/b8e3b074-718e-4839-9fab-bb73c8a65295-750x1000-PV059LM9hxozxyLlEQw88QWqdHGlIOyCBXvCvdxh.jpg) |
+| 56 | `x6285602014387` | `6285602014387` | ديمة حلوى مصاص كولا | 250 جم | 45 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/fbac3677-25a9-4e94-8a3d-0d3d58278632-750x1000-sSJhEgZY2ZTYwdcouOY9YyF7tMYgtv7nyBiIFNiO.jpg) |
+| 57 | `x6285602014394` | `6285602014394` | ديمة مصاص جوي مشكل أكياس | حبة | 45 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/1aca07bb-f3f2-4dde-a458-acbc5f710fdd) |
+| 58 | `x776992331087` | `776992331087` | ديمة حلاوة فوتي كرز | حبة | 45 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/2fedabe7-ca20-4060-99e0-0381874c3934?w=1080) |
+| 59 | `x5290036002399` | `5290036002399` | داري حلوم كريستيز قليل الدسم | 225 جم | 41 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ad4bff630fa8afde4575cf9.png?width=1440&quality=75&webp=true) |
+| 60 | `x34000109227` | `34000109227` | ريسيس زبدة الفول السوداني شوكولاتة | 47 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/c706399a-fc7e-41cd-b340-e4026e819792-1000x1000-4X5gnIR3uNURE3hbHyHBW7P1qXMfh8KJdCfcuKDl.jpg) |
+| 61 | `x34000939572` | `34000939572` | ريسيس | 42 جم · 2 حبة | 40 | لا | [رابط الصورة](https://wave-grocery.s3.eu-central-1.amazonaws.com/thanopoulos/products/34000939572_1_1_4EE0CAA908BCC49730150EC72EC9EC25.jpg) |
+| 62 | `x40000005179` | `40000005179` | إم آند إمز شوكولاتة بني | 45 جم | 40 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/70f44252-576c-471c-a722-053ee6fa7fe4?w=1080) |
+| 63 | `x4008400409627` | `4008400409627` | نوتيلا كبير | 850 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689dffbb8fefcf4041dc5926.png?width=1440&quality=75&webp=true) |
+| 64 | `x40111490` | `40111490` | إم آند إمز بني أسود | 45 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/EZGPrG/03f19377-deeb-462a-a1d3-01642152ba0e-1000x1000-mnb6aTdoszByAjcuuKswApp7yE5pge71ZgBkRK0T.jpg) |
+| 65 | `x4051806` | `4051806` | إم آند إمز علبة | حبة | 40 | لا | [رابط الصورة](https://images.todoorstep.com/product/1597615/Ar.jpg?t=1789223675) |
+| 66 | `x4100290056124` | `4100290056124` | ارلا بروتين بودنق شوكولاتة | 200 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/d63bbb90-7bf4-48e7-b7d8-59af97d6098e-1000x982-xM9aL9n4PmSaplXlCuXvKfBFwWoEn5NpY87vfphC.webp) |
+| 67 | `x4823077636875` | `4823077636875` | روشن بار شوكولاتة بالحليب محشو كراميل | 30 جم | 40 | لا | [رابط الصورة](https://cstore-egy.com/media/catalog/product/cache/3cd832d008bbaa82d4cd47fd54a6136a/p/r/product_image_4823077636875.jpeg) |
+| 68 | `x5000159454346` | `5000159454346` | إم آند إمز | 150 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/DeVTxyExovxhknY9qbDMkGSoENgZ1JxKiQ16juMA.jpg) |
+| 69 | `x5000159459228` | `5000159459228` | تويكس أصبعين كبير | 50 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/wpzly/9d9e1ad8-6d31-454d-bc9d-be0d11492807-1000x1000-0LRF3V8iFyh0B6lIkygXhkUPNZbberxhYdJ333NV.webp) |
+| 70 | `x5000159558280` | `5000159558280` | باونتي كبير | 57 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/EZGPrG/20ac2d8b-e5e3-4c52-b7d1-729a5ceeca2f-1000x1000-JklLdrWYF9hMSjCrU2EkxQ7mHQoXR7ZCbGGbtYjg.jpg) |
+| 71 | `x5000159559409` | `5000159559409` | تويكس كيس | 162 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/85b48c19-3b0f-4d83-858f-fbed383105d1-1000x1000-HKKm8rc8mi9ZhtXGdyybSBbWCPSPlT5rY5kC0SBG.jpg) |
+| 72 | `x5000159561662` | `5000159561662` | إم آند إمز أزرق صغير | 36 جم | 40 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/7d7162fc-c39c-4e61-bec1-3bb28a618ce6_AR2.jpg) |
+| 73 | `x5000159571401` | `5000159571401` | مالتيزر وسط كيس | 12 × 93 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/EZGPrG/3d1c0a9d-5511-40d1-9368-34f827e9fc8c-1000x1000-deog8xAA0oj0M9xtidQFxnwJMGbeDmChPCNpRbqN.jpg) |
+| 74 | `x5010775204072` | `5010775204072` | شوكولاتة كوره شبك الأصلي | 72 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/ff1a955d-1143-4499-b483-0ab7bab14793-1000x1000-PWS1XUe6o0B92QLiw4gMSB3Uk4LqlylanHGkX0vD.jpg) |
+| 75 | `x5053990161966` | `5053990161966` | برينجلز باربكيو مشوي | 165 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/iZMrKgX9LnHuftNAwtuqWECXijGXsyn0EHLMxBRN.png) |
+| 76 | `x5060222510010` | `5060222510010` | شوكو بيس | حبة | 40 | لا | [رابط الصورة](https://cdn.salla.sa/dPNRyP/GK7iKuoQvVtbkBQI8rpEvsgFOH1eBtZuhkm1Xdja.png) |
+| 77 | `x5413548280189` | `5413548280189` | كندر شوكو بونز أكياس | 125 جم | 40 | لا | [رابط الصورة](https://bf1af2.akinoncloudcdn.com/products/2026/02/23/95727/e26d28aa-3ea6-44a9-89b9-3783fbda9e19_size1920x1920.jpg) |
+| 78 | `x57038995` | `57038995` | ميلكا شوكو مدور | 30 جم | 40 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/4180040e-3a1f-4067-b94c-c0458db55f70?w=1080) |
+| 79 | `x5900951311321` | `5900951311321` | مارس كبير 12 × 24 × 51 جم | حبة | 40 | لا | [رابط الصورة](https://www.hajatelbait.com/public/uploads/media/nYGH810B63lkFb2WYkC6PPN3ok20Zlk9KQfKb0a4.webp) |
+| 80 | `x607297169795` | `607297169795` | فيزيلس أصابع الشوكولاتة | 30 جم | 40 | لا | [رابط الصورة](https://mudha.net/wp-content/uploads/2024/08/607297169795-1.webp) |
+| 81 | `x6214581101016` | `6214581101016` | رولانا شوكولاتة بيضاء | 40 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/LfZasthrmU241TAq3hVfbuWsbFmgq3eGzOo0HEk1.jpg) |
+| 82 | `x6221134030716` | `6221134030716` | تويكس | 23 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/products/JgcRRU6SpdfZL7tP7trlPocx2sXmWzpBt7dmJUOs.png) |
+| 83 | `x6221134032536` | `6221134032536` | سنكرز إكستريم | 40 جم | 40 | لا | [رابط الصورة](https://images.todoorstep.com/product/169200163/Ar.jpg?t=1789646487) |
+| 84 | `x6222024100199` | `6222024100199` | شوكولاتة ديلوكس شوكو | 28 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6866ae4ad35f4cb21211df4c.png) |
+| 85 | `x6222024104982` | `6222024104982` | مكتيفز ثنز شوكولاتة بالحليب | 42 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/wpzly/a526752f-7819-4d27-a46f-506b92388c93-1000x1000-nqi5kyTzPePWTPgbUbXiAXxAohMBW0EVMkeQuw2Z.webp) |
+| 86 | `x6223011811203` | `6223011811203` | لينو بروتين بار سمورز شوفان | 70 جم | 40 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/sa_creations/6223011811203_1.png) |
+| 87 | `x6253802491154` | `6253802491154` | شوكولاتة الفيدو علبة | 500 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/lvqEA/ec14cb42-7b8f-4203-87db-7bdeddfe8802-1000x1000-CAichfWpulz6BkJcg3mnxRUrVMIG2HDifeBJbmDw.jpg) |
+| 88 | `x6281007041584` | `6281007041584` | كورسان سفن دايز جامبو شوكولاتة لوزين | حبة | 40 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/2eb8ade3-8278-4ee3-b0da-4a6af1281409) |
+| 89 | `x6281007048248` | `6281007048248` | مفن الشوكولاتة لوزين | 60 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ac14ba80f54ba4e691d184d.png?width=1440&quality=75&webp=true) |
+| 90 | `x6281007060196` | `6281007060196` | لوزين براوني الشوكولاتة | 50 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/685d13d7e85118e9e57f4873.png?width=1440&quality=75&webp=true) |
+| 91 | `x6281007063494` | `6281007063494` | لوزين سندوتش شوكولاتة | 105 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/39481477-46e1-4cf9-895d-07cafee26446-842.2131147541x1000-pBSIACp88HheG3dwsuvD5LfJVs0MqPohT00HYwPN.jpg) |
+| 92 | `x6281022112856` | `6281022112856` | دانيت شوكولاتة نجوم | 75 جم + 7 جم زينة | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bbacd5758be5c484a588.jpg?width=1440&quality=75&webp=true) |
+| 93 | `x6281100174547` | `6281100174547` | فوشية كروسان شوكولاتة جامبو | 90 جم | 40 | لا | [رابط الصورة](https://f.nooncdn.com/p/pzsku/ZA98244D8071A00D88242Z/45/_/1785395681/2617971d-2dea-4ddb-9e56-6b6dcca728e8.jpg?width=940) |
+| 94 | `x6281100177487` | `6281100177487` | فوشيه سويس رول شوكولاتة | 60 جم | 40 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/dae8efd6-a6fe-44cd-97c0-54704c97f8b1) |
+| 95 | `x6281100177494` | `6281100177494` | فوشية سويس رول دبل شوكولاتة | 60 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/46e0d602-85f4-4775-9d67-e84739f99ac4-1000x1000-jZO9pgjh8yuoM9dj76CstFGbM9eAXCaLzFL40ltt.jpg) |
+| 96 | `x6281100309055` | `6281100309055` | بورقات مصاص مو +فراوله وشوكولاتة كيس أزرق | 16 حبة | 40 | لا | [رابط الصورة](https://cdn.salla.sa/BErKw/58b00a48-a512-4b3c-8ffc-3ddce9ffdcab-1000x1000-WZ6fb9TDHBR8WbFwDhBcvepRxdzO3R2gqri1RWuh.jpg) |
+| 97 | `x6281100355441` | `6281100355441` | جوديفا بار كنافة | 35 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/c6544032-1e02-4151-b767-80881afcf5d7-1000x570.34795763994-cjOmckNEaTWNELkc6hGfradxI3YpbhN1l0uMTkJ2.png) |
+| 98 | `x6281100356073` | `6281100356073` | البيلا نوجا | 16 جم | 40 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/8e5e71da-1500-4af0-a6ee-bac215546c30.webp) |
+| 99 | `x6281100356554` | `6281100356554` | جوديفا بيور دارك | 90 جم | 40 | لا | [رابط الصورة](https://images.todoorstep.com/product/100178109/Ar.jpg?t=1787574059) |
+| 100 | `x6281100356769` | `6281100356769` | جوديفابار كراميل | 35 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/a0d89dc9-9356-4204-b5c6-5df6c96817c6-1000x1000-OVaqSJ1gNcn06Mvl3PNCH9wgowliDQjRRf1xZCXj.png) |
+| 101 | `x6281100357056` | `6281100357056` | ميرو بالفول السوداني | 16 جم | 40 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/c13f55c7-6177-40db-8b2f-9032e4bc7324.jpg) |
+| 102 | `x6281100357179` | `6281100357179` | جوديفا شوكولاتة ملح البحر | 32 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/c635c3c6-64a9-423f-ab96-4993e0d563cd-1000x1000-VyzlunrPCDmXfeAysoLzRWKbiHTptNNQI1KHjw90.jpg) |
+| 103 | `x6281100357322` | `6281100357322` | ريكو رول شوكولاتة | 16 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/onBjjB/sj7lghNaOg2UU5C889TSrPR6CtFXGyb5Uwty8MRZ.jpg) |
+| 104 | `x6281100720317` | `6281100720317` | رنا ميرو | 16 جم | 40 | لا | [رابط الصورة](https://durkignexzcpg.cloudfront.net/media/products/2299_tlt7aQK.png.webp) |
+| 105 | `x6281101431427` | `6281101431427` | قرمشني ولا تقروشني شوكولاتة | 300 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/9c09b56d-d4bd-4e3c-a1b8-e0a892496d07-1000x1000-ljFjLRjcZ4li0cMS6Gt4eUTltnw72zVwQrozv3wS.png) |
+| 106 | `x6281102689445` | `6281102689445` | تصبيره كروسان شوكولاتة هرفي 4+1 | علبة | 40 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/ff0ea50c-08a6-461e-b343-fe38993d6a63_7.jpg) |
+| 107 | `x6281102741181` | `6281102741181` | كرسان جامبو برونتو شوكولاتة والبندق | 110 جم | 40 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/3483b7db-d672-43f6-a292-f43525a534e4) |
+| 108 | `x6281102742010` | `6281102742010` | برونتو كروسان شوكولاتة 3+2 | ربطة | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/efb465c4-7832-4ef9-8d48-4cf7570b4206-1000x1000-c6KvXov9q7aEmYFWJ2ZnnLqJpGTtJndUtwXZqFY9.jpg) |
+| 109 | `x6281105472327` | `6281105472327` | أولكر شوكولاتة سبرايز | 21 جم | 40 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/3a29f4e9-11d0-49ab-af57-2071ce78e908/9bb3ecbf-5aa1-4f0b-b6c6-91d321647d09.jpg) |
+| 110 | `x6281183000108` | `6281183000108` | سفن دايز حشوتين فانيليا وشوكولاتة لوزين | حبة | 40 | لا | [رابط الصورة](https://almmedia.almarai.com/Gallery/87930-7D-CROISSANT-MIDI-DBL-VAN&CHOC-55G520202582028AM.jpg) |
+| 111 | `x6281183001648` | `6281183001648` | سفن دايز ميني رول شوكولاتة | حبة | 40 | لا | [رابط الصورة](https://cdn.salla.sa/wpzly/muGl33kHpAMXXFIKWxFNVtgL66gMeZ6oRD1Bet22.jpg) |
+| 112 | `x6285009003571` | `6285009003571` | فونتي بان كيك شوكولاتة بالبندق | 37 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/QdBRRa/zQUbn4zvH3w5opDeafDoCkQauM290zPos0xxK2RE.png) |
+| 113 | `x6285602013410` | `6285602013410` | ديمة حلاوا مصاص فن بحشوة العلك | حبة | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/e96c82e3-29de-495e-af6f-92902a1d44ed-992.82296650718x1000-2nuMq1aAqbHgaT8LRPlbi3NaXVFIye4y2ad7UmmN.jpg) |
+| 114 | `x6285602014400` | `6285602014400` | ديمة مصاص بحشوة العلك أكياس 250 جم | كيس | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/0e2e566d-93f0-4e56-8a5e-ce29876f1c7a-954.6875x1000-PXfb82OZ7NfKcW3iyW7qSRw2ntw4nAjiVE2BDzCJ.jpg) |
+| 115 | `x6287005012243` | `6287005012243` | يالوفا صوص شوكولاتة | 300 جم | 40 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/a307cd71-10f6-4591-958a-3f59d8304ec4) |
+| 116 | `x6287006941948` | `6287006941948` | كتكو بلس كينوا باربيكسو بالعسل | 135 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/QdBRRa/opzYnXHLTi4of1C4RebNhKtS14IBL9ub47fImZA4.webp) |
+| 117 | `x6287034800200` | `6287034800200` | ريجالو شوكولاتة تقديم مربع | 312 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/lGmPwB/efce8991-4a17-40a1-86a2-d09f8678207f-1000x1000-x1HMnqI1CGzQC1kWIqwBFb0fteC59PFj66dAZz3X.jpg) |
+| 118 | `x6291003075414` | `6291003075414` | شوكولاتة بيكاديلي | 75 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/dPNRyP/ae9f718c-9c4e-4ab1-8cd7-5384fb87b300-1000x945.3125-EUWK7niRDfsFvbDc7gL7R9pED0tALV7bYlGqnwaD.png) |
+| 119 | `x6291003081965` | `6291003081965` | فيوري شوكولاتة | 28 جم | 40 | لا | [رابط الصورة](https://mudha.net/wp-content/uploads/2024/08/6291003081965-600x600.jpg) |
+| 120 | `x6291105692137` | `6291105692137` | بيتي كروكر شوكولاتة ناعمة بالحليب | 510 جم | 40 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/de5a0ddb-b7db-47b7-a6d8-89a9a7c1598f?w=1080) |
+| 121 | `x6291109790167` | `6291109790167` | مارشميلو فليك | 36 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/e6267f91-b8e2-4627-886d-f839dc619c63-1000x1000-G2BSkOYG9dFyl38E0F58dewPGVEFjiSXXGvisVTX.png) |
+| 122 | `x6291109790174` | `6291109790174` | فليك توبست مكس | 24 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/9bbf49f9-e25c-40a7-bdf1-2d337d63ff20-885.12241054614x1000-fWUCJ3xW00VBr3mE3db5blhdSrCt2LTpH4QLw8hK.png) |
+| 123 | `x6291109790495` | `6291109790495` | مارشميلو فليك توست مكس | 150 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/a970bbe8-91eb-4442-9efb-b13728e8b915-1000x1000-fQmSLmljowZzxennt1dChgVocTQQWpeYjMfc0VdQ.png) |
+| 124 | `x6291109790594` | `6291109790594` | مارشميلو فليك أحمر صغير كنز | 36 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/625f4e9f-e4ad-4105-aef6-e8e7589bb4e6-500x500-MQoLmjvPZspGD1BjurskM706PXfprRJSRskO3Vnz.jpg) |
+| 125 | `x6934290105296` | `6934290105296` | ريجالو شوكولاتة مربع كبير ذهبي | 225 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/XGBGy/cf953fd2-1a9b-4fbd-a6c6-c2b5ba393329-1000x1000-Fhm3k3qUDp8uBaM3yQRDbGr703VAnFPOMOxDtGPA.png) |
+| 126 | `x6942836715540` | `6942836715540` | هيرشي سي ان سي تشوك سناك صغير سادة | 12.7 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/BrBYGy/fd5b7ec6-a871-4eb1-980a-0640754802c6-1000x1000-KwQ8dWQVrf60O8veoAagXkbJKfc1OgjjMQj8Ok3p.jpg) |
+| 127 | `x725765710932` | `725765710932` | فيردي بار شوكولاتة بندق | 80 جم | 40 | لا | [رابط الصورة](https://media.zid.store/cdn-cgi/image/w=1000,q=85,f=webp/https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/a6f72995-62cf-46c0-a080-fcaa02478967.webp) |
+| 128 | `x725765710970` | `725765710970` | فيردي بار شوكولاتة كيتو | 90 جم | 40 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/sa_creations/725765710970_1.png) |
+| 129 | `x725765711311` | `725765711311` | فيردي بروتين بار قرفه | 50 جم | 40 | لا | [رابط الصورة](https://biofood.sa/cdn/shop/files/2000_4ffb962c-1496-4dcf-86ca-f4423925e7de.jpg?v=1789383585&width=1000) |
+| 130 | `x725765711342` | `725765711342` | فيردي كيتو بار توت | 50 جم | 40 | لا | [رابط الصورة](https://media.zid.store/cdn-cgi/image/w=1000,q=85,f=webp/https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/2e13d910-4ebe-4173-910a-64c1488a7d0c.webp) |
+| 131 | `x725765711366` | `725765711366` | فيردي كيتز بار جوز الهند | 50 جم | 40 | لا | [رابط الصورة](https://media.zid.store/cdn-cgi/image/w=1000,q=85,f=webp/https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/e24aed60-5aeb-4f31-87b1-0c1b08d3a211.webp) |
+| 132 | `x7622201719852` | `7622201719852` | شوكولاتة فليك صغير | 15 جم | 40 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/6de53a08-d07b-4ea2-b80e-5342d9b0ef87?w=1080) |
+| 133 | `x7622201722654` | `7622201722654` | ساريتا شوكولاتة | 200 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68b05ab499b6c1e5afd69dbe.png) |
+| 134 | `x7622202209550` | `7622202209550` | ميلكا ألواح بوبلي ميلك | 90 جم | 40 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/f5403e8f-d947-4bd2-b240-02fa11c6f8d1?w=1080) |
+| 135 | `x7622202209598` | `7622202209598` | ميلكا ألواح بالبندق والحليب | 90 جم | 40 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/220564b3-ef29-4ea9-ab81-8d2aa4d3dc11?w=1080) |
+| 136 | `x7622202211102` | `7622202211102` | ميلكا ألواح ميلك ألباين | 98 جم | 40 | لا | [رابط الصورة](https://careem-catalog-media.media.careem.com/catalogs/63c372bb1c9ced2b1f1d1453e7807e38.png) |
+| 137 | `x7622202277993` | `7622202277993` | كادبوري شوكولاتة بالمكسرات | 95 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bd73d5758be5c4852bfc.jpg?width=1440&quality=75&webp=true) |
+| 138 | `x7622202278044` | `7622202278044` | كادبوري شوكولاتة بالبندق | 85 جم | 40 | لا | [رابط الصورة](https://bf1af2.akinoncloudcdn.com/products/2025/06/04/377958/147c2dd8-e551-47de-91d2-8a374a370c86_size1920x1920.jpg) |
+| 139 | `x7622202292569` | `7622202292569` | بارني شوكولاتة | 30 جم | 40 | لا | [رابط الصورة](https://pinoyhyper.com/cdn/shop/files/71_6cc4b1bf-6e53-4c5e-86fe-1de662aad5e0.png?v=1770583670&width=1406) |
+| 140 | `x7622202296550` | `7622202296550` | فليك كيس | 145 جم | 40 | لا | [رابط الصورة](https://bf1af2.akinoncloudcdn.com/products/2025/06/04/377959/f153dc5f-bd57-4dc3-bec7-8c5423104322_size1920x1920.jpg) |
+| 141 | `x7622202312977` | `7622202312977` | شوكولاتة ميلكا بارفراوله | 90 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/QdBRRa/iTYs2l79jjUEhv2XY2vOqM5kXaYAkvD48b6p5Yhk.webp) |
+| 142 | `x7622202313042` | `7622202313042` | شوكولاتة ميلكا بار كراميل | 95 جم | 40 | لا | [رابط الصورة](https://careem-catalog-media.media.careem.com/catalogs/5bde1f9a0c8900e0e201545b6aa1142b.png) |
+| 143 | `x7622202313127` | `7622202313127` | ميلكا ألواح شيبس أهوي | 90 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69832cc4106638f66ea26b82.png?width=1440&quality=75&webp=true) |
+| 144 | `x7622202322013` | `7622202322013` | بارني بالشوكولاتة 20 جم سنابل المتحده | حبة | 40 | لا | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/7/6/7622202322013_1.jpg) |
+| 145 | `x7622300829384` | `7622300829384` | شوكولاتة ديري ميلك كراميل | 40 جم | 40 | لا | [رابط الصورة](https://bf1af2.akinoncloudcdn.com/products/2024/12/26/97717/200b26c4-de8d-487f-af63-51370d5a65a3_size1920x1920.jpg) |
+| 146 | `x7896423414783` | `7896423414783` | سنكرز شوكولاتة بالحليب كراميل | 42 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/950db7fe-bcf1-4071-9f34-0bff584195fa-1000x1000-2oAo0SeM53WTpBzDW96FNToWJxyiQ29UdvJAQt2e.jpg) |
+| 147 | `x7896423439229` | `7896423439229` | سنكرس شوكولاتة غامقه | 40 جم | 40 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/sa_creations/7896423438130_1.png) |
+| 148 | `x796648173151` | `796648173151` | نوفا علك قرفة | حبة | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a0c2cfc3a583b092339b42f.png) |
+| 149 | `x796648174158` | `796648174158` | نوفا علك فراولة | حبة | 40 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/HBeB8yKXZeQBfUrseq5vbaJ3I4tvlobqZ54rWv2D.jpg) |
+| 150 | `x796648175155` | `796648175155` | نوفا علك تفاح بدون سكر | حبة | 40 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/kq2mFG7c8Wm9zAiADz7Q6LuyJlVSey9dHgDbolmL.jpg) |
+| 151 | `x796648177159` | `796648177159` | نوفا علك بطيخ خالي من السكر | حبة | 40 | لا | [رابط الصورة](https://app-api.storeseco.com/storage/products/796648177159.png) |
+| 152 | `x796648220169` | `796648220169` | نوفا علك بالستر حار | حبة | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689dfdda8fefcf4041daeddd.png?width=1440&quality=75&webp=true) |
+| 153 | `x796648220176` | `796648220176` | نوفا علك بالستر بارد | حبة | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689dfcd58fefcf4041da1ee7.png?width=1440&quality=75&webp=true) |
+| 154 | `x796648220183` | `796648220183` | نوفا علك بالستر فراولة | حبة | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69fa5de749e38ea9aacd5310.png?width=1440&quality=75&webp=true) |
+| 155 | `x796648220206` | `796648220206` | نوفا علك بالستر بطيخ | حبة | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/687785ee4dbdc9f3cd48277f.png?width=1440&quality=75&webp=true) |
+| 156 | `x796648247159` | `796648247159` | نوفا علك فراولة | 70 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/EZGPrG/4e71f4ed-2203-4826-9132-9ff7e0bd2900-1000x1000-ZnWQnUc7rLPRln5dmceVOkAPjcWPFrcriLBLq0I1.jpg) |
+| 157 | `x796648247166` | `796648247166` | نوفا علك نعناع بارد (علبة) | حبة | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a25435b75afe1aca4baab66.png?width=1440&quality=75&webp=true) |
+| 158 | `x796648247173` | `796648247173` | نوفا علك نعناع بارد | حبة | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a2543f879512d3b842ee0be.png?width=1440&quality=75&webp=true) |
+| 159 | `x796648248217` | `796648248217` | نوفا علك حبوب صغير نعناع بارد | 14 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/xPdma/503b169d-0b32-44cc-a5b7-f962453b79a3-1000x1000-uY6lCpC05wZNggXUQfqIp0y99b0wQohQbKMlAuVt.jpg) |
+| 160 | `x796648248224` | `796648248224` | نوفا علك حبوب صغير نعناع حار | 14 جم | 40 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/0bee2966-1ba8-4611-a463-8ec53d539412.webp) |
+| 161 | `x796648248231` | `796648248231` | نوفا علك حبوب صغير فراولة | حبة | 40 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=770,height=770/https://media.zid.store/87d7b1bc-7bec-4be8-8362-7dbc2c9e885b/932f70be-de7c-418a-bbc9-e4730d55ce91.jpeg) |
+| 162 | `x796648248248` | `796648248248` | نوفا علك حبوب صغير بطيخ | 14 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/Y4R4npaP16OFprLyY0dsWjmtWBFRk7YLwIVQz0L2.jpg) |
+| 163 | `x8000380005963` | `8000380005963` | لواكر شنطة بالشوكولاتة | 125 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6866a88e51a43e920589e38e.png?width=1440&quality=75&webp=true) |
+| 164 | `x8000500023976` | `8000500023976` | رافايللو | 150 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/27fa8a52-38ff-40b2-9efe-9b44c9d04f0e-666.8584579977x1000-qUZEdrPHIFWo1Q9VrdLTszHoEgCeo7B71ul6lyeX.jpg) |
+| 165 | `x8000500024041` | `8000500024041` | كندر شيكو بونز كيس | 125 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/wWpggR/b36250ed-5897-471e-93f9-fb8e44d7de50-1000x1000-94fjecKMNZQEBbHlO0NG8573GVAHMqvTqgrjXoLk.jpg) |
+| 166 | `x8000500082379` | `8000500082379` | نوتيلا شوكولاتة | 1 كجم | 40 | لا | [رابط الصورة](https://bf1af2.akinoncloudcdn.com/products/2026/01/05/66238/59097fc3-ea2b-446c-973f-f86ddcef1288_size1920x1920.jpg) |
+| 167 | `x8000500253687` | `8000500253687` | كندر بوينو ميني | 108 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ae9ab0bea462784fa773fc3.jpg?width=1440&quality=75&webp=true) |
+| 168 | `x8000500267035` | `8000500267035` | كندر ديلايس | 39 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/BErKw/f2c23efe-38a7-4d9d-b0a3-555f25e0127d-500x500-DP63KRJd5sExGQ0cE9wz4IfAByYVhQqYDUGsIpLr.jpg) |
+| 169 | `x8000500273883` | `8000500273883` | كندر كاردس | 128 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/de2d844a-12db-4756-b4f3-9274ad6d5a77-1000x1000-wX5k352cGV645Rp7wyDuy0Fkozyo98OT3WylIbLy.jpg) |
+| 170 | `x8000500385807` | `8000500385807` | كندر ديو شريط | 150 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/n0a3ldAhR5u8RZX1MCe8wA5ip6crjRaHFRyxSRVx.jpg) |
+| 171 | `x80050100` | `80050100` | نوتيلا جو | حبة | 40 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/837267d1-2922-4154-8ba3-78cf8eafd38f?w=1080) |
+| 172 | `x80051657` | `80051657` | نوتيلا ميني | 30 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/ACw1Ipq0znHgY7rEvWCsjfMoiBmIXIitrpeNaIa7.jpg) |
+| 173 | `x80176732` | `80176732` | هابي هيبو كندر | 20.7 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69428d9da6585482ce641678.jpg?width=1440&quality=75&webp=true) |
+| 174 | `x80768258` | `80768258` | كندر جوي بيض للبنات | 20 جم | 40 | لا | [رابط الصورة](https://app-api.storeseco.com/storage/media-library/80768258.webp) |
+| 175 | `x80974482` | `80974482` | كندر جوي بيض بنين | 20 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/zvlWQP/fee9fbcd-fec9-4820-ac61-a7d144195629-1000x1000-7OHV3QMGec9sgOQvmwhz0tyKCfv5vobBnzPUoyVj.jpg) |
+| 176 | `x8410376042894` | `8410376042894` | جولن ساندوتش حبوب كامله وشوفان حشوة شوكولاتة لتين | 220 جم | 40 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/sa_creations/8410376042894_1.png) |
+| 177 | `x8593893788251` | `8593893788251` | شوكولاتة ارو | 18 جم | 40 | لا | [رابط الصورة](https://careem-catalog-media.media.careem.com/catalogs/74cb674e3d4c697313c4563233c14f8b.jpg) |
+| 178 | `x8682530220978` | `8682530220978` | كرات شوكولاتة كوكو بوبس أكياس 450 | حبة | 40 | لا | [رابط الصورة](https://files.grocerjy.com/files/469408859.jpg) |
+| 179 | `x8690504037736` | `8690504037736` | مكفتيز كيس نبلز شوكولاتة بالحليب | 110 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/29b90634-b09e-49f1-a261-c5e798d6709e-707.07547169811x1000-zYNYNGX0DxbpU2OAo9oQ5xLSxcI1n1XcHY2ltQZG.jpg) |
+| 180 | `x8690504037767` | `8690504037767` | مكفتيز كيس داجستيف نبلز دبل شوكولاتة | 110 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68deb08ee02071aa8759c8dd.png?width=1440&quality=75&webp=true) |
+| 181 | `x8690504153733` | `8690504153733` | جوديفا تاب كراميل | 86 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6866a89b51a43e920589e734.png?width=1440&quality=75&webp=true) |
+| 182 | `x8690504153849` | `8690504153849` | جوديفا تاب | حبة | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/bdcbc2c1-4508-482d-8fb5-c30b04679b90-1000x1000-BoaUfqr0TMJBtxmkyeqlRzOs6CRAmgWBA7OglaqC.png) |
+| 183 | `x8690504154679` | `8690504154679` | جوديفا بيور شوكولاتة بالحليب | 90 جم | 40 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/Studio/8690504154679_1.png) |
+| 184 | `x8690504154686` | `8690504154686` | جوديفا بيور | 90 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bcb4d5758be5c484f22f.jpg) |
+| 185 | `x8690504155591` | `8690504155591` | جوديفا تاب بليس | 88 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6866a89d51a43e920589e7a5.png?width=1440&quality=75&webp=true) |
+| 186 | `x8690504155782` | `8690504155782` | جوديفا بيور كراميل وملح | 90 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/690b4dca-8321-438a-b174-45de9b6a4617-1000x1000-JzZuSTDSZlIF7cU2FtAMB732cFhtErnuleKBhUYO.png) |
+| 187 | `x8690526008431` | `8690526008431` | وانتد بوبس بالشوكولاتة | 126 جم | 40 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/sa_creations/8690526008431_1.png) |
+| 188 | `x8690766156077` | `8690766156077` | شوكولاتة بالحليب جوديفا | 32 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/ad2ca9e7-db82-490f-9cee-88a488d66890-1000x1000-kEX8dpUSKmoafCkVlJvEk7mdUaoTgyNuqI90barL.png) |
+| 189 | `x8691707062174` | `8691707062174` | تربلكس كراميل | 20 جم | 40 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/422b5c91-174c-4789-942b-9c5f74f5a2a9/0bbe84fe-9ca7-4a95-9355-d7c124d55538.jpg) |
+| 190 | `x8691707091440` | `8691707091440` | امادا شوكولاتة نيكست غامق | 117 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/2c136b8e-07d4-4320-a567-8aa10f3bae75-1000x611.27895266868-weBj3oOxPsf4LGYc9s5jLqIjOzKy8iKyrlgt01lu.jpg) |
+| 191 | `x8691707196329` | `8691707196329` | امادا مور | 100 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68af2bebc97953c774605ead.png?width=1440&quality=75&webp=true) |
+| 192 | `x8699141157616` | `8699141157616` | امادا ستارز فطيرة شوكولاتة | 100 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/lvqEA/83055b00-ccb0-4ce9-a1e6-64b8422050bf-1000x750-lo6s2cnCVkLefgTATZcWTQSBk5MkhxBeLRA39gv7.jpg) |
+| 193 | `x8699270017300` | `8699270017300` | شوكولاتة جوفرك | 125 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68deb0b6e02071aa8759dc4c.png?width=1440&quality=75&webp=true) |
+| 194 | `x8801062267675` | `8801062267675` | بيرو شوكولاتة | 47 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/685d1306e85118e9e57f0b2c.png?width=1440&quality=75&webp=true) |
+| 195 | `x8934609212002` | `8934609212002` | لوتي باي فطيرة مغطاة بالشوكولاتة | حبة | 40 | لا | [رابط الصورة](https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/c75552fb-c75f-48dd-9b97-2652374a65d6.JPG) |
+| 196 | `x8992952924485` | `8992952924485` | عصار شوشو شوكولاتة | علبة | 40 | لا | [رابط الصورة](https://cdn.salla.sa/OZbXg/431e6a2e-e969-47cc-b64c-f503ded1ef3c-1000x1000-v3N9PGue2Qwb2NlYMOgoSQogx73BeISzKMH1wcNn.png) |
+| 197 | `x8992952924669` | `8992952924669` | كاسات شوشو شوكولاتة | 40 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/7b237555-320d-4287-9410-ed35f44d9aed-1000x917.24137931034-RmxtUL7KC97H7ZPVOHKKkFV1JrhZDKJuM0D14Qmb.jpg) |
+| 198 | `x6281004234934` | `6281004234934` | غندور لبان بلونة كولا | 14 جم | 36 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/77a20168-97b0-433b-9af9-6233019f110e-1000x1000-N0Cc42zSLMJpuSzMZ8lXJTcq0kGVdY3vLfEG8R4a.webp) |
+| 199 | `x6936756294124` | `6936756294124` | اموس بليرز جيلي مانجو | 65 جم | 27 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/a5c804a1-f282-4b70-8f28-842734657f4d-1000x1000-mtQVUH6Q9lt9xU95kxRxgihseTrV6ontVN8W5SQx.jpg) |
+| 200 | `x6281033038060` | `6281033038060` | أمريكانا كنافة بار | 35 جم | 25 | لا | [رابط الصورة](https://img.ananinja.com/media/bra-public-files/services-admin/files/472abd48-caaa-4be0-b3ab-afce87d53694) |
+| 201 | `x796648121220` | `796648121220` | علك مستكة | حبة | 22 | لا | [رابط الصورة](https://cdn.salla.sa/EZGPrG/114d98c2-6240-46c2-9bf9-2264edca5af1-1000x1000-JPN3ATojdKHssaLKsDYeX8SEm0pTmvacphrPQIbl.jpg) |
+| 202 | `x4003084843040` | `4003084843040` | زيلو جيلي ساور فرايز | 22 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/EZGPrG/c847d347-645b-4911-9781-543afc77ccf3-1000x1000-stkR4Fbw9BHfwzWDHW9PxmNDnpRSq8Q6FxR11L0W.jpg) |
+| 203 | `x4003084843071` | `4003084843071` | ترولي جيلي فراولة | 18 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jKRaK/c99e347e-fd93-4ec7-9dc5-b55d78a7c6ea-1000x974-vOiFwnWkIKYadIfgb6NP1cpe09IyZkBah50PVNte.png) |
+| 204 | `x4003084843538` | `4003084843538` | جيلي هوت دوغ | 18 جم | 20 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/item_pics/4003084843538/4003084843538_1.png) |
+| 205 | `x4009900546041` | `4009900546041` | سكيتلز حبيبات حلوى حامضة بنفسجي | 136 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/5368e380-3175-4822-8f5b-3140bc5fd9c2-1000x1000-Dyxy9WUtjY3ZeriHOqdF1FPwkXVWychLczpG4LCU.png) |
+| 206 | `x42113294` | `42113294` | سكيتلز حامض | 30 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68deb066e02071aa8759b921.png?width=1440&quality=75&webp=true) |
+| 207 | `x46123367` | `46123367` | سكيتلز صغير | حبة | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/cec07d3e-f0e1-4b3e-832c-dcb3783e98f6-1000x1000-SC9dF9o5j53b71uQCZmoht5KkNcZFcajBsGCfFVQ.png) |
+| 208 | `x4820156632551` | `4820156632551` | قرونا كراميل | 384 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/UlABQzwIHYpXCPhI2lu1shzF9JGyJ0GZl96C8xU5.jpg) |
+| 209 | `x4823077624223` | `4823077624223` | جيلي بوني فروت فواكه | 200 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/products/M9PdcIQBkxvqTYzz3tkbmzXpj6mu0ZGE84koPDkm.png) |
+| 210 | `x5000159376655` | `5000159376655` | سكيتلز فواكه | 38 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/186a3d17-1257-4a65-a968-46f2371cb885-1000x1000-ocBR5YTA5zRsV7olnJpU857Psk01NXSJXNcJXY0z.png) |
+| 211 | `x5000159570701` | `5000159570701` | سنبريشن | 500 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/c5860f20-206e-49e7-943c-16918d11bcbf-1000x1000-bPXRivf9hbqPzH74FwkYO22stDoKthbVloQFWK41.png) |
+| 212 | `x5000174726046` | `5000174726046` | حلاوة حلق | حبة | 20 | لا | [رابط الصورة](https://cdn.salla.sa/onqKZz/b588ba59-c64b-41bb-9f93-d9dfcf3285d0-750x1000-WHNYkZkWPuoLxbGvlBGh9W1mhnAcIEvbuvmClM09.jpg) |
+| 213 | `x5000318003972` | `5000318003972` | جرينز جيلي توت | حبة | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689dfd88eca7e0ad0dd3ecf0.png?width=1440&quality=75&webp=true) |
+| 214 | `x5011321303300` | `5011321303300` | فيكس اقراص منعشه كرز بري مع كينا | 40 جم | 20 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/83aaa646-184f-488e-a72e-35de1240788e/c8894a82-19bf-46b6-8eac-c0ff4f74e7b9.jpg) |
+| 215 | `x50159208` | `50159208` | سكيتلز تيوب | 30.6 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bbd8d5758be5c484b0a8.jpg?width=1440&quality=75&webp=true) |
+| 216 | `x5033712150225` | `5033712150225` | الكبير لب فراولة | 900 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bc5fd5758be5c484cc8c.jpg?width=1440&quality=75&webp=true) |
+| 217 | `x5056086500021` | `5056086500021` | حلاوة حامض كرات بران بلسترز | 45 جم | 20 | لا | [رابط الصورة](https://images.todoorstep.com/product/105550181/Ar.jpg?t=1783337982) |
+| 218 | `x5056086500069` | `5056086500069` | حلاوة حامض لوح طويل بران بلسترز | 20 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNPzl/HmZHXse51zMZo4MlSyDA6ar2EvDswuPmwlomMGSK.png) |
+| 219 | `x5056086500120` | `5056086500120` | حلوى حامضة شواي مطاطية | 60 جم | 20 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/87d7b1bc-7bec-4be8-8362-7dbc2c9e885b/3646dfc7-30d7-40c7-a6e2-12ad4942d84b.jpg) |
+| 220 | `x5285000720317` | `5285000720317` | مشكل شتورة | 600 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/wWZjln/686254d4-5c8d-41dc-b9b2-ec0ae90e1b62-1000x1000-joKpbZQhKmxtmrpbo1mqW640RsNN56HZtAdatnfh.jpg) |
+| 221 | `x5352101130908` | `5352101130908` | فوستر كلاركس جيلي برتقال | 80 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/ydoxvD/611345c5-49e2-4f52-8aa5-8491f2b79e1a-500x500-uEtNYizN9ICi3Dr1qrxSxBtc15PItYserLhBIonA.jpg) |
+| 222 | `x5905675000810` | `5905675000810` | مصاص فواكه كبير شهد المذاق | 26 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ad4bff630fa8afde4575ced.png?width=1440&quality=75&webp=true) |
+| 223 | `x5907205011815` | `5907205011815` | حلوى مجنون اذواق برتقالي | 60 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/lvqEA/34f513bb-4e5d-43c4-a9d0-9b855a047a5d-500x500-teqPsTPkLWW3DnIu8uTSIfM6petpExB0GIUj4iHL.jpg) |
+| 224 | `x6218710408182` | `6218710408182` | رولانا اصفر فول سوداني | 12 جم | 20 | لا | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/6/2/6218710408182_1.jpg) |
+| 225 | `x6222024105347` | `6222024105347` | أولكر كراك قو زعتر وليمون | 36 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/937f61e6-acc4-44dc-8e16-05574ae060ea-1000x482.97213622291-pA4CsTBGadL2NNjhqouJHzWiaHLnhPUMpK0Qih1p.png) |
+| 226 | `x6222024106634` | `6222024106634` | مكتفيز توفي بالكراميل | 42 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/6d0ea449-cdd5-4156-afef-455c9609468a-1000x1000-fNdGaJbVssf7TGUtKbW96M9nm1O5iceZRc7UXmKY.png) |
+| 227 | `x6223000052655` | `6223000052655` | الميزان حلاوة طحينية سادة | 500 جم | 20 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/sa_creations/6223000052655_1.png) |
+| 228 | `x6223005612885` | `6223005612885` | حلاوة توفيكس فواكه مشكلة 900 جم | كيس | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/40a1f529-49ae-4711-964d-da65585de25b-1000x1000-F15GKbt4AJP2aZnw8wgUgif9Hhgj3YsJQV3wRnRr.jpg) |
+| 229 | `x6223005619020` | `6223005619020` | توفيكس برطمان صغير | 220 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/lvqEA/5870816e-853d-47f6-b662-043c629120e3-1000x1000-IbcZ6PumoyUNOTSfsssrnUCWg9RP8j1CobIpo4PH.jpg) |
+| 230 | `x6223005619037` | `6223005619037` | حلاوة توفيكس برطمان 500 جم | علبة | 20 | لا | [رابط الصورة](https://cdn.salla.sa/lvqEA/881daba0-9e0e-4f12-a2ea-d2b35ed0e4fb-375x500-6nL5OxcbiHEqkryXyFJPMNSeZnFqMZvEIpVQXco8.jpg) |
+| 231 | `x6271008174503` | `6271008174503` | كتكو بلس برو بالجبنة | 15 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/EZGPrG/5b52776c-27d0-4945-a85d-13885c9cb8f2-1000x1000-f0WOQg57szrHiIc386SQsdjd2PXQALNUZkN8RCte.jpg) |
+| 232 | `x6281000365823` | `6281000365823` | خفايف العنب الأسود | 500 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/nEGAVD/032c3915-53c9-410a-9c78-66e344136827-1000x1000-1nofn0EPo9mqey876iIWULppk0qUKttAGWRGWrZ1.png) |
+| 233 | `x6281000365830` | `6281000365830` | خفايف التوت | 500 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/zvlWQP/9a0dfca1-a4db-4594-b690-a4515fa2e2bf-1000x1000-GvMXVU3TnAbu8eJkRPiyx6zHeFKAzAFTQ0Z9XeTx.jpg) |
+| 234 | `x6281000365878` | `6281000365878` | خفايف الفراولة | 500 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/nEGAVD/289d706e-9589-4472-99f6-673f57ea947f-1000x1000-TNM10f3QhTSqF3yFvbnNsvbA9jdewt81aVIwOe5X.png) |
+| 235 | `x6281004084539` | `6281004084539` | غندور بك ون | حبة | 20 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/96e4902a-0abc-4b9a-a6b3-db97941eeb1d-667.05882352941x1000-PLdq3s4xv2P95UtNJiotibjstC7kUXvetsG6dc0A.jpg) |
+| 236 | `x6281004231438` | `6281004231438` | سفاري | 34 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/85901a0e-9bd1-4af1-a056-c333116d10ea-1000x1000-OKibD85yrRWUuSTtKIQvNRtZzLgz4OJ34iqXpJjb.png) |
+| 237 | `x6281025757207` | `6281025757207` | جيلي فراولة كوينز | 85 جم | 20 | لا | [رابط الصورة](https://app-api.storeseco.com/storage/products/6281025757207.jpg) |
+| 238 | `x6281034916480` | `6281034916480` | فمتو مركز روز بنكهة الورد العوجان | 710 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/7706b2dd-0d05-459f-a416-8f6dbc645c37-1000x1000-1cFIETcftnk5EoIKCvtDgZhbZWptpVJ4Rro9JTgw.webp) |
+| 239 | `x6281041005818` | `6281041005818` | حلواني حلاوة فستق النخلة | 250 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689dfd4e8fefcf4041da7e2a.png?width=1440&quality=75&webp=true) |
+| 240 | `x6281041022112` | `6281041022112` | حلواني حلاوة فستق | 250 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/567a2d1f-539d-4b47-b3df-b02fc1635026-1000x1000-gLY9OeQ3QC05p2kREgxMSVIYaA9EaYM5aI7cOK2m.jpg) |
+| 241 | `x6281041022211` | `6281041022211` | حلواني حلاوة بدون سكر | 250 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/ef88297e-dccd-450f-80c3-ff3fe2c1f342-1000x1000-YIX5vrCenVcUyDZrZ9NmV4GAbSO1RPCKEQjoRznV.jpg) |
+| 242 | `x6281100303923` | `6281100303923` | حلوى مصاص بورقات كيس كولا 35 حبة | كيس | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/335101ae-373f-465e-b390-1aa2c25959e4-1000x736.04060913706-IbglM4IwzZtt2bZZvFmyVHBkoOKUQ4HWN9Aeh47d.png) |
+| 243 | `x6281100303930` | `6281100303930` | حلوى مصاص كيس بورقات فروتي بارتي | 35 حبة | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/f4cff2a8-f17b-4338-a23a-d7290ecf822d-1000x1000-CPclKL71B34qRcBQ9nz4kszVudVVwvgOiQE2gudc.png) |
+| 244 | `x6281100305644` | `6281100305644` | مرشملو بورقات | 150 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/686fdc071289c220eb1eb630.png?width=1440&quality=75&webp=true) |
+| 245 | `x6281100306016` | `6281100306016` | مارشميلو بورقات | 150 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/7a74b75d-df15-41d2-ae89-2b5155481506-1000x998-MvZH5ow8TeBxAQ08f8G40htkTuoW0f3H7WQgnpfA.png) |
+| 246 | `x6281100306122` | `6281100306122` | بورقات مارشميلو توايدلز | 150 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/6c390634-f405-446a-aaa8-6e3561be223e-1000x1000-TzYki6IP6lk24Fc1DDMSZPkyvVjcKjwkSnKuTK9S.png) |
+| 247 | `x6281100306214` | `6281100306214` | بورقات مارشميلو كلاسيك | 150 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/BErKw/lNqImX1ZHPcIfk2dYJ15M5vsK9UOoQ4yNinp34eY.jpg) |
+| 248 | `x6281100306498` | `6281100306498` | بورقات جيلي بيتش سطل | 160 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6aa7d51a4defd293d1194f83.png?width=1440&quality=75&webp=true) |
+| 249 | `x6281100680437` | `6281100680437` | أناناس الطائي | 567 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/1Edobkq3ODCNhJL05cUh5MamGSF0AUhkuiaVsk96.jpg) |
+| 250 | `x6281100830016` | `6281100830016` | الجبل حلاوة سادة | 500 جم + 250 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68c80b9c532f868ce731ed54.png?width=1440&quality=75&webp=true) |
+| 251 | `x6281102100322` | `6281102100322` | نشاء ريحان بكت | 100 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/0bb860e9-75ae-4960-a93e-aa976fa41161-1000x1000-PrelEuWIXM0fg2osiXHoFVkWtOZ8FUVD38cudcYw.png) |
+| 252 | `x6281102680398` | `6281102680398` | هرفي قرصان صغيرجديد | 900 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/686fdbb61289c220eb1e9c60.png?width=1440&quality=75&webp=true) |
+| 253 | `x6281123034118` | `6281123034118` | سويتز شريحة بالفواكه | 70 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/0150b7eb-f9d2-4a42-8749-92d6b615fc8e-666.79536679537x1000-irDt9UhiL97jGYNTjHICucOeDnAE2bluvEoU7yFi.jpg) |
+| 254 | `x6285263000958` | `6285263000958` | كورن فلكس نيو ويل | 500 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/lvqEA/a32ac94f-a561-4a70-95e7-9177e1dc7c3e-500x500-PYiLuL0lXIpgvMIlVqgWuEP3X0NCmJBq7ELuR6qz.jpg) |
+| 255 | `x6287004090013` | `6287004090013` | حلاوة طحينية وردة سادة علبة بلاستيك | 500 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/Qs41t9IXIyY6kjdunlj0hCxrjurEKYS8GS643Lrx.jpg) |
+| 256 | `x6287004982677` | `6287004982677` | جيلي فراولة القرية | 180 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/NNKNq/ef343e8e-8bdf-4a9c-be75-7f6cb4666451-1000x954.95495495495-IMgpJbKD8HiUbDDzvzqVRZNAC9AOg9aEDt0OfnRc.jpg) |
+| 257 | `x6287008170643` | `6287008170643` | حلاوة سمسم | حبة | 20 | لا | [رابط الصورة](https://cdn.salla.sa/QdydVV/products/tR5lRu6t00wrV84rqhMTSTIYc519Fd4gzTDPH1H2.png) |
+| 258 | `x6287011311194` | `6287011311194` | الجميل حلاوة بالفستق | 250 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689dffe48fefcf4041dc7a79.png) |
+| 259 | `x6287011312979` | `6287011312979` | حلاوة طحينية الجميل | 1 كجم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jZXBxQ/3115843a-7e34-4f4b-8a11-1953880724c4-1000x1000-bWLID1BkzfnFBnhR69LCWUqY1LPKVlIYPA5VPWiB.png) |
+| 260 | `x6287011400126` | `6287011400126` | حلاوة نعناع البركه البركة 20 × 200 جم | كيس | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/products/uptCswYIkSW6xfm7WugeMhdcH1ELoJNbSLLWTsCb.png) |
+| 261 | `x6287029060510` | `6287029060510` | حلاة مصاص بالحليب 40 × 12 | حبة | 20 | لا | [رابط الصورة](https://cdn.salla.sa/lvqEA/5Vgt17bmte6ZHpiJQl9FNDrkJQsqWkaOWz1Qem4z.jpg) |
+| 262 | `x6287042953196` | `6287042953196` | ريتا كاندي | 185 مل | 20 | لا | [رابط الصورة](https://cdn.salla.sa/QdydVV/3417509d-0a9b-4c5f-9a90-b35e0cf17f05-1000x1000-dVQ0QvAvB0ZWyG2Dy1AEoFKjYJs4cbeVWSd051cG.png) |
+| 263 | `x6288007500813` | `6288007500813` | حلاوة مصاص بورقات وتش بوب | 15 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68e63dd1dd10097785c9f76b.png?width=1440&quality=75&webp=true) |
+| 264 | `x6288007501087` | `6288007501087` | بورقات جيلي سطل متعدد النكهات | 90 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/9e99ca56-4a8c-4517-8b06-8e4063530ee3-561.56156156156x1000-5CyFQ5n7wUdDVdkujLNLfaYRv2KbGropmkYDNmEZ.png) |
+| 265 | `x6288007502589` | `6288007502589` | بورقات مارشميلو آيس | 150 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/e900fdf6-33d6-49c8-ab62-15db06332e3f-1000x1000-RbPJ2be6YvPsKQH1E5l2b9JDUB2Wox5kAxHAhm9i.jpg) |
+| 266 | `x6288007513073` | `6288007513073` | بورقات مارشميلو فراولة | 150 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/879d1930-7d0a-46d3-9a84-23d07ce33e24-1000x1000-O09BB0Hol1KGaiOoJDOdBq6WECd1UxxaxFD6yTLS.jpg) |
+| 267 | `x6291003083556` | `6291003083556` | فيوري | 18 جم | 20 | لا | [رابط الصورة](https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/4ae0430a-f673-404e-956c-cfb4f03728bc.png) |
+| 268 | `x6291003083587` | `6291003083587` | فيوري كراميل | 20 جم | 20 | لا | [رابط الصورة](https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/c40031fa-0bec-4a09-b51d-4d505f564a09.jpg) |
+| 269 | `x6291007901108` | `6291007901108` | بريتانيا نايس تايم | 80 جم | 20 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/item_pics/6291007901108/6291007901108_1.png) |
+| 270 | `x6297000756097` | `6297000756097` | مارشميلو نوم نومز فراولة | 150 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68af2eb1c97953c774621765.png?width=1440&quality=75&webp=true) |
+| 271 | `x633152014863` | `633152014863` | برياني مهران | 110 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/dPNRyP/9V30rcKorjYYWbNGzDfJRtg3gq0OHkB4HiMIoHrq.png) |
+| 272 | `x6925425474363` | `6925425474363` | حلاوة تشوبا جيلي | 90 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/b6535d40-47c3-4a71-b67f-fa057ce9e2a2-1000x1000-1FRj0GULYkMM5J5nowcbdiMN5IU5EU7aavQ7DJtI.png) |
+| 273 | `x6925425474424` | `6925425474424` | حلاوة تشوبا تشوبس جيلي | 90 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/uqJaVdQE3dluXeuRtJm9adjFU1JpWRTyqoyi3dUV.jpg) |
+| 274 | `x6925425474462` | `6925425474462` | شوبا شوبس حلوى جيلي نكهة الفراولة | 90 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68e3dd72e739c0da7348f89f.png?width=1440&quality=75&webp=true) |
+| 275 | `x6925425479313` | `6925425479313` | جيلي عيون ترولي المراكات | 18 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/9c6a9163-0d1b-4403-8fc5-2ac3a6a17d24-666.66666666667x1000-y43OfEmarg6B1BMlh3M7Jl1IfM3KKZAt70lMK8wn.png) |
+| 276 | `x6931722306542` | `6931722306542` | حلاوة شيكر كاندي | 35 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/EZGPrG/af32335d-8037-4bd6-b217-7654db11c902-1000x1000-x0H9kWheWGUIvbK90XFRRbbpnuDuKKzs7BVpLDLV.jpg) |
+| 277 | `x6944516702499` | `6944516702499` | جيلي قلم توت | 55 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/903b98c3-cf66-45d7-86bb-c7c402110ad0-1000x871.08013937282-579f0a61bbpvMtSOG0mr7pJTFQQd6wkRZLBKgUlx.jpg) |
+| 278 | `x6944516702505` | `6944516702505` | جيلي قلم ليمون | 55 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/70bc1c33-b4e3-4d4b-a807-ce401027b0dc-1000x988.65784499055-xD3CmxrEAmCmJroCSLiJ6SrhTKQ6L6WfirNvfioE.jpg) |
+| 279 | `x6970140202593` | `6970140202593` | مارشميلو رينبو هنا الخير أزرق | 150 جم | 20 | لا | [رابط الصورة](https://cdn.files.salla.network/products/813793663/b5a08130-cdb9-4b46-aee4-ea85994d13f0-standard.webp) |
+| 280 | `x6976613320597` | `6976613320597` | انجوي جيلي بالفراولة | 228 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/f6c61da6-7169-48bc-9843-458439b4e488-1000x1000-aFa2RKiIF2vP4PYFcstBBqkqblCJmt75jBUA9H6N.webp) |
+| 281 | `x6976613320627` | `6976613320627` | انجوي جيلي فواكه مشكلة | 228 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/lvqEA/cca8e005-9876-4d4f-92d9-52b83b778a8c-1000x1000-LghxOWN7dEnYfDdCjBgKS55N8MABdPfmx263oRnE.jpg) |
+| 282 | `x725765711335` | `725765711335` | فيردي بروتين بار كراميل | 50 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GxzeV/2eefbca4-6dc2-4e78-b100-8094b79180d4-1000x1000-1q7YWK9AoSqqC7xnEPlJqBSuktSeKryYney7BUcl.png) |
+| 283 | `x757528047528` | `757528047528` | تاكيس أزرق | 113.4 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/877cf95e-fbb3-42ba-a93f-d57a739ec997-750x1000-mWL7cem98qR9jCWvjk1AW38ApSSEbvKx1CbBL51u.png) |
+| 284 | `x76325060852` | `76325060852` | لقمة القاضي هونيخ | 500 جم | 20 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/kw_creations/076325060852.jpg) |
+| 285 | `x8000500178669` | `8000500178669` | فرويشة | 259 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/aKW1wbysb6XYfPq48PxzB7bIRHkkb5YOWEWTPcjp.jpg) |
+| 286 | `x8013399168505` | `8013399168505` | توتي فوريتي | حبة | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/4c76dbc3-ab6f-4bcc-a448-b76f110b5891-1000x1000-oIcogItmk7IDSWub5He9fwEYs935ihdOsTG0kPwP.png) |
+| 287 | `x8013399168512` | `8013399168512` | توتي فروتي قلوب | حبة | 20 | لا | [رابط الصورة](https://cdn.salla.sa/wpzly/XMnVPbXUMociUfLRq5TlwrrNrBr8DTx9W9P4VOap.png) |
+| 288 | `x8410522009719` | `8410522009719` | شرائح كوبوليفا حار | 114 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/690cb83fbd0926dd48b78698.png?width=1440&quality=75&webp=true) |
+| 289 | `x8410525116728` | `8410525116728` | فيني جيلي تيوب حامض 75 | 12 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/686fdb9c1289c220eb1e93e0.png?width=1440&quality=75&webp=true) |
+| 290 | `x8410525119019` | `8410525119019` | فيني جيلي فراولة 75 | 12 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/06511656-de23-453d-b345-d3a4c8ac8192-500x500-AVisSt6SDvIkCHJ7R0yuGx6YFYXMtcRat9IPElkU.jpg) |
+| 291 | `x8410525206160` | `8410525206160` | فيني جيلي لسان 75 | 12 جم | 20 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/sa_creations/8410525206160_1.png) |
+| 292 | `x8410525206191` | `8410525206191` | فيني جيلي حامض 75 | 12 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6abe3e6a7cafa951ee546e4b.png?width=1440&quality=75&webp=true) |
+| 293 | `x8410525241314` | `8410525241314` | فيني جيلي شرائح وردي وأزرق 75 | 12 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/fbbc5c14-3c80-4ac1-8be7-bc02b5da9d55-857.5x1000-Z8rR24WFttUczm5ehv2rxfVrcxuVCnokzkT6IBlc.jpg) |
+| 294 | `x8410525271342` | `8410525271342` | فيني جيلي بساط السحري 75 | 12 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/5XQJCQjWW78G3zu062f4aNHcXljzhVcpCElSv4J8.jpg) |
+| 295 | `x8410525271397` | `8410525271397` | فيني جلي شرائح بطيخ | 75 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/lvqEA/a02e2ba2-f944-45c4-aa90-d5e0840748f2-1000x1000-JL8pYCx8ea08Fsk16eepDBz1we7KCQMY79oRo7BJ.jpg) |
+| 296 | `x8413178391184` | `8413178391184` | فيدال جيلي ميجا مشكل | 90 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/lvqEA/6ab2e8bb-8a46-4091-96fa-9ee89a18e9ce-1000x1000-85QE5Hy1OCHl4UFO42QymlMHehWoiZbzcGsapMw9.jpg) |
+| 297 | `x8413178391191` | `8413178391191` | فيدال جيلي بطيخ | 90 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/a49c9d04-bde8-4235-b3ef-cada49708252-899.63503649635x1000-YIMsbN0w9FhTmadZwgNqm20OT0oPjulUTA9ETBML.png) |
+| 298 | `x8413178391320` | `8413178391320` | جيلي فيدول جيمي | حبة | 20 | لا | [رابط الصورة](https://cdn.salla.sa/QdBRRa/YevIHpRtWbGwyT4FQS8O3RrJ147pp1867GO54PPp.webp) |
+| 299 | `x8413178391382` | `8413178391382` | فيدال جيلي فراولة وكريمة | 90 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/87fcda28-ddf9-43f0-ae01-4b94292cf909-1000x1000-6QFHScwm4kVw7skQ2MPFsigRAmYNoKIEeSILafH5.png) |
+| 300 | `x8413178399319` | `8413178399319` | فيدال -جيلي ميجا سويت | 160 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/lvqEA/9c19e47a-1be7-4aa3-bdee-41496028183d-500x500-xpE6RSsf7oiJPmZcPzu1yWHlcgzTMvQ3b9LHJa3f.jpg) |
+| 301 | `x8413178399326` | `8413178399326` | حلاوة جيلي بطيخ | 160 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/lvqEA/d0267b28-1d34-4719-aec4-874ad27e0a41-1000x1000-MrM7JQM7bQHyD5SXOUX5jDyijSyUuzOcuIaQQLl7.jpg) |
+| 302 | `x8436033011607` | `8436033011607` | حلوى مع لعبة | 8 جم | 20 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/Banmaly/8436033011607_1.png) |
+| 303 | `x8445291244467` | `8445291244467` | ماكنتوش 410 جم شد 6 | حبة | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/ynhVWb5MKB8Ma3tKYeCwvepjGmX1DBBq3XAdVs6A.png) |
+| 304 | `x8445291515635` | `8445291515635` | ماكنتوش | 410 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/EZGPrG/b3f71f8d-0d39-4b9b-9baa-584fb6ef7daa-875x1000-UJdA6t0Hq5lkqVoSlB4tWf7SB5wO7ZEp0thc9uEW.png) |
+| 305 | `x8445291561359` | `8445291561359` | ماكنتوش هرم | 220 جم × 6 | 20 | لا | [رابط الصورة](https://cdn.salla.sa/EZGPrG/694e1e1b-bd9e-4390-bde7-272660364736-1000x1000-kXUcS7QD6SLGTAlr9stfsczEugfflrl1UHN8cDPD.jpg) |
+| 306 | `x8683508152185` | `8683508152185` | مكتفيس فليبس | 90 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/EZGPrG/83073ca4-7f17-46d3-ade9-2d90cd8e5dd0-500x500-uHJCG7iQiISol2W7V93H8H1xrFGVZqPggVtU1mnx.jpg) |
+| 307 | `x8690504037743` | `8690504037743` | داجستيف نبلز دارك شكو | 110 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/kD2re0NAV8dxKjpSHFK0PMdcUqNoqcgX5NB4spGi.jpg) |
+| 308 | `x8690504037750` | `8690504037750` | مكفتيز كيس داجستيف نبلز دارك شوكو | 110 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69257bd86d3ba09ca78d5431.png?width=1440&quality=75&webp=true) |
+| 309 | `x8690504188131` | `8690504188131` | اولكرهاي ميني توت | 74 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/dPNRyP/TxfN2GLozKmqImmZbkveRN72deLjtDAkMrhI6nAs.png) |
+| 310 | `x8690997021014` | `8690997021014` | داملا جيلي فواكه | 80 جم | 20 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/Studio/8690997021014_1.png) |
+| 311 | `x8690997022134` | `8690997022134` | جيمي حامض بشكل الدودة | 80 جم | 20 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/Studio/8690997022134_1.png) |
+| 312 | `x8690997024626` | `8690997024626` | باطوق داملا جيلي بطيخ | 80 جم | 20 | لا | [رابط الصورة](https://app-api.storeseco.com/storage/products/8690997024626.jpg) |
+| 313 | `x8690997084767` | `8690997084767` | دامه ساور تيويس أناناس | 30 جم | 20 | لا | [رابط الصورة](https://cstore-egy.com/media/catalog/product/cache/3cd832d008bbaa82d4cd47fd54a6136a/p/r/product_image_8690997084767.jpeg) |
+| 314 | `x8690997084798` | `8690997084798` | دامه ساور تيويس بالتوت | 30 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/692049b0eb22909a81e36568.png?width=1440&quality=75&webp=true) |
+| 315 | `x8690997121943` | `8690997121943` | جيمي جيلي بج بير دب | 80 جم | 20 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/Studio/8690997121943_1.png) |
+| 316 | `x8691707087962` | `8691707087962` | مصاص اوز مو فن | 23 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/EZGPrG/59b1f877-5670-420c-a23b-2eca7b33f9ca-1000x1000-LHUUU8gGrCg8OgLERkd9rUhIXk9ejvBEAyh47Cfr.jpg) |
+| 317 | `x8699141157104` | `8699141157104` | اوزمو هوبو | 50 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/685d147ae85118e9e57f780a.png?width=1440&quality=75&webp=true) |
+| 318 | `x87108408` | `87108408` | فروتلا فراولة 32.4 جم | 32.4 جم | 20 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/item_pics/87108408/87108408_1.png) |
+| 319 | `x8713800134456` | `8713800134456` | توتي فوريتي كولا | حبة | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6866ae45d35f4cb21211ddc3.png?width=1440&quality=75&webp=true) |
+| 320 | `x8809017450523` | `8809017450523` | حلاوة خواتم 13.5 جم | 13.5 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/3dc909c4-6cbb-49eb-86b3-e6f271f8deb9-1000x1000-qWRy4mdU8IVy1d8rgum9mGSrcHxnwQHhx9qOOGvt.png) |
+| 321 | `x8850632603177` | `8850632603177` | زازي جيلي | 40 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ad4bfb130fa8afde4574641.png?width=1440&quality=75&webp=true) |
+| 322 | `x8850632603979` | `8850632603979` | إكستريم فروت سي فراولة جيلي | 25 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/EZGPrG/858d2953-6f2e-45a5-a446-eee6731833b6-705x1000-3PIXgeYm9Lr6Ah0l6j7jkM4FW8jR5UgCkAeRzueb.jpg) |
+| 323 | `x8850632606802` | `8850632606802` | ساورزنك حلوى بالتفاح | حبة | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/AxpqCVwN1bed71tyJt7zX5xlYyEYnBXjjy7zbd85.jpg) |
+| 324 | `x8886001026186` | `8886001026186` | حلاوة قهوة قوارير كوبيكو | حبة | 20 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/a20eb7f0-2594-4ac5-a3e7-6939343da965-1000x1000-3xNK6gKcYf3Z5YJLLO6p2izoiCHZwRxkgmyNFYaM.png) |
+| 325 | `x8888077101125` | `8888077101125` | يان يان فراولة | 50 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/7IVGTWH7HWymSXlKz0XUsHf1D2SPsIWJ09Irj4vu.jpg) |
+| 326 | `x8901393017106` | `8901393017106` | شوبا شوبس حلاوة جيلي 24.2 جم | 24.2 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/nQeLGENaceYIlTrDRDraJdBZAfrTAjgllbbU3nIf.png) |
+| 327 | `x8901393017137` | `8901393017137` | شوبا شوبس جيلي أكياس | 85 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68eb8843b906df5c22625f62.png?width=1440&quality=75&webp=true) |
+| 328 | `x8901393020564` | `8901393020564` | شوبا شوبي جيلي | 20 جم | 20 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/e0b4b4ba-f947-4374-b245-a0d8f1a132cc.png) |
+| 329 | `x8901393025798` | `8901393025798` | شوبا شوبس جيلي تيوب طويل 24.2 جم | 24.2 جم | 20 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/sa_creations/8901393025798_1.png) |
+| 330 | `x8935001726104` | `8935001726104` | حلاوة مصاص | حبة | 20 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/8963d5c5-98b1-43b8-975b-6e95eca0f142-750x1000-tjHAlBmUhfSiktTj6iRFb6W03C2Vvb8y78b90RzP.jpg) |
+| 331 | `x8992741903318` | `8992741903318` | بورقات جيلي توت | 18 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/695e304ff3e98d7021cbb966.png) |
+| 332 | `x8992741903325` | `8992741903325` | بورقات جيلي كولا | 18 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68dcede018028f95d0bc0ce5.png?width=1440&quality=75&webp=true) |
+| 333 | `x8992741993340` | `8992741993340` | شوبا شوبس جيلي حامض مشكل | 90 جم | 20 | لا | [رابط الصورة](https://cdn.salla.sa/zvXnEg/a35e8961-3f16-4cbd-867b-269b46f6273c-728.86093640811x1000-8STeMSZX0GoFJ0dqDf6y68i8tSNjc5qgx3zghozM.jpg) |
+| 334 | `x9334980012762` | `9334980012762` | قلادة الكرنفال بالحلوى | حبة | 20 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/236af120-7cc1-47c1-b5c0-294a565d1c1f-1000x1000-4YljKLrddYlqD5U0EccS3iGvREuqlcmQHFCl2pQK.jpg) |
+| 335 | `x96105979` | `96105979` | حلوة حامضة باطوق علبة | 48 جم | 20 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69fa5dab49e38ea9aacd3de0.png?width=1440&quality=75&webp=true) |
+| 336 | `x4009900534437` | `4009900534437` | إكسترا علك نعناع أخضر | 7 حبة | 15 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/Studio/4009900534437_1.png) |
+| 337 | `x4009900537339` | `4009900537339` | إكسترا علك نكهة الفواكه الاستوائية | 7 × 15.6 جم | 15 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/592637de-8061-43f5-94d8-237d2e88473a_4009900537339.jpg?w=3840&q=75) |
+| 338 | `x4009900543019` | `4009900543019` | إكسترا علك بطيخ | 60 حبة | 15 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/88256bb3-55aa-494b-ae21-1b58693c5343-1000x1000-0Z7HHqKKkeggqMZdVuTQlPQWyqbLpKZNLQ2yVzYk.webp) |
+| 339 | `x4009900543040` | `4009900543040` | إكسترا فاكهة ونعناع | 84 جم | 15 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/a44ba67e-9d97-4bd9-bd24-3c95f8ffe7d8.webp) |
+| 340 | `x4009900545594` | `4009900545594` | إكسترا علك فراولة ليمون | 15.6 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/5hNYl985TTNWdLngzbBqmgImaf4ydwHsmE896UUe.jpg) |
+| 341 | `x4009900545877` | `4009900545877` | إكسترا علك الفواكه والنعناع | 7 حبات | 15 | لا | [رابط الصورة](https://cdn.salla.sa/QdBRRa/UeuZsaPWa6P9gFCBDEDrI12P6CwnMU4KCPSIPGNf.jpg) |
+| 342 | `x4009900580830` | `4009900580830` | علك اير ويفز الكشمش الأسود بلاك كرانت | 64 جم | 15 | لا | [رابط الصورة](https://d1c124wpoew66.cloudfront.net/spree/images/attachments/000/118/792/product/4009900580830.jpg) |
+| 343 | `x42112907` | `42112907` | إكسترا علك فراولة | 14 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/06461849-010c-4e31-8da1-560aa61d4737-1000x1000-AO4aZARyRPAIVo1nMkfqe3TNjysGf7ak0HinWFB4.jpg) |
+| 344 | `x49437362` | `49437362` | علك برتقال ياباني | 4 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/dPNRyP/AQDo9rNtpIWPG3SMAQVWslTMpLDf2lH1XN2zjU02.png) |
+| 345 | `x50173686` | `50173686` | إكسترا علك | 14 جم | 15 | لا | [رابط الصورة](https://media.zid.store/caddf466-1b7a-4155-8a9b-3495ba54d825/f677e392-4dea-4f8e-8a5d-cfce3a2e693f.webp) |
+| 346 | `x61614413` | `61614413` | إكسترا علك فواكه مشكلة | 17 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/dPNRyP/xMHIz7MlOeB7s6Z7lnl7mNbsIhJgD5IjdzXFQrmB.png) |
+| 347 | `x6281004032523` | `6281004032523` | حلاوة مصاص بالعلك غندور | 9 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/c75a0c26-06a8-4f2f-bb21-f6fdc5f52d9b-1000x1000-EqTp7Zv2yKreMtdA0TSpItsoDcIQAabT58jTBvRx.jpg) |
+| 348 | `x6281004194139` | `6281004194139` | غندورعلك مستكة | حبة | 15 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/2c2ce9cf-a33f-451e-ae86-9b11f84e0cb8-1000x1000-hUbYtjHu7D1Y9AyZWK6MHd7A0wJ4rARflZZruPEf.png) |
+| 349 | `x6281004227332` | `6281004227332` | غندور علك مستكة علبة | 70 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/f17e016d-d45b-466a-9055-7469f180c5aa-1000x1000-IlA2va4l0YjKlbIbANgWycf1dp1VwXvl0KSEZ9pR.png) |
+| 350 | `x6281004227431` | `6281004227431` | غندور علك نعناع بارد علبة | 70 جم | 15 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/Banmaly/6281004227431_1.png) |
+| 351 | `x6281004227530` | `6281004227530` | غندور علك نعناع حار علبة | 70 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/U4kFm3eOuJ5XvCUpjKl4jxKX316OBCHehKS3dgg8.jpg) |
+| 352 | `x6281004234736` | `6281004234736` | غندور لبان بلونا بطيخ | 14.4 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/b7e5a15f-3c8d-4739-a83b-62948b79ad34-1000x1000-PM7yrXKkGb7WaXkm4IZTIV9JOZJfEImnrdDQjyhJ.webp) |
+| 353 | `x6281004261534` | `6281004261534` | غندور علك علبة فراولة | 704 جم | 15 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6970bb55e5ac0c1fb8847150.png) |
+| 354 | `x671866277723` | `671866277723` | لوتي علك قرفة | حبة | 15 | لا | [رابط الصورة](https://cdn.salla.sa/zvXnEg/ec85e378-0378-4e7d-9663-745fd81cd8fd-1000x1000-VtxnYIaCKHi0HvTW7lIVymka5RBxvDE14NkHyaFo.jpg) |
+| 355 | `x671866277730` | `671866277730` | علك عسل لوتي سبوت | 23.8 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/26760f2b-99a5-4082-bd1e-d24f9d01e3ca-1000x826-lIoPUNV1wHp08N4UYRRuiq0XpoWLuv0VL33hULwM.jpg) |
+| 356 | `x7622201695286` | `7622201695286` | هولز نكهة الليمون الأخضر | 22.4 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/c87c2914-5f45-4d06-b19e-816f0d6bc63d-750x1000-6JPhs08qMiG2bs4xA7FOr0jgGwCGZa8vgeeRYiKA.jpg) |
+| 357 | `x7861008514066` | `7861008514066` | علك حامض | 21.5 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/EZGPrG/79e450f9-285b-4e90-856e-427d04ec8ca6-1000x875-12lKLq1hQHMYgNKf5nuh9wy513SkDt4do8GPUHZ4.jpg) |
+| 358 | `x796648101154` | `796648101154` | باطوق علك فراولة | حبة | 15 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/gTMlBkGOWHw8We1GAaBajT51bjK6VzFQjqQOP5qY.jpg) |
+| 359 | `x796648102151` | `796648102151` | باطوق علك بالموز | حبة | 15 | لا | [رابط الصورة](https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/b694a023-d361-4548-a0b6-d930148f18c6.webp) |
+| 360 | `x796648107156` | `796648107156` | باطوق علك هيل | حبة | 15 | لا | [رابط الصورة](https://cdn.salla.sa/zvlWQP/208736ca-d4de-4950-871c-b7f149e5f491-1000x1000-vxkoz7LjM31BoUNWpM1SU8Lzx3JBVRsFPQwOGW7l.jpg) |
+| 361 | `x796648141242` | `796648141242` | باطوق علك مربعات | علبة | 15 | لا | [رابط الصورة](https://cdn.salla.sa/BErKw/15923c05-17fb-48ed-9d94-1faed30e0941-1000x1000-gR4LWdb1q176x5Kty399xXzC33x3TZ5LRK7ZZS0F.png) |
+| 362 | `x796648200178` | `796648200178` | كلاست علك سبرمنت نعناع بارد | حبة | 15 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69f30203e245b27b35a4820f.png?width=1440&quality=75&webp=true) |
+| 363 | `x796648201175` | `796648201175` | كلاست علك بيرمنت نعناع حار | حبة | 15 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69f3022161e1ffddc11d17cd.png?width=1440&quality=75&webp=true) |
+| 364 | `x796648210252` | `796648210252` | علبة علك شوتكس 5 شرائح بطيخ × 20 | علبة | 15 | لا | [رابط الصورة](https://cdn.salla.sa/BErKw/A9PLI7Bgp6eGCo8dSqc79yWFqIzw5IlPtxl3tQkE.jpg) |
+| 365 | `x796648211150` | `796648211150` | شوتكس علك 5 شرائح توت | حبة | 15 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/HJJ6oISEO8Jpc0T65FQtgX6B3rcpuvFnYNGlTPfn.jpg) |
+| 366 | `x796648212157` | `796648212157` | شوتكس علك 5 شرائح نعناع | حبة | 15 | لا | [رابط الصورة](https://app-api.storeseco.com/storage/products/796648212157.png) |
+| 367 | `x796648212256` | `796648212256` | علبة علك شوتكس 5 شرائح × 20 نعناع | علبة | 15 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/cPXcWID7putExy7VUZl5sjMPwvgZdSEm37aaNGAv.jpg) |
+| 368 | `x80739395` | `80739395` | مينتوس علكبريز مينت | 42 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/dPjDGj/dd1e9204-9056-4337-9d22-d6db3bbb747a-996.44970414201x1000-GcCwt3HtXDOK7EfC24tAXZOHNnAErdQHRljSUY1C.png) |
+| 369 | `x80756590` | `80756590` | مينتوس علك بيور علب فريش | 56 جم | 15 | لا | [رابط الصورة](https://www.sharjahcoop.ae/medias/1200Wx1200H-00000-80756590-001.jpg?context=bWFzdGVyfGltYWdlc3wxNzA4MDJ8aW1hZ2UvanBlZ3xhRGhtTDJobFpDOHhNREF6T1RFM05UVTBORGcyTWk4eE1qQXdWM2d4TWpBd1NGOHdNREF3TUY4NE1EYzFOalU1TUY4d01ERXVhbkJufGM0MDEwNTk1YWQyNzBlYmE2YzQ1ZDI3MmQ3NzQ5YjdkY2ZhZDIxYzEyMjc2MjVmNzI5OGI3MDdhYzI5MmE3Yjg) |
+| 370 | `x80756606` | `80756606` | مينتوس لبان بيور فريش علبة كبيرونتر جرين | 56 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/a0ae35c6-47b5-4085-8721-ff9fe6e1a931-1000x1000-vR7iXK3gMf04iUZHp9E4FPl0cqhhX8ZOpiK3e6RS.jpg) |
+| 371 | `x80801443` | `80801443` | مينتوس لبان بيور فرش علبة بطيخ 17.5 جم | 17.5 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/OZbXg/fe4db5f4-af59-4ce7-826e-52862a68f533-1000x1000-BVSBU2Lf0A7Ab2HS6Ob12eL92EsmcXeq1euCLXMi.png) |
+| 372 | `x80809449` | `80809449` | مينتوس لبان بيورفرش علبة بينك 17.5 جم | 17.5 جم | 15 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/640abc75-3507-4c95-a494-37b2a26b63b4_80809449.png?w=1080) |
+| 373 | `x80862055` | `80862055` | مينتوس لبان بيور فرش علبة فراولة 17.5 جم | 17.5 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/9c244ad3-4c3a-434f-a149-3c698e998e14-1000x714-rPqfF42R1GMiiuhS0bGg14exvpixgtWEiDhgFNDD.png) |
+| 374 | `x86947992` | `86947992` | مينتوس اير اكشن لبان صغير | 15 × 10 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/19cf00f2-cabc-4e97-80c4-ea1582eb7a88-1000x1000-Fs2Uzi9ZCn7TWeOiVQXjsHwjeescIpvjZX8jcjRW.webp) |
+| 375 | `x86948005` | `86948005` | مينتوس لبان ايرا اكشن كبير جم | 28 قطعة × 49 | 15 | لا | [رابط الصورة](https://careem-catalog-media.media.careem.com/catalogs/7ae6be7f2243e0f03c7fc5116503e848.png) |
+| 376 | `x8852008910063` | `8852008910063` | بورقات علك بالتوت | 15 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/6afbeab2-d270-40c0-a655-358de813a8b3-1000x666.66666666667-Cxp7ZZhw2mMOUf3OBQNUqDu5QBIkLULHtIcqOsCl.png) |
+| 377 | `x8935001706724` | `8935001706724` | مينتوس وايت جم علبة توتي فروتي | 54 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/MwWMkNrCTv8assbnhsKNt2AkdEg3xMD5zT4nBPVX.jpg) |
+| 378 | `x8935001725572` | `8935001725572` | مينتوس وايت جم علبة نعناع أخضر | 54 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/BuuEo0bBTTyerODf35BGT4oY673BIM0shtrtXvcC.jpg) |
+| 379 | `x8935001726265` | `8935001726265` | مينتوس لبان بيور فرش علب صغير مينت 17.5 جم | 17.5 جم | 15 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68556adf970b3561ec673621.png?width=1440&quality=75&webp=true) |
+| 380 | `x8935001726326` | `8935001726326` | مينتوس لبان بيور فرش علب صغير بينك 17.5 جم | 17.5 جم | 15 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68af2c32c97953c77460841a.png?width=1440&quality=75&webp=true) |
+| 381 | `x8935001729792` | `8935001729792` | مينتوس حلاوة انكر دبل فراولة | 24.5 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/zvXnEg/d254d4f6-d55a-4ed1-bc70-5466a12fdb95-1000x1000-dPwUqZDWnBQkCBRDHbutizckJBkbB6BjPqgXT2Qd.jpg) |
+| 382 | `x8935001729822` | `8935001729822` | مينتوس كاندي انكردبل تشو عنب * | 24.5 جم | 15 | لا | [رابط الصورة](https://cdn.salla.sa/zvXnEg/6b2aed1c-16bc-42d5-93d0-737b01edea19-1000x1000-jF0uzM9pWmv5zVaR91pwarhdUziaFLgkCarBhOwI.jpg) |
+| 383 | `x8990800015316` | `8990800015316` | مينتوس حلاوة رول توتي فروتي | حبة | 15 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68556adf970b3561ec67361f.png?width=1440&quality=75&webp=true) |
+| 384 | `x3234709000116` | `3234709000116` | طعمة حلاوة شعر | 250 جم | 0 | لا | [رابط الصورة](https://img.zid.store/img/w=540,q=85,f=auto/https://media.zid.store/9c931769-905f-47c8-a1de-f267ab63dd03/bb08ca11-0e04-4de8-b5d0-a026bab15b74.png) |
+| 385 | `x6281073110467` | `6281073110467` | السنبلة كنافة | 500 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/a822b503-a178-440d-928c-0cbc5df94710-1000x1000-04Hb4fcLU4fMYIBcJTocnFl6Tivx2JdooQAF1co6.jpg) |
+| 386 | `x6281102690151` | `6281102690151` | معمول التوفي والشوكولاتة البني سنابل الشهد | 400 جم | 0 | لا | [رابط الصورة](https://media.zid.store/d7caa23b-9fc2-4581-bc87-5961d6fa6646/0523435f-849f-40de-a2bb-768888ff422f.jpg) |
+| 387 | `x6281102690403` | `6281102690403` | معمول شوكولاتة بيضاء سنابل الشهد | 450 جم | 0 | لا | [رابط الصورة](https://img.ananinja.com/media/ninja-catalog-42/sa_creations/supplier/6281102690403.png) |
+| 388 | `x6281102690557` | `6281102690557` | معمول الشوكولاتة سنابل الشهد | 450 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/lvqEA/m1ZNvBsN9PDDqaCOWIcKKBvKjzQktRgOg82qjCvo.jpg) |
+| 389 | `x6281102690991` | `6281102690991` | معمول التمر بالشوكولاتة البني | 400 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/onvrZQ/f80980a1-d180-4a08-95aa-8d15b21bfa31-500x500-rOS0OhstQ49WiRT4Wp6Pu27hx6m1eAvrq7XHE8V7.jpg) |
+| 390 | `x6281106440103` | `6281106440103` | معمول شوكولاتة أصابع ماما سطل | 320 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/FUqx6GUvRLaQyaKp6ImaFZf6jPUF9y6UtpNAj47k.jpg) |
+| 391 | `x6281106440110` | `6281106440110` | معمول ماما سطل أصابع بالشوكولاتة أبيض | 320 جم | 0 | نعم | [رابط الصورة](https://cdn.salla.sa/onvrZQ/7abac0b9-44a1-4d79-b6f2-6a09301fecc7-1000x1000-Q84IuhNhCYK4ByL2fTpPFamkFyy76DjBDwSsxa3I.jpg) |
+| 392 | `x6287004590209` | `6287004590209` | المثالي معمول تمر | 300 جم | 0 | لا | [رابط الصورة](https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/41b083c8-ce77-44e5-9eef-03d576a0dc19.jpeg) |
+| 393 | `x6287004590674` | `6287004590674` | المثالي معمول تمر | 100 جم | 0 | لا | [رابط الصورة](https://homeutensils.com.sa/cdn/shop/files/maamol-almthaly-baltmr-bdon-skr-mdaf-100-gm-1054854.jpg?v=1792642989&width=720) |
+| 394 | `x6287047860024` | `6287047860024` | الطعم الراقي كنافة | 250 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/7d3f3d59-e821-4a40-be10-950fc3bd9d99-1000x1000-StSn0toPZcRITRaog1U9IhzAxB5exLItlGreCgIc.jpg) |
+| 395 | `x6287047860338` | `6287047860338` | بسبوسه مجمده المذاق الراقي | 145 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/7a2e9847-269f-4161-ba37-43f0bfb9799d-1000x1000-UNPLQyqZM3XKPiwyC2yQx9lsLckqAoeB90k26hcJ.jpg) |
+
+---
+
+## 10) ملاحظات تدقيق بيانات ومنتجات استُبعدت حفاظاً على الدقة
 
 ### أ) قسم الألبان والبيض (`dairy`)
 
@@ -1525,3 +1930,24 @@
    - `x6281073901249` (السنبلة ملوخية بالتقلية 415 جم مقابل 400 جم).
 6. **خضار وفواكه ومجمدات مسجّلة داخل `pantry` (أُدرجت صورها الحقيقية):**
    - مونتانا، داري، السنبلة، أمريكانا بازلاء — مسجّلة في `pantry` وأُدرجت صورها الحقيقية بالباركود.
+
+### ز) قسم الحلويات والشوكولاتة (`sweets`)
+
+- **منتجات عناية شخصية وأدوية مصنّفة خطأً في الحلويات (استُبعدت ويُنصح بنقلها لقسم العناية `care`):**
+  - `x6280445777215` (الجلي النقي الطبيعي — جلي بترولي/فازلين) و`x6280445777239` (الجيلي الطبيعي بالعطور).
+  - `x5000309002601` (فيت إزالة الشعر 100 جم).
+  - `x6281006567108` و`x6281006618879` (فير أند لفلي).
+  - `x6281053210316` (بودرة نونو 200 جم)، و`x8901030003677` و`x8901030868993` (بودرة جسم بوندس 400 جم).
+  - `x4015600000530` (فكس 100 جم) و`x8006540139530` (فكس صغير 50 جم).
+- **غراء وألعاب وأكل طيور وأدوات منزلية (استُبعدت ويُنصح بنقلها إلى `misc`):**
+  - `x6192471601122` (غرا باتكس 50 جم)، `x6281000485057` (جنى غذاء مشكل للببغاوات 800 جم)، `x8412345668901` (غاليان أكل بادجي 400 جم)، `x2023000023075` / `x2023000070475` / `x2023000070482` (قوالب كيك)، و`x9620010095103` / `x8671901001629` (ألعاب كتاكيت).
+- **منتجات غذائية من أقسام أخرى داخل `sweets` (أُدرجت صورها الحقيقية بالباركود مع التوصية بنقل تصنيفها):**
+  - مقرمشات وتسالي (`snacks`): `x5053990161966` (برينجلز باربكيو)، `x757528047528` (تاكيس أزرق)، `x6281016013008` (كرات الجبن البطل)، `x6287006941948` و`x6271008174503` (كتكو)، و`x6281104275257` (بفك زمان).
+  - ألبان وأجبان ومشروبات ومعلبات ومجمدات ومطبخ (`dairy` / `cheese` / `drinks` / `pantry`): `x6281022134070` (الصافي يوبرو)، `x4100290056124` (أرلا بروتين بودنق)، `x5290036002399` (داري حلوم)، `x6281034916480` (فيمتو مركز ورد)، `x6287042953196` (ريتا كاندي 185 مل)، `x5033712150225` (الكبير فراولة مجمدة)، `x6281051003071` (داري بلو بيري)، `x6281102680398` (هرفي قرصان بر)، `x6281102100322` (ريحان نشاء)، `x6281039720211` (السعودية باربكيو)، `x6285009004202` (معجون طماطم ديميركو)، `x633152014863` (برياني مهران)، `x8410522009719` (شرائح زيتون كوبوليفا)، `x5285000720317` (حدائق شتورة كبيس مشكل)، و`x6281100680437` (أناناس الطائي).
+- **أخطاء أسماء أو أوزان مقابل الباركود الفعلي (أُدرجت صورها حسب الباركود المطابق):**
+  - `x8690504037750` (مكتوب «مكفتيز داجستيف نبلز دارك شوكو 110 جم» بينما الباركود هو **مكفتيز نبلز كراميل 110 جم**).
+  - `x6281100306122` و`x6281100306214` (تبديل اسمين بين «بورقات مارشميلو توايدلز» و«بورقات مارشميلو كلاسيك» — الباركود `6281100306122` هو الكلاسيك و`6281100306214` هو التويدلز).
+  - `x8410525116728` (مكتوب «فيني جيلي تيوب حامض 75» بينما الباركود الفعلي هو **فيني دببة نيون 75 جم**).
+  - `x8000500273883` (كندر كاردس مسجّل 128 جم بسعر 27 ر.س بينما الباركود للعبوة العائلية 10 قطع 256 جم).
+  - `x5000159559409` (تويكس كيس 162 جم مقابل العبوة الحالية 150 جم) و`x6221134013870` (جالكسي كراميل 162 جم مقابل العبوة الحالية 117 جم).
+- **أصناف بدون باركود أو باركود داخلي/قصير وحلويات أطفال صينية/محلية غير مفهرسة إلكترونياً (`69*` و`001-0032` و`20`/`21`/`33622`/`4777` وغيرها):** لم تُضف لها صور التزاماً بمعيار المطابقة الصارمة بالباركود.

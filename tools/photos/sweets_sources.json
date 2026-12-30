@@ -1,0 +1,4927 @@
+[
+  {
+    "id": "x6281102740023",
+    "bc": "6281102740023",
+    "name": "كاكوفطيرة بالشوكولاتة",
+    "unit": "70 جم",
+    "rk": 205,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/57f0e3d3-a124-48cf-bcbb-884b35c010d7",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/0a8acb70-cd28-4169-a7c4-5ae175acb6b2-710x1000-c78DhLb04p14lCxoE1d37wq2LpT5di1fkr4h9cp9.jpg"
+    ]
+  },
+  {
+    "id": "x6281100089056",
+    "bc": "6281100089056",
+    "name": "فطيرة بالشوكولاتة لوزين",
+    "unit": "حبة",
+    "rk": 200,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68deb097e02071aa8759cdbf.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/f1ee1a2e-3be6-4106-b038-9c1b4ddf29db-550x1000-dWtbL9dAzeL8KkS3juN3EKu6paJaN5e5o7Oq5zVO.png",
+      "https://almmedia.almarai.com/Gallery/86290-PUFF-CHOCOLATE-70G5162025111158AM.PNG"
+    ]
+  },
+  {
+    "id": "x6281022134070",
+    "bc": "6281022134070",
+    "name": "الصافي يوبرو بروتين شوكولاتة",
+    "unit": "250 مل",
+    "rk": 73,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/37a2ea8c-b683-40fe-afc5-84724698202e-1000x1000-993OItk3GqGr67BH0VRrI02C5NEhIXWQGZN6xOrP.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6221134031225",
+    "bc": "6221134031225",
+    "name": "جواهر جالكسي",
+    "unit": "200 جم",
+    "rk": 72,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/ydoxvD/c75ea99b-0846-499d-9380-eda41a757fa6-1000x1000-S9DPlbfiTsdDNxuDl39lTm6tki2yPJ4EwGusjMne.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/dM8aIat4vVSuPDvGUS7cBMwdhnfDNoI4AxMxT0uB.png",
+      "https://cdn.salla.sa/onBjjB/0wMNFhBAHgfM2FgNEqxRrzZJ9M66r4t3fiSBFXoX.jpg"
+    ]
+  },
+  {
+    "id": "x6221134031249",
+    "bc": "6221134031249",
+    "name": "جالكسي جواهر",
+    "unit": "650 جم",
+    "rk": 72,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/tshuH96uNAsc12WnJO5uirVZjHCSlL5NiEyckiRj.png",
+    "fallback_urls": [
+      "https://images.matjrah.online/1510/image/cache/catalog/1669292440-b6984a59aea5640abbd5768dd632955b-550x550.jpg"
+    ]
+  },
+  {
+    "id": "x6294001810490",
+    "bc": "6294001810490",
+    "name": "جالكسي كراميلا",
+    "unit": "20 جم",
+    "rk": 72,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wWpggR/a83f16a3-0ec2-478a-a72c-a65aa858bd82-1000x1000-G8ZQT9XASk3KOV6a7vjmAhu5we3sUOhVzH3BT5CS.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/NFZQ5o3ttDR0lQMdlBCdx7ykQTkWT4qROvzm1BFZ.png",
+      "https://cdn.salla.sa/AzAbWD/r1pRpvUx4BMjOSvVY5t6W1roazYPHz5sO6vsHOxy.jpg"
+    ]
+  },
+  {
+    "id": "x5000159558914",
+    "bc": "5000159558914",
+    "name": "سنكرز جالكسي أكياس منيستر",
+    "unit": "150 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/afd481fd-b221-4b8a-b3fe-e8568bd7a20e-1000x1000-O29216K6M2B7VbdjLI7l7aegGp3rPOltQzsDQdFv.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wWpggR/6b8f5759-1a5d-4809-807f-201817f62d9b-1000x1000-ydA0A7TpaWErNaTfXvqWPnD6h5B2Mm76EMxHxvKQ.jpg",
+      "https://cdn.salla.sa/jROPm/NioOxogOhBtPJiv6C1Pgzw1lZYaVCYTdcFBiDfhU.jpg"
+    ]
+  },
+  {
+    "id": "x5000159560979",
+    "bc": "5000159560979",
+    "name": "جالكسي مشكل أخضر أكياس",
+    "unit": "500 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://mkhzin-produc.s3.ap-south-1.amazonaws.com/image/1775601755927-32138.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x5000159561068",
+    "bc": "5000159561068",
+    "name": "جالكسي مشكل أحمر",
+    "unit": "500 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wWpggR/75daa942-837e-4f34-89c4-b7b5ff523a7a-1000x877.77777777778-mfQPOmFbSNPJtCBCx4M0TPx3RTa3DjTdFJhy0tGb.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x5000159561204",
+    "bc": "5000159561204",
+    "name": "جالكسي مشكل أخضر",
+    "unit": "400 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://xbckakcpwkblubiuswvn.supabase.co/storage/v1/object/public/product-images/5000159561204.webp",
+    "fallback_urls": [
+      "https://xzonemalta.com/image/cache/catalog/image/catalog/20240416052411.-800x800.jpg"
+    ]
+  },
+  {
+    "id": "x5000159561266",
+    "bc": "5000159561266",
+    "name": "جالكسي شوكولاتة أكياس مشكل",
+    "unit": "400 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/restaurants/nby445ycw28thrk7bpqrmtpo6nrs/1200wx1200h-00000-5000159561266-001-1-.jpg?w=1080&q=75",
+    "fallback_urls": []
+  },
+  {
+    "id": "x5900951000270",
+    "bc": "5900951000270",
+    "name": "جالكسي مينسترتس",
+    "unit": "42 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://images.todoorstep.com/product/100208466/Ar.jpg?t=1787574352",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/1a3091ec-53ec-4fab-a99b-eafc0b53418f-1000x1000-SYjwMPv4imoLB9Q1ZKINRhPreitQoviWr67Kd2Y1.jpg",
+      "https://cdn.salla.sa/jROPm/y9jasY278eQpQzQrQGQLrk4BIb2w7BjbMsHtG0oL.jpg"
+    ]
+  },
+  {
+    "id": "x6221134002638",
+    "bc": "6221134002638",
+    "name": "جالكسي فلوتز",
+    "unit": "45 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/a14764ab-f3e9-474f-8da3-1557e6f8802a?w=1080",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/3284515/Ar.jpg?t=1783237317"
+    ]
+  },
+  {
+    "id": "x6221134004922",
+    "bc": "6221134004922",
+    "name": "جالكسي سادة كبير بالحليب",
+    "unit": "6 × 20 + 4 × 36 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://mubarkiah.fra1.cdn.digitaloceanspaces.com/10304/1718720947904-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%B4%D9%88%D9%83%D9%88%D9%84%D8%A7%D8%AA%D8%A9-%D8%AD%D9%84%D9%8A%D8%A8-36-%D8%AC%D8%B1%D8%A7%D9%85.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/TV07xCrBWsZnhwRK7JC63IaKORPDXWDLTy1cpLZg.jpg"
+    ]
+  },
+  {
+    "id": "x6221134004953",
+    "bc": "6221134004953",
+    "name": "جالكسي بندق",
+    "unit": "36 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wWpggR/a1a66f92-7921-41dc-b2aa-e8f467b60dc0-1000x1000-sESrSmdwCUfljO1BkHrn7fieeq3jtO8U6kjTHhJC.jpg",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/87d7b1bc-7bec-4be8-8362-7dbc2c9e885b/251eb887-dcce-4f0c-99be-9e56d2910745.jpg",
+      "https://sweetartstore.com/wp-content/uploads/2025/01/IMG-20230127-WA0271.jpg"
+    ]
+  },
+  {
+    "id": "x6221134013870",
+    "bc": "6221134013870",
+    "name": "جالكسي أكياس كراميل",
+    "unit": "162 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/e0a6edd5-ba41-41b0-8272-0d76c23bc4a0-881.640625x1000-tPKCOrdCGeRNjdwxTJ16AKjeeMDtwVlofIrOlI6m.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6221134014860",
+    "bc": "6221134014860",
+    "name": "جالكسي أكياس كراميل ميني",
+    "unit": "154 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/531715cb-62f5-4dbc-bccd-e130c8c245a2?w=1080",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/3865425/Ar.jpg?t=1787573538",
+      "https://cdn.salla.sa/EZGPrG/14c563ce-9971-4200-a561-f262f630475a-1000x1000-GmV0hfI4xl20DeqVhbTjk4VJ7YdMo6j4xOU9gzNM.png",
+      "https://cdn.salla.sa/jROPm/ec6da61e-2c7a-4c87-b111-b496f0e9226a-950.89285714286x1000-YBuDmKIhJBGTZYeMTrwgytmIT1TtQfAy3a9SMp50.jpg"
+    ]
+  },
+  {
+    "id": "x6221134030327",
+    "bc": "6221134030327",
+    "name": "جالكسي مكسرات",
+    "unit": "30 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bbb9d5758be5c484ad05.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/3803705/Ar.jpg?t=1787573388"
+    ]
+  },
+  {
+    "id": "x6221134031188",
+    "bc": "6221134031188",
+    "name": "جالكسي جواهر",
+    "unit": "400 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/fef2743d-5b4e-44a2-8f64-4ccb1b79606d.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/QdydVV/products/jpJzQ3og3gcdkfrtPpEyKaREuG5vybkKKouMzaQM.png",
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/a0248980-74dc-4e3a-ac92-bb4c7bf6f589/705de16a-bed4-4302-b9f3-4a849bb87373.jpeg"
+    ]
+  },
+  {
+    "id": "x6221134031218",
+    "bc": "6221134031218",
+    "name": "جالكسي جواهر",
+    "unit": "900 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/dbZw67s2j9XVl4ke3rzWyz1sFmUW3LyHR1fLznte.jpg",
+    "fallback_urls": [
+      "https://cstore-egy.com/media/catalog/product/cache/3cd832d008bbaa82d4cd47fd54a6136a/_/9/_900__2_3.jpg",
+      "https://images.matjrah.online/1510/image/cache/catalog/productimage/410f41760f66c8d3c22a7535172d128eaea-550x550.jpg"
+    ]
+  },
+  {
+    "id": "x6221134032963",
+    "bc": "6221134032963",
+    "name": "سنيكرز بالقهوة",
+    "unit": "40 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/6e7e7518-c378-4d7a-80aa-bb445ea37d9c?w=1080",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/M7LcE3ooj2dsBhLfgpxI8PR5V48BqEPduXY7eMLg.jpg"
+    ]
+  },
+  {
+    "id": "x6281016192741",
+    "bc": "6281016192741",
+    "name": "تيشوب أبو ولد بكريمة الشوكولاتة",
+    "unit": "30 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://durkignexzcpg.cloudfront.net/media/products/1761_RURBbhf.png.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281039720211",
+    "bc": "6281039720211",
+    "name": "السعودية باربكيو",
+    "unit": "525 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/8kMv58KwyhLBoa193nkHwYSjNQUII5Ff2TeiLw8j.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281057220908",
+    "bc": "6281057220908",
+    "name": "نادك كابتن بودي شوكولاتة",
+    "unit": "حبة",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69a55dc6c7df185247cfc5a4.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285835000171",
+    "bc": "6285835000171",
+    "name": "جالكسي قطعة بالفراولة",
+    "unit": "36 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BErKw/d3943ba7-4c60-410c-b5ae-60f140d8cb59-1000x1000-XNCtXnwbvsRHxanAcdrlLtOCCPr0klBuPnoxJv4L.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wXang/tN3e7ijoypqPt51OuZYqKb0LqzN4qlBa6iw6mbjD.png",
+      "https://cdn.salla.sa/onBjjB/kLjP7Wxoj0RMP9CCQ7kEnWfxuPnIocawZpDcYbq1.jpg"
+    ]
+  },
+  {
+    "id": "x6285835001109",
+    "bc": "6285835001109",
+    "name": "جالكسي كراميل",
+    "unit": "18 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/products/rnH9Uk88x1oA7hXCUHENoaM4zSWbj2Z7UQ1k9OLP.png",
+    "fallback_urls": [
+      "https://abyati-warehouse.valantica.com/storage/catalog/products/70150/bzG0BXahAqaEc9KKOk6ZQSb4iE7MuQoTwjXwhn6f.png"
+    ]
+  },
+  {
+    "id": "x6285835001215",
+    "bc": "6285835001215",
+    "name": "جالكسي شوكولاتة",
+    "unit": "16 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/a63cc2d3-f62a-43a1-9181-bbc0761bbbd3.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285835001536",
+    "bc": "6285835001536",
+    "name": "جالكسي أكياس بندق",
+    "unit": "162 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/fSdFm7FOUNqr8NxMcFkb7MTFQeLkGz4Xdl8G5MCL.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285835001611",
+    "bc": "6285835001611",
+    "name": "جالكسي فراولة كيس",
+    "unit": "137.5 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://images.todoorstep.com/product/162500112/Ar.jpg?t=1770289509",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6294001800019",
+    "bc": "6294001800019",
+    "name": "جالكسي كريسبي",
+    "unit": "16 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/psUm1XcgHYKbI66XpZGSw4r7lYSZCeWkHmrDEVIZ.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/s8jhZqNQbdWtOZOtztMEmGpqMtyElyLKGiA9nykM.png"
+    ]
+  },
+  {
+    "id": "x6294001800279",
+    "bc": "6294001800279",
+    "name": "جالكسي كريسبي",
+    "unit": "36 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/TsCwPPzPDvQwyZk9CpR6qrpfJJsgtaV5e2DBti9X.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onBjjB/jRgaVB6dn5QnuvMeRTgL7RakvoGUz2w1e0ev2hzG.jpg",
+      "https://cdn.salla.sa/wXang/31681e4b-4b69-400a-84cf-c5fa77cd1490-500x499.17218543046-OutP4QiiRK8i4fz1bX40DuykzEgIfhe0hVP2lsww.png"
+    ]
+  },
+  {
+    "id": "x6294001800828",
+    "bc": "6294001800828",
+    "name": "جالكسي سادة بالحليب صغير",
+    "unit": "18 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/ehyPYvbw8gKtkLUX6J2pbSySZCVXnNTF7HrAdi0F.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6294001821670",
+    "bc": "6294001821670",
+    "name": "جالكسي كراميل",
+    "unit": "حبة",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69fa5d9249e38ea9aacd34b4.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/7859ae09-b5fb-4f1c-9af1-4bcab136d341-1000x1000-3PsCKznKkDLO6sPCtjtvdyr1MUCd5rW6DX7rC1ay.jpg",
+      "https://media.zid.store/96101b1a-8f44-4580-b691-0bc79515078b/d285f9d8-f735-4b21-b353-9142eeb63ce8.jpg"
+    ]
+  },
+  {
+    "id": "x6294001832591",
+    "bc": "6294001832591",
+    "name": "جالكسي سادة أكياس 13 قطعة",
+    "unit": "162.5 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/I1yeuoeBepBIDCtltJ9aiW4QjO53Iamn1iWtYsp4.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6294003583071",
+    "bc": "6294003583071",
+    "name": "كيت كات التوت",
+    "unit": "19 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/g34q9hvv6CMlkD695JvaPweBKjBkS7zEHBkTTOzw.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6294017128725",
+    "bc": "6294017128725",
+    "name": "نستله توله شوكولاتة 2 أصبع",
+    "unit": "31 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/60d05925-895f-45e5-9af8-0e1ab804d614-1000x1000-aplxqJggjOcWp6TWI82sJJNz2UIwwaxuvEo4wwU1.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x80177616",
+    "bc": "80177616",
+    "name": "كندر أبو ولد شوكولاتة",
+    "unit": "100 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/OZbXg/dea9e47c-f46c-4015-85f4-37d67910abe6-1000x1000-19jMTgWTlEGZBZdjwn8LKBCa6wr6hemY9JqeVkZT.png",
+    "fallback_urls": [
+      "https://bf1af2.akinoncloudcdn.com/products/2026/01/05/95796/63e40704-a81e-4e35-8e61-60e5217134d9_size1920x1920.jpg",
+      "https://cdn.salla.sa/yKogP/82fb889b-418a-47f9-8f7d-7cd27df55b63-994.140625x1000-39eAqMCAeZb1DwpuH4zB9OWaw7ZAXXJkbGo4Uhqz.png"
+    ]
+  },
+  {
+    "id": "x8445290568069",
+    "bc": "8445290568069",
+    "name": "كيت كات أبيض كبير اربع أصابع",
+    "unit": "41.5 جم",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": true,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/0ffb858b-9a24-4eb6-b55d-c42f211d89a8",
+    "fallback_urls": [
+      "https://cdn.salla.sa/XRVjV/c0abfa66-6314-492b-a87d-e5d65e78747d-1000x1000-RMODcQR6X8A5URXYc3BWTjAdDuQx8mAiUrtbt1iG.webp",
+      "https://cdn.salla.sa/jROPm/i1W5wFohsPHPmm8QmJXduvMiLOWZZTDD0knIJMGN.jpg",
+      "https://media.ansargallery.com/media/catalog/product/8/4/8445290568069_1.JPG"
+    ]
+  },
+  {
+    "id": "x8445291523906",
+    "bc": "8445291523906",
+    "name": "كيت كات شريط 2 أصبع",
+    "unit": "6 × 20.7 جم × 20",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/17ef2ad1-a302-4563-b488-36fca1734d6e-1000x1000-1b43SrJYVcbCLPg9zxrv19YWQl261phHIClw5j70.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8445291524620",
+    "bc": "8445291524620",
+    "name": "كيت كات قصدير 18 × 20 جم",
+    "unit": "ربطة",
+    "rk": 65,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/9979f546-22f8-429d-b205-eee2b7f2a9bb-1000x1000-6sBWhi6uIcpSnw19ys4ENn1lPvCaoVzYNMcPNbVX.png",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/148500061/Ar.jpg?t=1787575533",
+      "https://cdn.salla.sa/ydoxvD/0e84b25c-23ce-4130-98c9-5dbd1571a531-1000x1000-cvLTTpLmaS3NRcqlo4kymzR7kPOkvSMRwk5bMfEv.jpg"
+    ]
+  },
+  {
+    "id": "x6281183000023",
+    "bc": "6281183000023",
+    "name": "سفن دايز شوكولاتة لوزين",
+    "unit": "55 جم",
+    "rk": 61,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/DDT6ItBrpaCwTmdQyfoI5U7cjdfXCkehnkWY5reK.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285602014158",
+    "bc": "6285602014158",
+    "name": "ديمة كرميل مملح",
+    "unit": "700 جم",
+    "rk": 52,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/689e00cb8fefcf4041dd26a4.png",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/1523255/Ar.jpg?t=1787572415"
+    ]
+  },
+  {
+    "id": "x4008400404127",
+    "bc": "4008400404127",
+    "name": "نوتيلا كبير",
+    "unit": "750 جم",
+    "rk": 47,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/95b5dcb6-4d9d-4b64-9a07-18d1fff2fbd8-1000x687-Y8KACoNzdOv4nwWV5Eg2oZmLeFEnEhuk0Bcb9dps.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100357780",
+    "bc": "6281100357780",
+    "name": "شوكولاتة بالحليب والبندق والقشطة سوربريز",
+    "unit": "علبة",
+    "rk": 47,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,onerror=redirect,format=auto,width=800/wpzly/Xm6QQ52YZaLcaCI5quwpAIBOER7f1nLUZqSi0SCB.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x753854500065",
+    "bc": "753854500065",
+    "name": "هيرشي كوكي شوكولاتة",
+    "unit": "40 جم",
+    "rk": 47,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/404067d2-880b-471c-bc35-a7461d9705cb-1000x1000-0CAUKdEymm6RQ5Ala0D4hY2gXWhLNVKd9YkNK4T5.jpg",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/1018975/Ar.jpg?t=1787572270",
+      "https://cdn.salla.sa/dPKDdg/fbbae4ec-a8a1-4121-b4e1-a28e02842fc2-667.05882352941x1000-VIswWvNBxF733Dtvab7vKDK3kyZ35BTJUb1RhvTb.jpg"
+    ]
+  },
+  {
+    "id": "x4100290056162",
+    "bc": "4100290056162",
+    "name": "بوك بروتين بودنق كراميل مملح",
+    "unit": "200 جم",
+    "rk": 45,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://bf1af2.akinoncloudcdn.com/products/2025/04/04/358163/51478c7a-e92d-4cea-b402-c8fb0ea48313_size1920x1920.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/QdBRRa/C3gpXXekkctYiQl6QsZESf0b9yZddP6ups9s00tS.jpg"
+    ]
+  },
+  {
+    "id": "x6281022112115",
+    "bc": "6281022112115",
+    "name": "الصافي دانيت كراميل",
+    "unit": "75 جم",
+    "rk": 45,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/xPdma/sd2HJZyRKK21nt0jqAXmMKXiw5Dp232wO7Ya5gFH.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100303947",
+    "bc": "6281100303947",
+    "name": "بورقا حلاوة مصاص سكيري شيري",
+    "unit": "حبة",
+    "rk": 45,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/DUItWjtbcHNwYbAP1eAw7pKffyQITi7nG0vQkjAU.png",
+    "fallback_urls": [
+      "https://img.ananinja.com/media/ninja-catalog-42/restaurants/tkbqcbhqogii2u0a834zqxr7ojja/borgat.jpg?w=1080&q=75"
+    ]
+  },
+  {
+    "id": "x6285602013519",
+    "bc": "6285602013519",
+    "name": "ديمة حلاوة توفي بالحليب كيس 700 جم",
+    "unit": "كيس",
+    "rk": 45,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/d1da7dcd-a97c-474e-a057-971e7da7716c",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/87d7b1bc-7bec-4be8-8362-7dbc2c9e885b/bcdc186c-ee25-4e52-81c0-92167a1166c0.jpeg",
+      "https://cstore-egy.com/media/catalog/product/cache/3cd832d008bbaa82d4cd47fd54a6136a/p/r/product_image_6285602013519.jpeg"
+    ]
+  },
+  {
+    "id": "x6285602013533",
+    "bc": "6285602013533",
+    "name": "ديمة حلاوة فروتي كيس 700 جم",
+    "unit": "كيس",
+    "rk": 45,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/dd19dc15-199c-40fb-b4d9-4fd65aa99c1d/95759374-8d31-41e9-9d2b-cb061516e5ec.jpeg",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=770,height=770/https://media.zid.store/87d7b1bc-7bec-4be8-8362-7dbc2c9e885b/a4002511-c00e-4dbc-9794-8b3d6bf153fb.jpeg"
+    ]
+  },
+  {
+    "id": "x6285602013953",
+    "bc": "6285602013953",
+    "name": "ديمة حلوى جوسي فراولة",
+    "unit": "32 جم",
+    "rk": 45,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/darkstores/nv-global-catalog/sa/90ec5313-9553-49b1-879f-9994ca2f127f.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285602013984",
+    "bc": "6285602013984",
+    "name": "ديمة حلوى أصابع جوسي كولا",
+    "unit": "32 جم",
+    "rk": 45,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPNRyP/eopBSEKYEhbv5M9qe1BfMeVOmfa4G7b8xeLVlEFj.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285602014356",
+    "bc": "6285602014356",
+    "name": "ديمة حلوى مصاص",
+    "unit": "500 جم",
+    "rk": 45,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/8e7b8aae-d7c8-4542-b3f1-0c725b08a43f-750x1000-ooLnlmPgnvb7MTWrzx7O0DoCPIqp2mqWjlRBIZG4.webp",
+    "fallback_urls": [
+      "https://cdn.files.salla.network/products/789828515/844a3501-15bc-40d3-91fd-1ea7a554254f-original.webp"
+    ]
+  },
+  {
+    "id": "x6285602014363",
+    "bc": "6285602014363",
+    "name": "ديمة حلوى مصاص",
+    "unit": "250 جم",
+    "rk": 45,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/ab0f6b91-0879-48ca-8f0d-8270356007fd-1000x1000-NVgG89jK8SO6lGqUcfarF4SwXKMba1i8024zD9C8.jpg",
+    "fallback_urls": [
+      "https://img.zid.store/img/w=1200,h=630,q=90,fit=pad,background=white/https://media.zid.store/7e3f1970-9648-40ac-afb3-e4e9ae523ca3/dcdc1d3c-3918-4033-83b3-b79d583c9629.png"
+    ]
+  },
+  {
+    "id": "x6285602014370",
+    "bc": "6285602014370",
+    "name": "ديمة حلوىمصاص كرز",
+    "unit": "250 جم",
+    "rk": 45,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/b8e3b074-718e-4839-9fab-bb73c8a65295-750x1000-PV059LM9hxozxyLlEQw88QWqdHGlIOyCBXvCvdxh.jpg",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/87d7b1bc-7bec-4be8-8362-7dbc2c9e885b/c24f7569-3d23-4698-ba46-94a9d98adb5e.jpeg"
+    ]
+  },
+  {
+    "id": "x6285602014387",
+    "bc": "6285602014387",
+    "name": "ديمة حلوى مصاص كولا",
+    "unit": "250 جم",
+    "rk": 45,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/fbac3677-25a9-4e94-8a3d-0d3d58278632-750x1000-sSJhEgZY2ZTYwdcouOY9YyF7tMYgtv7nyBiIFNiO.jpg",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/87d7b1bc-7bec-4be8-8362-7dbc2c9e885b/41b268f6-dcef-475d-ae61-1283628a8e9a.jpeg",
+      "https://cdn.salla.sa/jGbEB/eea8ff84-8bf7-4dcb-88d1-0cdb1d1320d4-750x1000-YkReJNZ3z5n0sriNw5uW4PDAHj2N5r3GvL22kASA.jpg"
+    ]
+  },
+  {
+    "id": "x6285602014394",
+    "bc": "6285602014394",
+    "name": "ديمة مصاص جوي مشكل أكياس",
+    "unit": "حبة",
+    "rk": 45,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/1aca07bb-f3f2-4dde-a458-acbc5f710fdd",
+    "fallback_urls": [
+      "https://cdn.salla.sa/EZGPrG/1530ea55-0ef4-4ebf-9493-a8f377da6e84-1000x1000-xCFSLw5NL3RMle7fDmEeu5kw1LHZHxFYLa07D9Fy.jpg"
+    ]
+  },
+  {
+    "id": "x776992331087",
+    "bc": "776992331087",
+    "name": "ديمة حلاوة فوتي كرز",
+    "unit": "حبة",
+    "rk": 45,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/2fedabe7-ca20-4060-99e0-0381874c3934?w=1080",
+    "fallback_urls": [
+      "https://deemah.com/wp-content/uploads/2024/06/fruity-cherry-1-scaled.png"
+    ]
+  },
+  {
+    "id": "x5290036002399",
+    "bc": "5290036002399",
+    "name": "داري حلوم كريستيز قليل الدسم",
+    "unit": "225 جم",
+    "rk": 41,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ad4bff630fa8afde4575cf9.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x34000109227",
+    "bc": "34000109227",
+    "name": "ريسيس زبدة الفول السوداني شوكولاتة",
+    "unit": "47 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/c706399a-fc7e-41cd-b340-e4026e819792-1000x1000-4X5gnIR3uNURE3hbHyHBW7P1qXMfh8KJdCfcuKDl.jpg",
+    "fallback_urls": [
+      "https://f.nooncdn.com/p/pzsku/Z0B7983B61D5209CA9807Z/45/1746423888/d5583bbe-f933-4bea-a6f2-0c801f9a033e.jpg?width=940"
+    ]
+  },
+  {
+    "id": "x34000939572",
+    "bc": "34000939572",
+    "name": "ريسيس",
+    "unit": "42 جم · 2 حبة",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://wave-grocery.s3.eu-central-1.amazonaws.com/thanopoulos/products/34000939572_1_1_4EE0CAA908BCC49730150EC72EC9EC25.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x40000005179",
+    "bc": "40000005179",
+    "name": "إم آند إمز شوكولاتة بني",
+    "unit": "45 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/70f44252-576c-471c-a722-053ee6fa7fe4?w=1080",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/8f6544cc-4a3d-47f9-8721-10a6a7743e79-1000x1000-ouUQllvPjVI2QDRDqO2sXcrFLs1YmnPjkdvqHHyV.png",
+      "https://cdn.salla.sa/onBjjB/b2QsipJZt7SaGCR4hwd83FLGmcsx9nMl94NUBbP4.png"
+    ]
+  },
+  {
+    "id": "x4008400409627",
+    "bc": "4008400409627",
+    "name": "نوتيلا كبير",
+    "unit": "850 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/689dffbb8fefcf4041dc5926.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/yKogP/W2fVMM550BtOcUJTPXqMaTES8CEYbOqP6OxNBhXE.jpg"
+    ]
+  },
+  {
+    "id": "x40111490",
+    "bc": "40111490",
+    "name": "إم آند إمز بني أسود",
+    "unit": "45 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/03f19377-deeb-462a-a1d3-01642152ba0e-1000x1000-mnb6aTdoszByAjcuuKswApp7yE5pge71ZgBkRK0T.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/1d0eeaa3-ab94-4319-acc2-b6892cc787a1-1000x1000-i44Tdghqz6pYUrOZLhPkANsNpd7EGAU4vJ1wFBJy.jpg"
+    ]
+  },
+  {
+    "id": "x4051806",
+    "bc": "4051806",
+    "name": "إم آند إمز علبة",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://images.todoorstep.com/product/1597615/Ar.jpg?t=1789223675",
+    "fallback_urls": []
+  },
+  {
+    "id": "x4100290056124",
+    "bc": "4100290056124",
+    "name": "ارلا بروتين بودنق شوكولاتة",
+    "unit": "200 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/d63bbb90-7bf4-48e7-b7d8-59af97d6098e-1000x982-xM9aL9n4PmSaplXlCuXvKfBFwWoEn5NpY87vfphC.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x4823077636875",
+    "bc": "4823077636875",
+    "name": "روشن بار شوكولاتة بالحليب محشو كراميل",
+    "unit": "30 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cstore-egy.com/media/catalog/product/cache/3cd832d008bbaa82d4cd47fd54a6136a/p/r/product_image_4823077636875.jpeg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x5000159454346",
+    "bc": "5000159454346",
+    "name": "إم آند إمز",
+    "unit": "150 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/DeVTxyExovxhknY9qbDMkGSoENgZ1JxKiQ16juMA.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x5000159459228",
+    "bc": "5000159459228",
+    "name": "تويكس أصبعين كبير",
+    "unit": "50 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/9d9e1ad8-6d31-454d-bc9d-be0d11492807-1000x1000-0LRF3V8iFyh0B6lIkygXhkUPNZbberxhYdJ333NV.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/xPdma/1a6b97a4-7353-4b6c-af8d-9d4d60c161a8-1000x1000-1MmZRnvQRcBBAPZIIl1IWZyFWJ3Dn6LUDhXewril.jpg",
+      "https://cdn.files.salla.network/other/1756322741/782afdd3-75e8-4f2d-8081-05caff2db6a7-original.webp"
+    ]
+  },
+  {
+    "id": "x5000159558280",
+    "bc": "5000159558280",
+    "name": "باونتي كبير",
+    "unit": "57 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/20ac2d8b-e5e3-4c52-b7d1-729a5ceeca2f-1000x1000-JklLdrWYF9hMSjCrU2EkxQ7mHQoXR7ZCbGGbtYjg.jpg",
+    "fallback_urls": [
+      "https://xzonemalta.com/image/cache/catalog/image/catalog/20211118110548.-800x800.jpg"
+    ]
+  },
+  {
+    "id": "x5000159559409",
+    "bc": "5000159559409",
+    "name": "تويكس كيس",
+    "unit": "162 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/85b48c19-3b0f-4d83-858f-fbed383105d1-1000x1000-HKKm8rc8mi9ZhtXGdyybSBbWCPSPlT5rY5kC0SBG.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onBjjB/RXChCPhPjMtyWkmqiEYzJcbscFCIksHGwhQqcSAw.png"
+    ]
+  },
+  {
+    "id": "x5000159561662",
+    "bc": "5000159561662",
+    "name": "إم آند إمز أزرق صغير",
+    "unit": "36 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/7d7162fc-c39c-4e61-bec1-3bb28a618ce6_AR2.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/d6af738d-4d36-46f4-8359-b7f65b9e8922-1000x1000-l1UQgp49GOG8AH99Uu5kjDnbvDSIa6nt1aPE3XE5.jpg",
+      "https://cdn.salla.sa/GYNEpb/fd7d3646-f712-446e-9dd8-903eefc75859-1000x1000-2CLulM8FxbZKV0YP2Klh0L53YKkLehrvR55k5zSO.jpg"
+    ]
+  },
+  {
+    "id": "x5000159571401",
+    "bc": "5000159571401",
+    "name": "مالتيزر وسط كيس",
+    "unit": "12 × 93 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/3d1c0a9d-5511-40d1-9368-34f827e9fc8c-1000x1000-deog8xAA0oj0M9xtidQFxnwJMGbeDmChPCNpRbqN.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/0d95beaf-b8b7-4429-8471-e029cad9f0f0-1000x1000-ToEmQVlMAostqNusdfZyljsy5pY94im82iS9XE8e.jpg"
+    ]
+  },
+  {
+    "id": "x5010775204072",
+    "bc": "5010775204072",
+    "name": "شوكولاتة كوره شبك الأصلي",
+    "unit": "72 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/ff1a955d-1143-4499-b483-0ab7bab14793-1000x1000-PWS1XUe6o0B92QLiw4gMSB3Uk4LqlylanHGkX0vD.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/QdBRRa/rNAxwOYXhcUvofU4BueBnzPNCRPsElN9LRwm46wY.jpg"
+    ]
+  },
+  {
+    "id": "x5053990161966",
+    "bc": "5053990161966",
+    "name": "برينجلز باربكيو مشوي",
+    "unit": "165 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/iZMrKgX9LnHuftNAwtuqWECXijGXsyn0EHLMxBRN.png",
+    "fallback_urls": [
+      "https://media.ansargallery.com/media/catalog/product/5/0/5053990161966_1.jpg"
+    ]
+  },
+  {
+    "id": "x5060222510010",
+    "bc": "5060222510010",
+    "name": "شوكو بيس",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPNRyP/GK7iKuoQvVtbkBQI8rpEvsgFOH1eBtZuhkm1Xdja.png",
+    "fallback_urls": [
+      "https://mudha.net/wp-content/uploads/2024/08/img_7431491959996630294_5060222510010_1_L.jpg"
+    ]
+  },
+  {
+    "id": "x5413548280189",
+    "bc": "5413548280189",
+    "name": "كندر شوكو بونز أكياس",
+    "unit": "125 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://bf1af2.akinoncloudcdn.com/products/2026/02/23/95727/e26d28aa-3ea6-44a9-89b9-3783fbda9e19_size1920x1920.jpg",
+    "fallback_urls": [
+      "https://img.ananinja.com/media/bra-public-files/services-admin/files/82d7182a-4d00-4e0b-89a2-39f1abe750c4?w=1080",
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/87d7b1bc-7bec-4be8-8362-7dbc2c9e885b/151c6c90-c7b8-40cc-9730-1b32977ddd26.jpg"
+    ]
+  },
+  {
+    "id": "x57038995",
+    "bc": "57038995",
+    "name": "ميلكا شوكو مدور",
+    "unit": "30 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/4180040e-3a1f-4067-b94c-c0458db55f70?w=1080",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wXang/c4e51a16-8d51-42a3-b78f-5c24ce1807a6-500x499.17218543046-XLwSaa48ORq7L2avmnIyhZirOGyH4tnBGdzL8gnE.png",
+      "https://cdn.salla.sa/Rwzaq/c00f5c6a-d450-4daf-b4a2-a3841cdac7bb-500x500-jKxJFVVCtWy15R4jjfLyp4rLKPxUMHxYv2bxWqgi.jpg"
+    ]
+  },
+  {
+    "id": "x5900951311321",
+    "bc": "5900951311321",
+    "name": "مارس كبير 12 × 24 × 51 جم",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://www.hajatelbait.com/public/uploads/media/nYGH810B63lkFb2WYkC6PPN3ok20Zlk9KQfKb0a4.webp",
+    "fallback_urls": [
+      "https://img.zid.store/img/w=512,h=512,q=90,fit=pad,background=white/https://media.zid.store/8f69c530-5ef7-4fb3-9818-b6e9078616bc/9cfc2725-f64c-4bf8-808e-52f972806d9f.png"
+    ]
+  },
+  {
+    "id": "x607297169795",
+    "bc": "607297169795",
+    "name": "فيزيلس أصابع الشوكولاتة",
+    "unit": "30 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://mudha.net/wp-content/uploads/2024/08/607297169795-1.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/4bcb7e07-0fab-4e0b-abed-1207ac2332aa-1000x1000-R2A8uTqLSK73HRQmkNdPpRbfrYiY8h2Q6nldZEdt.jpg",
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/87d7b1bc-7bec-4be8-8362-7dbc2c9e885b/4a5e57d3-28f2-48a3-a82c-39942d997d74.jpg"
+    ]
+  },
+  {
+    "id": "x6214581101016",
+    "bc": "6214581101016",
+    "name": "رولانا شوكولاتة بيضاء",
+    "unit": "40 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/LfZasthrmU241TAq3hVfbuWsbFmgq3eGzOo0HEk1.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6221134030716",
+    "bc": "6221134030716",
+    "name": "تويكس",
+    "unit": "23 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/products/JgcRRU6SpdfZL7tP7trlPocx2sXmWzpBt7dmJUOs.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6221134032536",
+    "bc": "6221134032536",
+    "name": "سنكرز إكستريم",
+    "unit": "40 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://images.todoorstep.com/product/169200163/Ar.jpg?t=1789646487",
+    "fallback_urls": [
+      "https://floriamarket.com/image/cache/catalog/products/6221134032536-800x800.jpg.webp"
+    ]
+  },
+  {
+    "id": "x6222024100199",
+    "bc": "6222024100199",
+    "name": "شوكولاتة ديلوكس شوكو",
+    "unit": "28 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6866ae4ad35f4cb21211df4c.png",
+    "fallback_urls": [
+      "https://media.ansargallery.com/media/catalog/product/6/2/6222024100199_1.JPG"
+    ]
+  },
+  {
+    "id": "x6222024104982",
+    "bc": "6222024104982",
+    "name": "مكتيفز ثنز شوكولاتة بالحليب",
+    "unit": "42 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/a526752f-7819-4d27-a46f-506b92388c93-1000x1000-nqi5kyTzPePWTPgbUbXiAXxAohMBW0EVMkeQuw2Z.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvXnEg/4037a9d9-2508-498c-9710-76407b8d53ba-1000x1000-SOn7JHqh3CHmIiooDYJZFPCM8mBrrSoT8s3wAKnt.jpg",
+      "https://cdn.salla.sa/GYNEpb/2d31769a-871a-450a-ac00-ba30f0618a27-1000x561.56156156156-gu4gYL0fkXjGMqw6uLZZVSBKfg07dlRaD5gHTJBL.png"
+    ]
+  },
+  {
+    "id": "x6223011811203",
+    "bc": "6223011811203",
+    "name": "لينو بروتين بار سمورز شوفان",
+    "unit": "70 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/sa_creations/6223011811203_1.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GxzeV/65397d1d-3cce-4037-84bb-05f85e60f0c5-500x500-szIN2MBbyw60DNe5SL3lTE0MPCB56KwPu3eV4ueS.png"
+    ]
+  },
+  {
+    "id": "x6253802491154",
+    "bc": "6253802491154",
+    "name": "شوكولاتة الفيدو علبة",
+    "unit": "500 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lvqEA/ec14cb42-7b8f-4203-87db-7bdeddfe8802-1000x1000-CAichfWpulz6BkJcg3mnxRUrVMIG2HDifeBJbmDw.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281007041584",
+    "bc": "6281007041584",
+    "name": "كورسان سفن دايز جامبو شوكولاتة لوزين",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/2eb8ade3-8278-4ee3-b0da-4a6af1281409",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/products/z16PYoq1dOXTV6eWwFI1ZJIwGtEVgg7C5EjVCs3v.png",
+      "https://almmedia.almarai.com/Gallery/sku_34010082022155616.png"
+    ]
+  },
+  {
+    "id": "x6281007048248",
+    "bc": "6281007048248",
+    "name": "مفن الشوكولاتة لوزين",
+    "unit": "60 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ac14ba80f54ba4e691d184d.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/651b9fa2-1937-4b47-a5f9-acbd03cfccd7-1000x1000-qPEQSiX28dxG14yujgy5aziNElIrlsoz9wM8lAOB.png",
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/d9372ece-96c0-4fa5-b392-36533f0bff4a.webp"
+    ]
+  },
+  {
+    "id": "x6281007060196",
+    "bc": "6281007060196",
+    "name": "لوزين براوني الشوكولاتة",
+    "unit": "50 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/685d13d7e85118e9e57f4873.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/e94e6204-cbc9-47a4-a50a-4b0a61aa401d-1000x1000-UpaqEe5t92MPExdKttoux4G3vX9VDQeTIVobP923.png",
+      "https://bf1af2.akinoncloudcdn.com/products/2024/12/16/321983/112d164e-8469-48f1-9ad3-85223ed74839_size1920x1920.jpg"
+    ]
+  },
+  {
+    "id": "x6281007063494",
+    "bc": "6281007063494",
+    "name": "لوزين سندوتش شوكولاتة",
+    "unit": "105 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/39481477-46e1-4cf9-895d-07cafee26446-842.2131147541x1000-pBSIACp88HheG3dwsuvD5LfJVs0MqPohT00HYwPN.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/PPEGqyduROMYLetIggAYbSd8nEwKBgLStmUemzkG.jpg",
+      "https://cdn.salla.sa/onBjjB/kpckxsmzuZEC5zhg7OqEdjCzHFMftvFhyRDmFrPG.png",
+      "https://cdn.salla.sa/dPKDdg/e16d2c0d-6f53-4714-bc16-d632b65e59fe-667.05882352941x1000-tcRP8bgBSmcbuCOYLWplt0OWnAwhpR3vIHgD887r.jpg"
+    ]
+  },
+  {
+    "id": "x6281022112856",
+    "bc": "6281022112856",
+    "name": "دانيت شوكولاتة نجوم",
+    "unit": "75 جم + 7 جم زينة",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bbacd5758be5c484a588.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/385be88b-e4fd-4b92-a161-425df3b4e7d5-1000x1000-LFisAPVsKaGXmTZrARkWFajP0SmGOU43mSkIrlWK.jpg"
+    ]
+  },
+  {
+    "id": "x6281100174547",
+    "bc": "6281100174547",
+    "name": "فوشية كروسان شوكولاتة جامبو",
+    "unit": "90 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://f.nooncdn.com/p/pzsku/ZA98244D8071A00D88242Z/45/_/1785395681/2617971d-2dea-4ddb-9e56-6b6dcca728e8.jpg?width=940",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/6e64ec3a-8ea5-4b2c-a944-46659b62f999-500x500-OgrHLHSi6T88jSMzkKZEra71UilNGYoS1rfCEypm.jpg"
+    ]
+  },
+  {
+    "id": "x6281100177487",
+    "bc": "6281100177487",
+    "name": "فوشيه سويس رول شوكولاتة",
+    "unit": "60 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/dae8efd6-a6fe-44cd-97c0-54704c97f8b1",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100177494",
+    "bc": "6281100177494",
+    "name": "فوشية سويس رول دبل شوكولاتة",
+    "unit": "60 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/46e0d602-85f4-4775-9d67-e84739f99ac4-1000x1000-jZO9pgjh8yuoM9dj76CstFGbM9eAXCaLzFL40ltt.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100309055",
+    "bc": "6281100309055",
+    "name": "بورقات مصاص مو +فراوله وشوكولاتة كيس أزرق",
+    "unit": "16 حبة",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BErKw/58b00a48-a512-4b3c-8ffc-3ddce9ffdcab-1000x1000-WZ6fb9TDHBR8WbFwDhBcvepRxdzO3R2gqri1RWuh.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100355441",
+    "bc": "6281100355441",
+    "name": "جوديفا بار كنافة",
+    "unit": "35 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/c6544032-1e02-4151-b767-80881afcf5d7-1000x570.34795763994-cjOmckNEaTWNELkc6hGfradxI3YpbhN1l0uMTkJ2.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/QdBRRa/Srsbw73GNO4t610eeRQzBgGzgFfkdJTzkyUTradQ.jpg"
+    ]
+  },
+  {
+    "id": "x6281100356073",
+    "bc": "6281100356073",
+    "name": "البيلا نوجا",
+    "unit": "16 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/8e5e71da-1500-4af0-a6ee-bac215546c30.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/YC1xpq7GRiZLELzkXLf9oz8XJ7gZG2b2r1NMhb52.jpg"
+    ]
+  },
+  {
+    "id": "x6281100356554",
+    "bc": "6281100356554",
+    "name": "جوديفا بيور دارك",
+    "unit": "90 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://images.todoorstep.com/product/100178109/Ar.jpg?t=1787574059",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100356769",
+    "bc": "6281100356769",
+    "name": "جوديفابار كراميل",
+    "unit": "35 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/a0d89dc9-9356-4204-b5c6-5df6c96817c6-1000x1000-OVaqSJ1gNcn06Mvl3PNCH9wgowliDQjRRf1xZCXj.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/QdydVV/a9505d4e-f0b1-4272-9881-b055cfd64563-1000x1000-k5RkjOwivNoFxh9U4CKy8HS2w1VaxKuFiqRDxJAV.png",
+      "https://images.todoorstep.com/product/170050123/Ar.jpg?t=1787575952",
+      "https://cdn.salla.sa/zvlWQP/ba17e51f-99f2-409c-9511-6149df8f7bda-1000x1000-d09NUo1xRlO3LPoFhNfNuDvZQkApn2MWbBgZUvpE.jpg"
+    ]
+  },
+  {
+    "id": "x6281100357056",
+    "bc": "6281100357056",
+    "name": "ميرو بالفول السوداني",
+    "unit": "16 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/c13f55c7-6177-40db-8b2f-9032e4bc7324.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvXnEg/72da43e6-f664-4ad3-80f8-a065552f73b0-1000x1000-wn5XW4PrQ0VRIn4qDVptwvXLlnkPoQaBCGJnbK3S.jpg"
+    ]
+  },
+  {
+    "id": "x6281100357179",
+    "bc": "6281100357179",
+    "name": "جوديفا شوكولاتة ملح البحر",
+    "unit": "32 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/c635c3c6-64a9-423f-ab96-4993e0d563cd-1000x1000-VyzlunrPCDmXfeAysoLzRWKbiHTptNNQI1KHjw90.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/4e38e374-e9f6-41d1-8982-819e1675e84d-1000x950-GDwSVGD9bZvMSlrK1CUdePecghnSO9y0HLw4KmOP.png"
+    ]
+  },
+  {
+    "id": "x6281100357322",
+    "bc": "6281100357322",
+    "name": "ريكو رول شوكولاتة",
+    "unit": "16 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/onBjjB/sj7lghNaOg2UU5C889TSrPR6CtFXGyb5Uwty8MRZ.jpg",
+    "fallback_urls": [
+      "https://media.zid.store/8f69c530-5ef7-4fb3-9818-b6e9078616bc/ad7fe861-5a57-4309-a92b-d88a8eed0c12.webp"
+    ]
+  },
+  {
+    "id": "x6281100720317",
+    "bc": "6281100720317",
+    "name": "رنا ميرو",
+    "unit": "16 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://durkignexzcpg.cloudfront.net/media/products/2299_tlt7aQK.png.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281101431427",
+    "bc": "6281101431427",
+    "name": "قرمشني ولا تقروشني شوكولاتة",
+    "unit": "300 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/9c09b56d-d4bd-4e3c-a1b8-e0a892496d07-1000x1000-ljFjLRjcZ4li0cMS6Gt4eUTltnw72zVwQrozv3wS.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281102689445",
+    "bc": "6281102689445",
+    "name": "تصبيره كروسان شوكولاتة هرفي 4+1",
+    "unit": "علبة",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/ff0ea50c-08a6-461e-b343-fe38993d6a63_7.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281102741181",
+    "bc": "6281102741181",
+    "name": "كرسان جامبو برونتو شوكولاتة والبندق",
+    "unit": "110 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/3483b7db-d672-43f6-a292-f43525a534e4",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/JRVtBXPpr3bX8wfftki1uGWzMZ5tRRVWkxWqopu8.jpg",
+      "https://media.mapp.sa/592374/conversions/202310241015_48346-preview.jpg"
+    ]
+  },
+  {
+    "id": "x6281102742010",
+    "bc": "6281102742010",
+    "name": "برونتو كروسان شوكولاتة 3+2",
+    "unit": "ربطة",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/efb465c4-7832-4ef9-8d48-4cf7570b4206-1000x1000-c6KvXov9q7aEmYFWJ2ZnnLqJpGTtJndUtwXZqFY9.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/SSAdWMrwyiX7x9sQpoz0GQi9dRYRieJNyuk9xarC.jpg"
+    ]
+  },
+  {
+    "id": "x6281105472327",
+    "bc": "6281105472327",
+    "name": "أولكر شوكولاتة سبرايز",
+    "unit": "21 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/3a29f4e9-11d0-49ab-af57-2071ce78e908/9bb3ecbf-5aa1-4f0b-b6c6-91d321647d09.jpg",
+    "fallback_urls": [
+      "https://durkignexzcpg.cloudfront.net/media/thumbs/products/2418.png.webp"
+    ]
+  },
+  {
+    "id": "x6281183000108",
+    "bc": "6281183000108",
+    "name": "سفن دايز حشوتين فانيليا وشوكولاتة لوزين",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://almmedia.almarai.com/Gallery/87930-7D-CROISSANT-MIDI-DBL-VAN&CHOC-55G520202582028AM.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281183001648",
+    "bc": "6281183001648",
+    "name": "سفن دايز ميني رول شوكولاتة",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/muGl33kHpAMXXFIKWxFNVtgL66gMeZ6oRD1Bet22.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285009003571",
+    "bc": "6285009003571",
+    "name": "فونتي بان كيك شوكولاتة بالبندق",
+    "unit": "37 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/QdBRRa/zQUbn4zvH3w5opDeafDoCkQauM290zPos0xxK2RE.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285602013410",
+    "bc": "6285602013410",
+    "name": "ديمة حلاوا مصاص فن بحشوة العلك",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/e96c82e3-29de-495e-af6f-92902a1d44ed-992.82296650718x1000-2nuMq1aAqbHgaT8LRPlbi3NaXVFIye4y2ad7UmmN.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285602014400",
+    "bc": "6285602014400",
+    "name": "ديمة مصاص بحشوة العلك أكياس 250 جم",
+    "unit": "كيس",
+    "rk": 40,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/0e2e566d-93f0-4e56-8a5e-ce29876f1c7a-954.6875x1000-PXfb82OZ7NfKcW3iyW7qSRw2ntw4nAjiVE2BDzCJ.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287005012243",
+    "bc": "6287005012243",
+    "name": "يالوفا صوص شوكولاتة",
+    "unit": "300 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/a307cd71-10f6-4591-958a-3f59d8304ec4",
+    "fallback_urls": [
+      "https://cdn.salla.sa/vEGZA/bfd9c1ad-512a-4d0e-8413-9deb71c867e7-1000x1000-RCbo0bqBL602Guu2yuVK3kgq0z1YfWgWVnlFWRNA.png"
+    ]
+  },
+  {
+    "id": "x6287006941948",
+    "bc": "6287006941948",
+    "name": "كتكو بلس كينوا باربيكسو بالعسل",
+    "unit": "135 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/QdBRRa/opzYnXHLTi4of1C4RebNhKtS14IBL9ub47fImZA4.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287034800200",
+    "bc": "6287034800200",
+    "name": "ريجالو شوكولاتة تقديم مربع",
+    "unit": "312 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lGmPwB/efce8991-4a17-40a1-86a2-d09f8678207f-1000x1000-x1HMnqI1CGzQC1kWIqwBFb0fteC59PFj66dAZz3X.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/ABKxd/lozmAKI8oM1XbVkKFc41nu1fSn6Ypoz0xQ7zpJ5X.png"
+    ]
+  },
+  {
+    "id": "x6291003075414",
+    "bc": "6291003075414",
+    "name": "شوكولاتة بيكاديلي",
+    "unit": "75 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPNRyP/ae9f718c-9c4e-4ab1-8cd7-5384fb87b300-1000x945.3125-EUWK7niRDfsFvbDc7gL7R9pED0tALV7bYlGqnwaD.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/a2bd704b-30e6-44a5-b4ae-21628920c818-500x500-5brSwIe2ppv3x7H2DxX4Lydh8RgeBxTUkQ4GqfIm.jpg"
+    ]
+  },
+  {
+    "id": "x6291003081965",
+    "bc": "6291003081965",
+    "name": "فيوري شوكولاتة",
+    "unit": "28 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://mudha.net/wp-content/uploads/2024/08/6291003081965-600x600.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6291105692137",
+    "bc": "6291105692137",
+    "name": "بيتي كروكر شوكولاتة ناعمة بالحليب",
+    "unit": "510 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/de5a0ddb-b7db-47b7-a6d8-89a9a7c1598f?w=1080",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/77326903-25ce-4e9d-84a1-558f8c87df91.JPEG",
+      "https://app-api.storeseco.com/storage/products/6291105692137.webp"
+    ]
+  },
+  {
+    "id": "x6291109790167",
+    "bc": "6291109790167",
+    "name": "مارشميلو فليك",
+    "unit": "36 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/e6267f91-b8e2-4627-886d-f839dc619c63-1000x1000-G2BSkOYG9dFyl38E0F58dewPGVEFjiSXXGvisVTX.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6291109790174",
+    "bc": "6291109790174",
+    "name": "فليك توبست مكس",
+    "unit": "24 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/9bbf49f9-e25c-40a7-bdf1-2d337d63ff20-885.12241054614x1000-fWUCJ3xW00VBr3mE3db5blhdSrCt2LTpH4QLw8hK.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6291109790495",
+    "bc": "6291109790495",
+    "name": "مارشميلو فليك توست مكس",
+    "unit": "150 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/a970bbe8-91eb-4442-9efb-b13728e8b915-1000x1000-fQmSLmljowZzxennt1dChgVocTQQWpeYjMfc0VdQ.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6291109790594",
+    "bc": "6291109790594",
+    "name": "مارشميلو فليك أحمر صغير كنز",
+    "unit": "36 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/625f4e9f-e4ad-4105-aef6-e8e7589bb4e6-500x500-MQoLmjvPZspGD1BjurskM706PXfprRJSRskO3Vnz.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6934290105296",
+    "bc": "6934290105296",
+    "name": "ريجالو شوكولاتة مربع كبير ذهبي",
+    "unit": "225 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/XGBGy/cf953fd2-1a9b-4fbd-a6c6-c2b5ba393329-1000x1000-Fhm3k3qUDp8uBaM3yQRDbGr703VAnFPOMOxDtGPA.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6942836715540",
+    "bc": "6942836715540",
+    "name": "هيرشي سي ان سي تشوك سناك صغير سادة",
+    "unit": "12.7 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BrBYGy/fd5b7ec6-a871-4eb1-980a-0640754802c6-1000x1000-KwQ8dWQVrf60O8veoAagXkbJKfc1OgjjMQj8Ok3p.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x725765710932",
+    "bc": "725765710932",
+    "name": "فيردي بار شوكولاتة بندق",
+    "unit": "80 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/cdn-cgi/image/w=1000,q=85,f=webp/https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/a6f72995-62cf-46c0-a080-fcaa02478967.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/qBaWIyA0iQhyQt6H5k2fhNl0KOOYvgnSSOk5TFMz.jpg",
+      "https://ecombe.nahdionline.com/media/catalog/product/1/0/104273741_a8ea9be883308e14c_7310.jpg"
+    ]
+  },
+  {
+    "id": "x725765710970",
+    "bc": "725765710970",
+    "name": "فيردي بار شوكولاتة كيتو",
+    "unit": "90 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/sa_creations/725765710970_1.png",
+    "fallback_urls": [
+      "https://verde.care/wp-content/uploads/2026/12/keto-bar-square-20261216.png"
+    ]
+  },
+  {
+    "id": "x725765711311",
+    "bc": "725765711311",
+    "name": "فيردي بروتين بار قرفه",
+    "unit": "50 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://biofood.sa/cdn/shop/files/2000_4ffb962c-1496-4dcf-86ca-f4423925e7de.jpg?v=1789383585&width=1000",
+    "fallback_urls": []
+  },
+  {
+    "id": "x725765711342",
+    "bc": "725765711342",
+    "name": "فيردي كيتو بار توت",
+    "unit": "50 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/cdn-cgi/image/w=1000,q=85,f=webp/https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/2e13d910-4ebe-4173-910a-64c1488a7d0c.webp",
+    "fallback_urls": [
+      "https://biofood.sa/cdn/shop/files/2000_060daa20-fe06-49aa-b2e0-5c2d8d1bd9f1.jpg?v=1789384613&width=1000"
+    ]
+  },
+  {
+    "id": "x725765711366",
+    "bc": "725765711366",
+    "name": "فيردي كيتز بار جوز الهند",
+    "unit": "50 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/cdn-cgi/image/w=1000,q=85,f=webp/https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/e24aed60-5aeb-4f31-87b1-0c1b08d3a211.webp",
+    "fallback_urls": [
+      "https://biofood.sa/cdn/shop/files/2000_2_e15e9020-31f9-43ac-b930-6d5c523a9323.jpg?v=1789383741&width=1000"
+    ]
+  },
+  {
+    "id": "x7622201719852",
+    "bc": "7622201719852",
+    "name": "شوكولاتة فليك صغير",
+    "unit": "15 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/6de53a08-d07b-4ea2-b80e-5342d9b0ef87?w=1080",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/products/XZMvLN6qVAM2e9wb3iAOa0080lgXOHB0HeXbXdyE.png",
+      "https://cdn.salla.sa/AzAbWD/Lrqv3qoM7oCcPOTm2ryH2enzRsup1idUekQcNhL9.jpg",
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/5f52954b-767a-42dd-a4db-3bf96eb95af5.jpg"
+    ]
+  },
+  {
+    "id": "x7622201722654",
+    "bc": "7622201722654",
+    "name": "ساريتا شوكولاتة",
+    "unit": "200 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68b05ab499b6c1e5afd69dbe.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/54bf24fa-2e79-454d-8768-463686f7b173-1000x1000-7zxtRMUpUJES53GBrYPMI9xHZBpbU1YghTIqgswG.jpg",
+      "https://cdn.salla.sa/wWpggR/b281dc43-46d5-4b8d-a875-99963c9148c2-1000x1000-9qcfJX2sNplPn5lZR8AAvUqfcM23Xjzwv02Exyzf.jpg"
+    ]
+  },
+  {
+    "id": "x7622202209550",
+    "bc": "7622202209550",
+    "name": "ميلكا ألواح بوبلي ميلك",
+    "unit": "90 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/f5403e8f-d947-4bd2-b240-02fa11c6f8d1?w=1080",
+    "fallback_urls": [
+      "https://cdn.salla.sa/OZbXg/e83612f0-3d6f-4ee2-b93a-b8d3cefd191f-1000x1000-LwdRsH0OkwYINDPUVVTUWKYr0FxhFKAENylL3TDi.png",
+      "https://cdn.files.salla.network/products/1307595968/c70d92d2-94ea-493c-84c0-28cd92b36770-original.png"
+    ]
+  },
+  {
+    "id": "x7622202209598",
+    "bc": "7622202209598",
+    "name": "ميلكا ألواح بالبندق والحليب",
+    "unit": "90 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/220564b3-ef29-4ea9-ab81-8d2aa4d3dc11?w=1080",
+    "fallback_urls": [
+      "https://bf1af2.akinoncloudcdn.com/products/2024/12/28/95453/ff678274-91ba-4dd0-a705-106897bcd909_size1920x1920.jpg",
+      "https://cdn.salla.sa/YgWrbZ/7627c37d-5912-4dbb-ae14-d9d7b39deabd-1000x1000-bIU1J1PEOPPMSI9BseSjLA1Kr32b31FooJrEgAkp.jpg"
+    ]
+  },
+  {
+    "id": "x7622202211102",
+    "bc": "7622202211102",
+    "name": "ميلكا ألواح ميلك ألباين",
+    "unit": "98 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://careem-catalog-media.media.careem.com/catalogs/63c372bb1c9ced2b1f1d1453e7807e38.png",
+    "fallback_urls": [
+      "https://media.ansargallery.com/media/catalog/product/7/6/7622202211102_1.jpg",
+      "https://img.fattuta.com/p/FSF5A1500D93/1ba5b4e232_640.webp"
+    ]
+  },
+  {
+    "id": "x7622202277993",
+    "bc": "7622202277993",
+    "name": "كادبوري شوكولاتة بالمكسرات",
+    "unit": "95 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bd73d5758be5c4852bfc.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://img.ananinja.com/media/bra-public-files/services-admin/files/b88f9e41-acae-4ee8-93ec-a35c047e16ed"
+    ]
+  },
+  {
+    "id": "x7622202278044",
+    "bc": "7622202278044",
+    "name": "كادبوري شوكولاتة بالبندق",
+    "unit": "85 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://bf1af2.akinoncloudcdn.com/products/2025/06/04/377958/147c2dd8-e551-47de-91d2-8a374a370c86_size1920x1920.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/cf08a461-f1ed-45fb-8c6b-13d45002e3c7-917.98941798942x1000-Lnw8OxgYOjsSpDrrsGPtcPGVtynzTTZvvRRJ4ggl.jpg"
+    ]
+  },
+  {
+    "id": "x7622202292569",
+    "bc": "7622202292569",
+    "name": "بارني شوكولاتة",
+    "unit": "30 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://pinoyhyper.com/cdn/shop/files/71_6cc4b1bf-6e53-4c5e-86fe-1de662aad5e0.png?v=1770583670&width=1406",
+    "fallback_urls": []
+  },
+  {
+    "id": "x7622202296550",
+    "bc": "7622202296550",
+    "name": "فليك كيس",
+    "unit": "145 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://bf1af2.akinoncloudcdn.com/products/2025/06/04/377959/f153dc5f-bd57-4dc3-bec7-8c5423104322_size1920x1920.jpg",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/100122409/Ar.jpg?t=1787573695"
+    ]
+  },
+  {
+    "id": "x7622202312977",
+    "bc": "7622202312977",
+    "name": "شوكولاتة ميلكا بارفراوله",
+    "unit": "90 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/QdBRRa/iTYs2l79jjUEhv2XY2vOqM5kXaYAkvD48b6p5Yhk.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x7622202313042",
+    "bc": "7622202313042",
+    "name": "شوكولاتة ميلكا بار كراميل",
+    "unit": "95 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://careem-catalog-media.media.careem.com/catalogs/5bde1f9a0c8900e0e201545b6aa1142b.png",
+    "fallback_urls": [
+      "https://media.ansargallery.com/media/catalog/product/7/6/7622202313042_1.jpg",
+      "https://market.hypermousa.com/elslam/42856-large_default/%D9%85%D9%8A%D9%84%D9%83%D8%A7-%D8%B4%D9%8A%D9%83%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D9%83%D8%B1%D8%A7%D9%85%D9%8A%D9%84-95-%D8%AC%D8%B1%D8%A7%D9%85.jpg"
+    ]
+  },
+  {
+    "id": "x7622202313127",
+    "bc": "7622202313127",
+    "name": "ميلكا ألواح شيبس أهوي",
+    "unit": "90 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69832cc4106638f66ea26b82.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x7622202322013",
+    "bc": "7622202322013",
+    "name": "بارني بالشوكولاتة 20 جم سنابل المتحده",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://media.ansargallery.com/media/catalog/product/7/6/7622202322013_1.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x7622300829384",
+    "bc": "7622300829384",
+    "name": "شوكولاتة ديري ميلك كراميل",
+    "unit": "40 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://bf1af2.akinoncloudcdn.com/products/2024/12/26/97717/200b26c4-de8d-487f-af63-51370d5a65a3_size1920x1920.jpg",
+    "fallback_urls": [
+      "https://media.ansargallery.com/media/catalog/product/7/6/7622300829384_1.JPG"
+    ]
+  },
+  {
+    "id": "x7896423414783",
+    "bc": "7896423414783",
+    "name": "سنكرز شوكولاتة بالحليب كراميل",
+    "unit": "42 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/950db7fe-bcf1-4071-9f34-0bff584195fa-1000x1000-2oAo0SeM53WTpBzDW96FNToWJxyiQ29UdvJAQt2e.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/204010c4-96bf-40f8-a5fe-a17f6be466ca-1000x1000-S24NEUS5laxhIcju9Niej8euj7weKPcMQeluLSFe.webp",
+      "https://cdn.salla.sa/BErKw/418bb07b-9de8-4308-b97f-383842ca5d12-1000x1000-nLseOwyOQpTjF8kmW7VQgRs82hHN0YTZJP87MoHR.jpg"
+    ]
+  },
+  {
+    "id": "x7896423439229",
+    "bc": "7896423439229",
+    "name": "سنكرس شوكولاتة غامقه",
+    "unit": "40 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/sa_creations/7896423438130_1.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x796648173151",
+    "bc": "796648173151",
+    "name": "نوفا علك قرفة",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a0c2cfc3a583b092339b42f.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvXnEg/667f7cf1-cd05-4019-81e9-a03fffb208a8-1000x1000-C5tYozr9jKX4M3omTBF6MzvzyfzA6pfYH9cOyB60.jpg",
+      "https://cdn.salla.sa/dPKDdg/e460d808-5ffc-4251-9968-9a30d3b1e4d6-666.57134686874x1000-7gr2JX8oVsAXNnpsVWJGRvIwcqGtIiolEzAWjl7A.jpg"
+    ]
+  },
+  {
+    "id": "x796648174158",
+    "bc": "796648174158",
+    "name": "نوفا علك فراولة",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/HBeB8yKXZeQBfUrseq5vbaJ3I4tvlobqZ54rWv2D.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/5UO8mNyEZ56Lu3FheL5z5U2wo6QmHPIA1RsgHnpH.jpg"
+    ]
+  },
+  {
+    "id": "x796648175155",
+    "bc": "796648175155",
+    "name": "نوفا علك تفاح بدون سكر",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/kq2mFG7c8Wm9zAiADz7Q6LuyJlVSey9dHgDbolmL.jpg",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/100212758/Ar.jpg?t=1793610762"
+    ]
+  },
+  {
+    "id": "x796648177159",
+    "bc": "796648177159",
+    "name": "نوفا علك بطيخ خالي من السكر",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://app-api.storeseco.com/storage/products/796648177159.png",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=770,height=770/https://media.zid.store/87d7b1bc-7bec-4be8-8362-7dbc2c9e885b/67dc975f-8d60-4518-aa63-8c572dfd0008.jpeg"
+    ]
+  },
+  {
+    "id": "x796648220169",
+    "bc": "796648220169",
+    "name": "نوفا علك بالستر حار",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/689dfdda8fefcf4041daeddd.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x796648220176",
+    "bc": "796648220176",
+    "name": "نوفا علك بالستر بارد",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/689dfcd58fefcf4041da1ee7.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/cbad39fe-9984-4a21-9e1e-59e59be401de.jpg"
+    ]
+  },
+  {
+    "id": "x796648220183",
+    "bc": "796648220183",
+    "name": "نوفا علك بالستر فراولة",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69fa5de749e38ea9aacd5310.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=770,height=770/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/e910aacd-acdd-4552-a7cd-ec7c249b61bd.jpg"
+    ]
+  },
+  {
+    "id": "x796648220206",
+    "bc": "796648220206",
+    "name": "نوفا علك بالستر بطيخ",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/687785ee4dbdc9f3cd48277f.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=770,height=770/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/bbf1c394-1916-4abb-9b28-98b4e679375c.webp"
+    ]
+  },
+  {
+    "id": "x796648247159",
+    "bc": "796648247159",
+    "name": "نوفا علك فراولة",
+    "unit": "70 جم",
+    "rk": 40,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/4e71f4ed-2203-4826-9132-9ff7e0bd2900-1000x1000-ZnWQnUc7rLPRln5dmceVOkAPjcWPFrcriLBLq0I1.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wXang/On9s3G05eIItEbLP44hZns4PEb7Z9MP3B6D0Nn2t.png"
+    ]
+  },
+  {
+    "id": "x796648247166",
+    "bc": "796648247166",
+    "name": "نوفا علك نعناع بارد (علبة)",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a25435b75afe1aca4baab66.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvlWQP/8fa3123a-0031-4b06-b66d-2ac14fd73d20-1000x1000-Ml9xiSTOHiM9w1As9T4iVEKgEnPWWoRvET0P2D5O.jpg"
+    ]
+  },
+  {
+    "id": "x796648247173",
+    "bc": "796648247173",
+    "name": "نوفا علك نعناع بارد",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a2543f879512d3b842ee0be.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvlWQP/9db899eb-84d0-4d1b-ae14-39aa27d353d6-1000x1000-g8D6QQsFwPGwgSWxZFboXnNUBKHrbiMvpkn0fJoz.jpg",
+      "https://cdn.salla.sa/jGbEB/b737840b-6ba0-4d20-8a81-5d3e3be767a3-1000x1000-UfDa1Zry5Z5qPZtht212Hji7Cupji3jCjHM5yYrO.webp"
+    ]
+  },
+  {
+    "id": "x796648248217",
+    "bc": "796648248217",
+    "name": "نوفا علك حبوب صغير نعناع بارد",
+    "unit": "14 جم",
+    "rk": 40,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/xPdma/503b169d-0b32-44cc-a5b7-f962453b79a3-1000x1000-uY6lCpC05wZNggXUQfqIp0y99b0wQohQbKMlAuVt.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x796648248224",
+    "bc": "796648248224",
+    "name": "نوفا علك حبوب صغير نعناع حار",
+    "unit": "14 جم",
+    "rk": 40,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/0bee2966-1ba8-4611-a463-8ec53d539412.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x796648248231",
+    "bc": "796648248231",
+    "name": "نوفا علك حبوب صغير فراولة",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/fit=scale-down,width=770,height=770/https://media.zid.store/87d7b1bc-7bec-4be8-8362-7dbc2c9e885b/932f70be-de7c-418a-bbc9-e4730d55ce91.jpeg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x796648248248",
+    "bc": "796648248248",
+    "name": "نوفا علك حبوب صغير بطيخ",
+    "unit": "14 جم",
+    "rk": 40,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/Y4R4npaP16OFprLyY0dsWjmtWBFRk7YLwIVQz0L2.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8000380005963",
+    "bc": "8000380005963",
+    "name": "لواكر شنطة بالشوكولاتة",
+    "unit": "125 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6866a88e51a43e920589e38e.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/3a26a1b1-ee60-43cd-a473-b7c9c8bec503-1000x1000-bHkaNOsO62qY62KkOLH5m0QpYgd8YbQuITAjt4Xy.png",
+      "https://cdn.salla.sa/jGbEB/97b25879-b2e5-4066-9faa-ffc7ce2e820c-1000x1000-Q7WBA43osLWl4k0lWRGeSKKJwAMC7VyN67HOiLcO.png"
+    ]
+  },
+  {
+    "id": "x8000500023976",
+    "bc": "8000500023976",
+    "name": "رافايللو",
+    "unit": "150 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/27fa8a52-38ff-40b2-9efe-9b44c9d04f0e-666.8584579977x1000-qUZEdrPHIFWo1Q9VrdLTszHoEgCeo7B71ul6lyeX.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,onerror=redirect,format=auto,width=800/ydoxvD/c63b210d-38e6-4f15-834a-def445dc00b4-1000x1000-E3FVJlJY9A56Hq2MPvfREGO5qa5w3YJVWlGRtwkj.jpg"
+    ]
+  },
+  {
+    "id": "x8000500024041",
+    "bc": "8000500024041",
+    "name": "كندر شيكو بونز كيس",
+    "unit": "125 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wWpggR/b36250ed-5897-471e-93f9-fb8e44d7de50-1000x1000-94fjecKMNZQEBbHlO0NG8573GVAHMqvTqgrjXoLk.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/CBUZfTRTnnG6r2UI32pGwm7ymIDN36H1kr0Gw6fg.jpg",
+      "https://cdn.salla.sa/OZbXg/FiknXFHREoMZAJzzsqHU1XvTl6BPF0jPMHp5jfnN.jpg"
+    ]
+  },
+  {
+    "id": "x8000500082379",
+    "bc": "8000500082379",
+    "name": "نوتيلا شوكولاتة",
+    "unit": "1 كجم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://bf1af2.akinoncloudcdn.com/products/2026/01/05/66238/59097fc3-ea2b-446c-973f-f86ddcef1288_size1920x1920.jpg",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/3716725/Ar.jpg?t=1784126496"
+    ]
+  },
+  {
+    "id": "x8000500253687",
+    "bc": "8000500253687",
+    "name": "كندر بوينو ميني",
+    "unit": "108 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ae9ab0bea462784fa773fc3.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/ab972384-e6f5-4af5-8312-0b0476ad1bb2-1000x1000-ERV0mTvVTmw5IDqEmme34Lmztf1Sf73ceQ2SVoSA.png",
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/87d7b1bc-7bec-4be8-8362-7dbc2c9e885b/0f4e4c7f-793d-49f9-a636-b52ad9311755.jpg",
+      "https://cdn.salla.sa/yKogP/abce466a-b39d-443d-a2b2-58ad7427e0bc-994.140625x1000-aBrb3A95bDH8YP9J9k4oqjXP8awNc3uR43ZrvQBT.png"
+    ]
+  },
+  {
+    "id": "x8000500267035",
+    "bc": "8000500267035",
+    "name": "كندر ديلايس",
+    "unit": "39 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BErKw/f2c23efe-38a7-4d9d-b0a3-555f25e0127d-500x500-DP63KRJd5sExGQ0cE9wz4IfAByYVhQqYDUGsIpLr.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8000500273883",
+    "bc": "8000500273883",
+    "name": "كندر كاردس",
+    "unit": "128 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/de2d844a-12db-4756-b4f3-9274ad6d5a77-1000x1000-wX5k352cGV645Rp7wyDuy0Fkozyo98OT3WylIbLy.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8000500385807",
+    "bc": "8000500385807",
+    "name": "كندر ديو شريط",
+    "unit": "150 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/n0a3ldAhR5u8RZX1MCe8wA5ip6crjRaHFRyxSRVx.jpg",
+    "fallback_urls": [
+      "https://media.mapp.sa/663555/conversions/202402151443_25506-preview.jpg"
+    ]
+  },
+  {
+    "id": "x80050100",
+    "bc": "80050100",
+    "name": "نوتيلا جو",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/837267d1-2922-4154-8ba3-78cf8eafd38f?w=1080",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/3792235/Ar.jpg?t=1787573367",
+      "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,onerror=redirect,format=auto,width=800/ydoxvD/279d7d1d-b61f-401b-8178-2f6478f146ae-1000x1000-OP3Y2ts88f6GJXmT8YQAywyKoUI5W9oPiYWNNlKZ.jpg"
+    ]
+  },
+  {
+    "id": "x80051657",
+    "bc": "80051657",
+    "name": "نوتيلا ميني",
+    "unit": "30 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/ACw1Ipq0znHgY7rEvWCsjfMoiBmIXIitrpeNaIa7.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x80176732",
+    "bc": "80176732",
+    "name": "هابي هيبو كندر",
+    "unit": "20.7 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69428d9da6585482ce641678.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/5ad4ccec-5f00-4c60-91f4-8c6e8f53703a-1000x1000-WSmlkMlLarY8vnMWCl5n7HNQfpo6LJUyk49F5IIS.jpg"
+    ]
+  },
+  {
+    "id": "x80768258",
+    "bc": "80768258",
+    "name": "كندر جوي بيض للبنات",
+    "unit": "20 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://app-api.storeseco.com/storage/media-library/80768258.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x80974482",
+    "bc": "80974482",
+    "name": "كندر جوي بيض بنين",
+    "unit": "20 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvlWQP/fee9fbcd-fec9-4820-ac61-a7d144195629-1000x1000-7OHV3QMGec9sgOQvmwhz0tyKCfv5vobBnzPUoyVj.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8410376042894",
+    "bc": "8410376042894",
+    "name": "جولن ساندوتش حبوب كامله وشوفان حشوة شوكولاتة لتين",
+    "unit": "220 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/sa_creations/8410376042894_1.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8593893788251",
+    "bc": "8593893788251",
+    "name": "شوكولاتة ارو",
+    "unit": "18 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://careem-catalog-media.media.careem.com/catalogs/74cb674e3d4c697313c4563233c14f8b.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/7d20e96c-3468-4c9a-adce-fd0706545af4-1000x1000-l24UkMiHiESREeI9C6wKy78bqE9Bb7kHWQg1ae0t.png"
+    ]
+  },
+  {
+    "id": "x8682530220978",
+    "bc": "8682530220978",
+    "name": "كرات شوكولاتة كوكو بوبس أكياس 450",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://files.grocerjy.com/files/469408859.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8690504037736",
+    "bc": "8690504037736",
+    "name": "مكفتيز كيس نبلز شوكولاتة بالحليب",
+    "unit": "110 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/29b90634-b09e-49f1-a261-c5e798d6709e-707.07547169811x1000-zYNYNGX0DxbpU2OAo9oQ5xLSxcI1n1XcHY2ltQZG.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/XRVjV/ef40696e-b8c7-4df7-8953-f2276549282c-1000x1000-tjMQ6CjWzlniRiRGg5dZbWtWQPF2eqBXgiNr3x1M.webp"
+    ]
+  },
+  {
+    "id": "x8690504037767",
+    "bc": "8690504037767",
+    "name": "مكفتيز كيس داجستيف نبلز دبل شوكولاتة",
+    "unit": "110 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68deb08ee02071aa8759c8dd.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://shop.alamer-market.com/storage/images/products/8690504037767.png"
+    ]
+  },
+  {
+    "id": "x8690504153733",
+    "bc": "8690504153733",
+    "name": "جوديفا تاب كراميل",
+    "unit": "86 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6866a89b51a43e920589e734.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/590ad01d-17f5-4cd6-b9aa-dc773a5b7f22-1000x1000-kufdBSf8lUKvCXmQVbchUgJSyJsoMydR7PQyQwtG.png",
+      "https://cdn.salla.sa/EZGPrG/bf234e3d-3342-4060-80f4-537c5c4b68dd-1000x1000-oqxNX02yMWLS3KYE4xoMx1aK8ZkhZMj7UrWkpTCC.jpg",
+      "https://cdn.salla.sa/xPdma/JEDqlq6DiJrLY0kHEu65LLl0zlSvjvaxyWUtTHmV.jpg"
+    ]
+  },
+  {
+    "id": "x8690504153849",
+    "bc": "8690504153849",
+    "name": "جوديفا تاب",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/bdcbc2c1-4508-482d-8fb5-c30b04679b90-1000x1000-BoaUfqr0TMJBtxmkyeqlRzOs6CRAmgWBA7OglaqC.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8690504154679",
+    "bc": "8690504154679",
+    "name": "جوديفا بيور شوكولاتة بالحليب",
+    "unit": "90 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/Studio/8690504154679_1.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvlWQP/094769bd-5ba8-4a39-81f4-4b55cf16ec4e-1000x1000-9BxN91upgnPnYwfjfAYUvrcEnS2sB46VUKTFRyNa.jpg",
+      "https://images.todoorstep.com/product/100178017/Ar.jpg?t=1787574060"
+    ]
+  },
+  {
+    "id": "x8690504154686",
+    "bc": "8690504154686",
+    "name": "جوديفا بيور",
+    "unit": "90 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bcb4d5758be5c484f22f.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/hIO8sCvCC9iiJx0ZYP4p6SQUn3R1lxS3LQ6EEott.jpg",
+      "https://media.ansargallery.com/media/catalog/product/8/0/80050278_2.jpg"
+    ]
+  },
+  {
+    "id": "x8690504155591",
+    "bc": "8690504155591",
+    "name": "جوديفا تاب بليس",
+    "unit": "88 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6866a89d51a43e920589e7a5.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/912669cd-c0b3-4146-ad6c-ffdffc454f80-734.13379073756x1000-HJdNkRYiqngDgOf4hiwnlUMIYdWhncghyPlCFwCn.png",
+      "https://cdn.salla.sa/AzAbWD/3WSxABShFsuczFPOZ7y5ILgalzkPpHLvPQufliWw.jpg"
+    ]
+  },
+  {
+    "id": "x8690504155782",
+    "bc": "8690504155782",
+    "name": "جوديفا بيور كراميل وملح",
+    "unit": "90 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/690b4dca-8321-438a-b174-45de9b6a4617-1000x1000-JzZuSTDSZlIF7cU2FtAMB732cFhtErnuleKBhUYO.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvlWQP/03cbe4b1-e049-4e86-a5cd-608748b871ff-390x1000-Bp2DcXrhIbHkibQPHhSm0TN1YBHM764ZQ0trMeKd.jpg",
+      "https://cdn.salla.sa/AzAbWD/rdnR7KW5KT8eMBbrurOq9Y2GadXqzhmWTZXT0CNG.jpg"
+    ]
+  },
+  {
+    "id": "x8690526008431",
+    "bc": "8690526008431",
+    "name": "وانتد بوبس بالشوكولاتة",
+    "unit": "126 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/sa_creations/8690526008431_1.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/c58e1159-b0ad-47fc-93a6-97d1873ced59-1000x867.96875-mRiqaxKpChytaOoELozapDYfm7U1cW1mwOiREwNx.jpg"
+    ]
+  },
+  {
+    "id": "x8690766156077",
+    "bc": "8690766156077",
+    "name": "شوكولاتة بالحليب جوديفا",
+    "unit": "32 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/ad2ca9e7-db82-490f-9cee-88a488d66890-1000x1000-kEX8dpUSKmoafCkVlJvEk7mdUaoTgyNuqI90barL.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/91c0ed23-56df-480b-953a-1d23789ebcbb-1000x1000-0Iw2T65IjGqhJnSlp4NSZ2yZVNZsgN6CwCVnxFyi.jpg"
+    ]
+  },
+  {
+    "id": "x8691707062174",
+    "bc": "8691707062174",
+    "name": "تربلكس كراميل",
+    "unit": "20 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/422b5c91-174c-4789-942b-9c5f74f5a2a9/0bbe84fe-9ca7-4a95-9355-d7c124d55538.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/QdBRRa/MhhkBqXfl2ITAt7fBDz55caN4qCTbUzABYq2Lw9h.jpg",
+      "https://cdn.salla.sa/nRxdN/x6lsE9OVIcVLf84oCfSvoZXZfnwUKPFkcS00OP6T.jpg"
+    ]
+  },
+  {
+    "id": "x8691707091440",
+    "bc": "8691707091440",
+    "name": "امادا شوكولاتة نيكست غامق",
+    "unit": "117 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/2c136b8e-07d4-4320-a567-8aa10f3bae75-1000x611.27895266868-weBj3oOxPsf4LGYc9s5jLqIjOzKy8iKyrlgt01lu.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8691707196329",
+    "bc": "8691707196329",
+    "name": "امادا مور",
+    "unit": "100 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68af2bebc97953c774605ead.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/5c4e3e8d-18d1-4ae5-b47a-ef47e50b9206-1000x773-cMKKUvU8hWk4HBWD8pTWMKpHPsURllR9Mdlv54Xq.jpg",
+      "https://cdn.salla.sa/AzAbWD/DmgLwGlP3GqDnzzWM7ewQj86FNNZSVPr1lh5HKEE.jpg"
+    ]
+  },
+  {
+    "id": "x8699141157616",
+    "bc": "8699141157616",
+    "name": "امادا ستارز فطيرة شوكولاتة",
+    "unit": "100 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lvqEA/83055b00-ccb0-4ce9-a1e6-64b8422050bf-1000x750-lo6s2cnCVkLefgTATZcWTQSBk5MkhxBeLRA39gv7.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/QJ4H0LKt0szT5SJADHl51KOV8b5Hk2XLrdhB6ze0.jpg"
+    ]
+  },
+  {
+    "id": "x8699270017300",
+    "bc": "8699270017300",
+    "name": "شوكولاتة جوفرك",
+    "unit": "125 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68deb0b6e02071aa8759dc4c.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/EZGPrG/d5abf955-e284-4169-a0b5-800aa8a83be0-1000x1000-SxyGnUiXjisvMRkuRLbBpWziQwGK9NcVMvtASr4x.jpg",
+      "https://cdn.salla.sa/OZbXg/8e97c106-7b6f-47a6-8387-eceb163bd707-1000x1000-C4uiF0y0SmQpZwaPWos9AdvrTYRwZkxdJdBAxyGE.png"
+    ]
+  },
+  {
+    "id": "x8801062267675",
+    "bc": "8801062267675",
+    "name": "بيرو شوكولاتة",
+    "unit": "47 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/685d1306e85118e9e57f0b2c.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/tAgHGXKhAKLzkvrLZeBkuY676qMqPIUUulAKREJc.png",
+      "https://cdn.files.salla.network/products/862378662/1b09cd9f-66f5-4398-9e41-e4f86e225da4_447x447.webp"
+    ]
+  },
+  {
+    "id": "x8934609212002",
+    "bc": "8934609212002",
+    "name": "لوتي باي فطيرة مغطاة بالشوكولاتة",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/c75552fb-c75f-48dd-9b97-2652374a65d6.JPG",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8992952924485",
+    "bc": "8992952924485",
+    "name": "عصار شوشو شوكولاتة",
+    "unit": "علبة",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/OZbXg/431e6a2e-e969-47cc-b64c-f503ded1ef3c-1000x1000-v3N9PGue2Qwb2NlYMOgoSQogx73BeISzKMH1wcNn.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8992952924669",
+    "bc": "8992952924669",
+    "name": "كاسات شوشو شوكولاتة",
+    "unit": "40 جم",
+    "rk": 40,
+    "sub": "chocolate",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/7b237555-320d-4287-9410-ed35f44d9aed-1000x917.24137931034-RmxtUL7KC97H7ZPVOHKKkFV1JrhZDKJuM0D14Qmb.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281004234934",
+    "bc": "6281004234934",
+    "name": "غندور لبان بلونة كولا",
+    "unit": "14 جم",
+    "rk": 36,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/77a20168-97b0-433b-9af9-6233019f110e-1000x1000-N0Cc42zSLMJpuSzMZ8lXJTcq0kGVdY3vLfEG8R4a.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6936756294124",
+    "bc": "6936756294124",
+    "name": "اموس بليرز جيلي مانجو",
+    "unit": "65 جم",
+    "rk": 27,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/a5c804a1-f282-4b70-8f28-842734657f4d-1000x1000-mtQVUH6Q9lt9xU95kxRxgihseTrV6ontVN8W5SQx.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/BrBYGy/447673bb-e9fb-44e5-9056-0ac19510682b-733x1000-HlmUoSQ0DhQAcUe7UpEwJhPDwpcs3T6knkF3YBBm.webp"
+    ]
+  },
+  {
+    "id": "x6281033038060",
+    "bc": "6281033038060",
+    "name": "أمريكانا كنافة بار",
+    "unit": "35 جم",
+    "rk": 25,
+    "sub": "desserts",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/bra-public-files/services-admin/files/472abd48-caaa-4be0-b3ab-afce87d53694",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/9a315f0b-c506-4cac-be37-534b989a0d5b-1000x1000-LHtQgm2BOOxSmn33f0s9kidlT7YyZHiYklhVJFEC.png"
+    ]
+  },
+  {
+    "id": "x796648121220",
+    "bc": "796648121220",
+    "name": "علك مستكة",
+    "unit": "حبة",
+    "rk": 22,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/114d98c2-6240-46c2-9bf9-2264edca5af1-1000x1000-JPN3ATojdKHssaLKsDYeX8SEm0pTmvacphrPQIbl.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/lvqEA/products/H9DFOefgb6XICWn2E4SgcWOo6gZfATesnBithgZx.jpg"
+    ]
+  },
+  {
+    "id": "x4003084843040",
+    "bc": "4003084843040",
+    "name": "زيلو جيلي ساور فرايز",
+    "unit": "22 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/c847d347-645b-4911-9781-543afc77ccf3-1000x1000-stkR4Fbw9BHfwzWDHW9PxmNDnpRSq8Q6FxR11L0W.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/61fea65d-891f-4181-924b-a19f0f30eac2-1000x1000-7c4tErojlX45NKibIXv6Mz8FgvZpLWYnwbup0Ahv.jpg"
+    ]
+  },
+  {
+    "id": "x4003084843071",
+    "bc": "4003084843071",
+    "name": "ترولي جيلي فراولة",
+    "unit": "18 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jKRaK/c99e347e-fd93-4ec7-9dc5-b55d78a7c6ea-1000x974-vOiFwnWkIKYadIfgb6NP1cpe09IyZkBah50PVNte.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/YABZ/a95a1223-719b-4bdf-91af-0208a2bbb9dc-1000x1000-2Qg92qhxA7eGqxNosWEuxVkBHw2grmvjWaGVO76C.jpg",
+      "https://mudha.net/wp-content/uploads/2024/08/4003084843071.webp"
+    ]
+  },
+  {
+    "id": "x4003084843538",
+    "bc": "4003084843538",
+    "name": "جيلي هوت دوغ",
+    "unit": "18 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/item_pics/4003084843538/4003084843538_1.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wXang/CLlHvOUQzCT1TMHCD95ReQaLCvEssKTMKpU6SsJK.png",
+      "https://cdn.salla.sa/YABZ/ZHqGZny2vAF0HzahGQT50ZJ1iVACVkqinf3ORJem.png"
+    ]
+  },
+  {
+    "id": "x4009900546041",
+    "bc": "4009900546041",
+    "name": "سكيتلز حبيبات حلوى حامضة بنفسجي",
+    "unit": "136 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/5368e380-3175-4822-8f5b-3140bc5fd9c2-1000x1000-Dyxy9WUtjY3ZeriHOqdF1FPwkXVWychLczpG4LCU.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x42113294",
+    "bc": "42113294",
+    "name": "سكيتلز حامض",
+    "unit": "30 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68deb066e02071aa8759b921.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://img.ananinja.com/media/ninja-catalog-42/sa_creations/supplier/42113294.jpg",
+      "https://cdn.salla.sa/GYNEpb/9029a8c3-8077-4bd4-bf5f-9860051b9a4f-500x500-c71P3o8kcYsdroDwjxCRPbGoKACsxhLS4OrcLoTa.png"
+    ]
+  },
+  {
+    "id": "x46123367",
+    "bc": "46123367",
+    "name": "سكيتلز صغير",
+    "unit": "حبة",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/cec07d3e-f0e1-4b3e-832c-dcb3783e98f6-1000x1000-SC9dF9o5j53b71uQCZmoht5KkNcZFcajBsGCfFVQ.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/e0b9265b-e2f9-4a8b-8147-a5baeeee548e-1000x1000-PS7qoWKIcjApKCaxNwq4mwyXw80wCzGuBMQvhXWQ.jpg",
+      "https://cdn.salla.sa/AzAbWD/HQ1U3kTE1Oz7R5pqDtMCkJ2yXi9byYKgz25bsOGL.png"
+    ]
+  },
+  {
+    "id": "x4820156632551",
+    "bc": "4820156632551",
+    "name": "قرونا كراميل",
+    "unit": "384 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/UlABQzwIHYpXCPhI2lu1shzF9JGyJ0GZl96C8xU5.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/lvqEA/9bdd8460-8ddd-4c8e-ae54-ded9c732fbc9-1000x1000-GjtofC5dPloXau172mQTzB6RWkMobtdoXi0EAtKL.jpg"
+    ]
+  },
+  {
+    "id": "x4823077624223",
+    "bc": "4823077624223",
+    "name": "جيلي بوني فروت فواكه",
+    "unit": "200 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/products/M9PdcIQBkxvqTYzz3tkbmzXpj6mu0ZGE84koPDkm.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/BErKw/888fdc0b-e93a-4f78-9b46-6a171b70e713-1000x1000-NRohMxnebwLoOzDfOBzR49ImwHodhefosYgM8T5k.jpg"
+    ]
+  },
+  {
+    "id": "x5000159376655",
+    "bc": "5000159376655",
+    "name": "سكيتلز فواكه",
+    "unit": "38 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/186a3d17-1257-4a65-a968-46f2371cb885-1000x1000-ocBR5YTA5zRsV7olnJpU857Psk01NXSJXNcJXY0z.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/lxX4OAoaPapbsj1jQZdiUY1DVlpcsNPmNBKycNqB.jpg",
+      "https://images.todoorstep.com/product/3629735/Ar.jpg?t=1787573252"
+    ]
+  },
+  {
+    "id": "x5000159570701",
+    "bc": "5000159570701",
+    "name": "سنبريشن",
+    "unit": "500 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/c5860f20-206e-49e7-943c-16918d11bcbf-1000x1000-bPXRivf9hbqPzH74FwkYO22stDoKthbVloQFWK41.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/3455e5b8-8034-4b7c-b16e-0687f339c6f4-1000x1000-ZzcfVtsbgsrf9wGLylXHskr6IEKgyYzR7LjUBXnq.jpg",
+      "https://cdn.files.salla.network/products/789828515/416358a8-e6ad-4577-940f-cb40e05b5b7f-original.webp"
+    ]
+  },
+  {
+    "id": "x5000174726046",
+    "bc": "5000174726046",
+    "name": "حلاوة حلق",
+    "unit": "حبة",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/onqKZz/b588ba59-c64b-41bb-9f93-d9dfcf3285d0-750x1000-WHNYkZkWPuoLxbGvlBGh9W1mhnAcIEvbuvmClM09.jpg",
+    "fallback_urls": [
+      "https://ecombe.nahdionline.com/media/catalog/product/v/i/vicks-lozenge-40-gm-lemon-and-menthol-sugar-free-1-_1.jpg"
+    ]
+  },
+  {
+    "id": "x5000318003972",
+    "bc": "5000318003972",
+    "name": "جرينز جيلي توت",
+    "unit": "حبة",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/689dfd88eca7e0ad0dd3ecf0.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/8a9c8cb8-0589-4ed8-a036-20cf2a881ee7-667.05882352941x1000-i1DppEo0NBGWpxfLct2T8uYLQ1jpLP6CNS73Tq17.jpg",
+      "https://cdn.salla.sa/ABKxd/7o6h14SqT8VXLjyY9F8dEMpGciO0qVeyMpihnJxe.png"
+    ]
+  },
+  {
+    "id": "x5011321303300",
+    "bc": "5011321303300",
+    "name": "فيكس اقراص منعشه كرز بري مع كينا",
+    "unit": "40 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/83aaa646-184f-488e-a72e-35de1240788e/c8894a82-19bf-46b6-8eac-c0ff4f74e7b9.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/XeVOQb/10d9bfce-4cbd-4c4e-bef0-cfeddf870e12-1000x1000-VqpS8tWQbNV1CBYNFCkRrPy1FB6rT7eSJlKkzizu.png",
+      "https://cdn.salla.sa/RrKRy/31577776-82cd-40e4-8d39-c62aa3923e1b-1000x1000-zRmQOJvaXYAVY1bgVxNXjoxnZBWOO3qNccMmZQoa.jpg",
+      "https://media.zid.store/cdn-cgi/image/w=1000,q=85,f=webp/https://media.zid.store/0cd60bb9-2c75-403f-b4b2-53e643da1ba9/84a0f65b-4925-47fc-8d32-3e5019e49672.jpg"
+    ]
+  },
+  {
+    "id": "x50159208",
+    "bc": "50159208",
+    "name": "سكيتلز تيوب",
+    "unit": "30.6 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bbd8d5758be5c484b0a8.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/b3fa4b42-0b6e-46a0-a97e-7c61c9cca1c2-1000x1000-bJHNcdNFoC9jC54S3TeVTYYWMkWTPbP9eQYZLOrm.jpg",
+      "https://images.todoorstep.com/product/100180334/Ar.jpg?t=1787574074"
+    ]
+  },
+  {
+    "id": "x5033712150225",
+    "bc": "5033712150225",
+    "name": "الكبير لب فراولة",
+    "unit": "900 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bc5fd5758be5c484cc8c.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/UZdd2v5RHtW3pCkirlAvOTv4vZXyIRSPtdzPjbUv.jpg"
+    ]
+  },
+  {
+    "id": "x5056086500021",
+    "bc": "5056086500021",
+    "name": "حلاوة حامض كرات بران بلسترز",
+    "unit": "45 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://images.todoorstep.com/product/105550181/Ar.jpg?t=1783337982",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/FNQnnZFT1sxfxeueG1j5lCOmHTAyN4tolcrGz4mS.jpg"
+    ]
+  },
+  {
+    "id": "x5056086500069",
+    "bc": "5056086500069",
+    "name": "حلاوة حامض لوح طويل بران بلسترز",
+    "unit": "20 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNPzl/HmZHXse51zMZo4MlSyDA6ar2EvDswuPmwlomMGSK.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x5056086500120",
+    "bc": "5056086500120",
+    "name": "حلوى حامضة شواي مطاطية",
+    "unit": "60 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/87d7b1bc-7bec-4be8-8362-7dbc2c9e885b/3646dfc7-30d7-40c7-a6e2-12ad4942d84b.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/OZbXg/gNrzFkYAgNhhTIcR5yugGH8BaWo0onWQV65zUsqI.jpg"
+    ]
+  },
+  {
+    "id": "x5285000720317",
+    "bc": "5285000720317",
+    "name": "مشكل شتورة",
+    "unit": "600 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wWZjln/686254d4-5c8d-41dc-b9b2-ec0ae90e1b62-1000x1000-joKpbZQhKmxtmrpbo1mqW640RsNN56HZtAdatnfh.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/IgdsP0h8ei4Pb3emt35YytwuISy7sjitSGhNFbTM.jpg"
+    ]
+  },
+  {
+    "id": "x5352101130908",
+    "bc": "5352101130908",
+    "name": "فوستر كلاركس جيلي برتقال",
+    "unit": "80 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/ydoxvD/611345c5-49e2-4f52-8aa5-8491f2b79e1a-500x500-uEtNYizN9ICi3Dr1qrxSxBtc15PItYserLhBIonA.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x5905675000810",
+    "bc": "5905675000810",
+    "name": "مصاص فواكه كبير شهد المذاق",
+    "unit": "26 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ad4bff630fa8afde4575ced.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x5907205011815",
+    "bc": "5907205011815",
+    "name": "حلوى مجنون اذواق برتقالي",
+    "unit": "60 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lvqEA/34f513bb-4e5d-43c4-a9d0-9b855a047a5d-500x500-teqPsTPkLWW3DnIu8uTSIfM6petpExB0GIUj4iHL.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6218710408182",
+    "bc": "6218710408182",
+    "name": "رولانا اصفر فول سوداني",
+    "unit": "12 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://media.ansargallery.com/media/catalog/product/6/2/6218710408182_1.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6222024105347",
+    "bc": "6222024105347",
+    "name": "أولكر كراك قو زعتر وليمون",
+    "unit": "36 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/937f61e6-acc4-44dc-8e16-05574ae060ea-1000x482.97213622291-pA4CsTBGadL2NNjhqouJHzWiaHLnhPUMpK0Qih1p.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6222024106634",
+    "bc": "6222024106634",
+    "name": "مكتفيز توفي بالكراميل",
+    "unit": "42 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/6d0ea449-cdd5-4156-afef-455c9609468a-1000x1000-fNdGaJbVssf7TGUtKbW96M9nm1O5iceZRc7UXmKY.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/f6bac846-1b37-4951-8958-83519c928122-1000x750-rOVkvCCRYX2P3jnUWwHuwb0PJSZSMFoA88l0UGCU.jpg"
+    ]
+  },
+  {
+    "id": "x6223000052655",
+    "bc": "6223000052655",
+    "name": "الميزان حلاوة طحينية سادة",
+    "unit": "500 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/sa_creations/6223000052655_1.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6223005612885",
+    "bc": "6223005612885",
+    "name": "حلاوة توفيكس فواكه مشكلة 900 جم",
+    "unit": "كيس",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/40a1f529-49ae-4711-964d-da65585de25b-1000x1000-F15GKbt4AJP2aZnw8wgUgif9Hhgj3YsJQV3wRnRr.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/BErKw/59a4a576-7627-4993-a482-6bd56e65627a-849.33333333333x1000-gYa86RXQaelbeypOddqpjIlZwNyhZQPlXwcCpWn2.jpg"
+    ]
+  },
+  {
+    "id": "x6223005619020",
+    "bc": "6223005619020",
+    "name": "توفيكس برطمان صغير",
+    "unit": "220 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lvqEA/5870816e-853d-47f6-b662-043c629120e3-1000x1000-IbcZ6PumoyUNOTSfsssrnUCWg9RP8j1CobIpo4PH.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6223005619037",
+    "bc": "6223005619037",
+    "name": "حلاوة توفيكس برطمان 500 جم",
+    "unit": "علبة",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lvqEA/881daba0-9e0e-4f12-a2ea-d2b35ed0e4fb-375x500-6nL5OxcbiHEqkryXyFJPMNSeZnFqMZvEIpVQXco8.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6271008174503",
+    "bc": "6271008174503",
+    "name": "كتكو بلس برو بالجبنة",
+    "unit": "15 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/5b52776c-27d0-4945-a85d-13885c9cb8f2-1000x1000-f0WOQg57szrHiIc386SQsdjd2PXQALNUZkN8RCte.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281000365823",
+    "bc": "6281000365823",
+    "name": "خفايف العنب الأسود",
+    "unit": "500 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/032c3915-53c9-410a-9c78-66e344136827-1000x1000-1nofn0EPo9mqey876iIWULppk0qUKttAGWRGWrZ1.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281000365830",
+    "bc": "6281000365830",
+    "name": "خفايف التوت",
+    "unit": "500 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvlWQP/9a0dfca1-a4db-4594-b690-a4515fa2e2bf-1000x1000-GvMXVU3TnAbu8eJkRPiyx6zHeFKAzAFTQ0Z9XeTx.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281000365878",
+    "bc": "6281000365878",
+    "name": "خفايف الفراولة",
+    "unit": "500 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/289d706e-9589-4472-99f6-673f57ea947f-1000x1000-TNM10f3QhTSqF3yFvbnNsvbA9jdewt81aVIwOe5X.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281004084539",
+    "bc": "6281004084539",
+    "name": "غندور بك ون",
+    "unit": "حبة",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/96e4902a-0abc-4b9a-a6b3-db97941eeb1d-667.05882352941x1000-PLdq3s4xv2P95UtNJiotibjstC7kUXvetsG6dc0A.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281004231438",
+    "bc": "6281004231438",
+    "name": "سفاري",
+    "unit": "34 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/85901a0e-9bd1-4af1-a056-c333116d10ea-1000x1000-OKibD85yrRWUuSTtKIQvNRtZzLgz4OJ34iqXpJjb.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/JCzJla90s8F8RZN4wvWwjCW9jOVWPQyGAx56QAva.jpg"
+    ]
+  },
+  {
+    "id": "x6281025757207",
+    "bc": "6281025757207",
+    "name": "جيلي فراولة كوينز",
+    "unit": "85 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://app-api.storeseco.com/storage/products/6281025757207.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281034916480",
+    "bc": "6281034916480",
+    "name": "فمتو مركز روز بنكهة الورد العوجان",
+    "unit": "710 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/7706b2dd-0d05-459f-a416-8f6dbc645c37-1000x1000-1cFIETcftnk5EoIKCvtDgZhbZWptpVJ4Rro9JTgw.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvlWQP/b6c444f8-5045-4821-88de-489acbcebe68-1000x1000-mwJo8kBz7eNxU045fBRXCmR9mConWFjkPg7vs6HN.jpg"
+    ]
+  },
+  {
+    "id": "x6281041005818",
+    "bc": "6281041005818",
+    "name": "حلواني حلاوة فستق النخلة",
+    "unit": "250 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/689dfd4e8fefcf4041da7e2a.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/BErKw/phrE3Up1kZigzvg2IoCInjHWnDqEK93MFPcZwh1P.png",
+      "https://cdn.salla.sa/dPKDdg/e4276363-d471-413c-a7d2-a3fc81bfc9ca-667.05882352941x1000-F2OYYV4nE5NbxqOHC7S5cy6KBmgjDnZV1FnGWZOH.jpg"
+    ]
+  },
+  {
+    "id": "x6281041022112",
+    "bc": "6281041022112",
+    "name": "حلواني حلاوة فستق",
+    "unit": "250 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/567a2d1f-539d-4b47-b3df-b02fc1635026-1000x1000-gLY9OeQ3QC05p2kREgxMSVIYaA9EaYM5aI7cOK2m.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281041022211",
+    "bc": "6281041022211",
+    "name": "حلواني حلاوة بدون سكر",
+    "unit": "250 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/ef88297e-dccd-450f-80c3-ff3fe2c1f342-1000x1000-YIX5vrCenVcUyDZrZ9NmV4GAbSO1RPCKEQjoRznV.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100303923",
+    "bc": "6281100303923",
+    "name": "حلوى مصاص بورقات كيس كولا 35 حبة",
+    "unit": "كيس",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/335101ae-373f-465e-b390-1aa2c25959e4-1000x736.04060913706-IbglM4IwzZtt2bZZvFmyVHBkoOKUQ4HWN9Aeh47d.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100303930",
+    "bc": "6281100303930",
+    "name": "حلوى مصاص كيس بورقات فروتي بارتي",
+    "unit": "35 حبة",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/f4cff2a8-f17b-4338-a23a-d7290ecf822d-1000x1000-CPclKL71B34qRcBQ9nz4kszVudVVwvgOiQE2gudc.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100305644",
+    "bc": "6281100305644",
+    "name": "مرشملو بورقات",
+    "unit": "150 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/686fdc071289c220eb1eb630.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/2695544d-abcc-431a-8c35-f017aea43265-1000x1000-HzqY9PDHeoo9VDSRf9M9AMOKFf716bEwgyjn8PU0.png",
+      "https://cdn.salla.sa/Rwzaq/fdb27b29-28f8-4811-93fc-434f539d66d3-1000x1000-eVuIfOH5aBQbtmmHFdtv8cGae0w93imRsYVDj3VC.jpg"
+    ]
+  },
+  {
+    "id": "x6281100306016",
+    "bc": "6281100306016",
+    "name": "مارشميلو بورقات",
+    "unit": "150 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/7a74b75d-df15-41d2-ae89-2b5155481506-1000x998-MvZH5ow8TeBxAQ08f8G40htkTuoW0f3H7WQgnpfA.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100306122",
+    "bc": "6281100306122",
+    "name": "بورقات مارشميلو توايدلز",
+    "unit": "150 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/6c390634-f405-446a-aaa8-6e3561be223e-1000x1000-TzYki6IP6lk24Fc1DDMSZPkyvVjcKjwkSnKuTK9S.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/1755dcf5-a275-40ef-b536-f642f9e3c525-500x500-idE7Zp2P8w8bxKHGL3fpJzmg6ja9zqAaRNHBKb9j.jpg"
+    ]
+  },
+  {
+    "id": "x6281100306214",
+    "bc": "6281100306214",
+    "name": "بورقات مارشميلو كلاسيك",
+    "unit": "150 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BErKw/lNqImX1ZHPcIfk2dYJ15M5vsK9UOoQ4yNinp34eY.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/o28Fjfg338lH6mvMt9aaelSshwQOOYPwNPlekXEg.jpg"
+    ]
+  },
+  {
+    "id": "x6281100306498",
+    "bc": "6281100306498",
+    "name": "بورقات جيلي بيتش سطل",
+    "unit": "160 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6aa7d51a4defd293d1194f83.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://app-api.storeseco.com/storage/products/6281100306498.webp",
+      "https://cdn.salla.sa/GYNEpb/ohGRbmGYoqLxxAsLvVTE4vdR31s8iqc0rzzz3jWl.png"
+    ]
+  },
+  {
+    "id": "x6281100680437",
+    "bc": "6281100680437",
+    "name": "أناناس الطائي",
+    "unit": "567 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/1Edobkq3ODCNhJL05cUh5MamGSF0AUhkuiaVsk96.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100830016",
+    "bc": "6281100830016",
+    "name": "الجبل حلاوة سادة",
+    "unit": "500 جم + 250 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68c80b9c532f868ce731ed54.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281102100322",
+    "bc": "6281102100322",
+    "name": "نشاء ريحان بكت",
+    "unit": "100 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/0bb860e9-75ae-4960-a93e-aa976fa41161-1000x1000-PrelEuWIXM0fg2osiXHoFVkWtOZ8FUVD38cudcYw.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/4ee2dda1-d1f4-481a-9477-eb7c8218b54f-667.05882352941x1000-zKE3GXhkEysZZM1C3pyktfvYoIj3fwvflDVp3s5J.jpg",
+      "https://cdn.salla.sa/jROPm/v4rhsPbTalm3BcywTELEoFXnwXEpK2Rfg90aFep1.png"
+    ]
+  },
+  {
+    "id": "x6281102680398",
+    "bc": "6281102680398",
+    "name": "هرفي قرصان صغيرجديد",
+    "unit": "900 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/686fdbb61289c220eb1e9c60.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/p4huSyVlLIkszOf8gpRoUF86lRImmYcETEBJTRQc.png"
+    ]
+  },
+  {
+    "id": "x6281123034118",
+    "bc": "6281123034118",
+    "name": "سويتز شريحة بالفواكه",
+    "unit": "70 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/0150b7eb-f9d2-4a42-8749-92d6b615fc8e-666.79536679537x1000-irDt9UhiL97jGYNTjHICucOeDnAE2bluvEoU7yFi.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/CNzxUc6FCdacsl6ubCY4h5lYa0rhz4zoOF0Nq3yN.jpg",
+      "https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/e1996be3-8f7b-4c56-a30c-53eb8efbd598.jpeg"
+    ]
+  },
+  {
+    "id": "x6285263000958",
+    "bc": "6285263000958",
+    "name": "كورن فلكس نيو ويل",
+    "unit": "500 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lvqEA/a32ac94f-a561-4a70-95e7-9177e1dc7c3e-500x500-PYiLuL0lXIpgvMIlVqgWuEP3X0NCmJBq7ELuR6qz.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287004090013",
+    "bc": "6287004090013",
+    "name": "حلاوة طحينية وردة سادة علبة بلاستيك",
+    "unit": "500 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/Qs41t9IXIyY6kjdunlj0hCxrjurEKYS8GS643Lrx.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287004982677",
+    "bc": "6287004982677",
+    "name": "جيلي فراولة القرية",
+    "unit": "180 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/NNKNq/ef343e8e-8bdf-4a9c-be75-7f6cb4666451-1000x954.95495495495-IMgpJbKD8HiUbDDzvzqVRZNAC9AOg9aEDt0OfnRc.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287008170643",
+    "bc": "6287008170643",
+    "name": "حلاوة سمسم",
+    "unit": "حبة",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/QdydVV/products/tR5lRu6t00wrV84rqhMTSTIYc519Fd4gzTDPH1H2.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287011311194",
+    "bc": "6287011311194",
+    "name": "الجميل حلاوة بالفستق",
+    "unit": "250 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/689dffe48fefcf4041dc7a79.png",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/100227951/Ar.jpg?t=1780484111",
+      "https://cdn.salla.sa/jROPm/83606d7f-c43b-4758-8c06-9d40add61581-1000x972-qwBgn0FqW0v01xS62dpe8i2bbpmgqee42tg0szP6.jpg",
+      "https://cdn.salla.sa/dPKDdg/2c3308e2-e89b-4c62-b169-3e3184776fed-667.38660907127x1000-jGgqb4QxGBQ2U7k57epVq7ETbQCz4dxq9z0bMI1I.jpg"
+    ]
+  },
+  {
+    "id": "x6287011312979",
+    "bc": "6287011312979",
+    "name": "حلاوة طحينية الجميل",
+    "unit": "1 كجم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jZXBxQ/3115843a-7e34-4f4b-8a11-1953880724c4-1000x1000-bWLID1BkzfnFBnhR69LCWUqY1LPKVlIYPA5VPWiB.png",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/100227941/Ar.jpg?t=1780483994",
+      "https://www.alghoneim.com/Content/Images/20220619091848664_1821535.jpg"
+    ]
+  },
+  {
+    "id": "x6287011400126",
+    "bc": "6287011400126",
+    "name": "حلاوة نعناع البركه البركة 20 × 200 جم",
+    "unit": "كيس",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/products/uptCswYIkSW6xfm7WugeMhdcH1ELoJNbSLLWTsCb.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/585c4fcd-5c7e-4940-99a4-d6a11870081f-666.66666666667x1000-CgposrInngthrLzut7cFQBoxwRN61JwLJCPaQrTx.png",
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/87d7b1bc-7bec-4be8-8362-7dbc2c9e885b/01ddeaa8-67d5-48ea-9d0b-9edd99617049.jpeg"
+    ]
+  },
+  {
+    "id": "x6287029060510",
+    "bc": "6287029060510",
+    "name": "حلاة مصاص بالحليب 40 × 12",
+    "unit": "حبة",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lvqEA/5Vgt17bmte6ZHpiJQl9FNDrkJQsqWkaOWz1Qem4z.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287042953196",
+    "bc": "6287042953196",
+    "name": "ريتا كاندي",
+    "unit": "185 مل",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/QdydVV/3417509d-0a9b-4c5f-9a90-b35e0cf17f05-1000x1000-dVQ0QvAvB0ZWyG2Dy1AEoFKjYJs4cbeVWSd051cG.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvXnEg/ff9c5b0b-0b16-485c-a381-773bc1ee524c-1000x1000-0YgeR3I0I70U9ouGmZqz5dnjg9hThO0BZFcrza5y.jpg",
+      "https://cdn.salla.sa/Rwzaq/bced178d-da3a-4b66-9dbe-c723ce02367a-898x1000-x1aKRV8PCNvim3StcaSlfa7pMaiBnOb1dNaBZmOD.jpg"
+    ]
+  },
+  {
+    "id": "x6288007500813",
+    "bc": "6288007500813",
+    "name": "حلاوة مصاص بورقات وتش بوب",
+    "unit": "15 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68e63dd1dd10097785c9f76b.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/LSZYE30OQD4wWwlJPUGIatG0vpM7Vs6TiNDdD2fB.png"
+    ]
+  },
+  {
+    "id": "x6288007501087",
+    "bc": "6288007501087",
+    "name": "بورقات جيلي سطل متعدد النكهات",
+    "unit": "90 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/9e99ca56-4a8c-4517-8b06-8e4063530ee3-561.56156156156x1000-5CyFQ5n7wUdDVdkujLNLfaYRv2KbGropmkYDNmEZ.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6288007502589",
+    "bc": "6288007502589",
+    "name": "بورقات مارشميلو آيس",
+    "unit": "150 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/e900fdf6-33d6-49c8-ab62-15db06332e3f-1000x1000-RbPJ2be6YvPsKQH1E5l2b9JDUB2Wox5kAxHAhm9i.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6288007513073",
+    "bc": "6288007513073",
+    "name": "بورقات مارشميلو فراولة",
+    "unit": "150 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/879d1930-7d0a-46d3-9a84-23d07ce33e24-1000x1000-O09BB0Hol1KGaiOoJDOdBq6WECd1UxxaxFD6yTLS.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/5b99f044-0150-4421-80f0-b0f8a6b0a53e-1000x1000-bW6Y4Vjta8AdBWHmGPvSnHaDIWTVPiUWvTGh6wnI.jpg"
+    ]
+  },
+  {
+    "id": "x6291003083556",
+    "bc": "6291003083556",
+    "name": "فيوري",
+    "unit": "18 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/4ae0430a-f673-404e-956c-cfb4f03728bc.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPNRyP/qmBMlM9MEYWw7tIDQ5nIz6m2UuxFUIlkRqw5WSN4.png"
+    ]
+  },
+  {
+    "id": "x6291003083587",
+    "bc": "6291003083587",
+    "name": "فيوري كراميل",
+    "unit": "20 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/c40031fa-0bec-4a09-b51d-4d505f564a09.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6291007901108",
+    "bc": "6291007901108",
+    "name": "بريتانيا نايس تايم",
+    "unit": "80 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/item_pics/6291007901108/6291007901108_1.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/eb8c1a4c-d15e-4a94-8d39-02da8727b3b2-667.05882352941x1000-7QsItmj8QXB1w8jmNqsc3zDjb8WmzGi655mtefqh.jpg",
+      "https://f.nooncdn.com/p/pzsku/Z19D1C02C2510A768F80BZ/45/_/1724836848/23f67cfb-ce7d-4c7c-8f73-7b4cc198e72c.jpg?width=940"
+    ]
+  },
+  {
+    "id": "x6297000756097",
+    "bc": "6297000756097",
+    "name": "مارشميلو نوم نومز فراولة",
+    "unit": "150 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68af2eb1c97953c774621765.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x633152014863",
+    "bc": "633152014863",
+    "name": "برياني مهران",
+    "unit": "110 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPNRyP/9V30rcKorjYYWbNGzDfJRtg3gq0OHkB4HiMIoHrq.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/6b1ebdde-3957-4381-b088-ff01a3f07ca6-366.13756613757x500-jfuvukQiO35HobWu60i1KvkRMDoo14brjc5jzobU.jpg"
+    ]
+  },
+  {
+    "id": "x6925425474363",
+    "bc": "6925425474363",
+    "name": "حلاوة تشوبا جيلي",
+    "unit": "90 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/b6535d40-47c3-4a71-b67f-fa057ce9e2a2-1000x1000-1FRj0GULYkMM5J5nowcbdiMN5IU5EU7aavQ7DJtI.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6925425474424",
+    "bc": "6925425474424",
+    "name": "حلاوة تشوبا تشوبس جيلي",
+    "unit": "90 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/uqJaVdQE3dluXeuRtJm9adjFU1JpWRTyqoyi3dUV.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6925425474462",
+    "bc": "6925425474462",
+    "name": "شوبا شوبس حلوى جيلي نكهة الفراولة",
+    "unit": "90 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68e3dd72e739c0da7348f89f.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/d7f30ea1-e26d-4cce-8318-2b840705fa14-1000x1000-YWmaVLyeUo8793qiEc8qa28Vq8HEAbD4nMm6Fk7Z.png"
+    ]
+  },
+  {
+    "id": "x6925425479313",
+    "bc": "6925425479313",
+    "name": "جيلي عيون ترولي المراكات",
+    "unit": "18 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/9c6a9163-0d1b-4403-8fc5-2ac3a6a17d24-666.66666666667x1000-y43OfEmarg6B1BMlh3M7Jl1IfM3KKZAt70lMK8wn.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6931722306542",
+    "bc": "6931722306542",
+    "name": "حلاوة شيكر كاندي",
+    "unit": "35 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/af32335d-8037-4bd6-b217-7654db11c902-1000x1000-x0H9kWheWGUIvbK90XFRRbbpnuDuKKzs7BVpLDLV.jpg",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/422b5c91-174c-4789-942b-9c5f74f5a2a9/32601ccc-23ee-449d-b618-fbf15dfe97f3.png"
+    ]
+  },
+  {
+    "id": "x6944516702499",
+    "bc": "6944516702499",
+    "name": "جيلي قلم توت",
+    "unit": "55 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/903b98c3-cf66-45d7-86bb-c7c402110ad0-1000x871.08013937282-579f0a61bbpvMtSOG0mr7pJTFQQd6wkRZLBKgUlx.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/ab8f1dac-a230-46df-a0b2-aea56be869a7-1000x1000-Y8ykqCkbrNsVsIyHNdVZYRhw0AjPsp5dfcm9GCSj.jpg"
+    ]
+  },
+  {
+    "id": "x6944516702505",
+    "bc": "6944516702505",
+    "name": "جيلي قلم ليمون",
+    "unit": "55 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/70bc1c33-b4e3-4d4b-a807-ce401027b0dc-1000x988.65784499055-xD3CmxrEAmCmJroCSLiJ6SrhTKQ6L6WfirNvfioE.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/BErKw/f572c5b6-86d0-44d3-90f0-bcaab2de8db8-1000x930.65693430657-Yp3jlAbdIotcmvKRLmz8JIVOEZU2zurepJbIYOZZ.jpg"
+    ]
+  },
+  {
+    "id": "x6970140202593",
+    "bc": "6970140202593",
+    "name": "مارشميلو رينبو هنا الخير أزرق",
+    "unit": "150 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.files.salla.network/products/813793663/b5a08130-cdb9-4b46-aee4-ea85994d13f0-standard.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPNRyP/60b67f0e-1fb1-47c9-bd7d-ecedbe25ced2-489.39641109299x500-yuDjm5ATDDS5c3463WpvtGBCDe764pKPlaJEbGza.png"
+    ]
+  },
+  {
+    "id": "x6976613320597",
+    "bc": "6976613320597",
+    "name": "انجوي جيلي بالفراولة",
+    "unit": "228 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/f6c61da6-7169-48bc-9843-458439b4e488-1000x1000-aFa2RKiIF2vP4PYFcstBBqkqblCJmt75jBUA9H6N.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/lvqEA/dcc0197a-2fd7-473a-bc0f-b4081a06cd15-1000x1000-HqecU7iUhrL9Afzhv1TXJacVGkAD2sx7UH935ryh.jpg"
+    ]
+  },
+  {
+    "id": "x6976613320627",
+    "bc": "6976613320627",
+    "name": "انجوي جيلي فواكه مشكلة",
+    "unit": "228 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lvqEA/cca8e005-9876-4d4f-92d9-52b83b778a8c-1000x1000-LghxOWN7dEnYfDdCjBgKS55N8MABdPfmx263oRnE.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/nRxdN/e303e14e-1c16-46b5-a98c-25bcffb97262-1000x1000-PmiiWA77iO0MDy6vggpA0ZtT0Z7sIQ8W6JQIbglq.jpg"
+    ]
+  },
+  {
+    "id": "x725765711335",
+    "bc": "725765711335",
+    "name": "فيردي بروتين بار كراميل",
+    "unit": "50 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GxzeV/2eefbca4-6dc2-4e78-b100-8094b79180d4-1000x1000-1q7YWK9AoSqqC7xnEPlJqBSuktSeKryYney7BUcl.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/eRGowmEysd2zJFieSRhuYD2dm7VsLBh0RpxjTXsL.jpg",
+      "https://media.zid.store/cdn-cgi/image/w=1000,q=85,f=webp/https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/c0847d9e-e0d0-4364-9eb0-2158fe3c98c6.jpg"
+    ]
+  },
+  {
+    "id": "x757528047528",
+    "bc": "757528047528",
+    "name": "تاكيس أزرق",
+    "unit": "113.4 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/877cf95e-fbb3-42ba-a93f-d57a739ec997-750x1000-mWL7cem98qR9jCWvjk1AW38ApSSEbvKx1CbBL51u.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/QYCt53idhGlDoe6qbTWuyW9Z9wQa27QV25QeUFmW.jpg",
+      "https://media.ansargallery.com/media/catalog/product/7/5/757528047528_1.JPG"
+    ]
+  },
+  {
+    "id": "x76325060852",
+    "bc": "76325060852",
+    "name": "لقمة القاضي هونيخ",
+    "unit": "500 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/kw_creations/076325060852.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvlWQP/92f56e23-fdd1-4939-a367-e67a79652b78-1000x1000-u8xZRgxmqZsdQB4O8Kz4S2nJfJltzbixwPRbVLYG.jpg",
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/09926029-6c23-459b-a8cc-b6ea01330575/d53175f1-4800-4a4e-b89b-24bcd7485cf5.png",
+      "https://bf1af2.akinoncloudcdn.com/products/2024/09/20/114831/2eef2cb0-9a44-44df-a632-eaaf442a82a3_size1920x1920.jpg"
+    ]
+  },
+  {
+    "id": "x8000500178669",
+    "bc": "8000500178669",
+    "name": "فرويشة",
+    "unit": "259 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/aKW1wbysb6XYfPq48PxzB7bIRHkkb5YOWEWTPcjp.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/ydoxvD/3d15803c-82a9-4251-ad7d-8a39a2992fee-1000x1000-Glarc4EiCGFUmvSsYyTouUFjGnVQbKtxSilP9VaE.jpg",
+      "https://cdn.salla.sa/EZGPrG/c891de60-e2ce-45db-9404-c5c8c73a289a-1000x755-XkG2YDuW3jzOEy9Jq89LJg0sAPuQqp8fvfhB11tT.jpg",
+      "https://prod-spinneys-cdn-new.azureedge.net/media/cache/36/3f/363f7574e962f5d407081ea01578de98.jpg"
+    ]
+  },
+  {
+    "id": "x8013399168505",
+    "bc": "8013399168505",
+    "name": "توتي فوريتي",
+    "unit": "حبة",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/4c76dbc3-ab6f-4bcc-a448-b76f110b5891-1000x1000-oIcogItmk7IDSWub5He9fwEYs935ihdOsTG0kPwP.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8013399168512",
+    "bc": "8013399168512",
+    "name": "توتي فروتي قلوب",
+    "unit": "حبة",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/XMnVPbXUMociUfLRq5TlwrrNrBr8DTx9W9P4VOap.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8410522009719",
+    "bc": "8410522009719",
+    "name": "شرائح كوبوليفا حار",
+    "unit": "114 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/690cb83fbd0926dd48b78698.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/EBdRB/24ae8215-e400-4ec2-8d8f-12c674308db0-1000x1000-MJZrLGZIALUXmwwtGWMVfTRO321vdbc3YO15Hlrf.jpg",
+      "https://cdn.salla.sa/wpzly/uJJdFXc0k46OAe1gBmyNoYqfTaaxXHfllI3SZPdH.png"
+    ]
+  },
+  {
+    "id": "x8410525116728",
+    "bc": "8410525116728",
+    "name": "فيني جيلي تيوب حامض 75",
+    "unit": "12 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/686fdb9c1289c220eb1e93e0.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8410525119019",
+    "bc": "8410525119019",
+    "name": "فيني جيلي فراولة 75",
+    "unit": "12 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/06511656-de23-453d-b345-d3a4c8ac8192-500x500-AVisSt6SDvIkCHJ7R0yuGx6YFYXMtcRat9IPElkU.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8410525206160",
+    "bc": "8410525206160",
+    "name": "فيني جيلي لسان 75",
+    "unit": "12 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/sa_creations/8410525206160_1.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8410525206191",
+    "bc": "8410525206191",
+    "name": "فيني جيلي حامض 75",
+    "unit": "12 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6abe3e6a7cafa951ee546e4b.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://wave-grocery.s3.eu-central-1.amazonaws.com/thanopoulos/products/8410525206191_1_1_CE2B943C4F14530892158E4ECFE7F328.jpg"
+    ]
+  },
+  {
+    "id": "x8410525241314",
+    "bc": "8410525241314",
+    "name": "فيني جيلي شرائح وردي وأزرق 75",
+    "unit": "12 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/fbbc5c14-3c80-4ac1-8be7-bc02b5da9d55-857.5x1000-Z8rR24WFttUczm5ehv2rxfVrcxuVCnokzkT6IBlc.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8410525271342",
+    "bc": "8410525271342",
+    "name": "فيني جيلي بساط السحري 75",
+    "unit": "12 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/5XQJCQjWW78G3zu062f4aNHcXljzhVcpCElSv4J8.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/5896f5e0-80e2-4308-801e-7838e30cf945-843.34203655352x1000-V7TuaFEUQpZ08FVagENmDqWkivmNKNG0GDZmNQU4.jpg"
+    ]
+  },
+  {
+    "id": "x8410525271397",
+    "bc": "8410525271397",
+    "name": "فيني جلي شرائح بطيخ",
+    "unit": "75 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lvqEA/a02e2ba2-f944-45c4-aa90-d5e0840748f2-1000x1000-JL8pYCx8ea08Fsk16eepDBz1we7KCQMY79oRo7BJ.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/2a597df2-bc21-48e0-951f-aecbf2fcccf6-750x1000-mIcZJX2tQi1qUFzoNiTkl1yxu1UPOAALUsGKAJlp.jpg",
+      "https://cdn.salla.sa/AzAbWD/y5FMqJCz4gq2J3OjTm7jdSAoLHt9wCNJXryTtsbY.jpg"
+    ]
+  },
+  {
+    "id": "x8413178391184",
+    "bc": "8413178391184",
+    "name": "فيدال جيلي ميجا مشكل",
+    "unit": "90 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lvqEA/6ab2e8bb-8a46-4091-96fa-9ee89a18e9ce-1000x1000-85QE5Hy1OCHl4UFO42QymlMHehWoiZbzcGsapMw9.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8413178391191",
+    "bc": "8413178391191",
+    "name": "فيدال جيلي بطيخ",
+    "unit": "90 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/a49c9d04-bde8-4235-b3ef-cada49708252-899.63503649635x1000-YIMsbN0w9FhTmadZwgNqm20OT0oPjulUTA9ETBML.png",
+    "fallback_urls": [
+      "https://img.ananinja.com/media/ninja-catalog-42/7b7a45af-a1da-48a0-bf70-eeb809cc2f58_imagem.webp",
+      "https://cdn.salla.sa/jGbEB/a2402fc2-8a0f-4046-a86e-98e273c4c1cc-1000x746.25-Z1rdLqc92Ar1R2jCEbQNNU3xZP9aUy5h412TBKKh.jpg"
+    ]
+  },
+  {
+    "id": "x8413178391320",
+    "bc": "8413178391320",
+    "name": "جيلي فيدول جيمي",
+    "unit": "حبة",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/QdBRRa/YevIHpRtWbGwyT4FQS8O3RrJ147pp1867GO54PPp.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8413178391382",
+    "bc": "8413178391382",
+    "name": "فيدال جيلي فراولة وكريمة",
+    "unit": "90 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/87fcda28-ddf9-43f0-ae01-4b94292cf909-1000x1000-6QFHScwm4kVw7skQ2MPFsigRAmYNoKIEeSILafH5.png",
+    "fallback_urls": [
+      "https://img.ananinja.com/media/bra-public-files/services-admin/files/8f14e591-8f4f-4257-a601-8fd8716a204b",
+      "https://cdn.salla.sa/BrBYGy/92047394-153c-4895-a60f-8a08e8a60104-1000x728.67132867133-reR0yolUTzEwWeH2VvnZ1gVZUJiSyQKMyYdpwSwC.webp"
+    ]
+  },
+  {
+    "id": "x8413178399319",
+    "bc": "8413178399319",
+    "name": "فيدال -جيلي ميجا سويت",
+    "unit": "160 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lvqEA/9c19e47a-1be7-4aa3-bdee-41496028183d-500x500-xpE6RSsf7oiJPmZcPzu1yWHlcgzTMvQ3b9LHJa3f.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8413178399326",
+    "bc": "8413178399326",
+    "name": "حلاوة جيلي بطيخ",
+    "unit": "160 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lvqEA/d0267b28-1d34-4719-aec4-874ad27e0a41-1000x1000-MrM7JQM7bQHyD5SXOUX5jDyijSyUuzOcuIaQQLl7.jpg",
+    "fallback_urls": [
+      "https://media.zid.store/8f69c530-5ef7-4fb3-9818-b6e9078616bc/770528db-7d5f-4826-a930-7cde45b4b1e7.jpg",
+      "https://durkignexzcpg.cloudfront.net/media/products/58.webp"
+    ]
+  },
+  {
+    "id": "x8436033011607",
+    "bc": "8436033011607",
+    "name": "حلوى مع لعبة",
+    "unit": "8 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/Banmaly/8436033011607_1.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8445291244467",
+    "bc": "8445291244467",
+    "name": "ماكنتوش 410 جم شد 6",
+    "unit": "حبة",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/ynhVWb5MKB8Ma3tKYeCwvepjGmX1DBBq3XAdVs6A.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8445291515635",
+    "bc": "8445291515635",
+    "name": "ماكنتوش",
+    "unit": "410 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/b3f71f8d-0d39-4b9b-9baa-584fb6ef7daa-875x1000-UJdA6t0Hq5lkqVoSlB4tWf7SB5wO7ZEp0thc9uEW.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8445291561359",
+    "bc": "8445291561359",
+    "name": "ماكنتوش هرم",
+    "unit": "220 جم × 6",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/694e1e1b-bd9e-4390-bde7-272660364736-1000x1000-kXUcS7QD6SLGTAlr9stfsczEugfflrl1UHN8cDPD.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/4520d3fa-3df1-4583-8c19-f49f8d24d265-1000x1000-dxhZkUZTt1pD3NkjCqTAhAoQePhpF6c0Aw6amqea.jpg",
+      "https://cdn.salla.sa/wWpggR/6ce206e6-eb13-4238-b171-8a96aef9ec01-1000x1000-uJtsLkKjEdGQB33ABVBYYNvC8Ylp4d5Cz8OMoNG1.jpg"
+    ]
+  },
+  {
+    "id": "x8683508152185",
+    "bc": "8683508152185",
+    "name": "مكتفيس فليبس",
+    "unit": "90 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/83073ca4-7f17-46d3-ade9-2d90cd8e5dd0-500x500-uHJCG7iQiISol2W7V93H8H1xrFGVZqPggVtU1mnx.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8690504037743",
+    "bc": "8690504037743",
+    "name": "داجستيف نبلز دارك شكو",
+    "unit": "110 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/kD2re0NAV8dxKjpSHFK0PMdcUqNoqcgX5NB4spGi.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8690504037750",
+    "bc": "8690504037750",
+    "name": "مكفتيز كيس داجستيف نبلز دارك شوكو",
+    "unit": "110 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69257bd86d3ba09ca78d5431.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/74f2665d-0073-49bf-8977-fceaf1bd27a0-741.33949191686x1000-gEnx9upROAfd5q0zPzwRoHQsGJtVweEH1zzAuuBV.jpg"
+    ]
+  },
+  {
+    "id": "x8690504188131",
+    "bc": "8690504188131",
+    "name": "اولكرهاي ميني توت",
+    "unit": "74 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPNRyP/TxfN2GLozKmqImmZbkveRN72deLjtDAkMrhI6nAs.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8690997021014",
+    "bc": "8690997021014",
+    "name": "داملا جيلي فواكه",
+    "unit": "80 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/Studio/8690997021014_1.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8690997022134",
+    "bc": "8690997022134",
+    "name": "جيمي حامض بشكل الدودة",
+    "unit": "80 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/Studio/8690997022134_1.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8690997024626",
+    "bc": "8690997024626",
+    "name": "باطوق داملا جيلي بطيخ",
+    "unit": "80 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://app-api.storeseco.com/storage/products/8690997024626.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/DN4C1l4k2ODLnWqVNVYeOKPyRJQHVWoTPQTv0nh9.jpg"
+    ]
+  },
+  {
+    "id": "x8690997084767",
+    "bc": "8690997084767",
+    "name": "دامه ساور تيويس أناناس",
+    "unit": "30 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cstore-egy.com/media/catalog/product/cache/3cd832d008bbaa82d4cd47fd54a6136a/p/r/product_image_8690997084767.jpeg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8690997084798",
+    "bc": "8690997084798",
+    "name": "دامه ساور تيويس بالتوت",
+    "unit": "30 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/692049b0eb22909a81e36568.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://img.ananinja.com/media/ninja-catalog-42/Studio/8690997084798_2.png?w=3840&q=75"
+    ]
+  },
+  {
+    "id": "x8690997121943",
+    "bc": "8690997121943",
+    "name": "جيمي جيلي بج بير دب",
+    "unit": "80 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/Studio/8690997121943_1.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8691707087962",
+    "bc": "8691707087962",
+    "name": "مصاص اوز مو فن",
+    "unit": "23 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/59b1f877-5670-420c-a23b-2eca7b33f9ca-1000x1000-LHUUU8gGrCg8OgLERkd9rUhIXk9ejvBEAyh47Cfr.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/products/2vfHf1M6pAMMsRLXz1SOMngVDWINKo5JYOPHvHqD.png",
+      "https://cdn.salla.sa/BErKw/57a1bb04-fa3f-431b-9942-c68f5d724ba0-1000x1000-Q9kjsqAxaJIU4vWyizQWMJHSn8F6WJIn8Ptc4Kem.jpg",
+      "https://img.ananinja.com/media/bra-public-files/services-admin/files/c1f7af39-a098-428a-a494-bcb0d488d387?w=1080"
+    ]
+  },
+  {
+    "id": "x8699141157104",
+    "bc": "8699141157104",
+    "name": "اوزمو هوبو",
+    "unit": "50 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/685d147ae85118e9e57f780a.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/b1f1aa06-efe7-4b60-ae5c-ad6d7b67bfec-1000x1000-AunQzoC9gDIivYQ0WQmEWOO94NqXqIfpsoo77MLq.jpg",
+      "https://cdn.salla.sa/EZGPrG/d97dc38e-c5bf-4609-b5fe-f14c80435f82-1000x1000-3UjMFg8XqPRzZJFzegNtwGJvaeR8fXHjFbgicfa9.jpg"
+    ]
+  },
+  {
+    "id": "x87108408",
+    "bc": "87108408",
+    "name": "فروتلا فراولة 32.4 جم",
+    "unit": "32.4 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/item_pics/87108408/87108408_1.png",
+    "fallback_urls": [
+      "https://bf1af2.akinoncloudcdn.com/products/2024/09/11/91699/b1257299-0c4b-4804-a922-9f69cb0e96df_size1920x1920.jpg"
+    ]
+  },
+  {
+    "id": "x8713800134456",
+    "bc": "8713800134456",
+    "name": "توتي فوريتي كولا",
+    "unit": "حبة",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6866ae45d35f4cb21211ddc3.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/fd25ddb1-11a8-4714-a039-4d62d0fc61ba-1000x1000-qHkJTSWfi4wJMv4J6D6OKaDWBm3kJMTmGuIS0BeD.jpg",
+      "https://cdn.salla.sa/GYNEpb/450ee9c3-5219-4569-8ac1-d4cf440dea63-1000x765.32399299475-gnAEwNkaaHiJRmar1AHFPh6P716pFpoRFdpWK1vM.png"
+    ]
+  },
+  {
+    "id": "x8809017450523",
+    "bc": "8809017450523",
+    "name": "حلاوة خواتم 13.5 جم",
+    "unit": "13.5 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/3dc909c4-6cbb-49eb-86b3-e6f271f8deb9-1000x1000-qWRy4mdU8IVy1d8rgum9mGSrcHxnwQHhx9qOOGvt.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8850632603177",
+    "bc": "8850632603177",
+    "name": "زازي جيلي",
+    "unit": "40 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ad4bfb130fa8afde4574641.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8850632603979",
+    "bc": "8850632603979",
+    "name": "إكستريم فروت سي فراولة جيلي",
+    "unit": "25 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/858d2953-6f2e-45a5-a446-eee6731833b6-705x1000-3PIXgeYm9Lr6Ah0l6j7jkM4FW8jR5UgCkAeRzueb.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/XEhpMNOUSuEaVbjNJrT9z72evZGGkHqqho4m1lp2.jpg",
+      "https://cstore-egy.com/media/catalog/product/cache/3cd832d008bbaa82d4cd47fd54a6136a/3/5/35849.jpg"
+    ]
+  },
+  {
+    "id": "x8850632606802",
+    "bc": "8850632606802",
+    "name": "ساورزنك حلوى بالتفاح",
+    "unit": "حبة",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/AxpqCVwN1bed71tyJt7zX5xlYyEYnBXjjy7zbd85.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8886001026186",
+    "bc": "8886001026186",
+    "name": "حلاوة قهوة قوارير كوبيكو",
+    "unit": "حبة",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/a20eb7f0-2594-4ac5-a3e7-6939343da965-1000x1000-3xNK6gKcYf3Z5YJLLO6p2izoiCHZwRxkgmyNFYaM.png",
+    "fallback_urls": [
+      "https://bf1af2.akinoncloudcdn.com/products/2024/09/11/87063/0bb118a8-5fc1-436f-8cf1-b353a3d38d47_size1920x1920.jpg",
+      "https://img.ananinja.com/media/bra-public-files/services-admin/files/07d58468-4771-41c0-ad35-dcf6ff832c91"
+    ]
+  },
+  {
+    "id": "x8888077101125",
+    "bc": "8888077101125",
+    "name": "يان يان فراولة",
+    "unit": "50 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/7IVGTWH7HWymSXlKz0XUsHf1D2SPsIWJ09Irj4vu.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/xPdma/9d15d15c-88ab-4a87-844d-1f0c511b11a8-1000x997-Qx2vY0vZbRuPHXrSnTvXPJqHVSKtqnOGpl5FcnRi.jpg"
+    ]
+  },
+  {
+    "id": "x8901393017106",
+    "bc": "8901393017106",
+    "name": "شوبا شوبس حلاوة جيلي 24.2 جم",
+    "unit": "24.2 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/nQeLGENaceYIlTrDRDraJdBZAfrTAjgllbbU3nIf.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8901393017137",
+    "bc": "8901393017137",
+    "name": "شوبا شوبس جيلي أكياس",
+    "unit": "85 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68eb8843b906df5c22625f62.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/EZGPrG/04742336-41fd-4bab-a3e7-9436d365d6eb-1000x1000-PjRWAEQjroCQnCmawLaKHE1OjTnD7wxJbw2cIQ6y.jpg"
+    ]
+  },
+  {
+    "id": "x8901393020564",
+    "bc": "8901393020564",
+    "name": "شوبا شوبي جيلي",
+    "unit": "20 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/e0b4b4ba-f947-4374-b245-a0d8f1a132cc.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8901393025798",
+    "bc": "8901393025798",
+    "name": "شوبا شوبس جيلي تيوب طويل 24.2 جم",
+    "unit": "24.2 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/sa_creations/8901393025798_1.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8935001726104",
+    "bc": "8935001726104",
+    "name": "حلاوة مصاص",
+    "unit": "حبة",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/8963d5c5-98b1-43b8-975b-6e95eca0f142-750x1000-tjHAlBmUhfSiktTj6iRFb6W03C2Vvb8y78b90RzP.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8992741903318",
+    "bc": "8992741903318",
+    "name": "بورقات جيلي توت",
+    "unit": "18 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/695e304ff3e98d7021cbb966.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8992741903325",
+    "bc": "8992741903325",
+    "name": "بورقات جيلي كولا",
+    "unit": "18 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68dcede018028f95d0bc0ce5.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/2e46fc47-05f1-4b39-8eac-782b147b3ab6-666.66666666667x1000-0uZkwNI41MlbDz4EqerZbxAPEPmGBZwOasRqOK1Z.jpg"
+    ]
+  },
+  {
+    "id": "x8992741993340",
+    "bc": "8992741993340",
+    "name": "شوبا شوبس جيلي حامض مشكل",
+    "unit": "90 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvXnEg/a35e8961-3f16-4cbd-867b-269b46f6273c-728.86093640811x1000-8STeMSZX0GoFJ0dqDf6y68i8tSNjc5qgx3zghozM.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x9334980012762",
+    "bc": "9334980012762",
+    "name": "قلادة الكرنفال بالحلوى",
+    "unit": "حبة",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/236af120-7cc1-47c1-b5c0-294a565d1c1f-1000x1000-4YljKLrddYlqD5U0EccS3iGvREuqlcmQHFCl2pQK.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x96105979",
+    "bc": "96105979",
+    "name": "حلوة حامضة باطوق علبة",
+    "unit": "48 جم",
+    "rk": 20,
+    "sub": "candy",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69fa5dab49e38ea9aacd3de0.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://media.ansargallery.com/media/catalog/product/9/6/96105979_1.jpg"
+    ]
+  },
+  {
+    "id": "x4009900534437",
+    "bc": "4009900534437",
+    "name": "إكسترا علك نعناع أخضر",
+    "unit": "7 حبة",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/Studio/4009900534437_1.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/BErKw/9e52a4c3-3bbd-4ad2-bd93-8e4db024c7c7-1000x1000-RCGQSwItdhrvP1Rl5bpEhXiQj3mFNAgFgFIm1Dds.jpg"
+    ]
+  },
+  {
+    "id": "x4009900537339",
+    "bc": "4009900537339",
+    "name": "إكسترا علك نكهة الفواكه الاستوائية",
+    "unit": "7 × 15.6 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/592637de-8061-43f5-94d8-237d2e88473a_4009900537339.jpg?w=3840&q=75",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/a2Dpdy0al7tIds9ZVyBGT7Vi0EPwfWJYQRUcwxy8.jpg",
+      "https://ecombe.nahdionline.com/media/catalog/product/1/0/102829670_65c225d886f8a1f8b_99228.jpg"
+    ]
+  },
+  {
+    "id": "x4009900543019",
+    "bc": "4009900543019",
+    "name": "إكسترا علك بطيخ",
+    "unit": "60 حبة",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/88256bb3-55aa-494b-ae21-1b58693c5343-1000x1000-0Z7HHqKKkeggqMZdVuTQlPQWyqbLpKZNLQ2yVzYk.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/92324651-4c2e-4007-b4cd-3e3c9dfb37cf-1000x1000-Or0qopudNdHSucZIQrjziDVp15tdqg70qlemXWuK.jpg",
+      "https://cdn.salla.sa/xPdma/KC4zrz4Z4Xr1Vtlnxh7r1pCgYhM7VvnkGUpFx96e.jpg"
+    ]
+  },
+  {
+    "id": "x4009900543040",
+    "bc": "4009900543040",
+    "name": "إكسترا فاكهة ونعناع",
+    "unit": "84 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/a44ba67e-9d97-4bd9-bd24-3c95f8ffe7d8.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x4009900545594",
+    "bc": "4009900545594",
+    "name": "إكسترا علك فراولة ليمون",
+    "unit": "15.6 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/5hNYl985TTNWdLngzbBqmgImaf4ydwHsmE896UUe.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x4009900545877",
+    "bc": "4009900545877",
+    "name": "إكسترا علك الفواكه والنعناع",
+    "unit": "7 حبات",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/QdBRRa/UeuZsaPWa6P9gFCBDEDrI12P6CwnMU4KCPSIPGNf.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x4009900580830",
+    "bc": "4009900580830",
+    "name": "علك اير ويفز الكشمش الأسود بلاك كرانت",
+    "unit": "64 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://d1c124wpoew66.cloudfront.net/spree/images/attachments/000/118/792/product/4009900580830.jpg",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/200701629/Ar.jpg?t=",
+      "https://img.ananinja.com/media/ninja-catalog-42/b9071bce-083e-4acd-bac4-5207060dd9e6_Artboard99copy72@2x.png"
+    ]
+  },
+  {
+    "id": "x42112907",
+    "bc": "42112907",
+    "name": "إكسترا علك فراولة",
+    "unit": "14 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/06461849-010c-4e31-8da1-560aa61d4737-1000x1000-AO4aZARyRPAIVo1nMkfqe3TNjysGf7ak0HinWFB4.jpg",
+    "fallback_urls": [
+      "https://images.todoorstep.com/product/100099433/Ar.jpg?t=1780480136",
+      "https://cdn.salla.sa/jROPm/1b4b9ff9-94ae-4a1d-8b87-9e65a6ff5441-1000x714.28571428571-AJtwUEaa2S4DIwXFMMRtydT40Dd9bpa4MkKKFZy3.jpg",
+      "https://furdtk.com/web/image/product.template/204824/image_1920"
+    ]
+  },
+  {
+    "id": "x49437362",
+    "bc": "49437362",
+    "name": "علك برتقال ياباني",
+    "unit": "4 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPNRyP/AQDo9rNtpIWPG3SMAQVWslTMpLDf2lH1XN2zjU02.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/QdBRRa/13bbe407-2aae-406d-87b7-5cd716efba74-1000x564.44444444444-XDaXqMScZRRtduqZQkRgok8LnV51e5kCziDhfzJe.webp"
+    ]
+  },
+  {
+    "id": "x50173686",
+    "bc": "50173686",
+    "name": "إكسترا علك",
+    "unit": "14 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/caddf466-1b7a-4155-8a9b-3495ba54d825/f677e392-4dea-4f8e-8a5d-cfce3a2e693f.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x61614413",
+    "bc": "61614413",
+    "name": "إكسترا علك فواكه مشكلة",
+    "unit": "17 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPNRyP/xMHIz7MlOeB7s6Z7lnl7mNbsIhJgD5IjdzXFQrmB.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281004032523",
+    "bc": "6281004032523",
+    "name": "حلاوة مصاص بالعلك غندور",
+    "unit": "9 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/c75a0c26-06a8-4f2f-bb21-f6fdc5f52d9b-1000x1000-EqTp7Zv2yKreMtdA0TSpItsoDcIQAabT58jTBvRx.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/f0c4da0d-7ce3-46bf-a7b1-bf30ca4a29ac-1000x1000-pUt8IfmF6DE2yDQMs00Tzfut63qk7WuKFfaMrfFz.png",
+      "https://cdn.salla.sa/zvlWQP/fc55c45d-853b-4fac-a65c-562d2945fb23-1000x1000-2hYiDzF5JeHInPpnbWSIB8LsDE52j3064KuKs4VP.jpg"
+    ]
+  },
+  {
+    "id": "x6281004194139",
+    "bc": "6281004194139",
+    "name": "غندورعلك مستكة",
+    "unit": "حبة",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/2c2ce9cf-a33f-451e-ae86-9b11f84e0cb8-1000x1000-hUbYtjHu7D1Y9AyZWK6MHd7A0wJ4rARflZZruPEf.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/932f314b-e651-443c-a069-2536cdf19a19-1000x1000-2G2WGzoaZq3dtutBEgQGRsivK6WCidDpLbCeikRn.jpg"
+    ]
+  },
+  {
+    "id": "x6281004227332",
+    "bc": "6281004227332",
+    "name": "غندور علك مستكة علبة",
+    "unit": "70 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/f17e016d-d45b-466a-9055-7469f180c5aa-1000x1000-IlA2va4l0YjKlbIbANgWycf1dp1VwXvl0KSEZ9pR.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281004227431",
+    "bc": "6281004227431",
+    "name": "غندور علك نعناع بارد علبة",
+    "unit": "70 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/Banmaly/6281004227431_1.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/d4eebb04-ebb8-4dc7-88e1-6c47fed4f5f4-1000x1000-JTXh113ks9AvdDacUpYczbzgiJAc3B0xfqjp0zKf.png"
+    ]
+  },
+  {
+    "id": "x6281004227530",
+    "bc": "6281004227530",
+    "name": "غندور علك نعناع حار علبة",
+    "unit": "70 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/U4kFm3eOuJ5XvCUpjKl4jxKX316OBCHehKS3dgg8.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/a8186462-1657-45f4-bc69-1caede7a0eae-500x500-nRY0YsqRprwXMvbzaRefvjQ6vYJihNj4CTLg3rTd.png",
+      "https://cdn.salla.sa/yKogP/c05757d6-5ac2-4351-9fcf-d6b7c4298f16-1000x1000-bhWjvwmyNhBrHJdlhahiNkqcQawCwQ0Lojw9k2GC.png"
+    ]
+  },
+  {
+    "id": "x6281004234736",
+    "bc": "6281004234736",
+    "name": "غندور لبان بلونا بطيخ",
+    "unit": "14.4 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/b7e5a15f-3c8d-4739-a83b-62948b79ad34-1000x1000-PM7yrXKkGb7WaXkm4IZTIV9JOZJfEImnrdDQjyhJ.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281004261534",
+    "bc": "6281004261534",
+    "name": "غندور علك علبة فراولة",
+    "unit": "704 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6970bb55e5ac0c1fb8847150.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/303e6145-6886-4e30-8ea3-c71822a8f5f2-1000x1000-ra0mLoOPzcDMDcHukJmadFXqI75f9NbsljCI3XUg.png"
+    ]
+  },
+  {
+    "id": "x671866277723",
+    "bc": "671866277723",
+    "name": "لوتي علك قرفة",
+    "unit": "حبة",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvXnEg/ec85e378-0378-4e7d-9663-745fd81cd8fd-1000x1000-VtxnYIaCKHi0HvTW7lIVymka5RBxvDE14NkHyaFo.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/QdBRRa/041f455b-4b47-4684-a809-e3315b94a95b-1000x1000-6CgqRbJzpY7v5Sy0iNaXepO6rK1y4JDefPfDHN5B.jpg"
+    ]
+  },
+  {
+    "id": "x671866277730",
+    "bc": "671866277730",
+    "name": "علك عسل لوتي سبوت",
+    "unit": "23.8 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/26760f2b-99a5-4082-bd1e-d24f9d01e3ca-1000x826-lIoPUNV1wHp08N4UYRRuiq0XpoWLuv0VL33hULwM.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x7622201695286",
+    "bc": "7622201695286",
+    "name": "هولز نكهة الليمون الأخضر",
+    "unit": "22.4 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/c87c2914-5f45-4d06-b19e-816f0d6bc63d-750x1000-6JPhs08qMiG2bs4xA7FOr0jgGwCGZa8vgeeRYiKA.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x7861008514066",
+    "bc": "7861008514066",
+    "name": "علك حامض",
+    "unit": "21.5 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/79e450f9-285b-4e90-856e-427d04ec8ca6-1000x875-12lKLq1hQHMYgNKf5nuh9wy513SkDt4do8GPUHZ4.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x796648101154",
+    "bc": "796648101154",
+    "name": "باطوق علك فراولة",
+    "unit": "حبة",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/gTMlBkGOWHw8We1GAaBajT51bjK6VzFQjqQOP5qY.jpg",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=770,height=770/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/159bd7b0-e6cb-4469-afab-9073ac22b83c.jpg"
+    ]
+  },
+  {
+    "id": "x796648102151",
+    "bc": "796648102151",
+    "name": "باطوق علك بالموز",
+    "unit": "حبة",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/b694a023-d361-4548-a0b6-d930148f18c6.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/acda335d-f489-4077-ad4f-f1463f254811-500x483.33333333333-TpH3sMj6wg1RomINv3GRuetTXlapkRaWrOS7vP0y.png"
+    ]
+  },
+  {
+    "id": "x796648107156",
+    "bc": "796648107156",
+    "name": "باطوق علك هيل",
+    "unit": "حبة",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvlWQP/208736ca-d4de-4950-871c-b7f149e5f491-1000x1000-vxkoz7LjM31BoUNWpM1SU8Lzx3JBVRsFPQwOGW7l.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x796648141242",
+    "bc": "796648141242",
+    "name": "باطوق علك مربعات",
+    "unit": "علبة",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BErKw/15923c05-17fb-48ed-9d94-1faed30e0941-1000x1000-gR4LWdb1q176x5Kty399xXzC33x3TZ5LRK7ZZS0F.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wWpggR/2b9dbf2b-2b01-41d4-8635-66d51114d331-1000x1000-mW3rit6FqyEmDhs0GsGAd21GlAw3AEf1ZWqmmQVd.jpg"
+    ]
+  },
+  {
+    "id": "x796648200178",
+    "bc": "796648200178",
+    "name": "كلاست علك سبرمنت نعناع بارد",
+    "unit": "حبة",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69f30203e245b27b35a4820f.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/e5e07063-933b-4999-916f-aa98e9afd397.webp"
+    ]
+  },
+  {
+    "id": "x796648201175",
+    "bc": "796648201175",
+    "name": "كلاست علك بيرمنت نعناع حار",
+    "unit": "حبة",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69f3022161e1ffddc11d17cd.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/xeZJTxR82aFs81N00kYkEaMBl8OQaI8TbiD599sD.jpg",
+      "https://media.ansargallery.com/media/catalog/product/7/9/796648201175_1.jpg"
+    ]
+  },
+  {
+    "id": "x796648210252",
+    "bc": "796648210252",
+    "name": "علبة علك شوتكس 5 شرائح بطيخ × 20",
+    "unit": "علبة",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BErKw/A9PLI7Bgp6eGCo8dSqc79yWFqIzw5IlPtxl3tQkE.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/yKogP/8ea01e01-9f23-4ab2-89fa-d7b8dcb08c44-1000x1000-tcFg9hBnQqNFxnWUyGzjeUiE3ubQ7uCXY3FVEkj4.jpg",
+      "https://cdn.salla.sa/jGbEB/hADvCZC3m9oLnEKG6emWOzGnPcp585lnRKxD9nlp.jpg",
+      "https://cdn.salla.sa/nEGAVD/dfdebe0d-6d7d-416c-ab4d-276e82cd62df-1000x1000-dMhbkH4oPn1ssAlt9gmjhWVISlkqHQ4vSUB9Y1B7.png"
+    ]
+  },
+  {
+    "id": "x796648211150",
+    "bc": "796648211150",
+    "name": "شوتكس علك 5 شرائح توت",
+    "unit": "حبة",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/HJJ6oISEO8Jpc0T65FQtgX6B3rcpuvFnYNGlTPfn.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x796648212157",
+    "bc": "796648212157",
+    "name": "شوتكس علك 5 شرائح نعناع",
+    "unit": "حبة",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://app-api.storeseco.com/storage/products/796648212157.png",
+    "fallback_urls": [
+      "https://img.zid.store/img/fit=scale-down,width=1000,height=1000/https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/452e0f1e-f868-4728-a6cc-a7e175511f70.png"
+    ]
+  },
+  {
+    "id": "x796648212256",
+    "bc": "796648212256",
+    "name": "علبة علك شوتكس 5 شرائح × 20 نعناع",
+    "unit": "علبة",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/cPXcWID7putExy7VUZl5sjMPwvgZdSEm37aaNGAv.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/nEGAVD/4c2db4da-d7ce-4a7b-a4f4-f24dfb639e5c-500x500-0zAumGPi4ndW15noaxLHprUtQk8ooEePx76vRLvy.png"
+    ]
+  },
+  {
+    "id": "x80739395",
+    "bc": "80739395",
+    "name": "مينتوس علكبريز مينت",
+    "unit": "42 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPjDGj/dd1e9204-9056-4337-9d22-d6db3bbb747a-996.44970414201x1000-GcCwt3HtXDOK7EfC24tAXZOHNnAErdQHRljSUY1C.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x80756590",
+    "bc": "80756590",
+    "name": "مينتوس علك بيور علب فريش",
+    "unit": "56 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://www.sharjahcoop.ae/medias/1200Wx1200H-00000-80756590-001.jpg?context=bWFzdGVyfGltYWdlc3wxNzA4MDJ8aW1hZ2UvanBlZ3xhRGhtTDJobFpDOHhNREF6T1RFM05UVTBORGcyTWk4eE1qQXdWM2d4TWpBd1NGOHdNREF3TUY4NE1EYzFOalU1TUY4d01ERXVhbkJufGM0MDEwNTk1YWQyNzBlYmE2YzQ1ZDI3MmQ3NzQ5YjdkY2ZhZDIxYzEyMjc2MjVmNzI5OGI3MDdhYzI5MmE3Yjg",
+    "fallback_urls": [
+      "https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/cc703aee-f21d-46df-8f98-12faa4731c6c.jpeg"
+    ]
+  },
+  {
+    "id": "x80756606",
+    "bc": "80756606",
+    "name": "مينتوس لبان بيور فريش علبة كبيرونتر جرين",
+    "unit": "56 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/a0ae35c6-47b5-4085-8721-ff9fe6e1a931-1000x1000-vR7iXK3gMf04iUZHp9E4FPl0cqhhX8ZOpiK3e6RS.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onqKZz/a56da483-ba36-4613-b27f-ca58dca250c7-750x1000-fe9o6odm1iKEY0Xl7iP3dTAIm4GMBC8nJmaWDp5e.jpg"
+    ]
+  },
+  {
+    "id": "x80801443",
+    "bc": "80801443",
+    "name": "مينتوس لبان بيور فرش علبة بطيخ 17.5 جم",
+    "unit": "17.5 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/OZbXg/fe4db5f4-af59-4ce7-826e-52862a68f533-1000x1000-BVSBU2Lf0A7Ab2HS6Ob12eL92EsmcXeq1euCLXMi.png",
+    "fallback_urls": [
+      "https://pinoyhyper.com/cdn/shop/products/mentos-pure-fresh-sugar-free-chewing-gum-watermelon-10pcs-pinoyhyper.jpg?v=1738867085"
+    ]
+  },
+  {
+    "id": "x80809449",
+    "bc": "80809449",
+    "name": "مينتوس لبان بيورفرش علبة بينك 17.5 جم",
+    "unit": "17.5 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/640abc75-3507-4c95-a494-37b2a26b63b4_80809449.png?w=1080",
+    "fallback_urls": []
+  },
+  {
+    "id": "x80862055",
+    "bc": "80862055",
+    "name": "مينتوس لبان بيور فرش علبة فراولة 17.5 جم",
+    "unit": "17.5 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/9c244ad3-4c3a-434f-a149-3c698e998e14-1000x714-rPqfF42R1GMiiuhS0bGg14exvpixgtWEiDhgFNDD.png",
+    "fallback_urls": [
+      "https://img.ananinja.com/media/bra-public-files/services-admin/files/7e0f2481-4d2a-46ad-88b6-a176a13222ab?w=1080",
+      "https://images.todoorstep.com/product/168900686/Ar.jpg?t=1744675200"
+    ]
+  },
+  {
+    "id": "x86947992",
+    "bc": "86947992",
+    "name": "مينتوس اير اكشن لبان صغير",
+    "unit": "15 × 10 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/19cf00f2-cabc-4e97-80c4-ea1582eb7a88-1000x1000-Fs2Uzi9ZCn7TWeOiVQXjsHwjeescIpvjZX8jcjRW.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/e668e15f-f41c-4385-819f-849d783fda27-1000x1000-uv4XW50oH4syKs4jJwOJ9HvqLiXBD89FgY8Mo2Y4.jpg"
+    ]
+  },
+  {
+    "id": "x86948005",
+    "bc": "86948005",
+    "name": "مينتوس لبان ايرا اكشن كبير جم",
+    "unit": "28 قطعة × 49",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://careem-catalog-media.media.careem.com/catalogs/7ae6be7f2243e0f03c7fc5116503e848.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/68fd5d09-e399-405b-b157-ff57423e94e3-666.66666666667x1000-y3ZGIpHxzl7Z3ILZQYQmodDBAE3GUVzwHW0eHa2D.png",
+      "https://www.sweetstore-kw.com/odoo-img/31684"
+    ]
+  },
+  {
+    "id": "x8852008910063",
+    "bc": "8852008910063",
+    "name": "بورقات علك بالتوت",
+    "unit": "15 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/6afbeab2-d270-40c0-a655-358de813a8b3-1000x666.66666666667-Cxp7ZZhw2mMOUf3OBQNUqDu5QBIkLULHtIcqOsCl.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/oZpiXytJ4zkIRNY4BuvSzmoQEHsrAk9j5mIdXvgL.png"
+    ]
+  },
+  {
+    "id": "x8935001706724",
+    "bc": "8935001706724",
+    "name": "مينتوس وايت جم علبة توتي فروتي",
+    "unit": "54 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/MwWMkNrCTv8assbnhsKNt2AkdEg3xMD5zT4nBPVX.jpg",
+    "fallback_urls": [
+      "https://bf1af2.akinoncloudcdn.com/products/2024/09/11/87029/b7965618-3a67-4c44-82bd-389fffd2257b_size1920x1920.jpg"
+    ]
+  },
+  {
+    "id": "x8935001725572",
+    "bc": "8935001725572",
+    "name": "مينتوس وايت جم علبة نعناع أخضر",
+    "unit": "54 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/BuuEo0bBTTyerODf35BGT4oY673BIM0shtrtXvcC.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Aqqay/41c677ad-2b2f-4306-b536-a49062e5821f-1000x1000-BL6KAvQmH8nHLqgnuBIKPtHselP761G0ummLV65H.jpg"
+    ]
+  },
+  {
+    "id": "x8935001726265",
+    "bc": "8935001726265",
+    "name": "مينتوس لبان بيور فرش علب صغير مينت 17.5 جم",
+    "unit": "17.5 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68556adf970b3561ec673621.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://img.ananinja.com/media/bra-public-files/services-admin/files/16a4ebeb-94f4-4d8b-81f5-2ab4bd57f4d7"
+    ]
+  },
+  {
+    "id": "x8935001726326",
+    "bc": "8935001726326",
+    "name": "مينتوس لبان بيور فرش علب صغير بينك 17.5 جم",
+    "unit": "17.5 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68af2c32c97953c77460841a.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8935001729792",
+    "bc": "8935001729792",
+    "name": "مينتوس حلاوة انكر دبل فراولة",
+    "unit": "24.5 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvXnEg/d254d4f6-d55a-4ed1-bc70-5466a12fdb95-1000x1000-dPwUqZDWnBQkCBRDHbutizckJBkbB6BjPqgXT2Qd.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/62d8cfa9-ff9a-4b8a-96ee-78d37569f0c7-1000x1000-RrBLvPjbTCTzwqOLFHZ62hngYu8y8AyI2x1tVBeA.jpg"
+    ]
+  },
+  {
+    "id": "x8935001729822",
+    "bc": "8935001729822",
+    "name": "مينتوس كاندي انكردبل تشو عنب *",
+    "unit": "24.5 جم",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvXnEg/6b2aed1c-16bc-42d5-93d0-737b01edea19-1000x1000-jF0uzM9pWmv5zVaR91pwarhdUziaFLgkCarBhOwI.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/86d5f111-244a-482d-8f19-dec881c5b8d9-1000x1000-nCfYoOYGcvFWzTrfYwganz7NDooR1wpJ4v7ZPSTV.jpg"
+    ]
+  },
+  {
+    "id": "x8990800015316",
+    "bc": "8990800015316",
+    "name": "مينتوس حلاوة رول توتي فروتي",
+    "unit": "حبة",
+    "rk": 15,
+    "sub": "gum",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68556adf970b3561ec67361f.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://app-api.storeseco.com/storage/products/8990800015316.webp",
+      "https://img.ananinja.com/media/bra-public-files/services-admin/files/07c1dae3-5b91-4f24-a3a0-428d0d8d8461?w=1080"
+    ]
+  },
+  {
+    "id": "x3234709000116",
+    "bc": "3234709000116",
+    "name": "طعمة حلاوة شعر",
+    "unit": "250 جم",
+    "rk": 0,
+    "sub": "desserts",
+    "white_packaging": false,
+    "primary_url": "https://img.zid.store/img/w=540,q=85,f=auto/https://media.zid.store/9c931769-905f-47c8-a1de-f267ab63dd03/bb08ca11-0e04-4de8-b5d0-a026bab15b74.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281073110467",
+    "bc": "6281073110467",
+    "name": "السنبلة كنافة",
+    "unit": "500 جم",
+    "rk": 0,
+    "sub": "desserts",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/a822b503-a178-440d-928c-0cbc5df94710-1000x1000-04Hb4fcLU4fMYIBcJTocnFl6Tivx2JdooQAF1co6.jpg",
+    "fallback_urls": [
+      "https://alghoneim.com/Content/Images/20220406163919817_1151022.JPG",
+      "https://cdn.salla.sa/xPdma/WDF1UWAVB6iOmoWaEHrDPvPkfbjgKvLp4mGTl5wL.jpg",
+      "https://cdn.salla.sa/jROPm/5palYvxYRVNsNtAiQoqtbg17SzMlAsepncZpq7PK.jpg"
+    ]
+  },
+  {
+    "id": "x6281102690151",
+    "bc": "6281102690151",
+    "name": "معمول التوفي والشوكولاتة البني سنابل الشهد",
+    "unit": "400 جم",
+    "rk": 0,
+    "sub": "desserts",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/d7caa23b-9fc2-4581-bc87-5961d6fa6646/0523435f-849f-40de-a2bb-768888ff422f.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281102690403",
+    "bc": "6281102690403",
+    "name": "معمول شوكولاتة بيضاء سنابل الشهد",
+    "unit": "450 جم",
+    "rk": 0,
+    "sub": "desserts",
+    "white_packaging": false,
+    "primary_url": "https://img.ananinja.com/media/ninja-catalog-42/sa_creations/supplier/6281102690403.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281102690557",
+    "bc": "6281102690557",
+    "name": "معمول الشوكولاتة سنابل الشهد",
+    "unit": "450 جم",
+    "rk": 0,
+    "sub": "desserts",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lvqEA/m1ZNvBsN9PDDqaCOWIcKKBvKjzQktRgOg82qjCvo.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281102690991",
+    "bc": "6281102690991",
+    "name": "معمول التمر بالشوكولاتة البني",
+    "unit": "400 جم",
+    "rk": 0,
+    "sub": "desserts",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/onvrZQ/f80980a1-d180-4a08-95aa-8d15b21bfa31-500x500-rOS0OhstQ49WiRT4Wp6Pu27hx6m1eAvrq7XHE8V7.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281106440103",
+    "bc": "6281106440103",
+    "name": "معمول شوكولاتة أصابع ماما سطل",
+    "unit": "320 جم",
+    "rk": 0,
+    "sub": "desserts",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/FUqx6GUvRLaQyaKp6ImaFZf6jPUF9y6UtpNAj47k.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/nEGAVD/e6460a42-7653-4562-9c78-539f2e6d5d29-1000x1000-hxGRS4KwSxZo6s8H9lMLCFrEDckTGbgH1mxvk9eC.png"
+    ]
+  },
+  {
+    "id": "x6281106440110",
+    "bc": "6281106440110",
+    "name": "معمول ماما سطل أصابع بالشوكولاتة أبيض",
+    "unit": "320 جم",
+    "rk": 0,
+    "sub": "desserts",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/onvrZQ/7abac0b9-44a1-4d79-b6f2-6a09301fecc7-1000x1000-Q84IuhNhCYK4ByL2fTpPFamkFyy76DjBDwSsxa3I.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287004590209",
+    "bc": "6287004590209",
+    "name": "المثالي معمول تمر",
+    "unit": "300 جم",
+    "rk": 0,
+    "sub": "desserts",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/41b083c8-ce77-44e5-9eef-03d576a0dc19.jpeg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287004590674",
+    "bc": "6287004590674",
+    "name": "المثالي معمول تمر",
+    "unit": "100 جم",
+    "rk": 0,
+    "sub": "desserts",
+    "white_packaging": false,
+    "primary_url": "https://homeutensils.com.sa/cdn/shop/files/maamol-almthaly-baltmr-bdon-skr-mdaf-100-gm-1054854.jpg?v=1792642989&width=720",
+    "fallback_urls": [
+      "https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/6ce1efc9-2666-49de-a3e3-acf5ea66705f.jpeg"
+    ]
+  },
+  {
+    "id": "x6287047860024",
+    "bc": "6287047860024",
+    "name": "الطعم الراقي كنافة",
+    "unit": "250 جم",
+    "rk": 0,
+    "sub": "desserts",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/7d3f3d59-e821-4a40-be10-950fc3bd9d99-1000x1000-StSn0toPZcRITRaog1U9IhzAxB5exLItlGreCgIc.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287047860338",
+    "bc": "6287047860338",
+    "name": "بسبوسه مجمده المذاق الراقي",
+    "unit": "145 جم",
+    "rk": 0,
+    "sub": "desserts",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/7a2e9847-269f-4161-ba37-43f0bfb9799d-1000x1000-UNPLQyqZM3XKPiwyC2yQx9lsLckqAoeB90k26hcJ.jpg",
+    "fallback_urls": []
+  }
+]
