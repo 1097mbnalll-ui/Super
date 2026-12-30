@@ -24,7 +24,7 @@
     if (staffAuth && staffAuth.user.role === "preparer") { preparerShell(); return; }
     if (ordersOnly()) { ordersShell(); return; }
     draft = JSON.parse(JSON.stringify(D)); dirty = false;
-    var TABS = [["over","نظرة عامة","home"],["olist","الطلبات","cart"],["cust","استرجاع الزبائن","user"],["rates","التقييمات والاقتراحات","spark"],["asked","وش كتبوا الزباين","box"],["members","المسجلين برقمهم","user"],["sign","ورقة عرض للمحل","tag"],["visits","الزوار والتحويل","user"],["feats","أداء الميزات","spark"],["otimes","أوقات الطلبات","chart"],["bulk","رسالة جماعية","user"],["stats","التحليل","chart"],["prods","المنتجات","box"],["cats","الأقسام","grid"],["kit","الوصفات والميزات","spark"],["offers","العروض","tag"],["codes","أكواد الخصم","tag"],["costs","التكاليف ومستشار العروض","chart"],["layout","ترتيب الواجهة","layers"],["bans","البنرات و«لك»","spark"],["look","المظهر واللغة","palette"],["store","بيانات المحل","store"],["orders","المندوب والإشعارات","truck"],["log","سجل العمليات","layers"]];
+    var TABS = [["over","نظرة عامة","home"],["olist","الطلبات","cart"],["prep","تجهيز الطلبات","box"],["cust","استرجاع الزبائن","user"],["rates","التقييمات والاقتراحات","spark"],["asked","وش كتبوا الزباين","box"],["members","المسجلين برقمهم","user"],["sign","ورقة عرض للمحل","tag"],["visits","الزوار والتحويل","user"],["feats","أداء الميزات","spark"],["otimes","أوقات الطلبات","chart"],["bulk","رسالة جماعية","user"],["stats","التحليل","chart"],["prods","المنتجات","box"],["cats","الأقسام","grid"],["kit","الوصفات والميزات","spark"],["offers","العروض","tag"],["codes","أكواد الخصم","tag"],["costs","التكاليف ومستشار العروض","chart"],["layout","ترتيب الواجهة","layers"],["bans","البنرات و«لك»","spark"],["look","المظهر واللغة","palette"],["store","بيانات المحل","store"],["orders","المندوب والإشعارات","truck"],["log","سجل العمليات","layers"]];
     app.innerHTML = '<div class="adm">' +
       '<aside class="adm-side"><div class="adm-brand"><img class="logo" src="' + D.imgs.logo + '" alt=""><div><b>' + esc(D.store.name) + '</b><span>لوحة الإدارة</span></div></div>' +
       '<nav class="adm-nav" aria-label="أقسام الإدارة">' + TABS.map(function(x){ return '<button type="button" data-atab="' + x[0] + '"' + (x[0] === aTab ? ' aria-current="page"' : '') + '>' + ic(x[2]) + '<span>' + x[1] + '</span>' + (x[0] === "prods" ? '<em class="n">' + draft.products.length + '</em>' : x[0] === "cats" ? '<em class="n">' + draft.cats.length + '</em>' : '') + '</button>'; }).join("") + '</nav>' +
@@ -40,6 +40,7 @@
       '<section class="adm-panel" data-panel="bulk" id="aBulk"></section>' +
       '<section class="adm-panel" data-panel="olist" id="aOList"></section>' +
       '<section class="adm-panel" data-panel="log" id="aLog"></section>' +
+      '<section class="adm-panel" data-panel="prep" id="aPreparation"></section>' +
       '<section class="adm-panel" data-panel="cust" id="aCust"></section>' +
       '<section class="adm-panel" data-panel="rates" id="aRates"></section>' +
       '<section class="adm-panel" data-panel="asked" id="aAsked"></section>' +
@@ -158,7 +159,8 @@
     if (supervisorOnly() && SUP_TABS.indexOf(id) < 0) id = "olist";
     if (ordersOnly() && ["olist", "alerts"].indexOf(id) < 0) return;
     if ((id === "staff" || id === "costs") && staffAuth) return;
-    if ((id === "pos" || id === "prep") && !(staffAuth && staffAuth.user.role === (id === "pos" ? "cashier" : "preparer"))) return;
+    if (id === "pos" && !(staffAuth && staffAuth.user.role === "cashier")) return;
+    if (id === "prep" && !canPrep()) return;
     aTab = id;
     if(fullAdminRoot()){if($("adminSectionSearch")?.value){$("adminSectionSearch").value="";$("adminSectionSearch").oninput();}if(adminNavMedia?.matches&&fullAdminRoot().classList.contains("admin-menu-open"))toggleAdminMenu(false);}
     Array.prototype.forEach.call(document.querySelectorAll(".adm-panel"), function(p){ p.hidden = p.dataset.panel !== id; });
@@ -170,7 +172,7 @@
     if(id === "costs")renderCosts();
     if(id === "codes")renderCodes();
     if(id === "pos")renderPOS();
-    if (id === "prep") renderPreparation();
+    if (id === "prep") { renderPreparation(true); clearInterval(prepTimer); prepTimer = setInterval(function(){ if (mode === "admin" && aTab === "prep" && !document.hidden) renderPreparation(); }, 10000); }
     if (id === "settlement") renderSettlement();
     if (id === "wallets") renderWalletAdmin();
     if (id === "staff") renderStaffAccounts();
@@ -1586,7 +1588,7 @@
     if ((!oState.list || force || Date.now() - (oState.at || 0) > 20000) && !oState.loading) { oState.loading = true; api("/admin/orders", { pin: adminPin, limit: 500, src: oState.src || "online" }).then(function(j){ oState.loading = false; if (j.ok || !oState.list) { oState.list = j.ok ? j.orders : []; oState.more = !!j.more; } oState.err = j.ok ? "" : j.code; oState.at = Date.now(); if (aTab === "olist" && !$("oSheet")) renderOList(); }).catch(function(){ oState.loading = false; }); }
     var seg = function(arr, key){ return '<div class="pays seg mini" role="group">' + arr.map(function(x){ return '<button type="button" data-of="' + key + ':' + x[0] + '" aria-pressed="' + (String(oState[key]) === String(x[0])) + '">' + x[1] + '</button>'; }).join("") + '</div>'; };
     var head = '<div class="card"><div class="o-tools"><input class="search" id="oQ" type="search" placeholder="ابحث برقم الطلب أو الجوال أو الاسم…" value="' + esc(oState.q) + '" aria-label="بحث في الطلبات">' +
-      (ordersOnly() ? '' : '<button class="btn btn-brand" type="button" data-onew>+ طلب جديد</button>') + '<button class="btn btn-soft" type="button" id="oRefresh">تحديث</button><button class="btn btn-soft" type="button" id="oExport">نزّل Excel</button></div>' +
+      (ordersOnly() ? '' : '<button class="btn btn-brand" type="button" data-onew>+ طلب جديد</button>') + (canPrep() ? '<button class="btn btn-soft" type="button" data-oprep="">🧺 تجهيز الطلبات</button>' : '') + '<button class="btn btn-soft" type="button" id="oRefresh">تحديث</button><button class="btn btn-soft" type="button" id="oExport">نزّل Excel</button></div>' +
       seg([["active","الجارية"],["new","جديدة"],["delivered","تم التوصيل"],["canceled","ملغية"],["all","الكل"]], "f") + seg([[1,"اليوم"],[7,"٧ أيام"],[30,"٣٠ يوم"],[0,"الكل"]], "range") + '</div>';
     if (!oState.list) { box.innerHTML = head + '<div class="card"><p class="hint">جاري التحميل…</p></div>'; bindOTools(); return; }
     if (oState.err) { box.innerHTML = head + '<div class="card"><p class="status err">' + (oState.err === "not_found" ? "حدّث كود الخادم في Cloudflare (الدليل، القسم ٨)." : "ما قدرنا نجيب الطلبات (" + esc(oState.err) + ").") + '</p></div>'; bindOTools(); return; }
@@ -1637,6 +1639,7 @@
     w.innerHTML = '<div class="sheet" id="oSheet"><div class="panel" role="dialog" aria-modal="true" aria-labelledby="oTitle"><div class="panel-head"><h2 id="oTitle" dir="ltr">' + esc(o.no) + '</h2><span class="spill ' + o.status + '">' + OST[o.status] + '</span><button class="btn btn-ghost" type="button" data-oclose>إغلاق</button></div>' +
       (o.src === "pos" ? '<p class="hint">' + oTime(o.created) + ' · بيعة في المحل · الكاشير: ' + esc(o.cashier || "") + ' · ' + (o.pay === "card" ? "شبكة" : "كاش" + (o.paid ? ' (دفع ' + num(o.paid) + '، الباقي ' + num(o.change || 0) + ')' : '')) + (o.discount ? ' · خصم ' + num(o.discount) : '') + '</p>' :
       (whereOf(o) ? '<p class="where-big ' + whereOf(o).k + '">' + esc(whereOf(o).t) + '</p>' : '') +
+      (o.src !== "pos" && ["new", "accepted"].indexOf(o.status) > -1 && (o.lines || []).length && canPrep() ? '<div class="actions"><button class="btn btn-brand" type="button" data-oprep="' + esc(o.no) + '">🧺 ' + (o.prepStage === "ready" ? "شوف التجهيز" : o.prepStage === "preparing" ? "كمّل التجهيز" : "جهّز الطلب") + '</button></div>' : '') +
       peditsHTML(o.pedits) +
       '<p class="hint">' + oTime(o.created) + (o.via && VIA[o.via] ? ' · طلب من ' + VIA[o.via] : '') + ' · ' + collectionLabel(o) + (o.pay === "online" ? (o.paid && Math.round(o.total * 100) !== Number(o.paid.amount || 0) ? ' · <b style="color:#B3261E">الإجمالي تغيّر عن المدفوع، راجع الفرق</b>' : '') + '</p>' : ' عند الاستلام</p>')) +
       (o.src !== "pos" && ["new", "accepted", "onway"].indexOf(o.status) > -1 && staffCache ? '<label class="o-assign">المندوب<select data-oassign="' + esc(o.no) + '"><option value="">' + (o.status === "new" ? 'لأول مندوب يمسكه' : 'بدون (يرجع للكل)') + '</option>' + staffCache.filter(function(x){ return x.role === "driver" && (x.active || x.id === o.drv); }).map(function(x){ return '<option value="' + esc(x.id) + '"' + (o.drv === x.id ? ' selected' : '') + '>' + esc(x.name) + '</option>'; }).join("") + '</select></label>' : (o.drvName ? '<p class="hint">المندوب: <b>' + esc(o.drvName) + '</b></p>' : '')) +
@@ -1669,6 +1672,7 @@
     var t;
     if ((t = e.target.closest("[data-of]"))) { var k = t.dataset.of.split(":"); if (k[0] === "src" && (oState.src || "online") !== k[1]) { oState.list = null; oState.more = false; oState.f = k[1] === "pos" ? "all" : "active"; } oState[k[0]] = k[0] === "range" ? Number(k[1]) : k[1]; renderOList(); return; }
     if ((t = e.target.closest("[data-oopen]"))) { openOrder(t.dataset.oopen); return; }
+    if ((t = e.target.closest("[data-oprep]"))) { var s0 = $("oSheet"); if (s0) s0.remove(); if (!t.dataset.oprep) prepOpen = ""; prepFromAdmin(t.dataset.oprep); return; }
     if (e.target.closest("[data-oclose]") || e.target.id === "oSheet") { var sh = $("oSheet"); if (sh) sh.remove(); if (aTab === "olist") renderOList(); return; }
     if ((t = e.target.closest("[data-oprint]"))) { printOrder(oFind(t.dataset.oprint)); return; }
     if ((t = e.target.closest("[data-ost]"))) {
@@ -2845,6 +2849,7 @@
     ".adm2 .a2-savebar span{flex:1;font-weight:600;font-size:14px}.adm2 .a2-savebar button{min-height:42px;border:0;border-radius:12px;background:var(--a2-hot);color:#fff;font:inherit;font-weight:800;padding:0 18px;cursor:pointer}.adm2 .a2-savebar button:disabled{opacity:.6}",
     /* الشريط السفلي (جوال) */
     ".adm2 .a2-tabs{display:none}",
+    "@media(max-width:980px){.adm2 .pp-foot{bottom:calc(64px + var(--sa-bottom,0px));background:var(--a2-bg)}}",
     "@media (max-width:980px){",
     ".adm2{grid-template-columns:minmax(0,1fr);width:100%;max-width:100vw;overflow-x:clip}.adm2 .adm-main{min-width:0;width:100%}",
     ".adm2 .adm-top{flex-wrap:wrap;row-gap:4px}.adm2 #aStatus{order:5;flex-basis:100%;font-size:12.5px;margin:0}",
