@@ -9,6 +9,7 @@
   - snacks (المقرمشات والتسالي: tools/photos/snacks_sources.json  -> raw_snacks/)
   - pantry (المعلبات والمطبخ:  tools/photos/pantry_sources.json  -> raw_pantry/)
   - sweets (الحلويات والشوكولاتة: tools/photos/sweets_sources.json -> raw_sweets/)
+  - tea    (الشاي والقهوة:     tools/photos/tea_sources.json    -> raw_tea/)
   - all    (جميع الأقسام المجهّزة معاً)
 
 الاستخدام:
@@ -57,6 +58,10 @@ SOURCE_CONFIGS = {
     "sweets": {
         "sources": os.path.join(HERE, "sweets_sources.json"),
         "raw_dir": os.path.join(HERE, "raw_sweets"),
+    },
+    "tea": {
+        "sources": os.path.join(HERE, "tea_sources.json"),
+        "raw_dir": os.path.join(HERE, "raw_tea"),
     },
 }
 
@@ -228,9 +233,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument(
         "--sources",
-        choices=["dairy", "cheese", "drinks", "juice", "snacks", "pantry", "sweets", "all"],
+        choices=["dairy", "cheese", "drinks", "juice", "snacks", "pantry", "sweets", "tea", "all"],
         default="dairy",
-        help="القسم المستهدف: dairy (الألبان والبيض) أو cheese (الأجبان) أو drinks (المشروبات والمياه) أو juice (العصائر) أو snacks (المقرمشات والتسالي) أو pantry (المعلبات والمطبخ) أو sweets (الحلويات والشوكولاتة) أو all (الكل)",
+        help="القسم المستهدف: dairy (الألبان والبيض) أو cheese (الأجبان) أو drinks (المشروبات والمياه) أو juice (العصائر) أو snacks (المقرمشات والتسالي) أو pantry (المعلبات والمطبخ) أو sweets (الحلويات والشوكولاتة) أو tea (الشاي والقهوة) أو all (الكل)",
     )
     ap.add_argument("--download", action="store_true", help="تنزيل الصور الحقيقية وفحص الجودة وتجهيز لوحات المراجعة")
     ap.add_argument("--force-download", action="store_true", help="إعادة تنزيل الصور حتى لو كانت محفوظة مسبقاً")

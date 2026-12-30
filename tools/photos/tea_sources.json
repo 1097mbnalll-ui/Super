@@ -1,0 +1,1705 @@
+[
+  {
+    "id": "x6223000811122",
+    "bc": "6223000811122",
+    "name": "وادي النحل مشروب البابونج",
+    "unit": "حبة",
+    "rk": 104,
+    "sub": "cocoa",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/RrKRy/1f14027b-a8b5-4812-9fb6-4f919d135111-1000x1000-MLacrBIlB5PNkDXodPZK1PCyBjQs92AXF9RtPSd3.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x800100300051",
+    "bc": "800100300051",
+    "name": "وادي النحل مشروب الكركدية",
+    "unit": "حبة",
+    "rk": 104,
+    "sub": "cocoa",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/RrKRy/dd31dbac-6db2-4d2e-b4bc-871f09d27ba3-1000x1000-w1lQayYOYQl2tSPBc4QHmiljUtWxpfslL1QOgPNZ.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/yKErG/9b50eb8d-a7bf-45a3-8605-cdbe35e9bb72-1000x1000-KcfTUcU8taC0Azl2VhNxbgw0r8tr0celYrXjmQzw.jpg",
+      "https://cdn.salla.sa/lGzrZG/MeRQQMCK2vKLxziXMZeixAxEBRsh6ZWKc8byGWHo.jpg"
+    ]
+  },
+  {
+    "id": "x54881014182",
+    "bc": "54881014182",
+    "name": "أحمد شاي إنجليزي",
+    "unit": "100 كيس",
+    "rk": 72,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/ydKjDp/60b355bd-7928-426f-8d93-c5e0fe48b67b-1000x749.73544973545-DFJ4kdiCgzoawcVEPuNc4sRcQ7Rvnhm9EQRyiVep.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8445291747128",
+    "bc": "8445291747128",
+    "name": "كابتشينو جولد لاتيه ظروف",
+    "unit": "حبة",
+    "rk": 71,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/eea82a9d-3d77-40ff-abba-3ea514b877d8-1000x1000-skHVMJnLntnVXMvCM7338WLKXgShoexzZfr5TUr4.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/lvqEA/54302365-9479-46aa-9135-51737d477d32-500x500-ByKX5N9vGCZTsRevYer5mi3kkWspa1b4eq5H3sJw.jpg",
+      "https://appyshop.co.uk/product-images/lg/8445291747128.jpg"
+    ]
+  },
+  {
+    "id": "x54881019033",
+    "bc": "54881019033",
+    "name": "أحمد شاي إنجليزي أكياس",
+    "unit": "حبة",
+    "rk": 65,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvlWQP/6acd461d-d618-4e1c-b030-a26e87886c4b-1000x1000-G687G93OLfddUhELD9ttugfq4PPAjNeVnpylO5VO.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287010012580",
+    "bc": "6287010012580",
+    "name": "كيف الشيوخ شاي",
+    "unit": "200 جم",
+    "rk": 47,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wWpggR/3629b5d5-d726-4eba-acef-09eecbb3f874-1000x1000-mCyy8TusxyYSja2h126docvPpKFmPTdrTwrByams.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x4791002009059",
+    "bc": "4791002009059",
+    "name": "الوزة شاي أخضر بلاستيك",
+    "unit": "200 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jXpxB/RlYkWk4vPcTRBHjs4Gegws6rO6jhr53Rppn1Cbqt.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x4791002039469",
+    "bc": "4791002039469",
+    "name": "الوزة شاي أكياس",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvXnEg/fb806b5b-bc83-4d5f-a001-9a75848db1e6-1000x1000-zY9t3JP5TnvTvO45iKWfinOGoH1VHHnE6vXnXgT3.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x4791002059276",
+    "bc": "4791002059276",
+    "name": "الوزة شاي أخضر أكياس 110",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jXpxB/hox6qLsxraLrzXcI4icYJwCvurRu8s0uTUnEw2fj.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvlWQP/1f1afbf4-c07c-4e1f-b055-fd58758064c3-1000x1000-kt6RTlIzjAWl8kK02Fh5MBrp1l81pmoKpu1oEWwd.jpg",
+      "https://cdn.salla.sa/AzAbWD/CADSmj2ch3Zk9yYSNhTIPXv12yPkJ2HFOulZ2OIY.jpg"
+    ]
+  },
+  {
+    "id": "x4791002075542",
+    "bc": "4791002075542",
+    "name": "الوزة شاي أسود حبيبات بلاستيك",
+    "unit": "450 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jXpxB/Bego4Iyl2Vv2sDKvahv7ci89pHfLLrznKmUjdViK.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/bXYgK/9d2d6483-a971-4651-8295-c545f0647b33-1000x1000-QDTOfOmjOae0Vs4dsXLd5U2IItmrrvmVndIYRXMC.png",
+      "https://cdn.salla.sa/RPPBx/9mUr5OwfOrlFRU1dOArRNPwYXAU384WDxSQWcQvA.jpg"
+    ]
+  },
+  {
+    "id": "x4791002075719",
+    "bc": "4791002075719",
+    "name": "الوزة شاي",
+    "unit": "225 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/685d14bce85118e9e57f8bb1.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/0c084e46-0831-447a-bc87-4dbdce1ad8ca-1000x1000-92amCaethasx8m4tbcfU4bGgR7fo09fsi5M2N0CG.jpg",
+      "https://cdn.salla.sa/jXpxB/443360d6-035b-4764-94b7-cdf794409055-666.25766871166x1000-IhBMNJB268J6hoFM8kvJztR58rJiRVdGWd1T5fqp.jpg"
+    ]
+  },
+  {
+    "id": "x4791003122467",
+    "bc": "4791003122467",
+    "name": "الأولين شاي علبة فاخر",
+    "unit": "250 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/b887dabe-9494-4920-a0bd-8edb109aafa7-1000x1000-MUwiKtYr4U5XsDibaRnapazhjXCEfo4ImjvJRGiY.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/bXYgK/2cdeb0d1-d5a0-46e8-b378-7742ef2f8914-1000x1000-lFL5K6x5yBGedgImgcWclEeyPXwfCGMkJfjAlHUn.png",
+      "https://cdn.salla.sa/KbelG/avCG1m8a85ULpvYiBevRmJ90Juo7xHXedxUsCIWA.jpg"
+    ]
+  },
+  {
+    "id": "x4791014002109",
+    "bc": "4791014002109",
+    "name": "كواليتي شاي أخضر",
+    "unit": "100 كيس",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://quffastore.com/cdn/shop/files/D8_B4_D8_A7_D9_8A-4.webp?v=1795191301",
+    "fallback_urls": [
+      "https://cdn.files.salla.network/cdn-cgi/image/fit=scale-down,onerror=redirect,format=auto,width=800/products/1256766028/bb2b5128-c96d-4871-bdf9-81088323d285-original.webp"
+    ]
+  },
+  {
+    "id": "x4791014003076",
+    "bc": "4791014003076",
+    "name": "كواليتي شاي",
+    "unit": "100 خيط",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/aad95e54-d395-44f6-b660-45f831a77305-1000x1000-8uBlipCd0yai7h6am0yMsr6A8S66Do8ql2X43q1Q.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x4791014004981",
+    "bc": "4791014004981",
+    "name": "كواليتي شاي فرط",
+    "unit": "500 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/bXYgK/d1cd4aa1-9e94-4c1f-86fc-f3612349a3f4-1000x1000-7J67NTEw03QxeYGHwa3h2WvoFfTWm1n4yNRup4Wg.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onvrZQ/a92f0efe-ca6d-4cf0-a5f6-79c96e6d83c8-1000x1000-KUcKm5iO4YnHTDW3vIc6dcTiJTdPjIlmtWOcsuvn.jpg"
+    ]
+  },
+  {
+    "id": "x4791014005070",
+    "bc": "4791014005070",
+    "name": "كواليتي شاي",
+    "unit": "250 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/18e5d21c-5c48-4bf5-bdb8-b4898eb157ef-524.52830188679x1000-bWb0B7kgWGxCegN4TTEU9zweKIrjxlaxMEz33SDW.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x4791041012515",
+    "bc": "4791041012515",
+    "name": "المنيس شاي أسود أكياس",
+    "unit": "100 خيط",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/tTZ4YewTPXCCg0btTKvKIEVqAAvvoGvidOMOmxtb.jpeg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x4791041013888",
+    "bc": "4791041013888",
+    "name": "السهمين شاي نخب أول الذهبي",
+    "unit": "400 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/077fdd85-4f65-4fc4-b2e7-d649d249ddc7-1000x1000-IxbVmlvfxNyrJdsRTHEg5nRDFXoycYthO0dD5nqL.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Bwgqw/2bc2113a-0c17-4f4a-9d5b-c19138f03162-1000x927.37430167598-EBOmcczmuboIEEUYSmWNGRWMjs3hbBaIBBx4c4xH.jpg",
+      "https://quffastore.com/cdn/shop/files/D8_A7_D9_84_D8_B3_D9_87_D9_85_D9_8A_D9_86-convert.io.webp?v=1795191151&width=1780"
+    ]
+  },
+  {
+    "id": "x4791041016780",
+    "bc": "4791041016780",
+    "name": "السهمين شاي فلة",
+    "unit": "450 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/144bd64f-f369-419d-abd2-a613f9ae911c-1000x1000-PTy5WECTOJY2mc6S4xV71ObAABfOugqwSVmj6SEe.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/QdBRRa/DPLBYaJTk8QvkWFdbwihzglkLPWY1eQXcMOgucoo.jpg",
+      "https://cdn.salla.sa/Pdeyjm/3XXNxh4Sgduj6MogJPgsCWUj6UAjaWKdRSkDIWHU.jpg"
+    ]
+  },
+  {
+    "id": "x4792148505306",
+    "bc": "4792148505306",
+    "name": "999 شاي",
+    "unit": "100 خيط",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zrogd/FpF5MaZbTFWpCzVYHhAivbjOQmFrLVBNz6OpHUt0.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/KbelG/PBCc7uNbnlI2jMgCqvR5sgxoW3awbznqNa4hXZ4u.jpg",
+      "https://cdn.salla.sa/BwXn/1yllaRe1TRH7Ib1vbZJw36b32VKWg4orBm3TgQm5.jpg"
+    ]
+  },
+  {
+    "id": "x4796007078734",
+    "bc": "4796007078734",
+    "name": "شاي خاثر",
+    "unit": "100 خيط",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/NhJ3KKNZV0HONbjAcCQKD6yGXHdpSU4wJ9Cxn4vi.jpeg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x4796007420236",
+    "bc": "4796007420236",
+    "name": "الصمان شاي",
+    "unit": "400 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/bXYgK/70f9acca-1827-497d-8387-1ff6c7f269ee-1000x1000-DcGr861Mkug3l642FnpRaOofeioBaAGpK9xfgct9.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onvrZQ/84813a80-03c5-48c9-8c0b-c80628583da9-1000x1000-iy5krKxhoBbz0c4FC4W59P8DBieQCv3pnU62qg93.jpg",
+      "https://cdn.salla.sa/AzAbWD/qr45U1SdQ9Lm7jbr95fHvretWB5TFv3uwUosAkiu.png"
+    ]
+  },
+  {
+    "id": "x4796007420526",
+    "bc": "4796007420526",
+    "name": "الصمان شاي",
+    "unit": "100 كيس",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/690cb788bd0926dd48b7478d.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/XeYvmn/JY8QtzJED69gOOZHnbr4iI8VZbengaUAQqZYjUMU.png",
+      "https://cdn.salla.sa/AzAbWD/p9T3Ix4Xo9jKfi9rts9xAJZk8VHjTAobgVJJGBFs.jpg"
+    ]
+  },
+  {
+    "id": "x4796015724685",
+    "bc": "4796015724685",
+    "name": "الغضا شاي سيلاني",
+    "unit": "100 كيس",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/bXYgK/2624f43b-ce9b-412c-b999-3848eee049dd-1000x1000-gWuSFNlVhdj74A1RXwFepMcP22tIXnvUQmShgXPX.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/RAyEdo/f145de69-daf0-427a-9d1c-a3da7764d202-1000x1000-Httj9joCf53oekBUsFoxXxOU4qqAI9YO9sxnDshi.png",
+      "https://shuyukhcoffee.com/image/cache/wp/gj/easyphoto/1510/4796015724685-1-1000x1000.webp"
+    ]
+  },
+  {
+    "id": "x4796015724968",
+    "bc": "4796015724968",
+    "name": "خدير شاي سيلاني فلة",
+    "unit": "250 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://files.grocerjy.com/files/FDBFTCKH0102.png",
+    "fallback_urls": [
+      "https://albrarii.com/wp-content/uploads/2020/09/10.jpg"
+    ]
+  },
+  {
+    "id": "x4796015726733",
+    "bc": "4796015726733",
+    "name": "خدير شاي علبة حديد سيلاني",
+    "unit": "200 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/e61b906a-8bfb-403e-827d-150527b4d645-1000x1000-UvVxUaI5xe5XNkRr0RMT2IgtJOfBWrthEI7EhTgT.png",
+    "fallback_urls": [
+      "https://albrarii.com/wp-content/uploads/2020/09/16.jpg"
+    ]
+  },
+  {
+    "id": "x4796015729987",
+    "bc": "4796015729987",
+    "name": "الغضا شاي رويال أبيض علبة مربع",
+    "unit": "250 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/bXYgK/acef379f-623e-4958-ade0-fd1da3446080-1000x1000-RVdIZUgbEooSNxgXJohizUWAdCQo3k3zAlkFEtZw.png",
+    "fallback_urls": [
+      "https://shuyukhcoffee.com/image/cache/wp/gj/easyphoto/158/4796015729987-1-1000x1000.webp",
+      "https://cdn.salla.sa/aerOBO/23zJFptKwc1naEuBsA2G2uxjbRN7nFMr4hOuTwWg.jpg"
+    ]
+  },
+  {
+    "id": "x4796027551446",
+    "bc": "4796027551446",
+    "name": "خدير شاي علبة معدنية جبلي",
+    "unit": "200 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/bXYgK/e3b70a0f-69bc-4dc2-b0af-b56ac45c5ba8-1000x1000-XKzciNeYkkuehHG5FjP4Rmh3SjFL8MAMfygzgOVc.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/BErKw/22ab0d74-d617-484f-8d10-319548ffe0eb-746.66666666667x1000-fGiqLv4MD46kbMusF5UImEtTdqIMrLqX3Pd54OCa.jpg"
+    ]
+  },
+  {
+    "id": "x5063305003386",
+    "bc": "5063305003386",
+    "name": "ليبتون شاي فلة",
+    "unit": "800 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BErKw/9abe126a-c384-460b-8a2f-c6156cf6f0ed-1000x1000-AURJlDXawrxXkm01x4BTN5qwbOh2yzK2yPDSrDDd.jpg",
+    "fallback_urls": [
+      "https://cdn.files.salla.network/products/1226884603/1e63fa66-2e98-45ea-a6ed-9117237e2d6a-original.webp",
+      "https://cdn.salla.sa/dPKDdg/c7723898-41ed-4094-b051-3eba3cc098b9-667.05882352941x1000-mFJfPs5vhwPTZDLN2pDU9Ofle1pwsI2AKN4uAOGT.jpg"
+    ]
+  },
+  {
+    "id": "x5063305006288",
+    "bc": "5063305006288",
+    "name": "ليبتون شاي أخضر صافي",
+    "unit": "100 خيط",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/fe5570a8-0fbb-471c-b4f7-403bd1cb47ff-750x1000-8S54315vFf7qlVfHVPSluY0YOJ7Sgyh62mCtOxal.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/9704072b-82a4-47ca-9baa-61b3ead59fac-750x1000-okHh3eovShFuDn1dWoY2sHY9Jzn2U2d1jSBGmLBQ.png",
+      "https://media.ansargallery.com/media/catalog/product/5/0/5063305006288_1.JPG"
+    ]
+  },
+  {
+    "id": "x5063305006981",
+    "bc": "5063305006981",
+    "name": "ليبتون شاي",
+    "unit": "400 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://www.sharjahcoop.ae/medias/1200Wx1200H-00000-5063305006981-001.jpg?context=bWFzdGVyfGltYWdlc3wyMDMzOTV8aW1hZ2UvanBlZ3xhR1JqTDJoaFlTOHhNREEwTWpZeU56ZzFNREkzTUM4eE1qQXdWM2d4TWpBd1NGOHdNREF3TUY4MU1EWXpNekExTURBMk9UZ3hYekF3TVM1cWNHY3w1YWYyNjM4NmMxYWM0ZjJkZmFlYTkwNTE0MGI3YjQxZWYwZjQ3ODk5YTgwNDJhZmRhNTc0ZmMxYzJlMWYxOWVi",
+    "fallback_urls": [
+      "https://img.balek.net/p/55/55ff0813667586c155b6ab6a1d63ea0f179348f4b1c119b88d7fdefc1dd0d3fd.webp"
+    ]
+  },
+  {
+    "id": "x5281014002302",
+    "bc": "5281014002302",
+    "name": "راس الحصان شاي",
+    "unit": "300 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/bXYgK/e18f4375-71d7-4cd6-a61d-2152bc14e322-1000x1000-DdcFVQR5qXyWSy9zUnoEaZUHsBgw0n2xf2aJ7lQR.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onvrZQ/ad2f99bd-4cbb-452b-b3bb-1789b9c99e9e-1000x1000-QWpFuIqj5QCSZ4SK5WcRtHgRVYM2uWkzvRV7YJ0I.jpg"
+    ]
+  },
+  {
+    "id": "x54881017763",
+    "bc": "54881017763",
+    "name": "أحمد شاي أصفر",
+    "unit": "25 كيس",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/1keQuLP3Km0EP4LdahlovMZwkotCUATUl59fVT02.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x54881017787",
+    "bc": "54881017787",
+    "name": "أحمد شاي بالهيل",
+    "unit": "100 كيس",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BErKw/7bec632e-4677-4925-82d0-ccf8ff851b2a-1000x1000-hWaquqGciAqRXBqOniSdRjPGMf2WPCVsvAi850PK.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6251361010038",
+    "bc": "6251361010038",
+    "name": "الكبوس شاي أكياس",
+    "unit": "25 كيس",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://app-api.storeseco.com/storage/products/6251361010038.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/s35buwbhzB4E11MgzDZzHreQBDMVNiBo9ABNyQBu.png",
+      "https://cdn.salla.sa/Rwzaq/c7342fbe-ca70-4eed-8e07-6832ceeb3501-1000x1000-v7b1YOvNVAzDWE6NrC1S3Qsj6Xl02yGSeWvvKqFZ.jpg"
+    ]
+  },
+  {
+    "id": "x6281013122024",
+    "bc": "6281013122024",
+    "name": "ربيع شاي كرك بالهيل علبة شد 10",
+    "unit": "200 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/692d8dc44e10df2ef00dd0cb.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/8c1806a1-6a29-4b99-a93b-05cc08696fbf-1000x1000-CHxlrSnmSZioR8dTlXMVGMUa7wxSn4AAiGhsDb31.png",
+      "https://cdn.salla.sa/onvrZQ/8dbeb08d-4581-4fc9-be79-1d307ffca3bc-1000x1000-eDIzD3fMBlCT419YJl6t0IBUghdRKe3dIhIo4U74.jpg"
+    ]
+  },
+  {
+    "id": "x6281013122055",
+    "bc": "6281013122055",
+    "name": "ربيع شاي كرك زعفران",
+    "unit": "200 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ad4bfde30fa8afde45758cf.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/572ecb74-cf2f-4c8d-8fa2-cda17a754314-1000x1000-IroCXuEZR6mISP56uNLl0sDNGQ3gxysSVXrkTn91.jpg"
+    ]
+  },
+  {
+    "id": "x6281013163003",
+    "bc": "6281013163003",
+    "name": "ربيع شاي إكسبرس",
+    "unit": "400 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/ec901dcb-a2ae-4773-9e85-5172371e123a-1000x1000-n3wkVo7wqtoCKkqPQn56ihVgIcc7n7StQytEl1HV.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/nd2ryLorBVgxTpO6f7tYetl7AwNL8mST4JewRJ1G.jpg"
+    ]
+  },
+  {
+    "id": "x6281013164000",
+    "bc": "6281013164000",
+    "name": "ربيع شاي إكسبرس حبيبات",
+    "unit": "200 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/741b0b74-7c83-43ca-bcaa-5c2757bb7c2d-1000x1000-3rYTD00oxBoS3M9FA59lexEoc7EZo2TtZsNgQpDY.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onvrZQ/bd970c23-0dbb-4261-a6e9-92431e4493e3-500x500-CRLP5z1nqe14ubLKmonu9j6XiduwSqwEum3f5ss3.jpg"
+    ]
+  },
+  {
+    "id": "x6281013221000",
+    "bc": "6281013221000",
+    "name": "ربيع شاي توليفة مميز أكياس",
+    "unit": "100 خيط",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/2ead3b33-c4d7-4637-a8cc-d795e87807df-750x1000-yA9met2vEvRjnSE6gzVaTndCAuV4Rc2iRf3oTvXd.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/xFu2HWFaNNiAJPk9oQ7kMpxOy1CK8RJa4XzZQJbY.png",
+      "https://cdn.salla.sa/jGbEB/KoCm4nYLie3BGlbeThhHC4xkeAcDiPCseMORgChI.jpg"
+    ]
+  },
+  {
+    "id": "x6281013222144",
+    "bc": "6281013222144",
+    "name": "ربيع شاي الأقوى",
+    "unit": "100 كيس + 20 كيس",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/25e111c4-7049-485e-9292-d20b4e3990bf-563.06306306306x1000-2Ds0YP88Z58vWfJfjKoHBAOYJMphDvUl258TjBtb.png",
+    "fallback_urls": [
+      "https://cdn4.moshtare.com/img/w512/auto/images/originals/07-01-2021_0126pmab09e51c39cb23e136f9.jpg"
+    ]
+  },
+  {
+    "id": "x6281013222342",
+    "bc": "6281013222342",
+    "name": "ربيع شاي الأقوى",
+    "unit": "25 خيط",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/e629adbf-2e25-4f4c-9fd9-f4ff3271b059-750x1000-fBNv3J8lFEyUrp9ph734WXWGNEot8qstwN2xEpD0.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/u4MwPKGO0gAxxOeO5GPimg9SYp8qqz5ChZAKZDZp.png"
+    ]
+  },
+  {
+    "id": "x6281013222748",
+    "bc": "6281013222748",
+    "name": "ربيع شاي الأقوى",
+    "unit": "100 جم + 20 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/67c73d26-b0a3-4d57-9dc5-979df6be0e74-750x1000-iUOdODeCc23yBgvxXtDlc4eYPoR5c4A1obe69uw4.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/BErKw/9121e015-d38e-40d4-b3ac-e11eb4bf2a9d-1000x1000-72YxD6N7L7GEq7hOHPjNY7oILjnhfh6MYlFNTJIO.jpg"
+    ]
+  },
+  {
+    "id": "x6281013243002",
+    "bc": "6281013243002",
+    "name": "ربيع شاي أخضر صافي",
+    "unit": "100 كيس",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BErKw/14e781e7-459b-4376-b357-706319904c74-1000x1000-N0nqbOSfy46DdLptG0fM8Z6rogtcC3mjOqGjSWzy.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/ONRxK/BPzTIYMKlcRxYMrI6r0Cd6gkTvGdfEtxTzdSW7WX.jpg"
+    ]
+  },
+  {
+    "id": "x6281013244245",
+    "bc": "6281013244245",
+    "name": "شاي أخضر نعناع مغربي",
+    "unit": "100 خيط",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/689dfddeeca7e0ad0dd41c9e.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onvrZQ/922cfd9a-bf4e-4bb3-ae94-f5bb8f4e4dc2-1000x1000-PLVlIqKpsKG8z5Ap73jJhdCvC8gkQq0KlPELktFF.jpg",
+      "https://cdn.salla.sa/RADej/43fbc2ec-85a6-4aff-a6b8-aa0abe71bd5a-750x1000-jS6rgI3IlXWrqHz6bLkMIMzULKhqA6QwvWZB8ncj.jpg"
+    ]
+  },
+  {
+    "id": "x6281013247086",
+    "bc": "6281013247086",
+    "name": "ربيع أخضر شاي بالنعناع أكياس",
+    "unit": "100 كيس",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/7d937972-af0b-4f53-9336-3d7c7fc87649-750x1000-VLmLhg9bcDC7RvCykUFNK6Fcmivs6t1ExF473r5s.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/BErKw/3f8b2ea0-747c-45e4-9c53-81464e083864-789.56623681125x1000-u98ro375SKcETGnEvT6s1MWSQ85piqCmVqM4tOCl.jpg"
+    ]
+  },
+  {
+    "id": "x6281105793613",
+    "bc": "6281105793613",
+    "name": "باجة شاي",
+    "unit": "100 خيط",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/RADej/976f2c03-5cba-46ca-872c-ba18a39869bc-750x1000-tI6QqxYL0oZUAfevWeiO5OEAf1lZNzAp2O7JxeOh.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281112000131",
+    "bc": "6281112000131",
+    "name": "وادي النحل شاي مورينجا",
+    "unit": "30 خيط",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/RrKRy/b5658366-925e-4be4-8001-8c453c9217f4-1000x1000-ZUXzMjGTv1XA8U5xUa2wllMw4l3gdEzZoD9nLhhf.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285872000035",
+    "bc": "6285872000035",
+    "name": "شاي كرك الاصول",
+    "unit": "250 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zrogd/3kYK1vic6hgQj0cmFSXZhAW0kBYEzaUZ1fTsDoMx.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285872000042",
+    "bc": "6285872000042",
+    "name": "شاي عدني الاصول",
+    "unit": "400 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zrogd/srIfpSoxxiLOmQsUOErAEDx9WybtrZ4XSM2H6I7z.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6291104231153",
+    "bc": "6291104231153",
+    "name": "الكبوس شاي فلة كيس",
+    "unit": "250 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/RPPBx/SSuQ8dZlPmwHhZMFy2sgG49qC85llma5Dn8xZaBS.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6291104231160",
+    "bc": "6291104231160",
+    "name": "الكبوس شاي فلة كيس",
+    "unit": "500 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://quffastore.com/cdn/shop/files/WhatsApp-Image-2026-01-20-at-6.30.06-PM.jpg?v=1795191464",
+    "fallback_urls": []
+  },
+  {
+    "id": "x634240305368",
+    "bc": "634240305368",
+    "name": "خدير شاي التوليفة الكلاسيكية",
+    "unit": "300 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/bXYgK/8e63e292-2980-45b7-b7bf-2679a4adc23d-1000x1000-GoW3LM65fsWFkhjcHQA7PeUIjlZotdcUff28CTFB.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x800100100064",
+    "bc": "800100100064",
+    "name": "شاي أخضر بالنعناع",
+    "unit": "60 جم",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/onqKZz/cc93fd0a-240d-4ba2-a467-afa208857bf0-750x1000-z6xj0cteUzgYUxEx8iI0m6wmF1ckXzr39ygWoOAX.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8720608617982",
+    "bc": "8720608617982",
+    "name": "ليبتون شاي أخضر نعناع",
+    "unit": "100 خيط",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/f7cb790d-1e28-442d-963b-17e03d5a779b-667.05882352941x1000-bJ98Idnj0JdMWnP55vFBr328R41maW1H2bAhNTns.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8720608630110",
+    "bc": "8720608630110",
+    "name": "ليبتون شاي أخضر عادي",
+    "unit": "100 خيط",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/f180c0c9-4f85-449a-b34f-ee640f88e56c-667.05882352941x1000-33B0bmVZOLA0bVW4Spc6keSMKTpGtM5SPBgTBGqm.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8720608632718",
+    "bc": "8720608632718",
+    "name": "ليبتون شاي",
+    "unit": "25 كيس",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://market.hypermousa.com/4202-large_default/%D9%84%D9%8A%D8%A8%D8%AA%D9%88%D9%86-%D8%B4%D8%A7%D9%89-25-%D9%81%D8%AA%D9%84%D9%87-%D8%B4%D8%A7%D9%89-%D9%85%D8%B9%D8%A8%D8%A3%D9%87.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8901357000038",
+    "bc": "8901357000038",
+    "name": "هاي تي شاي",
+    "unit": "100 خيط",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://app-api.storeseco.com/storage/products/8901357000038.webp",
+    "fallback_urls": [
+      "https://media.ansargallery.com/media/catalog/product/8/9/8901357000038_1.jpg"
+    ]
+  },
+  {
+    "id": "x9501100077868",
+    "bc": "9501100077868",
+    "name": "الممتاز شاي أكياس",
+    "unit": "100 كيس",
+    "rk": 40,
+    "sub": "tea",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/f64f373e-1330-41ef-b163-eebfa6370a7d-1000x1000-DE028no5gBRpmhiLJKUFQIcIT3LYSTGrTuHUMZ2k.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/BErKw/ddf5b50c-71cb-4ded-b33d-87574af45c6d-1000x1000-h438DyhblF4hyPdb8GNg2fbkmChMngUGti2sFKNU.jpg",
+      "https://cdn.salla.sa/jGbEB/mt6KP7C96Gjd4YDwcgPP0IzsvJ9ILOW1ULegDu6U.jpg"
+    ]
+  },
+  {
+    "id": "x6281007068048",
+    "bc": "6281007068048",
+    "name": "المراعي آيس تي خوخ وكركدية",
+    "unit": "240 مل",
+    "rk": 33,
+    "sub": "cold",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/699d8e25-f0e5-43ac-802b-4f042224bb68-667.05882352941x1000-QySco1q0mtcyws2YC0Col2PQuT30zGHMMMoy6owb.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x4061445366652",
+    "bc": "4061445366652",
+    "name": "قهوة دافي دوف رتش روما",
+    "unit": "90 جم",
+    "rk": 28,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://files.grocerjy.com/files/722536639.jpg",
+    "fallback_urls": [
+      "https://cheapbasket.com.cy/media/23/46/5c/1764076384/4061445366652.jpg?ts=1764076384"
+    ]
+  },
+  {
+    "id": "x6281007076227",
+    "bc": "6281007076227",
+    "name": "المراعي آيس تي شاي أخضر",
+    "unit": "315 مل",
+    "rk": 25,
+    "sub": "cold",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/d5db15c3-b80d-42cb-b4c6-ed68ee9232c7-990.56603773585x1000-6RdnBuiZo1Rp2FxcW0Q4glYC1WWzQNztHF328WxQ.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281022174014",
+    "bc": "6281022174014",
+    "name": "الصافي دانكن قهوة الأصلية",
+    "unit": "300 مل",
+    "rk": 25,
+    "sub": "cold",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6aba28588fdb0a308ff35553.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/PmPJg4GqpBOQkbsr81lklpzbNiqvIQsTWAa25wth.jpg",
+      "https://media.ansargallery.com/media/catalog/product/6/2/6281022174014_1.jpg"
+    ]
+  },
+  {
+    "id": "x6281022174021",
+    "bc": "6281022174021",
+    "name": "الصافي دانكن قهوة كراميل",
+    "unit": "300 مل",
+    "rk": 25,
+    "sub": "cold",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bb92d5758be5c4849baa.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/c1cdafbb-4406-46c4-8033-8eab8a76c6ee-1000x1000-DROmXDsQYOPPL501sNZdmgdQCUA0XIWXGg7Rla73.jpg",
+      "https://cdn.salla.sa/AzAbWD/jW0LQsx2E2z1bXpEGdqwlHHMwuBRjsKyxzTxgA1v.jpg"
+    ]
+  },
+  {
+    "id": "x5711953041020",
+    "bc": "5711953041020",
+    "name": "قهوة قليلة الدسم ستاريكس",
+    "unit": "250 مل",
+    "rk": 8,
+    "sub": "cold",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bc0bd5758be5c484bd22.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/ry5xtuLS1Aaw3JSY3l1FZiTMPI2HvWtVijBFAFFU.png",
+      "https://cdn.salla.sa/jROPm/uuuEbUDIMvw9xY8weanJdFxDEMGh9kXsNX2nF7mr.jpg"
+    ]
+  },
+  {
+    "id": "x6210552225040",
+    "bc": "6210552225040",
+    "name": "سيتي كافيه قهوة أورجينال",
+    "unit": "240 مل",
+    "rk": 8,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/57314105-ec4c-4d61-92ef-b25701f2127c.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6210552245048",
+    "bc": "6210552245048",
+    "name": "سيتي كافيه آيس كوفي فانيليا",
+    "unit": "240 مل",
+    "rk": 8,
+    "sub": "cold",
+    "white_packaging": true,
+    "primary_url": "https://app-api.storeseco.com/storage/products/6210552245048.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6251932003056",
+    "bc": "6251932003056",
+    "name": "لتين تي تي شاي مثلج أناناس",
+    "unit": "330 مل",
+    "rk": 8,
+    "sub": "cold",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/87893680-4c2f-4505-93ed-f356714b0a75-1000x1000-ZcFWvR8lvi09RMKm8O26c3rlEVfGjTcH6O0kXuJl.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6251932003087",
+    "bc": "6251932003087",
+    "name": "لتين تي تي شاي مثلج خوخ",
+    "unit": "330 مل",
+    "rk": 8,
+    "sub": "cold",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/3ca90474-178e-4505-816b-1f743d258807.jpeg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6251932003902",
+    "bc": "6251932003902",
+    "name": "آيس تي شاي مثلج بطيخ بدون سكر",
+    "unit": "330 مل",
+    "rk": 8,
+    "sub": "cold",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/wWZjln/2d4f8019-0321-42b7-91ed-f941edb94784-666x1000-txZtbkTq1sDgX1HxOiAuoLFOopux4HFoRtQAfxzA.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/OZbXg/488f3e1f-9f8a-4adc-9e44-7f26cbb3e9fc-500x500-s91Zz2Bji2en9Ch7Rzgd1gwvKgcZNggVhXiSPeUU.jpg"
+    ]
+  },
+  {
+    "id": "x6251932003919",
+    "bc": "6251932003919",
+    "name": "تي تي شاي مثلج رمان",
+    "unit": "330 مل",
+    "rk": 8,
+    "sub": "cold",
+    "white_packaging": false,
+    "primary_url": "https://app-api.storeseco.com/storage/products/6251932003919.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/4SZeF8rUYY2auU8RRvrUGbs3OuNcOed4vJsZC5ST.png"
+    ]
+  },
+  {
+    "id": "x6271002107811",
+    "bc": "6271002107811",
+    "name": "كددي قهوة موكا مثلجة مع الحليب و الشوكولاتة",
+    "unit": "250 مل",
+    "rk": 8,
+    "sub": "cold",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/dAITyDafPBTBFbDtYvSJzitNKVOkX7aCV7BmnCRm.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281020173026",
+    "bc": "6281020173026",
+    "name": "لونا آيس كوفي كراميل",
+    "unit": "240 مل",
+    "rk": 8,
+    "sub": "cold",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/QLxBtRLu0RmX01n1Mgo2v65K7S7pb7PcgmJIsGGg.png",
+    "fallback_urls": [
+      "https://media.ansargallery.com/media/catalog/product/6/2/6281020173026_1.jpg"
+    ]
+  },
+  {
+    "id": "x6281020173033",
+    "bc": "6281020173033",
+    "name": "لونا قهوة مثلجة كابتشينو",
+    "unit": "240 مل",
+    "rk": 8,
+    "sub": "cold",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvlWQP/c6a73901-9700-4fc4-908b-ae2f014ee7ff-1000x1000-QDCOEMJTxZHh9pA0MteAt0vtXwoKNTgc0Xia99w4.jpg",
+    "fallback_urls": [
+      "https://media.ansargallery.com/media/catalog/product/6/2/6281020173033_1.jpg"
+    ]
+  },
+  {
+    "id": "x6287034680215",
+    "bc": "6287034680215",
+    "name": "الطعم الراقي قهوة مختصة باردة",
+    "unit": "200 مل",
+    "rk": 8,
+    "sub": "cold",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BrBYGy/dcfd15a6-8f6d-4a49-8781-0f1897993d9d-1000x1000-5Dm5HT2xZZmJ5y4PTohjNsRKCBOSQjxrRFEA5GMp.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/7f981321-fd37-4151-8d0f-6c53b61dcd17-625.78125x1000-x8VkQ9JEhNaWw6uvW93fwn3SjkR1N57Dctx8JglM.jpg"
+    ]
+  },
+  {
+    "id": "x8859577502644",
+    "bc": "8859577502644",
+    "name": "مشروب كميك كركم",
+    "unit": "150 مل",
+    "rk": 8,
+    "sub": "cocoa",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BrBYGy/774c5eba-e089-4c04-9e47-e4c767c14484-996.18320610687x1000-qRb1tTkdW9XuSNZLc6xItJOzfTuuhRFvOz7CO4fZ.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/QdBRRa/KBttJHmfh325SEJ0v82rKSVvN8GhEghZeXkm5gRq.jpg"
+    ]
+  },
+  {
+    "id": "x6281022174168",
+    "bc": "6281022174168",
+    "name": "دانكن قهوة بارد لاتية الأصلي",
+    "unit": "180 جم",
+    "rk": 7,
+    "sub": "cold",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/c2690017-21d4-4391-b29f-3fe9fb77d75c-1000x1000-KTuW7F5598SvzpiECmCooHG3gEvshdeoyjpXMRDT.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8991002133242",
+    "bc": "8991002133242",
+    "name": "جود داي كابتشينو بدون سكر",
+    "unit": "25 جم",
+    "rk": 7,
+    "sub": "instant",
+    "white_packaging": true,
+    "primary_url": "https://www.dumyah.com/image/cache/data/2026/09/1790583553567526128-800x800.webp",
+    "fallback_urls": [
+      "https://api.dookanti.app/media/catalog/product/cache/737b2bbfb70764b08019f781464a7a53/8/9/8991002133242.jpg"
+    ]
+  },
+  {
+    "id": "x22644002639",
+    "bc": "22644002639",
+    "name": "بن النجار أزرق وسام",
+    "unit": "200 جم",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://res.cloudinary.com/family-food-centre/image/upload/w_3840,q_auto,f_auto/v1775311476/prod-ecom-v2/products/03050060/1775311475656.jpg",
+    "fallback_urls": [
+      "https://i0.wp.com/kelchi.com/wp-content/uploads/2021/10/najjar-classic.jpg?fit=800%2C800&ssl=1"
+    ]
+  },
+  {
+    "id": "x22644002646",
+    "bc": "22644002646",
+    "name": "بن النجار أخضر",
+    "unit": "200 جم",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://res.cloudinary.com/family-food-centre/image/upload/w_3840,q_auto,f_auto/v1775311499/prod-ecom-v2/products/03050061/1775311498128.jpg",
+    "fallback_urls": [
+      "https://i5.walmartimages.com/asr/53263fe4-7341-461a-95d8-efd82b4a9a8c.b5a54c59398853151f5b424f5f037293.jpeg?odnHeight=450&odnWidth=450&odnBg=ffffff"
+    ]
+  },
+  {
+    "id": "x3033710039586",
+    "bc": "3033710039586",
+    "name": "نسكافيه جولد مستورد",
+    "unit": "190 جم",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://blogsrl.it/36288-large_default/nescafe-coffee-gold-200gr.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x4006067060977",
+    "bc": "4006067060977",
+    "name": "دافيدوف قهوة إسبريسو",
+    "unit": "100 جم",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/695fa2b2af3bbd8cfbced7b8.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/nEGAVD/bff5ad62-0347-4939-a02e-1f19dbe3cb32-1000x1000-9CsicRkgKbQhKXxAHhA3eXjejIRR8KzghbU5o5hl.png",
+      "https://cdn.salla.sa/BpbNA/MKnnxFYSQwp1xpZi8eS3yFkiJc2L8kPootU7DSXn.jpg"
+    ]
+  },
+  {
+    "id": "x4006067084225",
+    "bc": "4006067084225",
+    "name": "دافيدوف قهوة ريتش",
+    "unit": "100 جم",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/a16c3134-da3f-494e-b2c0-6a8600689046-1000x1000-wxU3IGqv4GSLxFVGaMkSJOT0EHz1kgavbSWKglB4.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/mvDXuyDmFIiCIkelKRNqFEc0ASwswGCgOFmi0xMf.png"
+    ]
+  },
+  {
+    "id": "x4006508200009",
+    "bc": "4006508200009",
+    "name": "ميلفتا فلاتر قهوة أورجينال مرشحات القهوة 1 × 2 × 40",
+    "unit": "باكت",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvlWQP/e4983497-731e-451d-8281-aa79af5b0cf5-1000x1000-mhZbnhWNjyIVc59JvP9YLNQht3oLcIiwue2IFCq8.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x4046234972986",
+    "bc": "4046234972986",
+    "name": "دافيدوف قهوة كراميل",
+    "unit": "90 جم",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/e7a2365e-f472-4493-9c81-fca7f7360cdd-1000x1000-4Q27OhBzczhRHflmUprp2ufQy9GtMXivpiXlDevw.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/BrBYGy/47a81ebb-db64-4eb9-a7aa-4cf9d13989ac-1000x1000-9plEGxewNsMaDdm537TmAx0zdOe5eiz7YQviu4uO.jpg",
+      "https://files.grocerjy.com/files/FDBFTCDV0104.png"
+    ]
+  },
+  {
+    "id": "x4061445366713",
+    "bc": "4061445366713",
+    "name": "دافيدوف قهوة أحمر برازيلي",
+    "unit": "100 جم",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/45dc40ea-562b-453f-9ad2-20bbc1d76d9c-750x1000-EYNugwtQyvbmnwliJvVRNqOOhov8NVjieRh00AMa.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/74505261-66b3-429c-890f-e318733032c1-1000x1000-l9UA7huWKkxZeUVJ9ocCBYQSH8N5kpyVJhxbdlXp.jpg",
+      "https://media.zid.store/7899b63a-1fc7-4ec4-a947-2a264d0e5815/16235195-5dcb-472b-9e0b-dc5230468fe9.png"
+    ]
+  },
+  {
+    "id": "x43000029244",
+    "bc": "43000029244",
+    "name": "ماكسويل قهوة فرنسية",
+    "unit": "293 جم",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/ArAEy/b31bb224-a9ab-489f-ab57-35c3ce8a44ed-1000x1000-CpurI9r2kspICi5APUeLoavKdhHSgt6WkaFbLLbt.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x43000094143",
+    "bc": "43000094143",
+    "name": "ماكسويل هاوس قهوة",
+    "unit": "293 جم",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://files.grocerjy.com/files/333842372.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x43000094242",
+    "bc": "43000094242",
+    "name": "ماكسويل قهوة كولومبي",
+    "unit": "281 جم",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/0f8ea614-58a3-4761-a001-10fb10e3c338-1000x1000-lEOPrZXTLOMU3GE5V0tKPkaIvYOV1sbVLYzmYHth.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/EZGPrG/909e5106-716b-4ba8-b314-ff395a2d990a-1000x1000-fWFRxCspc1NckX57x2XgAYvaDbdietwGTCg1fJkG.jpg"
+    ]
+  },
+  {
+    "id": "x4718000163057",
+    "bc": "4718000163057",
+    "name": "كاتموناقهوه مطحونة قوية",
+    "unit": "100 جم",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wWPlEB/RAmCc2ZwkkeG1PJ7Ce5NgCQ0yGU6EIRcEaXLgQcp.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x4796027550524",
+    "bc": "4796027550524",
+    "name": "خدير شاي باكت",
+    "unit": "100 كيس × 1.5 جم",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/685d12dae85118e9e57efe12.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x5352101000782",
+    "bc": "5352101000782",
+    "name": "فوستر كلاكس الموز الأصلي",
+    "unit": "14 مل",
+    "rk": 0,
+    "sub": "cocoa",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/15a7012d-74ce-4c32-9b20-317f06d43cdd-500x500-llPuR2g64JKTGfbCGbGWqgXeP7wd2ManP5MEPiv4.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x5711953005275",
+    "bc": "5711953005275",
+    "name": "ستاربكس قهوة كراميل",
+    "unit": "220 مل",
+    "rk": 0,
+    "sub": "cold",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68af2f02c97953c774624e67.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/NM0QYmX4aXl3ibtKf9CHMlkAuQD8PhPihmSmSaIA.jpg",
+      "https://cdn.salla.sa/AzAbWD/iYjrx05FMV1IzPsixnHFL5mvaYf6FfXNtqHGzfls.jpg"
+    ]
+  },
+  {
+    "id": "x5711953126635",
+    "bc": "5711953126635",
+    "name": "ستاربكس قهوة دبل شوت معا الحليب",
+    "unit": "17 مل",
+    "rk": 0,
+    "sub": "cold",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68af2ee4c97953c774623b6a.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/7faadc98-f376-4835-b0ec-964c4e2b98af-1000x1000-2PCZJKa6CMU58m8kYkQHMScQmsi2kAIJNPgKLlZr.png",
+      "https://media.ansargallery.com/media/catalog/product/5/7/5711953126635_1_1.jpg"
+    ]
+  },
+  {
+    "id": "x6254000115026",
+    "bc": "6254000115026",
+    "name": "بن العميد قهوة غامق فاتح مع هيل",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/RPPBx/pxfnhZ6GKTghyYX9Tfi423FffEtoQ8YjR3PjLGbf.jpg",
+    "fallback_urls": [
+      "https://files.grocerjy.com/files/813842702.jpg"
+    ]
+  },
+  {
+    "id": "x6254000115057",
+    "bc": "6254000115057",
+    "name": "قهوة تركية بدون هيل فاتح",
+    "unit": "250 جم",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/XelpYGF0CrogUCFy28kSQmtLKaQ7vPc65JbW27iB.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281013122086",
+    "bc": "6281013122086",
+    "name": "ربيع شاي كرك زنجبيل علبة شد 10",
+    "unit": "200 جم",
+    "rk": 0,
+    "sub": "cocoa",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/products/b79eDGMh7SJYZ1LsTfEK2abqOhEv847XyRIOIsuM.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281022174175",
+    "bc": "6281022174175",
+    "name": "دانكن قهوة بارد كراميل لاتية",
+    "unit": "180 جم",
+    "rk": 0,
+    "sub": "cold",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/78f040c4-e4ef-403c-9b50-0f9bda04e994-1000x1000-UpcLWsgKdowLojaEGCoo05x3Nh9XA90fSzcUocgu.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/rWu6HRHzzQscJBDh000t4XuDQthlMG7yZgiCJu6I.jpg"
+    ]
+  },
+  {
+    "id": "x6281022174182",
+    "bc": "6281022174182",
+    "name": "دانكن قهوة بارد كابتشينو",
+    "unit": "180 جم",
+    "rk": 0,
+    "sub": "cold",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/44eca916-3c33-4f47-87b8-e8e34edbe1ed-1000x1000-Mpnok5UrJdtQDfNNVG5R1P10JuaAnrrgFRBYU3Lt.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281025767350",
+    "bc": "6281025767350",
+    "name": "كوينز كاكاو مسحوق",
+    "unit": "125 جم",
+    "rk": 0,
+    "sub": "cocoa",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/d43fa568-fd17-4274-8293-1b6c0dd1aafb-1000x1000-bNrodSXmTqKSIlUNoZ7Iqu3TThltG9xRF6A32ChL.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281025767367",
+    "bc": "6281025767367",
+    "name": "كوينز كاكاو مسحوق ناعم",
+    "unit": "227 جم",
+    "rk": 0,
+    "sub": "cocoa",
+    "white_packaging": false,
+    "primary_url": "https://homeutensils.com.sa/cdn/shop/files/19649195-6bae-4d50-a02e-bff8472ddfbe.jpg?v=1770372369&width=1000",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onBjjB/y8Q2RFufSWUYoqy1tjYhDW73jlnXgNxRpbdQ14iC.jpg",
+      "https://cdn.salla.sa/GYNEpb/8937234d-e46f-490f-bf22-7e8f3136bd07-500x500-DjkGsruLng0WK2Ias9UIWgnTl6XZcwYgEvHHNnuc.png"
+    ]
+  },
+  {
+    "id": "x6281060067996",
+    "bc": "6281060067996",
+    "name": "سيزر قوارير كركديه بدون سكر",
+    "unit": "1 لتر",
+    "rk": 0,
+    "sub": "cold",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/wWZjln/0f23c87b-021b-487f-b89c-d8e28c4c4290-1000x1000-4OIdSiusavFAxKPZK2gi8f8kf3hQhO3Bx0k7t5lP.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281063883999",
+    "bc": "6281063883999",
+    "name": "يانسون مطحون",
+    "unit": "74 جم",
+    "rk": 0,
+    "sub": "cocoa",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/46e3cc09-4cae-4fd4-b0cd-f150ff3bbaab-666.46115906289x1000-VrxsmNbrQHgfiiktxbyem3tmjgVEl3iGk7qCC8rI.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/ONRxK/9RXA7W3kgTgDVfWA5UCA91PRf0gABTAq0w45sOuG.jpg"
+    ]
+  },
+  {
+    "id": "x6281105791787",
+    "bc": "6281105791787",
+    "name": "باجة قهوة",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68af3017c97953c77462fb94.png",
+    "fallback_urls": [
+      "https://mudha.net/wp-content/uploads/2024/08/6281105791787.jpg"
+    ]
+  },
+  {
+    "id": "x6281105793859",
+    "bc": "6281105793859",
+    "name": "باجة قهوة تركية هيل",
+    "unit": "200 جم",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/e3ba1604-d2c9-416d-a650-0b06b5645d1f-1000x714.04399323181-HrN9sekhAuyk86cFuQpg7pemI8LQGOgPIgR6tJvl.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281105793972",
+    "bc": "6281105793972",
+    "name": "باجة قهوة تركية هيل",
+    "unit": "400 جم",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPNRyP/9CVT3dyMioGcErohB164DpkOH6wBo7rOeULLN8du.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281105796188",
+    "bc": "6281105796188",
+    "name": "باجة قهوة كلاسيك",
+    "unit": "200 جم",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lvqEA/8a5ab8ad-1779-49d7-b58c-1f08a9e22bc0-1000x1000-xjbSZRBEHEElVvJEmlPhiMDqQL6HGRnHWboIQ9kT.jpg",
+    "fallback_urls": [
+      "https://homeutensils.com.sa/cdn/shop/files/WhatsAppImage2026-03-02at10.10.35PM_8575f24d-2259-47a4-a40e-de13d9b8de93.png?v=1772943253&width=720"
+    ]
+  },
+  {
+    "id": "x6281105796249",
+    "bc": "6281105796249",
+    "name": "باجة قهوة سوداء معتدلة",
+    "unit": "100 جم",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68a19fad8450fd94ba024db0.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281105796423",
+    "bc": "6281105796423",
+    "name": "باجة قهوة روبستا",
+    "unit": "100 جم",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/onBjjB/aIjiKXTaZqGkrTmN3UuRO9BJEYlIEhL9OGoELfKA.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/8ff141b1-da9d-4820-b4f5-2747a3712d6f-750x1000-okxjo6P28q4aumSxYuvS6uyCi8FOsZ50AIRmCkC7.jpg",
+      "https://cdn.salla.sa/AzAbWD/88250480-daa5-4799-948d-cd974e68d6b4-500x500-XelemF9TyIkvOJ3xkzEGHYYxCBc25DIC22xz6L4K.jpg"
+    ]
+  },
+  {
+    "id": "x6281105796454",
+    "bc": "6281105796454",
+    "name": "باجة قهوة روبستا",
+    "unit": "200 جم",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/onBjjB/kdHJAQOOyRA6pf0n1ASL8A5Js0esn5vBRvbvFxi6.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281105796485",
+    "bc": "6281105796485",
+    "name": "باجة قهوة ذهبية أرابيكا",
+    "unit": "100 جم",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6735f74083ee53e51532916c.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/c7c0b01b-e075-4992-8445-78b8ee26bde8-704x1000-nGtv2puHBwVrdQwZxMlhz7Ux8top6XkLhO9jBMRd.jpg",
+      "https://cdn.salla.sa/lvqEA/Fyw0RZBIq5Xt26BkEcd5evg3wHRiyYTMK4M5KDK3.jpg"
+    ]
+  },
+  {
+    "id": "x6281106510783",
+    "bc": "6281106510783",
+    "name": "البستان قهوة تركية",
+    "unit": "250 جم",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://alghoneim.com/Content/Images/20250719162151286_6281106510783.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281112002739",
+    "bc": "6281112002739",
+    "name": "شاي أخضر بالزنجبيل والنعناع",
+    "unit": "60 جم",
+    "rk": 0,
+    "sub": "cocoa",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/RrKRy/fecce2bf-863f-4d46-a1be-658e16f100ff-1000x1000-tXEdveL1Xlkhsa0m5fRf4thkXSAXLSZZt6wBJKqF.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/eQVY/5003546c-2f0b-420b-a26b-6d287bc40303-1000x1000-Ttx5LCeNsCqZwJqnp9y1GwxqU3m7Beg4c3L7rybq.png"
+    ]
+  },
+  {
+    "id": "x6285046000663",
+    "bc": "6285046000663",
+    "name": "كاكاو بودرة غذائي صغير",
+    "unit": "125 جم",
+    "rk": 0,
+    "sub": "cocoa",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/421d3d1c-390b-4fab-9e89-43441899afb4-1000x1000-Ox1dI8zNCYNFWx8oAb9sXBuxxsdGPgLQVrD3qCOW.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onvrZQ/fa6cf1d6-ab8a-4c03-a490-6135b2aadcd1-1000x1000-nPdpnMZjhLpMFUPxeF4hglpdaq5PtsQNf708SJvU.jpg",
+      "https://cdn.salla.sa/jGbEB/60rNhbsWFOk2MN2hJw8abbcjFOvrXKhQLjdBJOcL.jpg"
+    ]
+  },
+  {
+    "id": "x6287018581064",
+    "bc": "6287018581064",
+    "name": "باجة قهوة بدون سكر 2 × 1 13 جم",
+    "unit": "علبة",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/gsAszJLatJ6Rgxb7vg98VnT1Lqhc62ocGxRaC8vl.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6294003580421",
+    "bc": "6294003580421",
+    "name": "نسكافيه أسود كيس سترونغ",
+    "unit": "30 حبة",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/690cb867bd0926dd48b794d3.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://media.ansargallery.com/media/catalog/product/6/2/6294003580421_1.jpg"
+    ]
+  },
+  {
+    "id": "x6294017120897",
+    "bc": "6294017120897",
+    "name": "نسكافيه كلاسيك 3 × 1 50 حبة",
+    "unit": "كيس",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/242d7cc4-4f52-4790-8f8a-790879d47346-1000x711-ew8HfIkk9rgYt7aub3xhA469fdPlms3INffG0Kks.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/lvqEA/a73f039a-a7b9-4ee5-91e5-ff1042fd90ff-500x500-dLLJv9zI8qn6EVCcbvkc9k3HiWRniwfy3beSSHmo.jpg"
+    ]
+  },
+  {
+    "id": "x7613039490266",
+    "bc": "7613039490266",
+    "name": "نسكويك بودرة علب",
+    "unit": "400 جم",
+    "rk": 0,
+    "sub": "cocoa",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/4VPFUwfgAsSawqRI91wjioWBUh0QO5nAxF2cmaGo.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wWpggR/97d7d380-8a5b-45b7-9327-9cdb0134bada-1000x1000-IZiz4iIiMAnfO4NpWAR2yumFUac3q4jd5SHBMnTB.jpg",
+      "https://cdn.salla.sa/wpzly/62d60748-2e08-4ba3-ae3b-afd13207a70a-1000x1000-H5lDHCzPWhcZEIBVAcOLBbIX1fGJ75E9fgaC8Nta.jpg"
+    ]
+  },
+  {
+    "id": "x7613287959348",
+    "bc": "7613287959348",
+    "name": "نسكافيه جولد الترا رتش",
+    "unit": "95 جم",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://appyshop.co.uk/product-images/lg/7613287959348.jpg",
+    "fallback_urls": [
+      "https://www.premierexports.co.uk/api/product-image-simple/7613287959348.jpeg"
+    ]
+  },
+  {
+    "id": "x7891000361252",
+    "bc": "7891000361252",
+    "name": "نسكافيه كلاسيك صغير",
+    "unit": "50 جم",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6af452c81466d48fd0c8699e.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/7788ba26-6f6f-4322-9cf0-c4d1c9df0e1b-667.05882352941x1000-XWnsn2kPmMDcXGDyxs66HBGWpWZkE9J2u4g4jbLS.jpg",
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/9dc99055-77f6-4f41-abaf-89bccc7e80a0.jpg"
+    ]
+  },
+  {
+    "id": "x8445290000019",
+    "bc": "8445290000019",
+    "name": "نسكافيه جولد كولومبيا",
+    "unit": "95 جم",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://www.premierexports.co.uk/api/product-image-simple/8445290000019.jpeg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8445291747166",
+    "bc": "8445291747166",
+    "name": "نسكافي كابتشينو 129.5 جم",
+    "unit": "علبة",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/e66c801d-3553-48fe-8f1c-b9e113136b1e-1000x1000-TOg4nKrnUX7Otzo7ZTGfaSgqPgd3oPK8mndLIz9u.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/EZGPrG/33bdca64-6d43-48c1-ba82-c2a350b06df5-1000x1000-vLa83j7BgpXSY7w7ngn56fOkRdnTXrHPjgbpojZq.jpg"
+    ]
+  },
+  {
+    "id": "x850067000822",
+    "bc": "850067000822",
+    "name": "مستر كوفي فلتر قهوة",
+    "unit": "50 حبة",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/rAmw/hhYGxBUMYldstomhFWcpN1GqVvshjkElkOn6SYYJ.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AZDY/6be31405-7c74-422e-9a1f-1fd653e1fbec-1000x942.72076372315-SSXbop1Z236TQFqrVHFUxbNaYBjJTYRciNX34V0k.png"
+    ]
+  },
+  {
+    "id": "x8690627000099",
+    "bc": "8690627000099",
+    "name": "محمد أفندي قهوة مع الركوة",
+    "unit": "250 جم",
+    "rk": 0,
+    "sub": "coffee",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/a55bf652-cb9e-4d01-8b02-59b2b73fcbf3-1000x1000-FTfm72D7bNkJp04qQaoFzGZbzM5jYvd107e7eQwL.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8690632020440",
+    "bc": "8690632020440",
+    "name": "نسكويك كيس أصفر تركي",
+    "unit": "450 جم",
+    "rk": 0,
+    "sub": "cocoa",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lvqEA/1e629e44-3388-4dd2-afbe-1517d6565122-1000x1000-4WXESz1jv9sXpNGfVM8Wdy3NpTgNUFvwlSmoqx2F.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8714599312940",
+    "bc": "8714599312940",
+    "name": "ماكسويل هاوس قهوة",
+    "unit": "95 جم",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://media.ansargallery.com/media/catalog/product/8/7/8714599312940_1.JPG",
+    "fallback_urls": [
+      "https://cdn.salla.sa/EZGPrG/0c2dc3e8-2fe7-4616-81df-219e4ec30faa-1000x1000-dtmjnhqPkDF8nHAyNe6jBYpY9GWoMXlmzGADvgFD.jpg",
+      "https://cdn.salla.sa/BpbNA/51b1c4b7-bba4-4c6d-8ecf-9b8bee3e9d7d-527.665317139x1000-v0VDdenBI7oEpNgAy5HuX7nvVw8mdiNaR8MlXTvn.jpg"
+    ]
+  },
+  {
+    "id": "x8850124080202",
+    "bc": "8850124080202",
+    "name": "كوفي ميت لايت",
+    "unit": "450 جم",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/68a9ca97-1cbf-4aad-b270-a8be16673fc5-749.86945169713x1000-g7WV6BrCeNH8zaWDn5VG4yHqD5kIPfDmtRvjq8yv.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/yvRARVmR8HyL6PSPx0QriKt5CYbqPxTrDNSKOvue.jpg",
+      "https://cdn.salla.sa/jROPm/i5WpPUZCF6EhNkvvX6bVhiSrvjNiLO0abCEbOsNr.jpg"
+    ]
+  },
+  {
+    "id": "x8850580200404",
+    "bc": "8850580200404",
+    "name": "كوبيكو كابتشينو",
+    "unit": "15 جم",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvXnEg/0e33dd95-d36e-48f5-9935-9a0d37b31259-687.23404255319x1000-diSir2ddcRudw7s7V2CcJjw2fc3FN8rnj4tYpCJG.jpg",
+    "fallback_urls": [
+      "https://media.ansargallery.com/media/catalog/product/8/8/8850580200404_1.jpg",
+      "https://tripolimarket.com/wp-content/uploads/2024/07/kipiko-cappucino.jpg"
+    ]
+  },
+  {
+    "id": "x8886001200272",
+    "bc": "8886001200272",
+    "name": "كوبيكو قهوة",
+    "unit": "15 جم",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/d261c3a7-03c6-42ab-8869-2b4db1919c49-667.05882352941x1000-OtJOv96HcGSiy7iOChNYcSeUsxCOi0nsLNcxI4Kq.jpg",
+    "fallback_urls": [
+      "https://media.ansargallery.com/media/catalog/product/8/8/8886001200272_1_1.jpg",
+      "https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/963c0e23-d9cd-47fa-90c7-214e17b888ba.jpeg"
+    ]
+  },
+  {
+    "id": "x8996001414033",
+    "bc": "8996001414033",
+    "name": "قهوة كابتشينو بدون سكر ايطالي",
+    "unit": "12.5 جم",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/a20451bf-1674-4112-b096-3b1d7398c321-1000x1000-7BF98M79WGQ11UfacXCNQXvetsXNXZozugqKAr9u.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x9555021502619",
+    "bc": "9555021502619",
+    "name": "علي كافيه كلاسيك لايت",
+    "unit": "20 جم",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bdc2d5758be5c4854351.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://www.osmanmarket.com/us/136/pidwebp600l/0/appp134290195783991699-1.png"
+    ]
+  },
+  {
+    "id": "x9555021503159",
+    "bc": "9555021503159",
+    "name": "علي كافيه كلاسيك 3 × 1",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://mudha.net/wp-content/uploads/2024/08/416hgLojFhL._AC_UF10001000_QL80_.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x9555021504590",
+    "bc": "9555021504590",
+    "name": "علي كافيه كراميل",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://media.ansargallery.com/media/catalog/product/9/5/9555021504590_1.JPG",
+    "fallback_urls": [
+      "https://www.thefreshmarketdubai.com/cdn/shop/files/rganic.jpg?v=1764242206&width=1100"
+    ]
+  },
+  {
+    "id": "x9555021513790",
+    "bc": "9555021513790",
+    "name": "علي كافيه كرك",
+    "unit": "20 جم",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/b6a7e839-fb98-4e09-a1df-fc282e4824c2-667.05882352941x1000-NU76eSA0gyHUYluHpK7UcuD62VrUjh4cZIp9uzCl.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x9555021515756",
+    "bc": "9555021515756",
+    "name": "علي كافيه فرنسي",
+    "unit": "20 جم",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://media.ansargallery.com/media/catalog/product/9/5/9555021515756_1.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x9555021519525",
+    "bc": "9555021519525",
+    "name": "علي كافيه 3 × 1",
+    "unit": "16.50 جم",
+    "rk": 0,
+    "sub": "instant",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/5eedff7f-a73c-4ade-bab4-11fff014b916.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x9556001004659",
+    "bc": "9556001004659",
+    "name": "بودره ميلو",
+    "unit": "400 جم",
+    "rk": 0,
+    "sub": "cocoa",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/37299587-b1b6-413b-b33e-80c5559aca73-750x1000-iLbgm3CbNWQqpdaOXWYn8cy7dAc1DTScKRMeswaD.png",
+    "fallback_urls": []
+  }
+]

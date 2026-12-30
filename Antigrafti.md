@@ -1,9 +1,9 @@
-# Antigrafti — خطة وروابط الصور الحقيقية للمنتجات (`dairy` + `cheese` + `drinks` + `juice` + `snacks` + `pantry` + `sweets`)
+# Antigrafti — خطة وروابط الصور الحقيقية للمنتجات (`dairy` + `cheese` + `drinks` + `juice` + `snacks` + `pantry` + `sweets` + `tea`)
 
 - **المستودع:** `1097mbnalll-ui/Super`
 - **الفرع:** `ag/dairy-50-images` (لم يُدمج في `main` أو `gh-pages` انتظاراً لأمر المالك «نزّله»)
 - **حالة الصور المولّدة السابقة:** **تم حذف جميع الـ 12 صورة المولّدة بالذكاء الاصطناعي بالكامل** واسترجاع `data.json` لنسخة `origin/main` الأصلية.
-- **إجمالي المنتجات الجاهزة بروابط صور حقيقية مطابقة بالباركود:** **1722 منتجاً** عبر أعلى الأقسام مبيعاً:
+- **إجمالي المنتجات الجاهزة بروابط صور حقيقية مطابقة بالباركود:** **1859 منتجاً** عبر أعلى الأقسام مبيعاً:
   - **قسم الألبان والبيض (`dairy`):** **160 منتجاً** (**59.7%** من أصل 268 منتجاً بلا صورة؛ المتبقي 108 أغلبها أصناف محلية أو باركودات داخلية).
   - **قسم الأجبان (`cheese`):** **79 منتجاً** (**67.5%** من أصل 117 منتجاً بلا صورة؛ المتبقي 38 تشمل أصنافاً محلية مثل الريع والعتش ومروج وكاكوفطيرة و5 أصناف بها تعارض بيانات موثّقة أدناه).
   - **قسم المشروبات والمياه (`drinks`):** **166 منتجاً** (**58.2%** من أصل 285 منتجاً بلا صورة؛ المتبقي 119 تشمل 22 صنفاً مصنّفاً بالخطأ داخل القسم من أدوات وحلويات وشاي جاف + تعارضي بيانات موثّقين أدناه + أصناف محلية/محدودة الفهرسة).
@@ -11,6 +11,7 @@
   - **قسم المقرمشات والتسالي (`snacks`):** **233 منتجاً** (**64.5%** من أصل 361 منتجاً بلا صورة؛ المتبقي 128 أغلبها أصناف محلية/صغيرة وبلا فهرسة بالباركود، مع توثيق أصناف المجمدات والمخبوزات والحلويات المصنّفة داخل القسم وتعارض بيانات واحد أدناه).
   - **قسم المعلبات والمطبخ (`pantry`):** **489 منتجاً** (**61.0%** من أصل 802 منتجاً بلا صورة؛ المتبقي أغلبها أصناف محلية/تعبئة متجر أو باركودات غير مفهرسة وأصناف بها ملاحظات تدقيق موثّقة أدناه).
   - **قسم الحلويات والشوكولاتة (`sweets`):** **395 منتجاً** (**48.2%** من أصل 819 منتجاً بلا صورة؛ المتبقي أغلبها أصناف محلية/أكياس وزن أو باركودات غير مفهرسة وأصناف بها ملاحظات تدقيق موثّقة أدناه).
+  - **قسم الشاي والقهوة (`tea`):** **137 منتجاً** (**67.8%** من أصل 202 منتجاً بلا صورة؛ المتبقي أغلبها أظرف قهوة محلية وأكواد داخلية و3 أصناف غير غذائية موثّقة أدناه).
 - **تاريخ التحديث:** 2026-12-30
 
 ---
@@ -39,10 +40,10 @@
 
 في هذه البيئة السحابية، الاتصال المباشر بالمواقع الخارجية محجوب عن الطرفية والمتصفح، بينما البحث بالباركود يعمل. لإكمال التنزيل والتدقيق البصري هنا مباشرة (أو من جهازك):
 
-- **الخيار أ (تشغيل من هنا مباشرة):** فعّل الوصول الخارجي (Turbo mode) أو أضف هذه النطاقات (89 نطاقاً) إلى `allowed_hosts` ثم أخبرني، وسأنزّل الصور الـ 1722 وأفحصها بصرياً وحدة بوحدة وأعالجها وأرفعها على الفرع:
-  `abyati-warehouse.valantica.com`, `alghoneim.com`, `aljouf.com`, `almmedia.almarai.com`, `api.grocerjy.com`, `app-api.storeseco.com`, `arkhasalasaar.com`, `assets.wuiltstore.com`, `baja.com.sa`, `bf1af2.akinoncloudcdn.com`, `biofood.sa`, `buyzo.co`, `c8n.tradeling.com`, `calories-mall.com`, `careem-catalog-media.media.careem.com`, `cdn.files.salla.network`, `cdn.mafrservices.com`, `cdn.moshtare.com`, `cdn.salla.sa`, `cdn.sheeel.com`, `cdn.suppy.app`, `cdn.taw9eel.com`, `cdn276-fc.wadialnahilgroup.com`, `cloudinary.images-iherb.com`, `cstore-egy.com`, `d1c124wpoew66.cloudfront.net`, `d2j6dbq0eux0bg.cloudfront.net`, `deemah.com`, `doos-cdn-v2.imgix.net`, `durkignexzcpg.cloudfront.net`, `ecombe.nahdionline.com`, `ed0f1e.cdn.akinoncloud.com`, `exportaj.com`, `f.bflcdn.com`, `f.nooncdn.com`, `fazco.co`, `feshfashfood.com`, `files.grocerjy.com`, `floriamarket.com`, `furdtk.com`, `homeutensils.com.sa`, `hungerstation.dhmedia.io`, `images.arla.com`, `images.matjrah.online`, `images.todoorstep.com`, `img.ananinja.com`, `img.fattuta.com`, `img.zid.store`, `maqadhe.com`, `market.ghithak.com.sa`, `market.hypermousa.com`, `masterpoint.tajer.es`, `mcprod.hyperone.com.eg`, `media.ansargallery.com`, `media.mapp.sa`, `media.zid.store`, `meem.market`, `mkhzin-produc.s3.ap-south-1.amazonaws.com`, `mubarkiah.fra1.cdn.digitaloceanspaces.com`, `mudha.net`, `nada.com.sa`, `pinoyhyper.com`, `prod-spinneys-cdn-new.azureedge.net`, `sallatyoo.com`, `shofankom.com`, `shop.alamer-market.com`, `shop.jx.sa`, `shuyukhcoffee.com`, `starrymart.co.uk`, `storeseco.com`, `sweetartstore.com`, `taha.bawasiq.com`, `tajerlink.com`, `verde.care`, `wadifatma.com.sa`, `wave-grocery.s3.eu-central-1.amazonaws.com`, `waw.sa`, `www.alghoneim.com`, `www.hajatelbait.com`, `www.jx.sa`, `www.mumzworld.com`, `www.nadec.com`, `www.sadafco.com`, `www.sharjahcoop.ae`, `www.sweetstore-kw.com`, `www.thefreshmarketdubai.com`, `xbckakcpwkblubiuswvn.supabase.co`, `xzonemalta.com`, `yassin-store.com`
+- **الخيار أ (تشغيل من هنا مباشرة):** فعّل الوصول الخارجي (Turbo mode) أو أضف هذه النطاقات (104 نطاقاً) إلى `allowed_hosts` ثم أخبرني، وسأنزّل الصور الـ 1859 وأفحصها بصرياً وحدة بوحدة وأعالجها وأرفعها على الفرع:
+  `abyati-warehouse.valantica.com`, `albrarii.com`, `alghoneim.com`, `aljouf.com`, `almmedia.almarai.com`, `api.dookanti.app`, `api.grocerjy.com`, `app-api.storeseco.com`, `appyshop.co.uk`, `arkhasalasaar.com`, `assets.wuiltstore.com`, `baja.com.sa`, `bf1af2.akinoncloudcdn.com`, `biofood.sa`, `blogsrl.it`, `buyzo.co`, `c8n.tradeling.com`, `calories-mall.com`, `careem-catalog-media.media.careem.com`, `cdn.files.salla.network`, `cdn.mafrservices.com`, `cdn.moshtare.com`, `cdn.salla.sa`, `cdn.sheeel.com`, `cdn.suppy.app`, `cdn.taw9eel.com`, `cdn276-fc.wadialnahilgroup.com`, `cdn4.moshtare.com`, `cheapbasket.com.cy`, `cloudinary.images-iherb.com`, `cstore-egy.com`, `d1c124wpoew66.cloudfront.net`, `d2j6dbq0eux0bg.cloudfront.net`, `deemah.com`, `doos-cdn-v2.imgix.net`, `durkignexzcpg.cloudfront.net`, `ecombe.nahdionline.com`, `ed0f1e.cdn.akinoncloud.com`, `exportaj.com`, `f.bflcdn.com`, `f.nooncdn.com`, `fazco.co`, `feshfashfood.com`, `files.grocerjy.com`, `floriamarket.com`, `furdtk.com`, `homeutensils.com.sa`, `hungerstation.dhmedia.io`, `i0.wp.com`, `i5.walmartimages.com`, `images.arla.com`, `images.matjrah.online`, `images.todoorstep.com`, `img.ananinja.com`, `img.balek.net`, `img.fattuta.com`, `img.zid.store`, `maqadhe.com`, `market.ghithak.com.sa`, `market.hypermousa.com`, `masterpoint.tajer.es`, `mcprod.hyperone.com.eg`, `media.ansargallery.com`, `media.mapp.sa`, `media.zid.store`, `meem.market`, `mkhzin-produc.s3.ap-south-1.amazonaws.com`, `mubarkiah.fra1.cdn.digitaloceanspaces.com`, `mudha.net`, `nada.com.sa`, `pinoyhyper.com`, `prod-spinneys-cdn-new.azureedge.net`, `quffastore.com`, `res.cloudinary.com`, `sallatyoo.com`, `shofankom.com`, `shop.alamer-market.com`, `shop.jx.sa`, `shuyukhcoffee.com`, `starrymart.co.uk`, `storeseco.com`, `sweetartstore.com`, `taha.bawasiq.com`, `tajerlink.com`, `tripolimarket.com`, `verde.care`, `wadifatma.com.sa`, `wave-grocery.s3.eu-central-1.amazonaws.com`, `waw.sa`, `www.alghoneim.com`, `www.dumyah.com`, `www.hajatelbait.com`, `www.jx.sa`, `www.mumzworld.com`, `www.nadec.com`, `www.osmanmarket.com`, `www.premierexports.co.uk`, `www.sadafco.com`, `www.sharjahcoop.ae`, `www.sweetstore-kw.com`, `www.thefreshmarketdubai.com`, `xbckakcpwkblubiuswvn.supabase.co`, `xzonemalta.com`, `yassin-store.com`
 - **الخيار ب (تشغيل فوري من جهازك عبر السكربت الجاهز):**
-  ```bash
+  ```
   git checkout ag/dairy-50-images
   python3 tools/photos/fetch_dairy_50.py --sources all --download
   # راجع لوحات الصور في:
@@ -53,10 +54,11 @@
   #   tools/photos/raw_snacks/review_sheet_*.png
   #   tools/photos/raw_pantry/review_sheet_*.png
   #   tools/photos/raw_sweets/review_sheet_*.png
+  #   tools/photos/raw_tea/review_sheet_*.png
   python3 tools/photos/fetch_dairy_50.py --sources all --apply
   python3 tools/photos/cutouts.py data.json
   ```
-  (ويمكن تشغيل قسم واحد فقط عبر `--sources dairy` أو `--sources cheese` أو `--sources drinks` أو `--sources juice` أو `--sources snacks` أو `--sources pantry` أو `--sources sweets`).
+  (ويمكن تشغيل قسم واحد فقط عبر `--sources dairy` أو `--sources cheese` أو `--sources drinks` أو `--sources juice` أو `--sources snacks` أو `--sources pantry` أو `--sources sweets` أو `--sources tea`).
 
 الملفات الجاهزة على الفرع:
 - `tools/photos/dairy_50_sources.json` — قائمة الـ **160 منتجاً** لقسم الألبان والبيض بروابطها الحقيقية الأساسية والبديلة.
@@ -66,7 +68,8 @@
 - `tools/photos/snacks_sources.json` — قائمة الـ **233 منتجاً** لقسم المقرمشات والتسالي بروابطها الحقيقية الأساسية والبديلة.
 - `tools/photos/pantry_sources.json` — قائمة الـ **489 منتجاً** لقسم المعلبات والمطبخ بروابطها الحقيقية الأساسية والبديلة.
 - `tools/photos/sweets_sources.json` — قائمة الـ **395 منتجاً** لقسم الحلويات والشوكولاتة بروابطها الحقيقية الأساسية والبديلة.
-- `tools/photos/fetch_dairy_50.py` — سكربت التنزيل (يدعم `--sources {dairy,cheese,drinks,juice,snacks,pantry,sweets,all}` والاستئناف التلقائي عبر الكاش) وفحص الجودة وتوليد لوحات المراجعة والمعالجة حسب `STANDARD.md`.
+- `tools/photos/tea_sources.json` — قائمة الـ **137 منتجاً** لقسم الشاي والقهوة بروابطها الحقيقية الأساسية والبديلة.
+- `tools/photos/fetch_dairy_50.py` — سكربت التنزيل (يدعم `--sources {dairy,cheese,drinks,juice,snacks,pantry,sweets,tea,all}` والاستئناف التلقائي عبر الكاش) وفحص الجودة وتوليد لوحات المراجعة والمعالجة حسب `STANDARD.md`.
 
 ---
 
@@ -1841,7 +1844,151 @@
 
 ---
 
-## 10) ملاحظات تدقيق بيانات ومنتجات استُبعدت حفاظاً على الدقة
+## 10) قائمة الـ 137 منتجاً الأعلى مبيعاً في قسم الشاي والقهوة (`tea`)
+
+| # | المعرّف | الباركود | الاسم | الحجم | `rk` | عبوة بيضاء | رابط الصورة الحقيقية الأساسي |
+|---|---|---|---|---|---|---|---|
+| 1 | `x6223000811122` | `6223000811122` | وادي النحل مشروب البابونج | حبة | 104 | لا | [رابط الصورة](https://cdn.salla.sa/RrKRy/1f14027b-a8b5-4812-9fb6-4f919d135111-1000x1000-MLacrBIlB5PNkDXodPZK1PCyBjQs92AXF9RtPSd3.jpg) |
+| 2 | `x800100300051` | `800100300051` | وادي النحل مشروب الكركدية | حبة | 104 | لا | [رابط الصورة](https://cdn.salla.sa/RrKRy/dd31dbac-6db2-4d2e-b4bc-871f09d27ba3-1000x1000-w1lQayYOYQl2tSPBc4QHmiljUtWxpfslL1QOgPNZ.jpg) |
+| 3 | `x54881014182` | `54881014182` | أحمد شاي إنجليزي | 100 كيس | 72 | لا | [رابط الصورة](https://cdn.salla.sa/ydKjDp/60b355bd-7928-426f-8d93-c5e0fe48b67b-1000x749.73544973545-DFJ4kdiCgzoawcVEPuNc4sRcQ7Rvnhm9EQRyiVep.jpg) |
+| 4 | `x8445291747128` | `8445291747128` | كابتشينو جولد لاتيه ظروف | حبة | 71 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/eea82a9d-3d77-40ff-abba-3ea514b877d8-1000x1000-skHVMJnLntnVXMvCM7338WLKXgShoexzZfr5TUr4.jpg) |
+| 5 | `x54881019033` | `54881019033` | أحمد شاي إنجليزي أكياس | حبة | 65 | لا | [رابط الصورة](https://cdn.salla.sa/zvlWQP/6acd461d-d618-4e1c-b030-a26e87886c4b-1000x1000-G687G93OLfddUhELD9ttugfq4PPAjNeVnpylO5VO.jpg) |
+| 6 | `x6287010012580` | `6287010012580` | كيف الشيوخ شاي | 200 جم | 47 | لا | [رابط الصورة](https://cdn.salla.sa/wWpggR/3629b5d5-d726-4eba-acef-09eecbb3f874-1000x1000-mCyy8TusxyYSja2h126docvPpKFmPTdrTwrByams.jpg) |
+| 7 | `x4791002009059` | `4791002009059` | الوزة شاي أخضر بلاستيك | 200 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jXpxB/RlYkWk4vPcTRBHjs4Gegws6rO6jhr53Rppn1Cbqt.png) |
+| 8 | `x4791002039469` | `4791002039469` | الوزة شاي أكياس | حبة | 40 | لا | [رابط الصورة](https://cdn.salla.sa/zvXnEg/fb806b5b-bc83-4d5f-a001-9a75848db1e6-1000x1000-zY9t3JP5TnvTvO45iKWfinOGoH1VHHnE6vXnXgT3.jpg) |
+| 9 | `x4791002059276` | `4791002059276` | الوزة شاي أخضر أكياس 110 | حبة | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jXpxB/hox6qLsxraLrzXcI4icYJwCvurRu8s0uTUnEw2fj.png) |
+| 10 | `x4791002075542` | `4791002075542` | الوزة شاي أسود حبيبات بلاستيك | 450 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jXpxB/Bego4Iyl2Vv2sDKvahv7ci89pHfLLrznKmUjdViK.png) |
+| 11 | `x4791002075719` | `4791002075719` | الوزة شاي | 225 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/685d14bce85118e9e57f8bb1.png?width=1440&quality=75&webp=true) |
+| 12 | `x4791003122467` | `4791003122467` | الأولين شاي علبة فاخر | 250 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/b887dabe-9494-4920-a0bd-8edb109aafa7-1000x1000-MUwiKtYr4U5XsDibaRnapazhjXCEfo4ImjvJRGiY.png) |
+| 13 | `x4791014002109` | `4791014002109` | كواليتي شاي أخضر | 100 كيس | 40 | لا | [رابط الصورة](https://quffastore.com/cdn/shop/files/D8_B4_D8_A7_D9_8A-4.webp?v=1795191301) |
+| 14 | `x4791014003076` | `4791014003076` | كواليتي شاي | 100 خيط | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/aad95e54-d395-44f6-b660-45f831a77305-1000x1000-8uBlipCd0yai7h6am0yMsr6A8S66Do8ql2X43q1Q.jpg) |
+| 15 | `x4791014004981` | `4791014004981` | كواليتي شاي فرط | 500 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/bXYgK/d1cd4aa1-9e94-4c1f-86fc-f3612349a3f4-1000x1000-7J67NTEw03QxeYGHwa3h2WvoFfTWm1n4yNRup4Wg.png) |
+| 16 | `x4791014005070` | `4791014005070` | كواليتي شاي | 250 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/18e5d21c-5c48-4bf5-bdb8-b4898eb157ef-524.52830188679x1000-bWb0B7kgWGxCegN4TTEU9zweKIrjxlaxMEz33SDW.jpg) |
+| 17 | `x4791041012515` | `4791041012515` | المنيس شاي أسود أكياس | 100 خيط | 40 | لا | [رابط الصورة](https://cdn.salla.sa/tTZ4YewTPXCCg0btTKvKIEVqAAvvoGvidOMOmxtb.jpeg) |
+| 18 | `x4791041013888` | `4791041013888` | السهمين شاي نخب أول الذهبي | 400 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/077fdd85-4f65-4fc4-b2e7-d649d249ddc7-1000x1000-IxbVmlvfxNyrJdsRTHEg5nRDFXoycYthO0dD5nqL.png) |
+| 19 | `x4791041016780` | `4791041016780` | السهمين شاي فلة | 450 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/wpzly/144bd64f-f369-419d-abd2-a613f9ae911c-1000x1000-PTy5WECTOJY2mc6S4xV71ObAABfOugqwSVmj6SEe.jpg) |
+| 20 | `x4792148505306` | `4792148505306` | 999 شاي | 100 خيط | 40 | لا | [رابط الصورة](https://cdn.salla.sa/zrogd/FpF5MaZbTFWpCzVYHhAivbjOQmFrLVBNz6OpHUt0.jpg) |
+| 21 | `x4796007078734` | `4796007078734` | شاي خاثر | 100 خيط | 40 | لا | [رابط الصورة](https://cdn.salla.sa/NhJ3KKNZV0HONbjAcCQKD6yGXHdpSU4wJ9Cxn4vi.jpeg) |
+| 22 | `x4796007420236` | `4796007420236` | الصمان شاي | 400 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/bXYgK/70f9acca-1827-497d-8387-1ff6c7f269ee-1000x1000-DcGr861Mkug3l642FnpRaOofeioBaAGpK9xfgct9.png) |
+| 23 | `x4796007420526` | `4796007420526` | الصمان شاي | 100 كيس | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/690cb788bd0926dd48b7478d.png) |
+| 24 | `x4796015724685` | `4796015724685` | الغضا شاي سيلاني | 100 كيس | 40 | لا | [رابط الصورة](https://cdn.salla.sa/bXYgK/2624f43b-ce9b-412c-b999-3848eee049dd-1000x1000-gWuSFNlVhdj74A1RXwFepMcP22tIXnvUQmShgXPX.png) |
+| 25 | `x4796015724968` | `4796015724968` | خدير شاي سيلاني فلة | 250 جم | 40 | لا | [رابط الصورة](https://files.grocerjy.com/files/FDBFTCKH0102.png) |
+| 26 | `x4796015726733` | `4796015726733` | خدير شاي علبة حديد سيلاني | 200 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/wpzly/e61b906a-8bfb-403e-827d-150527b4d645-1000x1000-UvVxUaI5xe5XNkRr0RMT2IgtJOfBWrthEI7EhTgT.png) |
+| 27 | `x4796015729987` | `4796015729987` | الغضا شاي رويال أبيض علبة مربع | 250 جم | 40 | نعم | [رابط الصورة](https://cdn.salla.sa/bXYgK/acef379f-623e-4958-ade0-fd1da3446080-1000x1000-RVdIZUgbEooSNxgXJohizUWAdCQo3k3zAlkFEtZw.png) |
+| 28 | `x4796027551446` | `4796027551446` | خدير شاي علبة معدنية جبلي | 200 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/bXYgK/e3b70a0f-69bc-4dc2-b0af-b56ac45c5ba8-1000x1000-XKzciNeYkkuehHG5FjP4Rmh3SjFL8MAMfygzgOVc.png) |
+| 29 | `x5063305003386` | `5063305003386` | ليبتون شاي فلة | 800 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/BErKw/9abe126a-c384-460b-8a2f-c6156cf6f0ed-1000x1000-AURJlDXawrxXkm01x4BTN5qwbOh2yzK2yPDSrDDd.jpg) |
+| 30 | `x5063305006288` | `5063305006288` | ليبتون شاي أخضر صافي | 100 خيط | 40 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/fe5570a8-0fbb-471c-b4f7-403bd1cb47ff-750x1000-8S54315vFf7qlVfHVPSluY0YOJ7Sgyh62mCtOxal.png) |
+| 31 | `x5063305006981` | `5063305006981` | ليبتون شاي | 400 جم | 40 | لا | [رابط الصورة](https://www.sharjahcoop.ae/medias/1200Wx1200H-00000-5063305006981-001.jpg?context=bWFzdGVyfGltYWdlc3wyMDMzOTV8aW1hZ2UvanBlZ3xhR1JqTDJoaFlTOHhNREEwTWpZeU56ZzFNREkzTUM4eE1qQXdWM2d4TWpBd1NGOHdNREF3TUY4MU1EWXpNekExTURBMk9UZ3hYekF3TVM1cWNHY3w1YWYyNjM4NmMxYWM0ZjJkZmFlYTkwNTE0MGI3YjQxZWYwZjQ3ODk5YTgwNDJhZmRhNTc0ZmMxYzJlMWYxOWVi) |
+| 32 | `x5281014002302` | `5281014002302` | راس الحصان شاي | 300 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/bXYgK/e18f4375-71d7-4cd6-a61d-2152bc14e322-1000x1000-DdcFVQR5qXyWSy9zUnoEaZUHsBgw0n2xf2aJ7lQR.png) |
+| 33 | `x54881017763` | `54881017763` | أحمد شاي أصفر | 25 كيس | 40 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/1keQuLP3Km0EP4LdahlovMZwkotCUATUl59fVT02.jpg) |
+| 34 | `x54881017787` | `54881017787` | أحمد شاي بالهيل | 100 كيس | 40 | لا | [رابط الصورة](https://cdn.salla.sa/BErKw/7bec632e-4677-4925-82d0-ccf8ff851b2a-1000x1000-hWaquqGciAqRXBqOniSdRjPGMf2WPCVsvAi850PK.jpg) |
+| 35 | `x6251361010038` | `6251361010038` | الكبوس شاي أكياس | 25 كيس | 40 | لا | [رابط الصورة](https://app-api.storeseco.com/storage/products/6251361010038.png) |
+| 36 | `x6281013122024` | `6281013122024` | ربيع شاي كرك بالهيل علبة شد 10 | 200 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/692d8dc44e10df2ef00dd0cb.png?width=1440&quality=75&webp=true) |
+| 37 | `x6281013122055` | `6281013122055` | ربيع شاي كرك زعفران | 200 جم | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ad4bfde30fa8afde45758cf.png?width=1440&quality=75&webp=true) |
+| 38 | `x6281013163003` | `6281013163003` | ربيع شاي إكسبرس | 400 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/ec901dcb-a2ae-4773-9e85-5172371e123a-1000x1000-n3wkVo7wqtoCKkqPQn56ihVgIcc7n7StQytEl1HV.png) |
+| 39 | `x6281013164000` | `6281013164000` | ربيع شاي إكسبرس حبيبات | 200 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/741b0b74-7c83-43ca-bcaa-5c2757bb7c2d-1000x1000-3rYTD00oxBoS3M9FA59lexEoc7EZo2TtZsNgQpDY.png) |
+| 40 | `x6281013221000` | `6281013221000` | ربيع شاي توليفة مميز أكياس | 100 خيط | 40 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/2ead3b33-c4d7-4637-a8cc-d795e87807df-750x1000-yA9met2vEvRjnSE6gzVaTndCAuV4Rc2iRf3oTvXd.png) |
+| 41 | `x6281013222144` | `6281013222144` | ربيع شاي الأقوى | 100 كيس + 20 كيس | 40 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/25e111c4-7049-485e-9292-d20b4e3990bf-563.06306306306x1000-2Ds0YP88Z58vWfJfjKoHBAOYJMphDvUl258TjBtb.png) |
+| 42 | `x6281013222342` | `6281013222342` | ربيع شاي الأقوى | 25 خيط | 40 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/e629adbf-2e25-4f4c-9fd9-f4ff3271b059-750x1000-fBNv3J8lFEyUrp9ph734WXWGNEot8qstwN2xEpD0.png) |
+| 43 | `x6281013222748` | `6281013222748` | ربيع شاي الأقوى | 100 جم + 20 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/67c73d26-b0a3-4d57-9dc5-979df6be0e74-750x1000-iUOdODeCc23yBgvxXtDlc4eYPoR5c4A1obe69uw4.png) |
+| 44 | `x6281013243002` | `6281013243002` | ربيع شاي أخضر صافي | 100 كيس | 40 | لا | [رابط الصورة](https://cdn.salla.sa/BErKw/14e781e7-459b-4376-b357-706319904c74-1000x1000-N0nqbOSfy46DdLptG0fM8Z6rogtcC3mjOqGjSWzy.png) |
+| 45 | `x6281013244245` | `6281013244245` | شاي أخضر نعناع مغربي | 100 خيط | 40 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689dfddeeca7e0ad0dd41c9e.png) |
+| 46 | `x6281013247086` | `6281013247086` | ربيع أخضر شاي بالنعناع أكياس | 100 كيس | 40 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/7d937972-af0b-4f53-9336-3d7c7fc87649-750x1000-VLmLhg9bcDC7RvCykUFNK6Fcmivs6t1ExF473r5s.jpg) |
+| 47 | `x6281105793613` | `6281105793613` | باجة شاي | 100 خيط | 40 | لا | [رابط الصورة](https://cdn.salla.sa/RADej/976f2c03-5cba-46ca-872c-ba18a39869bc-750x1000-tI6QqxYL0oZUAfevWeiO5OEAf1lZNzAp2O7JxeOh.jpg) |
+| 48 | `x6281112000131` | `6281112000131` | وادي النحل شاي مورينجا | 30 خيط | 40 | لا | [رابط الصورة](https://cdn.salla.sa/RrKRy/b5658366-925e-4be4-8001-8c453c9217f4-1000x1000-ZUXzMjGTv1XA8U5xUa2wllMw4l3gdEzZoD9nLhhf.jpg) |
+| 49 | `x6285872000035` | `6285872000035` | شاي كرك الاصول | 250 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/zrogd/3kYK1vic6hgQj0cmFSXZhAW0kBYEzaUZ1fTsDoMx.jpg) |
+| 50 | `x6285872000042` | `6285872000042` | شاي عدني الاصول | 400 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/zrogd/srIfpSoxxiLOmQsUOErAEDx9WybtrZ4XSM2H6I7z.jpg) |
+| 51 | `x6291104231153` | `6291104231153` | الكبوس شاي فلة كيس | 250 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/RPPBx/SSuQ8dZlPmwHhZMFy2sgG49qC85llma5Dn8xZaBS.png) |
+| 52 | `x6291104231160` | `6291104231160` | الكبوس شاي فلة كيس | 500 جم | 40 | لا | [رابط الصورة](https://quffastore.com/cdn/shop/files/WhatsApp-Image-2026-01-20-at-6.30.06-PM.jpg?v=1795191464) |
+| 53 | `x634240305368` | `634240305368` | خدير شاي التوليفة الكلاسيكية | 300 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/bXYgK/8e63e292-2980-45b7-b7bf-2679a4adc23d-1000x1000-GoW3LM65fsWFkhjcHQA7PeUIjlZotdcUff28CTFB.jpg) |
+| 54 | `x800100100064` | `800100100064` | شاي أخضر بالنعناع | 60 جم | 40 | لا | [رابط الصورة](https://cdn.salla.sa/onqKZz/cc93fd0a-240d-4ba2-a467-afa208857bf0-750x1000-z6xj0cteUzgYUxEx8iI0m6wmF1ckXzr39ygWoOAX.jpg) |
+| 55 | `x8720608617982` | `8720608617982` | ليبتون شاي أخضر نعناع | 100 خيط | 40 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/f7cb790d-1e28-442d-963b-17e03d5a779b-667.05882352941x1000-bJ98Idnj0JdMWnP55vFBr328R41maW1H2bAhNTns.jpg) |
+| 56 | `x8720608630110` | `8720608630110` | ليبتون شاي أخضر عادي | 100 خيط | 40 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/f180c0c9-4f85-449a-b34f-ee640f88e56c-667.05882352941x1000-33B0bmVZOLA0bVW4Spc6keSMKTpGtM5SPBgTBGqm.jpg) |
+| 57 | `x8720608632718` | `8720608632718` | ليبتون شاي | 25 كيس | 40 | لا | [رابط الصورة](https://market.hypermousa.com/4202-large_default/%D9%84%D9%8A%D8%A8%D8%AA%D9%88%D9%86-%D8%B4%D8%A7%D9%89-25-%D9%81%D8%AA%D9%84%D9%87-%D8%B4%D8%A7%D9%89-%D9%85%D8%B9%D8%A8%D8%A3%D9%87.jpg) |
+| 58 | `x8901357000038` | `8901357000038` | هاي تي شاي | 100 خيط | 40 | لا | [رابط الصورة](https://app-api.storeseco.com/storage/products/8901357000038.webp) |
+| 59 | `x9501100077868` | `9501100077868` | الممتاز شاي أكياس | 100 كيس | 40 | لا | [رابط الصورة](https://cdn.salla.sa/nEGAVD/f64f373e-1330-41ef-b163-eebfa6370a7d-1000x1000-DE028no5gBRpmhiLJKUFQIcIT3LYSTGrTuHUMZ2k.png) |
+| 60 | `x6281007068048` | `6281007068048` | المراعي آيس تي خوخ وكركدية | 240 مل | 33 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/699d8e25-f0e5-43ac-802b-4f042224bb68-667.05882352941x1000-QySco1q0mtcyws2YC0Col2PQuT30zGHMMMoy6owb.jpg) |
+| 61 | `x4061445366652` | `4061445366652` | قهوة دافي دوف رتش روما | 90 جم | 28 | لا | [رابط الصورة](https://files.grocerjy.com/files/722536639.jpg) |
+| 62 | `x6281007076227` | `6281007076227` | المراعي آيس تي شاي أخضر | 315 مل | 25 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/d5db15c3-b80d-42cb-b4c6-ed68ee9232c7-990.56603773585x1000-6RdnBuiZo1Rp2FxcW0Q4glYC1WWzQNztHF328WxQ.png) |
+| 63 | `x6281022174014` | `6281022174014` | الصافي دانكن قهوة الأصلية | 300 مل | 25 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6aba28588fdb0a308ff35553.png?width=1440&quality=75&webp=true) |
+| 64 | `x6281022174021` | `6281022174021` | الصافي دانكن قهوة كراميل | 300 مل | 25 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bb92d5758be5c4849baa.jpg) |
+| 65 | `x5711953041020` | `5711953041020` | قهوة قليلة الدسم ستاريكس | 250 مل | 8 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bc0bd5758be5c484bd22.jpg?width=1440&quality=75&webp=true) |
+| 66 | `x6210552225040` | `6210552225040` | سيتي كافيه قهوة أورجينال | 240 مل | 8 | لا | [رابط الصورة](https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/57314105-ec4c-4d61-92ef-b25701f2127c.webp) |
+| 67 | `x6210552245048` | `6210552245048` | سيتي كافيه آيس كوفي فانيليا | 240 مل | 8 | نعم | [رابط الصورة](https://app-api.storeseco.com/storage/products/6210552245048.webp) |
+| 68 | `x6251932003056` | `6251932003056` | لتين تي تي شاي مثلج أناناس | 330 مل | 8 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/87893680-4c2f-4505-93ed-f356714b0a75-1000x1000-ZcFWvR8lvi09RMKm8O26c3rlEVfGjTcH6O0kXuJl.png) |
+| 69 | `x6251932003087` | `6251932003087` | لتين تي تي شاي مثلج خوخ | 330 مل | 8 | لا | [رابط الصورة](https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/3ca90474-178e-4505-816b-1f743d258807.jpeg) |
+| 70 | `x6251932003902` | `6251932003902` | آيس تي شاي مثلج بطيخ بدون سكر | 330 مل | 8 | نعم | [رابط الصورة](https://cdn.salla.sa/wWZjln/2d4f8019-0321-42b7-91ed-f941edb94784-666x1000-txZtbkTq1sDgX1HxOiAuoLFOopux4HFoRtQAfxzA.webp) |
+| 71 | `x6251932003919` | `6251932003919` | تي تي شاي مثلج رمان | 330 مل | 8 | لا | [رابط الصورة](https://app-api.storeseco.com/storage/products/6251932003919.webp) |
+| 72 | `x6271002107811` | `6271002107811` | كددي قهوة موكا مثلجة مع الحليب و الشوكولاتة | 250 مل | 8 | نعم | [رابط الصورة](https://cdn.salla.sa/AzAbWD/dAITyDafPBTBFbDtYvSJzitNKVOkX7aCV7BmnCRm.jpg) |
+| 73 | `x6281020173026` | `6281020173026` | لونا آيس كوفي كراميل | 240 مل | 8 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/QLxBtRLu0RmX01n1Mgo2v65K7S7pb7PcgmJIsGGg.png) |
+| 74 | `x6281020173033` | `6281020173033` | لونا قهوة مثلجة كابتشينو | 240 مل | 8 | لا | [رابط الصورة](https://cdn.salla.sa/zvlWQP/c6a73901-9700-4fc4-908b-ae2f014ee7ff-1000x1000-QDCOEMJTxZHh9pA0MteAt0vtXwoKNTgc0Xia99w4.jpg) |
+| 75 | `x6287034680215` | `6287034680215` | الطعم الراقي قهوة مختصة باردة | 200 مل | 8 | لا | [رابط الصورة](https://cdn.salla.sa/BrBYGy/dcfd15a6-8f6d-4a49-8781-0f1897993d9d-1000x1000-5Dm5HT2xZZmJ5y4PTohjNsRKCBOSQjxrRFEA5GMp.jpg) |
+| 76 | `x8859577502644` | `8859577502644` | مشروب كميك كركم | 150 مل | 8 | لا | [رابط الصورة](https://cdn.salla.sa/BrBYGy/774c5eba-e089-4c04-9e47-e4c767c14484-996.18320610687x1000-qRb1tTkdW9XuSNZLc6xItJOzfTuuhRFvOz7CO4fZ.png) |
+| 77 | `x6281022174168` | `6281022174168` | دانكن قهوة بارد لاتية الأصلي | 180 جم | 7 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/c2690017-21d4-4391-b29f-3fe9fb77d75c-1000x1000-KTuW7F5598SvzpiECmCooHG3gEvshdeoyjpXMRDT.png) |
+| 78 | `x8991002133242` | `8991002133242` | جود داي كابتشينو بدون سكر | 25 جم | 7 | نعم | [رابط الصورة](https://www.dumyah.com/image/cache/data/2026/09/1790583553567526128-800x800.webp) |
+| 79 | `x22644002639` | `22644002639` | بن النجار أزرق وسام | 200 جم | 0 | لا | [رابط الصورة](https://res.cloudinary.com/family-food-centre/image/upload/w_3840,q_auto,f_auto/v1775311476/prod-ecom-v2/products/03050060/1775311475656.jpg) |
+| 80 | `x22644002646` | `22644002646` | بن النجار أخضر | 200 جم | 0 | لا | [رابط الصورة](https://res.cloudinary.com/family-food-centre/image/upload/w_3840,q_auto,f_auto/v1775311499/prod-ecom-v2/products/03050061/1775311498128.jpg) |
+| 81 | `x3033710039586` | `3033710039586` | نسكافيه جولد مستورد | 190 جم | 0 | لا | [رابط الصورة](https://blogsrl.it/36288-large_default/nescafe-coffee-gold-200gr.jpg) |
+| 82 | `x4006067060977` | `4006067060977` | دافيدوف قهوة إسبريسو | 100 جم | 0 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/695fa2b2af3bbd8cfbced7b8.png?width=1440&quality=75&webp=true) |
+| 83 | `x4006067084225` | `4006067084225` | دافيدوف قهوة ريتش | 100 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/nEGAVD/a16c3134-da3f-494e-b2c0-6a8600689046-1000x1000-wxU3IGqv4GSLxFVGaMkSJOT0EHz1kgavbSWKglB4.png) |
+| 84 | `x4006508200009` | `4006508200009` | ميلفتا فلاتر قهوة أورجينال مرشحات القهوة 1 × 2 × 40 | باكت | 0 | لا | [رابط الصورة](https://cdn.salla.sa/zvlWQP/e4983497-731e-451d-8281-aa79af5b0cf5-1000x1000-mhZbnhWNjyIVc59JvP9YLNQht3oLcIiwue2IFCq8.jpg) |
+| 85 | `x4046234972986` | `4046234972986` | دافيدوف قهوة كراميل | 90 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/e7a2365e-f472-4493-9c81-fca7f7360cdd-1000x1000-4Q27OhBzczhRHflmUprp2ufQy9GtMXivpiXlDevw.png) |
+| 86 | `x4061445366713` | `4061445366713` | دافيدوف قهوة أحمر برازيلي | 100 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/45dc40ea-562b-453f-9ad2-20bbc1d76d9c-750x1000-EYNugwtQyvbmnwliJvVRNqOOhov8NVjieRh00AMa.png) |
+| 87 | `x43000029244` | `43000029244` | ماكسويل قهوة فرنسية | 293 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/ArAEy/b31bb224-a9ab-489f-ab57-35c3ce8a44ed-1000x1000-CpurI9r2kspICi5APUeLoavKdhHSgt6WkaFbLLbt.jpg) |
+| 88 | `x43000094143` | `43000094143` | ماكسويل هاوس قهوة | 293 جم | 0 | لا | [رابط الصورة](https://files.grocerjy.com/files/333842372.jpg) |
+| 89 | `x43000094242` | `43000094242` | ماكسويل قهوة كولومبي | 281 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/0f8ea614-58a3-4761-a001-10fb10e3c338-1000x1000-lEOPrZXTLOMU3GE5V0tKPkaIvYOV1sbVLYzmYHth.jpg) |
+| 90 | `x4718000163057` | `4718000163057` | كاتموناقهوه مطحونة قوية | 100 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/wWPlEB/RAmCc2ZwkkeG1PJ7Ce5NgCQ0yGU6EIRcEaXLgQcp.jpg) |
+| 91 | `x4796027550524` | `4796027550524` | خدير شاي باكت | 100 كيس × 1.5 جم | 0 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/685d12dae85118e9e57efe12.png?width=1440&quality=75&webp=true) |
+| 92 | `x5352101000782` | `5352101000782` | فوستر كلاكس الموز الأصلي | 14 مل | 0 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/15a7012d-74ce-4c32-9b20-317f06d43cdd-500x500-llPuR2g64JKTGfbCGbGWqgXeP7wd2ManP5MEPiv4.jpg) |
+| 93 | `x5711953005275` | `5711953005275` | ستاربكس قهوة كراميل | 220 مل | 0 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68af2f02c97953c774624e67.png?width=1440&quality=75&webp=true) |
+| 94 | `x5711953126635` | `5711953126635` | ستاربكس قهوة دبل شوت معا الحليب | 17 مل | 0 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68af2ee4c97953c774623b6a.png?width=1440&quality=75&webp=true) |
+| 95 | `x6254000115026` | `6254000115026` | بن العميد قهوة غامق فاتح مع هيل | حبة | 0 | لا | [رابط الصورة](https://cdn.salla.sa/RPPBx/pxfnhZ6GKTghyYX9Tfi423FffEtoQ8YjR3PjLGbf.jpg) |
+| 96 | `x6254000115057` | `6254000115057` | قهوة تركية بدون هيل فاتح | 250 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/XelpYGF0CrogUCFy28kSQmtLKaQ7vPc65JbW27iB.jpg) |
+| 97 | `x6281013122086` | `6281013122086` | ربيع شاي كرك زنجبيل علبة شد 10 | 200 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/products/b79eDGMh7SJYZ1LsTfEK2abqOhEv847XyRIOIsuM.png) |
+| 98 | `x6281022174175` | `6281022174175` | دانكن قهوة بارد كراميل لاتية | 180 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/78f040c4-e4ef-403c-9b50-0f9bda04e994-1000x1000-UpcLWsgKdowLojaEGCoo05x3Nh9XA90fSzcUocgu.png) |
+| 99 | `x6281022174182` | `6281022174182` | دانكن قهوة بارد كابتشينو | 180 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/44eca916-3c33-4f47-87b8-e8e34edbe1ed-1000x1000-Mpnok5UrJdtQDfNNVG5R1P10JuaAnrrgFRBYU3Lt.png) |
+| 100 | `x6281025767350` | `6281025767350` | كوينز كاكاو مسحوق | 125 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/d43fa568-fd17-4274-8293-1b6c0dd1aafb-1000x1000-bNrodSXmTqKSIlUNoZ7Iqu3TThltG9xRF6A32ChL.png) |
+| 101 | `x6281025767367` | `6281025767367` | كوينز كاكاو مسحوق ناعم | 227 جم | 0 | لا | [رابط الصورة](https://homeutensils.com.sa/cdn/shop/files/19649195-6bae-4d50-a02e-bff8472ddfbe.jpg?v=1770372369&width=1000) |
+| 102 | `x6281060067996` | `6281060067996` | سيزر قوارير كركديه بدون سكر | 1 لتر | 0 | نعم | [رابط الصورة](https://cdn.salla.sa/wWZjln/0f23c87b-021b-487f-b89c-d8e28c4c4290-1000x1000-4OIdSiusavFAxKPZK2gi8f8kf3hQhO3Bx0k7t5lP.webp) |
+| 103 | `x6281063883999` | `6281063883999` | يانسون مطحون | 74 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/46e3cc09-4cae-4fd4-b0cd-f150ff3bbaab-666.46115906289x1000-VrxsmNbrQHgfiiktxbyem3tmjgVEl3iGk7qCC8rI.jpg) |
+| 104 | `x6281105791787` | `6281105791787` | باجة قهوة | حبة | 0 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68af3017c97953c77462fb94.png) |
+| 105 | `x6281105793859` | `6281105793859` | باجة قهوة تركية هيل | 200 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/e3ba1604-d2c9-416d-a650-0b06b5645d1f-1000x714.04399323181-HrN9sekhAuyk86cFuQpg7pemI8LQGOgPIgR6tJvl.png) |
+| 106 | `x6281105793972` | `6281105793972` | باجة قهوة تركية هيل | 400 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/dPNRyP/9CVT3dyMioGcErohB164DpkOH6wBo7rOeULLN8du.png) |
+| 107 | `x6281105796188` | `6281105796188` | باجة قهوة كلاسيك | 200 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/lvqEA/8a5ab8ad-1779-49d7-b58c-1f08a9e22bc0-1000x1000-xjbSZRBEHEElVvJEmlPhiMDqQL6HGRnHWboIQ9kT.jpg) |
+| 108 | `x6281105796249` | `6281105796249` | باجة قهوة سوداء معتدلة | 100 جم | 0 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68a19fad8450fd94ba024db0.png?width=1440&quality=75&webp=true) |
+| 109 | `x6281105796423` | `6281105796423` | باجة قهوة روبستا | 100 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/onBjjB/aIjiKXTaZqGkrTmN3UuRO9BJEYlIEhL9OGoELfKA.png) |
+| 110 | `x6281105796454` | `6281105796454` | باجة قهوة روبستا | 200 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/onBjjB/kdHJAQOOyRA6pf0n1ASL8A5Js0esn5vBRvbvFxi6.png) |
+| 111 | `x6281105796485` | `6281105796485` | باجة قهوة ذهبية أرابيكا | 100 جم | 0 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6735f74083ee53e51532916c.jpg?width=1440&quality=75&webp=true) |
+| 112 | `x6281106510783` | `6281106510783` | البستان قهوة تركية | 250 جم | 0 | لا | [رابط الصورة](https://alghoneim.com/Content/Images/20250719162151286_6281106510783.jpg) |
+| 113 | `x6281112002739` | `6281112002739` | شاي أخضر بالزنجبيل والنعناع | 60 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/RrKRy/fecce2bf-863f-4d46-a1be-658e16f100ff-1000x1000-tXEdveL1Xlkhsa0m5fRf4thkXSAXLSZZt6wBJKqF.jpg) |
+| 114 | `x6285046000663` | `6285046000663` | كاكاو بودرة غذائي صغير | 125 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/nEGAVD/421d3d1c-390b-4fab-9e89-43441899afb4-1000x1000-Ox1dI8zNCYNFWx8oAb9sXBuxxsdGPgLQVrD3qCOW.png) |
+| 115 | `x6287018581064` | `6287018581064` | باجة قهوة بدون سكر 2 × 1 13 جم | علبة | 0 | نعم | [رابط الصورة](https://cdn.salla.sa/jROPm/gsAszJLatJ6Rgxb7vg98VnT1Lqhc62ocGxRaC8vl.png) |
+| 116 | `x6294003580421` | `6294003580421` | نسكافيه أسود كيس سترونغ | 30 حبة | 0 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/690cb867bd0926dd48b794d3.png?width=1440&quality=75&webp=true) |
+| 117 | `x6294017120897` | `6294017120897` | نسكافيه كلاسيك 3 × 1 50 حبة | كيس | 0 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/242d7cc4-4f52-4790-8f8a-790879d47346-1000x711-ew8HfIkk9rgYt7aub3xhA469fdPlms3INffG0Kks.jpg) |
+| 118 | `x7613039490266` | `7613039490266` | نسكويك بودرة علب | 400 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/4VPFUwfgAsSawqRI91wjioWBUh0QO5nAxF2cmaGo.jpg) |
+| 119 | `x7613287959348` | `7613287959348` | نسكافيه جولد الترا رتش | 95 جم | 0 | لا | [رابط الصورة](https://appyshop.co.uk/product-images/lg/7613287959348.jpg) |
+| 120 | `x7891000361252` | `7891000361252` | نسكافيه كلاسيك صغير | 50 جم | 0 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6af452c81466d48fd0c8699e.png?width=1440&quality=75&webp=true) |
+| 121 | `x8445290000019` | `8445290000019` | نسكافيه جولد كولومبيا | 95 جم | 0 | لا | [رابط الصورة](https://www.premierexports.co.uk/api/product-image-simple/8445290000019.jpeg) |
+| 122 | `x8445291747166` | `8445291747166` | نسكافي كابتشينو 129.5 جم | علبة | 0 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/e66c801d-3553-48fe-8f1c-b9e113136b1e-1000x1000-TOg4nKrnUX7Otzo7ZTGfaSgqPgd3oPK8mndLIz9u.jpg) |
+| 123 | `x850067000822` | `850067000822` | مستر كوفي فلتر قهوة | 50 حبة | 0 | لا | [رابط الصورة](https://cdn.salla.sa/rAmw/hhYGxBUMYldstomhFWcpN1GqVvshjkElkOn6SYYJ.jpg) |
+| 124 | `x8690627000099` | `8690627000099` | محمد أفندي قهوة مع الركوة | 250 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/a55bf652-cb9e-4d01-8b02-59b2b73fcbf3-1000x1000-FTfm72D7bNkJp04qQaoFzGZbzM5jYvd107e7eQwL.png) |
+| 125 | `x8690632020440` | `8690632020440` | نسكويك كيس أصفر تركي | 450 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/lvqEA/1e629e44-3388-4dd2-afbe-1517d6565122-1000x1000-4WXESz1jv9sXpNGfVM8Wdy3NpTgNUFvwlSmoqx2F.jpg) |
+| 126 | `x8714599312940` | `8714599312940` | ماكسويل هاوس قهوة | 95 جم | 0 | لا | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/8/7/8714599312940_1.JPG) |
+| 127 | `x8850124080202` | `8850124080202` | كوفي ميت لايت | 450 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/68a9ca97-1cbf-4aad-b270-a8be16673fc5-749.86945169713x1000-g7WV6BrCeNH8zaWDn5VG4yHqD5kIPfDmtRvjq8yv.jpg) |
+| 128 | `x8850580200404` | `8850580200404` | كوبيكو كابتشينو | 15 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/zvXnEg/0e33dd95-d36e-48f5-9935-9a0d37b31259-687.23404255319x1000-diSir2ddcRudw7s7V2CcJjw2fc3FN8rnj4tYpCJG.jpg) |
+| 129 | `x8886001200272` | `8886001200272` | كوبيكو قهوة | 15 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/d261c3a7-03c6-42ab-8869-2b4db1919c49-667.05882352941x1000-OtJOv96HcGSiy7iOChNYcSeUsxCOi0nsLNcxI4Kq.jpg) |
+| 130 | `x8996001414033` | `8996001414033` | قهوة كابتشينو بدون سكر ايطالي | 12.5 جم | 0 | نعم | [رابط الصورة](https://cdn.salla.sa/GYNEpb/a20451bf-1674-4112-b096-3b1d7398c321-1000x1000-7BF98M79WGQ11UfacXCNQXvetsXNXZozugqKAr9u.png) |
+| 131 | `x9555021502619` | `9555021502619` | علي كافيه كلاسيك لايت | 20 جم | 0 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bdc2d5758be5c4854351.jpg?width=1440&quality=75&webp=true) |
+| 132 | `x9555021503159` | `9555021503159` | علي كافيه كلاسيك 3 × 1 | حبة | 0 | لا | [رابط الصورة](https://mudha.net/wp-content/uploads/2024/08/416hgLojFhL._AC_UF10001000_QL80_.jpg) |
+| 133 | `x9555021504590` | `9555021504590` | علي كافيه كراميل | حبة | 0 | لا | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/9/5/9555021504590_1.JPG) |
+| 134 | `x9555021513790` | `9555021513790` | علي كافيه كرك | 20 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/b6a7e839-fb98-4e09-a1df-fc282e4824c2-667.05882352941x1000-NU76eSA0gyHUYluHpK7UcuD62VrUjh4cZIp9uzCl.jpg) |
+| 135 | `x9555021515756` | `9555021515756` | علي كافيه فرنسي | 20 جم | 0 | لا | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/9/5/9555021515756_1.jpg) |
+| 136 | `x9555021519525` | `9555021519525` | علي كافيه 3 × 1 | 16.50 جم | 0 | لا | [رابط الصورة](https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/5eedff7f-a73c-4ade-bab4-11fff014b916.png) |
+| 137 | `x9556001004659` | `9556001004659` | بودره ميلو | 400 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/37299587-b1b6-413b-b33e-80c5559aca73-750x1000-iLbgm3CbNWQqpdaOXWYn8cy7dAc1DTScKRMeswaD.png) |
+
+---
+
+## 11) ملاحظات تدقيق بيانات ومنتجات استُبعدت حفاظاً على الدقة
 
 ### أ) قسم الألبان والبيض (`dairy`)
 
@@ -1951,3 +2098,21 @@
   - `x8000500273883` (كندر كاردس مسجّل 128 جم بسعر 27 ر.س بينما الباركود للعبوة العائلية 10 قطع 256 جم).
   - `x5000159559409` (تويكس كيس 162 جم مقابل العبوة الحالية 150 جم) و`x6221134013870` (جالكسي كراميل 162 جم مقابل العبوة الحالية 117 جم).
 - **أصناف بدون باركود أو باركود داخلي/قصير وحلويات أطفال صينية/محلية غير مفهرسة إلكترونياً (`69*` و`001-0032` و`20`/`21`/`33622`/`4777` وغيرها):** لم تُضف لها صور التزاماً بمعيار المطابقة الصارمة بالباركود.
+
+### ح) قسم الشاي والقهوة (`tea`)
+
+- **أدوات وأكواب غير غذائية مصنّفة خطأً في الشاي والقهوة (استُبعدت ويُنصح بنقلها إلى `misc` أو `clean`):**
+  - `x6954365319731` (ثلاجة شاي 1973 → `misc`)، `x333011` (ثلاجة قهوة + شاي → `misc`)، و`x6287009241670` (أكواب كابتشينو SM 12 أونص → `clean`/`misc`).
+- **منتجات مطبخ وعصائر وحلويات وإفطار مصنّفة داخل `tea` (أُدرجت صورها الحقيقية بالباركود مع التوصية بنقل تصنيفها):**
+  - `x5352101000782` (فوستر كلاركس خلاصة الموز 14 مل → `pantry`)، `x6281063883999` (فرشلي يانسون مطحون 57 جم — مسجّل 74 جم → `pantry`)، `x6281060067996` (سيزر نكتار فواكه مشكلة كركديه 1 لتر → `juice`)، `x8690632020440` (مسجّل «نسكويك كيس أصفر تركي 450 جم» بينما الباركود هو **نسكويك كورن فليكس كرات شوكولاتة 450 جم** → `grains`)، و`x8850580200404` / `x8886001200272` (حلوى قهوة/كابتشينو كوبيكو 15–17.5 جم بسعر 0.75 ر.س → `sweets`).
+- **تعارضات أسماء أو نكهات أو أوزان مقابل الباركود الفعلي (أُدرجت صورها حسب الباركود المطابق):**
+  - `x4046234972986`: مسجّل «دافيدوف قهوة كراميل 90 جم» بينما الباركود هو **دافيدوف كريما إنتنس 90 جم**.
+  - `x5711953041020`: مسجّل «قهوة قليلة الدسم ستاريكس 250 مل» بينما الباركود هو **ستاربكس فرابتشينو كراميل 250 مل**.
+  - `x5711953126635`: مسجّل «ستاربكس قهوة دبل شوت معا الحليب 17 مل» بينما الباركود هو **ستاربكس تربل شوت إسبريسو 300 مل**.
+  - `x4791002039469`: مسجّل «الوزة شاي أكياس» بينما الباركود هو **شاي الوزة أسود خشن فرط 500 جم**.
+  - `x6281112002739`: مسجّل «شاي أخضر بالزنجبيل والنعناع» بينما الباركود هو **وادي النحل مشروب الزنجبيل بالنعناع 30 كيس**.
+  - `x8445291747166`: مسجّل «نسكافي كابتشينو 129.5 جم» بينما الباركود هو **نسكافيه فانيلا لاتيه 7×18.5 جم (129.5 جم)**.
+  - `x5063305006981`: مسجّل «ليبتون شاي 400 جم» بسعر 16 ر.س بينما الباركود في المتاجر للعبوة التوفيرية **2×400 جم**.
+  - `x6285872000035`: مسجّل `250 جم` بسعر 20 ر.س بينما الباركود هو **شاي كرك الأصول 400 جم**؛ و`x9555021502619` مسجّل `20 جم` بينما الباركود هو **علي كافيه كلاسيك 2 في 1 بدون سكر 12 جم**.
+  - `x4718000163057`: مسجّل بوحدة `100 جم` بسعر 4 ر.س بينما الباركود للظرف المفرد **10 جم**؛ `x8991002133242` مسجّل `25 جم` بينما الباركود للظرف **13 جم**؛ و`x6254000115026` مسجّل «غامق فاتح مع هيل» والباركود لـ **فاتح مع هيل**.
+- **أصناف بدون باركود أو باركودات داخلية أو محلية غير مفهرسة إلكترونياً (`xndcaf50fb94`، `xn68085515f9`، `x10100040`، `x2222220063162/179/186`، وأظرف قهوة «برديت» و«همس النجاح»):** لم تُضف لها صور التزاماً بمعيار المطابقة الصارمة بالباركود.
