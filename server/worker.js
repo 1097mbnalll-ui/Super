@@ -3414,6 +3414,10 @@ async function logSave(env, who, oldD, newD, stockSet, oldStock, costSet, body) 
       if (Number(o.old || 0) !== Number(p.old || 0)) st.push(logStmt(env, who, "sale", p.id, { name: p.name, from: Number(o.old || 0), to: Number(p.old || 0) }));
       if (!!o.stock !== !!p.stock) st.push(logStmt(env, who, p.stock ? "avail_on" : "avail_off", p.id, { name: p.name }));
     }
+    // نقل بين الأقسام: سطر واحد لكل قسم (مو سطر لكل منتج)
+    const mv = {}, cn = {}; for (const c of newD.cats || []) cn[c.id] = c.name;
+    for (const p of newD.products) { const o = byOld[p.id]; if (o && o.cat !== p.cat) (mv[p.cat] = mv[p.cat] || []).push(p.name); }
+    for (const [c, L] of Object.entries(mv)) keep.push(logStmt(env, who, "prod_move", c, { n: L.length, to: cn[c] || c, name: L.slice(0, 3).join("، ") }));
     for (const id of Object.keys(byOld)) if (!byNew[id]) st.push(logStmt(env, who, "prod_del", id, { name: byOld[id].name }));
     const os = oldD.store || {}, ns = newD.store || {};
     if (!!os.closed !== !!ns.closed) keep.push(logStmt(env, who, ns.closed ? "store_close" : "store_open", "", {}));

@@ -125,7 +125,7 @@
       as.tries = 0; var tell = asTell(P, base, stock, was, costs, wasC); asApply(base, P); as.bRef = null; var nd = asApply(D, P); applyData(nd);
       if (j.version) adminCatalogVersion = j.version; if (j.stock) { STK = j.stock; LIVE = j.stock; }
       Object.keys(stock).forEach(function(k){ if (stockEdit[k] === stock[k]) delete stockEdit[k]; }); Object.keys(costs).forEach(function(k){ if (costs[k] == null) delete COST[k]; else COST[k] = costs[k]; if (costEdit[k] === costs[k]) delete costEdit[k]; });
-      as.undo = as.back ? null : { p: inv, stock: was, costs: wasC }; var back = as.back; as.back = false; as.big = big;
+      as.undo = as.back ? null : { p: inv, stock: was, costs: wasC }; var back = as.back; as.back = false; as.big = big || /^نُقل /.test(tell);
       var left = asDiff(), more = left.n || Object.keys(stockEdit).length || Object.keys(costEdit).length;
       if (!more && !left.wait.length) asClean();
       if (as.re && !more) { as.re = false; if (mode === "admin") asAgain(); }
@@ -138,10 +138,10 @@
   // سعر نط كثير (صفر زايد مثلاً): ننبهه مع «تراجع»
   function asBig(P, base){ var c = P.products && P.products.set, r = ""; if (!c) return ""; base.products.forEach(function(b){ var n = c[b.id] && c[b.id].set.price; if (!r && n > 0 && b.price > 0 && (n >= b.price * 3 || n <= b.price / 3)) r = "تنبيه: سعر «" + b.name + "» أصبح " + mny(n) + " بدلًا من " + mny(b.price); }); return r; }
   // وش تغيّر: «كان كذا وصار كذا» بعد كل حفظ، وعلامة على المنتج نفسه لين تنقفل الإدارة (المالك ٣٠ ديسمبر ٢٠٢٦)
-  var AS_F = { price: "السعر", old: "السعر قبل الخصم", name: "الاسم", unit: "الوحدة", cat: "القسم", bc: "الباركود", max: "الحد الأقصى لكل طلب", loc: "موقعه", badge: "الشارة", qty: "المخزون", cost: "سعر الشراء" },
+  var AS_F = { price: "السعر", old: "السعر قبل الخصم", name: "الاسم", unit: "الوحدة", cat: "القسم", sub: "القسم الفرعي", bc: "الباركود", max: "الحد الأقصى لكل طلب", loc: "موقعه", badge: "الشارة", qty: "المخزون", cost: "سعر الشراء" },
     AS_S = { fee: "رسوم التوصيل", freeOver: "التوصيل المجاني فوق", minOrder: "الحد الأدنى للطلب", maxKm: "أقصى مسافة", name: "اسم المتجر", phone: "الجوال", wa: "واتساب", openAt: "وقت الفتح", closeAt: "وقت الإغلاق", hours: "ساعات العمل", eta: "مدة التوصيل" };
   as.first = {};
-  function asVal(f, v){ if (v == null || v === "") return "فارغ"; if (f === "cat") { var c = (draft.cats || []).filter(function(x){ return x.id === v; })[0]; return "«" + (c ? c.name : v) + "»"; } if (typeof v === "number") return f === "qty" ? num(v) : mny(v); v = String(v); return "«" + (v.length > 40 ? v.slice(0, 40) + "…" : v) + "»"; }
+  function asVal(f, v){ if (v == null || v === "") return "فارغ"; if (f === "sub") { var sn = ""; (draft.cats || []).forEach(function(x){ (x.subs || []).forEach(function(y){ if (!sn && y.id === v) sn = y.name; }); }); return "«" + (sn || v) + "»"; } if (f === "cat") { var c = (draft.cats || []).filter(function(x){ return x.id === v; })[0]; return "«" + (c ? c.name : v) + "»"; } if (typeof v === "number") return f === "qty" ? num(v) : mny(v); v = String(v); return "«" + (v.length > 40 ? v.slice(0, 40) + "…" : v) + "»"; }
   function asLine(f, a, b){ return f === "stock" ? (b ? "أصبح متوفرًا" : "أصبح غير متوفر") : f === "img" ? "تغيّرت الصورة" : f === "packs" ? "تغيّرت خيارات البيع" : !AS_F[f] ? "تعدّلت بياناته" : f === "old" && b == null ? "أُزيل الخصم (كان " + mny(a) + ")" : AS_F[f] + " كان " + asVal(f, a) + " وأصبح " + asVal(f, b); }
   function asTell(P, base, stock, wasQ, costs, wasC){
     var by = {}, L = [], c = P.products || {}, put = function(id, f, a, b){ (by[id] = by[id] || []).push([f, a, b]); }, nm = {};
@@ -155,6 +155,7 @@
     (c.del || []).forEach(function(id){ var p = base.products.filter(function(x){ return x.id === id; })[0]; L.push("حُذف «" + (p ? p.name : id) + "»"); });
     var s = P.store && P.store.set || {}, sd = P.store && P.store.del || [], b = base.store; if ("closed" in s || sd.indexOf("closed") > -1) L.push(s.closed ? "أُوقف استقبال الطلبات الجديدة" : "استُؤنف استقبال الطلبات");
     Object.keys(AS_S).forEach(function(k){ if (asOwn(s, k) || sd.indexOf(k) > -1) L.push(AS_S[k] + " كان " + asVal(k, b[k]) + " وأصبح " + asVal(k, s[k])); });
+    var mk = Object.keys(by), mc = {}, nt = sel.note || ""; sel.note = ""; if (mk.length > 1 && L.length === mk.length && mk.every(function(id){ return by[id].every(function(x){ if (x[0] === "cat") mc[x[2]] = 1; return x[0] === "cat" || x[0] === "sub"; }); })) { var kc = Object.keys(mc); return "نُقل " + prodsN(mk.length) + (kc.length === 1 ? " إلى «" + catName(kc[0]) + "»" : " بين الأقسام") + nt; }
     return !L.length ? "" : L.length === 1 ? L[0] : "حُفظت " + num(L.length) + " تعديلات. " + L[0]; }
   function asMarkHTML(id){ var F = as.first[id], T = F ? Object.keys(F).map(function(k){ return asLine(k, F[k][0], F[k][1]); }).filter(function(x, i, a){ return a.indexOf(x) === i; }) : []; return T.length ? '<p class="a2-chg">' + ic("check") + '<span>' + esc(T.join("، ")) + '</span></p>' : ""; }
   function asMark(id){ var r = document.querySelector('#aProds [data-row="' + id + '"]'); if (!r) return; var o = r.querySelector(".a2-chg"); if (o) o.remove(); var h = asMarkHTML(id); if (!h) return; var hd = r.querySelector(".a2-fullhead"); if (hd) hd.insertAdjacentHTML("afterend", h); else r.insertAdjacentHTML("beforeend", h); }
@@ -192,7 +193,7 @@
       '<section class="adm-panel" data-panel="members" id="aMembers"></section>' +
       '<section class="adm-panel" data-panel="sign" id="aSign"></section>' +
       '<section class="adm-panel" data-panel="bans" id="aBans"></section>' +
-      '<section class="adm-panel" data-panel="prods"><div class="card" id="aDrafts" hidden></div><div class="card" id="aImport"></div><div class="card" id="openItems" hidden></div><div class="card"><div class="adm-tools"><input class="search" id="aQ" type="search" placeholder="ابحث بالاسم أو الباركود…" aria-label="البحث في المنتجات"><select id="aCat" aria-label="تصفية القسم"></select><button class="btn btn-soft" type="button" id="offProds">🔥 منتجات العروض</button><button class="btn btn-brand" type="button" id="addProd">+ منتج جديد</button></div>' +
+      '<section class="adm-panel" data-panel="prods"><div class="card" id="aDrafts" hidden></div><div class="card" id="aImport"></div><div class="card" id="openItems" hidden></div><div class="card"><div class="adm-tools"><input class="search" id="aQ" type="search" placeholder="ابحث بالاسم أو الباركود…" aria-label="البحث في المنتجات"><select id="aCat" aria-label="تصفية القسم"></select><button class="btn btn-soft" type="button" id="offProds">🔥 منتجات العروض</button><button class="btn btn-soft" type="button" data-selmode aria-pressed="false">نقل بين الأقسام</button><button class="btn btn-brand" type="button" id="addProd">+ منتج جديد</button></div><div id="aSubs" class="a2-subs" hidden></div>' +
         '<p class="hint">حقل «قبل الخصم» اختياري: إذا أدخلت قيمة أكبر من السعر، يظهر المنتج في العروض مع نسبة الخصم. اضغط على الصورة لتغييرها أو رفع صورة من جهازك. وتُرتِّب الأسهم المنتج داخل قسمه.</p></div><div class="alist prods" id="aProds"></div></section>' +
       '<section class="adm-panel" data-panel="cats"><div class="card"><div class="sec-head" style="margin:0"><h2>الأقسام</h2><button class="btn btn-brand" type="button" id="addCat">+ قسم جديد</button></div><p class="hint">تُرتِّب الأسهم الأقسام في المتجر كاملًا: الدوائر، والشبكة، وصفحة الأقسام.</p><div class="alist" id="aCats"></div></div></section>' +
       '<section class="adm-panel" data-panel="offers"><div class="card" id="aOffProds"></div><div class="card" id="aPromos"></div></section>' +
@@ -279,7 +280,7 @@
       var first = document.querySelector("#aProds input"); if (first) { first.focus(); first.select(); }
     });
     $("aQ").addEventListener("input", function(){ aFilter.q = this.value.trim(); aFilter.show = 0; renderAProds(); });
-    $("aCat").addEventListener("change", function(){ aFilter.cat = this.value; aFilter.show = 0; renderAProds(); });
+    $("aCat").addEventListener("change", function(){ aFilter.cat = this.value; aFilter.sub = ""; aFilter.show = 0; renderAProds(); });
     $("offProds").addEventListener("click", function(){ aFilter.cat = aFilter.cat === "__offers" ? "all" : "__offers"; aFilter.q = ""; $("aQ").value = ""; aFilter.show = 0; renderAFilter(); renderAProds(); });
     renderImport();
     $("pickClose").addEventListener("click", function(){ $("pickSheet").hidden = true; });
@@ -488,7 +489,7 @@
       return '<button type="button" class="lowrow" data-gostock="' + p.id + '">' + imgTag(p.img, "") + '<span>' + esc(p.name) + '</span><em class="' + (q ? 'low' : 'zero') + '">' + (q ? 'متبقٍّ ' + q : 'نفد') + '</em></button>'; }).join("") + '</div>';
   }
   function field(id, label, val, type){ return '<label for="' + id + '">' + label + '<input id="' + id + '" type="' + (type || "text") + '" value="' + esc(val) + '"' + (type === "number" ? ' min="0" step="0.5" inputmode="decimal"' : '') + '></label>'; }
-  function catOptions(sel){ return draft.cats.map(function(c){ return '<option value="' + c.id + '"' + (c.id === sel ? ' selected' : '') + '>' + esc(c.name) + '</option>'; }).join(""); }
+  function catOptions(sel, mv){ return draft.cats.filter(function(c){ return !mv || c.id === sel || mvOk(c.id); }).map(function(c){ return '<option value="' + c.id + '"' + (c.id === sel ? ' selected' : '') + '>' + esc(c.name) + '</option>'; }).join(""); }
   // مكان خاص لمنتجات العروض (طلب المالك ١٤ نوفمبر ٢٠٢٦): فلتر «العروض» فوق الأقسام، بأنواعها
   function offKind(p){
     if (p.old && Number(p.old) > Number(p.price)) return "sale";
@@ -544,12 +545,17 @@
     }
     if (moved) { markDirty(); var el = document.querySelector('[data-mv="' + t.dataset.mv + '"]'); if (el) el.focus(); }
   });
+  var catOpen = {};
+  document.addEventListener("toggle", function(e){ var d = e.target; if (d && d.dataset && d.dataset.catd) catOpen[d.dataset.catd] = d.open; }, true);
   function renderACats(){
     $("aCats").innerHTML = draft.cats.map(function(c){
       var n = draft.products.filter(function(p){ return p.cat === c.id; }).length;
-      return '<div class="catrow"><button class="imgbtn" type="button" data-pick="cat:' + c.id + '" aria-label="صورة القسم">' + imgTag(c.img, "") + '</button>' +
-        '<div class="cat-names"><label>اسم القسم (' + num(n) + ' منتج)<input data-cat-name="' + c.id + '" value="' + esc(c.name) + '"></label><label>بالإنجليزية<input data-cat-name-en="' + c.id + '" value="' + esc(c.name_en || "") + '" dir="ltr"></label><label>موقعه في المتجر<input data-cat-loc="' + c.id + '" value="' + esc(c.loc || "") + '" placeholder="مثال: المخبز · بجانب الصندوق"></label>' + (c.id === "print" ? '' : '<label class="chk"><input type="checkbox" data-cat-soon="' + c.id + '"' + (c.soon ? ' checked' : '') + '> «قريبًا» (يظهر للزبون «ستتم إضافته قريبًا» حتى تُضاف المنتجات)</label>') + '</div>' +
-        mvBtns('cat', c.id) + '<button class="del" type="button" data-del-cat="' + c.id + '"' + (n ? ' disabled title="انقل منتجاته أو احذفها أولًا"' : '') + '>حذف</button></div>';
+      var ok = mvOk(c.id), sn = catSubs(c.id).length;
+      return '<div class="catrow a2-cat"><button class="imgbtn" type="button" data-pick="cat:' + c.id + '" aria-label="صورة القسم">' + imgTag(c.img, "") + '</button>' +
+        '<div class="a2-ct"><b>' + esc(c.name) + '</b><small>' + (c.id === "cartons" ? 'يظهر فيه كل منتج له خيار كرتون' : prodsN(n)) + (sn ? ' · ' + (sn === 2 ? 'قسمان فرعيان' : num(sn) + ' أقسام فرعية') : '') + (c.soon ? ' · قريبًا' : '') + '</small></div>' + mvBtns('cat', c.id) +
+        (ok ? '<div class="cat-go"><button type="button" class="btn btn-soft sm" data-catopen="' + c.id + '"' + (n ? '' : ' disabled') + '>عرض المنتجات</button><button type="button" class="btn btn-soft sm" data-catadd="' + c.id + '">إضافة منتجات</button></div>' : '') +
+        '<details class="a2-cd" data-catd="' + c.id + '"' + (catOpen[c.id] ? ' open' : '') + '><summary>تعديل القسم</summary><label>اسم القسم<input data-cat-name="' + c.id + '" value="' + esc(c.name) + '"></label><label>بالإنجليزية<input data-cat-name-en="' + c.id + '" value="' + esc(c.name_en || "") + '" dir="ltr"></label><label>موقعه في المتجر<input data-cat-loc="' + c.id + '" value="' + esc(c.loc || "") + '" placeholder="مثال: المخبز · بجانب الصندوق"></label>' + (c.id === "print" ? '' : '<label class="chk"><input type="checkbox" data-cat-soon="' + c.id + '"' + (c.soon ? ' checked' : '') + '> «قريبًا» (يظهر للزبون «ستتم إضافته قريبًا» حتى تُضاف المنتجات)</label>') +
+        (n ? '<p class="hint">لحذف القسم، انقل منتجاته إلى قسم آخر أولًا.</p>' : '<button class="del" type="button" data-del-cat="' + c.id + '">حذف القسم</button>') + '</details></div>';
     }).join("");
   }
   var zoneEd = null;
@@ -743,11 +749,97 @@
     var id = t.dataset.a2open || null; aFilter.open = id; renderAProds();
     var r = id && document.querySelector('#aProds [data-row="' + id + '"]'); if (r) r.scrollIntoView({ block: "start", behavior: "smooth" });
   });
+  /* ---------- نقل المنتجات بين الأقسام (المالك ٣٠ ديسمبر ٢٠٢٦: «تغير عدد من المنتجات على الأقسام وجعلها أكثر سلاسة») ----------
+     تحديد عدة منتجات (يبقى مع تغيير البحث والقسم)، ثم «نقل إلى» ← القسم ← القسم الفرعي. ينحفظ فورًا بحفظة وحدة ومعه «تراجع». */
+  var sel = { on: false, ids: {}, to: "", only: false, last: "" }, aNorm = {};
+  function catSubs(id){ var c = draft.cats.filter(function(x){ return x.id === id; })[0]; return c && Array.isArray(c.subs) ? c.subs : []; }
+  function subOk(p){ return catSubs(p.cat).some(function(x){ return x.id === p.sub; }); }
+  function subName(cat, id){ var x = catSubs(cat).filter(function(y){ return y.id === id; })[0]; return x ? x.name : ""; }
+  function catName(id){ var c = draft.cats.filter(function(x){ return x.id === id; })[0]; return c ? c.name : ""; }
+  function prodsN(n, obj){ var r = n % 100; return n === 1 ? (obj ? "منتجًا واحدًا" : "منتج واحد") : n === 2 ? (obj ? "منتجين" : "منتجان") : num(n) + (r >= 3 && r <= 10 ? " منتجات" : r >= 11 ? " منتجًا" : " منتج"); }
+  function mvOk(id){ return id !== "print" && id !== "cartons"; }   // «الكراتين» يعبّي نفسه من خيارات البيع، و«الطباعة» حاسبة: منتج ينتقل لهم ما يطلع للزبون
+  function selIds(){ return Object.keys(sel.ids); }
+  function aText(p){ var k = p.name + " " + (p.bc || ""), c = aNorm[p.id]; if (!c || c[0] !== k) c = aNorm[p.id] = [k, normAr(k)]; return c[1]; }
+  function aList(noSub){
+    var words = normAr(aFilter.q).split(/\s+/).filter(Boolean), offF = OFF_F[aFilter.cat] ? aFilter.cat : "", ss = {}, sb = "";
+    if (!offF && aFilter.cat !== "all") { catSubs(aFilter.cat).forEach(function(x){ ss[x.id] = 1; }); if (Object.keys(ss).length && (aFilter.sub === "__none" || ss[aFilter.sub])) sb = aFilter.sub; }
+    return draft.products.filter(function(p){
+      if (sel.on && sel.only) return !!sel.ids[p.id];
+      if (sel.on && sel.to && p.cat === sel.to) return false;
+      if (offF) { var ok = offKind(p); if (!ok || (offF !== "__offers" && "__" + ok !== offF)) return false; } else if (aFilter.cat !== "all" && p.cat !== aFilter.cat) return false;
+      if (sb && !noSub && (sb === "__none" ? ss[p.sub] : p.sub !== sb)) return false;
+      if (!words.length) return true; var h = aText(p); return words.every(function(w){ return h.indexOf(w) > -1; }); });
+  }
+  function renderASubs(){
+    var box = $("aSubs"); if (!box) return; var L = OFF_F[aFilter.cat] || aFilter.cat === "all" || (sel.on && sel.only) ? [] : catSubs(aFilter.cat); box.hidden = !L.length; if (!L.length) { box.innerHTML = ""; return; }
+    var n = { "": 0, __none: 0 }, ok = {}; L.forEach(function(x){ ok[x.id] = 1; n[x.id] = 0; }); aList(true).forEach(function(p){ n[""]++; n[ok[p.sub] ? p.sub : "__none"]++; });
+    var cur = aFilter.sub === "__none" ? (n.__none ? "__none" : "") : ok[aFilter.sub] ? aFilter.sub : ""; if (cur !== (aFilter.sub || "")) aFilter.sub = cur;
+    var x0 = box.scrollLeft, chip = function(id, t){ return '<button type="button" data-asub="' + esc(id) + '" aria-pressed="' + (cur === id) + '">' + esc(t) + ' <small>' + num(n[id]) + '</small></button>'; };
+    box.innerHTML = chip("", "الكل") + L.map(function(x){ return chip(x.id, x.name); }).join("") + (n.__none ? chip("__none", "بدون قسم فرعي") : ""); box.scrollLeft = x0;
+  }
+  function selWhere(p){ var b = subName(p.cat, p.sub); return catName(p.cat) + (b ? " › " + b : ""); }
+  function renderSel(all, shown){
+    var on = all.length && all.every(function(p){ return sel.ids[p.id]; });
+    $("aProds").innerHTML = (sel.to ? '<p class="a2-selto">حدّد المنتجات التي تريد إضافتها إلى «<b>' + esc(catName(sel.to)) + '</b>»</p>' : '') +
+      (all.length && (sel.only || aFilter.cat !== "all" || aFilter.q.trim()) ? '<button type="button" class="a2-selall" data-selall aria-pressed="' + !!on + '"><i></i><span>' + (on ? 'إلغاء تحديد الكل' : 'تحديد الكل') + '</span><small>' + prodsN(all.length) + '</small></button>' : '') +
+      (all.length ? all.slice(0, shown).map(function(p){ return '<button type="button" class="a2-selrow" role="checkbox" data-selrow="' + esc(p.id) + '" aria-checked="' + !!sel.ids[p.id] + '"><i></i><span class="im">' + imgTag(p.img, "") + '</span><span class="tx"><b>' + esc(p.name) + '</b><small>' + (p.unit ? esc(p.unit) + ' · ' : '') + esc(selWhere(p)) + '</small></span></button>'; }).join("") : '<p class="empty">' + (sel.only ? 'لم تحدد أي منتج بعد.' : 'لا توجد منتجات مطابقة لهذا البحث.') + '</p>') +
+      (all.length > shown ? '<button type="button" class="btn btn-soft" id="aMore" style="justify-self:center">عرض ٤٠ منتجًا إضافيًا (المتبقي ' + num(all.length - shown) + ')</button>' : '');
+    var mb = $("aMore"); if (mb) mb.onclick = function(){ aFilter.show = shown + 40; renderAProds(); };
+  }
+  function selBar(){
+    var root = document.querySelector('[data-panel="prods"]'), bar = root && root.querySelector(".a2-selbar"), m = root && root.querySelector("[data-selmode]"); if (!root) return;
+    if (m) { m.setAttribute("aria-pressed", String(sel.on)); m.textContent = sel.on ? "إنهاء النقل" : "نقل بين الأقسام"; } root.classList.toggle("selecting", sel.on);
+    if (!sel.on) { if (bar) bar.remove(); return; }
+    if (!bar) { bar = document.createElement("div"); bar.className = "a2-selbar"; bar.innerHTML = '<button type="button" class="x" data-selexit aria-label="إنهاء التحديد">إنهاء</button><button type="button" class="n" data-selshow><b data-selcount>0</b> <span></span></button><button type="button" class="go" data-selmove></button>'; root.appendChild(bar); }
+    var n = selIds().length, go = bar.querySelector("[data-selmove]"), sh = bar.querySelector("[data-selshow]");
+    bar.querySelector("[data-selcount]").textContent = num(n); sh.querySelector("span").textContent = sel.only ? "رجوع للقائمة" : "محدد"; sh.disabled = !n && !sel.only; sh.setAttribute("aria-pressed", String(sel.only));
+    go.disabled = !n; go.textContent = sel.to ? "إضافة إلى «" + catName(sel.to) + "»" : "نقل إلى…";
+  }
+  function selTop(){ var b = $("aQ") && $("aQ").closest(".card"); if (b) window.scrollTo(0, Math.max(0, b.parentNode.getBoundingClientRect().top + window.scrollY - 70)); }
+  function selMode(on, to){ sel.on = on; sel.ids = {}; sel.only = false; sel.to = to || ""; aFilter.open = null; aFilter.show = 0; renderAProds(); }
+  function mvClose(){ var x = document.querySelector(".mvs"); if (x) x.remove(); }
+  function mvOpen(cat){
+    mvClose(); var ids = sel.ids, P = draft.products.filter(function(p){ return ids[p.id]; }); if (!P.length) return;
+    var L = cat ? catSubs(cat) : [], cnt = {}, w = document.createElement("div"); draft.products.forEach(function(p){ cnt[p.cat] = (cnt[p.cat] || 0) + 1; });
+    if (cat && !L.length) return selMove(cat, "");
+    var one = P.every(function(p){ return p.cat === P[0].cat; }) ? P[0].cat : "", C = draft.cats.filter(function(c){ return mvOk(c.id); });
+    if (sel.last) C = C.filter(function(c){ return c.id === sel.last; }).concat(C.filter(function(c){ return c.id !== sel.last; }));
+    w.className = "sheet mvs"; w.setAttribute("role", "dialog"); w.setAttribute("aria-modal", "true"); w.setAttribute("aria-label", "نقل المنتجات");
+    w.innerHTML = '<div class="mvs-in"><div class="mvs-h">' + (cat && !sel.to ? '<button type="button" class="mvs-b" data-mvback>رجوع</button>' : '') + '<div><b>نقل ' + prodsN(P.length, 1) + '</b><small>' + (cat ? 'اختر القسم الفرعي في «' + esc(catName(cat)) + '»' : 'اختر القسم الجديد') + '</small></div><button type="button" class="mvs-b" data-mvclose>إلغاء</button></div>' +
+      '<div class="mvs-th">' + P.slice(0, 7).map(function(p){ return imgTag(p.img, ""); }).join("") + (P.length > 7 ? '<em>+' + num(P.length - 7) + '</em>' : '') + '</div>' +
+      (cat ? '<div class="mvs-l">' + L.map(function(x){ return '<button type="button" data-mvsub="' + esc(x.id) + '" data-c="' + esc(cat) + '"><b>' + esc(x.name) + '</b></button>'; }).join("") + '</div>'
+        : '<div class="mvs-g">' + C.map(function(c){ return '<button type="button" data-mvcat="' + esc(c.id) + '">' + imgTag(c.img, "") + '<b>' + esc(c.name) + '</b><small>' + (one === c.id ? 'القسم الحالي' : c.id === sel.last ? 'آخر قسم نقلت إليه' : prodsN(cnt[c.id] || 0)) + '</small></button>'; }).join("") + '</div>') + '</div>';
+    document.querySelector(".adm").appendChild(w); var f = w.querySelector("[data-mvclose]"); if (f) f.focus();
+  }
+  function selMove(cat, sub){
+    var n = 0; draft.products.forEach(function(p){ if (!sel.ids[p.id] || (p.cat === cat && (p.sub || "") === (sub || ""))) return; p.cat = cat; if (sub) p.sub = sub; else delete p.sub; n++; });
+    var had = selIds().length - n; mvClose(); sel.ids = {}; sel.only = false; sel.last = cat; sel.note = n && had ? "، و" + (had === 1 ? "الباقي موجود" : num(had) + " موجودة") + " فيه من قبل" : "";
+    if (!n) { renderAProds(); asSay("ok", "المنتجات المحددة موجودة في هذا القسم من قبل."); return; }
+    markDirty(); renderAProds(); renderACats(); asFlush(true);
+  }
+  document.addEventListener("click", function(e){
+    if (mode !== "admin" || !draft || !e.target.closest) return; var t, q = function(s){ return (t = e.target.closest(s)); };
+    if (q("[data-selrow]")) { var id = t.dataset.selrow, on = !sel.ids[id]; if (on) sel.ids[id] = 1; else delete sel.ids[id]; t.setAttribute("aria-checked", String(on)); selBar();
+      var a = document.querySelector("[data-selall]"); if (a) { var all = aList().every(function(p){ return sel.ids[p.id]; }); a.setAttribute("aria-pressed", String(all)); a.querySelector("span").textContent = all ? "إلغاء تحديد الكل" : "تحديد الكل"; } return; }
+    if (q("[data-selall]")) { var L = aList(), full = L.every(function(p){ return sel.ids[p.id]; }); L.forEach(function(p){ if (full) delete sel.ids[p.id]; else sel.ids[p.id] = 1; }); renderAProds(); return; }
+    if (q("[data-selmode]")) { selMode(!sel.on); if (sel.on) selTop(); return; }
+    if (q("[data-selexit]")) return selMode(false);
+    if (q("[data-selshow]")) { sel.only = !sel.only; aFilter.show = 0; renderAProds(); return; }
+    if (q("[data-selmove]")) return mvOpen(sel.to);
+    if (q("[data-mvback]")) return mvOpen("");
+    if (q("[data-mvclose]") || e.target.classList.contains("mvs")) return mvClose();
+    if (q("[data-mvcat]")) return mvOpen(t.dataset.mvcat);
+    if (q("[data-mvsub]")) return selMove(t.dataset.c, t.dataset.mvsub);
+    if (q("[data-asub]")) { aFilter.sub = t.dataset.asub; aFilter.show = 0; renderAProds(); return; }
+    if (q("[data-catopen],[data-catadd]")) { var to = t.dataset.catadd || ""; aFilter.q = ""; $("aQ").value = ""; aFilter.sub = ""; aFilter.cat = to ? "all" : t.dataset.catopen; showTab("prods"); renderAFilter(); selMode(!!to, to); selTop(); if (to) $("aQ").focus({ preventScroll: true }); }
+  });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape") mvClose(); });
+  function subField(p){ var L = catSubs(p.cat); return L.length ? '<label class="wide">القسم الفرعي<select data-f="sub">' + (subOk(p) ? '' : '<option value="" selected>اختر القسم الفرعي</option>') + L.map(function(x){ return '<option value="' + esc(x.id) + '"' + (x.id === p.sub ? ' selected' : '') + '>' + esc(x.name) + '</option>'; }).join("") + '</select></label>' : ''; }
   function renderAProds(){
     try { renderDrafts(); } catch(e){}
-    var words = normAr(aFilter.q).split(/\s+/).filter(Boolean), shown = aFilter.show || 40;
-    var offF = OFF_F[aFilter.cat] ? aFilter.cat : "";
-    var all = draft.products.filter(function(p){ if (offF) { var ok = offKind(p); if (!ok || (offF !== "__offers" && "__" + ok !== offF)) return false; } else if (aFilter.cat !== "all" && p.cat !== aFilter.cat) return false; if (!words.length) return true; var h = normAr(p.name + " " + (p.bc || "")); return words.every(function(w){ return h.indexOf(w) > -1; }); });
+    var shown = aFilter.show || 40, offF = OFF_F[aFilter.cat] ? aFilter.cat : "", all = aList();
+    renderASubs(); selBar();
+    if (sel.on) { renderSel(all, shown); return; }
     var list = all.slice(0, shown);
     var offHint = offF ? '<p class="hint" style="background:#FFF4EA;border-radius:12px;padding:10px 12px">🔥 <b>' + num(all.length) + ' منتج عليه عرض</b>. الخصم: غيّر «السعر» و«قبل الخصم» (امسح «قبل الخصم» لإزالة العرض). وعروض الكمية من «خيارات بيع إضافية»، وعروض «اختر من أي نوع» من تبويب العروض.</p>' : '';
     $("aProds").innerHTML = offHint + (all.length > 40 ? '<p class="hint">' + num(all.length) + ' منتج' + (all.length > shown ? '، معروض أولًا ' + num(shown) + '. استخدم البحث أو القسم للوصول إلى المنتج بسرعة.' : '') + '</p>' : '') + (list.length ? list.map(function(p){
@@ -762,7 +854,7 @@
         '<label>الباركود <small>(لأمين الصندوق، امسحه هنا)</small><input data-f="bc" value="' + esc(p.bc || "") + '" dir="ltr" inputmode="numeric" autocomplete="off" placeholder="اختياري"></label>' +
         '<label>السعر<input data-f="price" type="number" min="0" step="0.25" inputmode="decimal" value="' + esc(p.price) + '"></label>' +
         '<label>قبل الخصم<input data-f="old" type="number" min="0" step="0.25" inputmode="decimal" value="' + esc(p.old || "") + '" placeholder="—"></label>' +
-        '<label class="wide">القسم<select data-f="cat">' + catOptions(p.cat) + '</select></label>' +
+        '<label class="wide">القسم<select data-f="cat">' + catOptions(p.cat, 1) + '</select></label><span class="wide" data-subwrap style="display:contents">' + subField(p) + '</span>' +
         '<label>الكمية في المخزون<input data-f="qty" type="number" min="0" step="1" inputmode="numeric" value="' + (qtyOf(p.id) == null ? '' : qtyOf(p.id)) + '" placeholder="' + (STK_OK ? 'بدون عدّ' : 'يتطلب قاعدة بيانات الطلبات') + '"' + (STK_OK ? '' : ' disabled') + (qtyOf(p.id) != null && qtyOf(p.id) <= (draft.store.lowAt == null ? 3 : draft.store.lowAt) ? ' class="lowq"' : '') + '></label>' +
         '<label>سعر الشراء' + marginTag(p) + '<input data-f="cost" type="number" min="0" step="0.05" inputmode="decimal" value="' + (costOf(p.id) == null ? '' : costOf(p.id)) + '" placeholder="' + (STK_OK ? 'سري، لا يراه الزبون' : 'يتطلب قاعدة بيانات الطلبات') + '"' + (STK_OK ? '' : ' disabled') + '></label>' +
         '<label class="wide">موقعه في المتجر <small>(يظهر للمندوب)</small><input data-f="loc" value="' + esc(p.loc || "") + '" placeholder="' + esc((catOf(p.cat) || {}).loc || "مثال: ثلاجة الألبان · الممر ٢ · الرف الثالث") + '"></label>' +
@@ -950,12 +1042,14 @@
       row.querySelector("[data-upack]").hidden = !packs; row.querySelector("[data-uother]").hidden = kind !== "other";
       if (kind !== "other") { p.unit = unitText(kind, packs ? n : 0); row.querySelector('[data-f="unit"]').value = p.unit; }
     }
+    else if (f === "cat") { if (p.cat === t.value) return; p.cat = t.value; delete p.sub; var sw = row.querySelector("[data-subwrap]"); if (sw) sw.innerHTML = subField(p); }
+    else if (f === "sub") { if (t.value) p.sub = t.value; else delete p.sub; }
     else p[f] = t.value;
     markDirty();
     if (f === "cat") renderACats();
   }
   document.addEventListener("input", onAdminInput);
-  document.addEventListener("change", function(e){ if (e.target.dataset && (e.target.dataset.f === "cat" || e.target.dataset.f === "stock" || e.target.dataset.f === "wt" || e.target.dataset.f === "ukind")) onAdminInput(e); });
+  document.addEventListener("change", function(e){ if (e.target.dataset && (e.target.dataset.f === "cat" || e.target.dataset.f === "sub" || e.target.dataset.f === "stock" || e.target.dataset.f === "wt" || e.target.dataset.f === "ukind")) onAdminInput(e); });
   document.addEventListener("click", function(e){
     if (mode !== "admin" || !draft) return;
     var t;
@@ -2254,6 +2348,7 @@
     sale: function(i){ return i.to ? 'وضع خصمًا على <b>' + esc(i.name) + '</b> (قبل الخصم ' + num(i.to) + ')' : 'أزال الخصم عن <b>' + esc(i.name) + '</b>'; },
     avail_on: function(i){ return 'أعاد <b>' + esc(i.name) + '</b> متوفرًا'; }, avail_off: function(i){ return 'جعل <b>' + esc(i.name) + '</b> غير متوفر'; },
     prod_add: function(i){ return 'أضاف منتجًا <b>' + esc(i.name) + '</b> بـ ' + num(i.price) + ' ر.س'; }, prod_del: function(i){ return 'حذف منتجًا <b>' + esc(i.name) + '</b>'; },
+    prod_move: function(i){ return 'نقل <b>' + (i.n > 1 ? prodsN(Number(i.n), 1) : esc(i.name || "")) + '</b> إلى «' + esc(i.to || "") + '»' + (i.n > 1 && i.name ? ' <small>(' + esc(i.name) + (i.n > 3 ? '…' : '') + ')</small>' : ''); },
     bulk_import: function(i){ return 'استيراد أصناف من ملف: أُضيف <b>' + num(i.added || 0) + '</b> منتج، وتغيّر سعر ' + num(i.prices || 0) + '، ومخزون ' + num(i.stock || 0) + '، وتكلفة ' + num(i.costs || 0) + (i.removed ? '، وحُذف ' + num(i.removed) : ''); },
     stock: function(i){ return 'عدّل مخزون <b>' + esc(i.name) + '</b> من ' + (i.from == null ? 'بدون عدّ' : num(i.from)) + ' إلى ' + (i.to == null ? 'بدون عدّ' : num(i.to)); },
     cost: function(i){ return 'عدّل سعر الشراء لـ <b>' + esc(i.name) + '</b>'; },
@@ -2985,6 +3080,16 @@
     ".adm2 .a2-sw input:checked+span{background:var(--a2-brand)}.adm2 .a2-sw input:checked+span::after{inset-inline-start:21px}.adm2 .a2-sw input:focus-visible+span{outline:3px solid var(--a2-hot);outline-offset:2px}",
     ".adm2 .a2-edit{min-height:38px;border-radius:10px;border:1px solid var(--a2-line);background:var(--a2-bg);font:inherit;font-weight:700;font-size:13px;padding:0 12px;cursor:pointer;color:var(--a2-ink)}",
     ".adm2 .a2-mini>*{min-width:0}.adm2 .a2-mini input{min-width:0}.adm2 .a2-mini{box-sizing:border-box;max-width:100%}",
+    ".adm2 .a2-subs{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}.adm2 .a2-subs[hidden]{display:none}.adm2 .a2-subs button{flex:none;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--a2-line);background:#fff;color:var(--a2-ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer}.adm2 .a2-subs button[aria-pressed=true]{background:var(--a2-ink);color:#fff;border-color:var(--a2-ink)}.adm2 .a2-subs small{opacity:.65;font-weight:500}",
+    ".adm2 .a2-selrow,.adm2 .a2-selall{display:grid;grid-template-columns:26px 52px minmax(0,1fr);align-items:center;gap:12px;width:100%;box-sizing:border-box;text-align:start;font:inherit;color:var(--a2-ink);background:#fff;border:1px solid var(--a2-line);border-radius:14px;padding:8px 12px;min-height:68px;cursor:pointer;touch-action:manipulation}.adm2 .a2-selall{grid-template-columns:26px minmax(0,1fr) auto;min-height:48px;font-weight:700}.adm2 .a2-selall small{color:var(--a2-muted);font-weight:500}",
+    ".adm2 .a2-selrow i,.adm2 .a2-selall i{width:24px;height:24px;border-radius:50%;border:2px solid #B8C1C8;box-sizing:border-box;background:#fff}.adm2 .a2-selrow[aria-checked=true] i,.adm2 .a2-selall[aria-pressed=true] i{border-color:#0E9F7B;background:#0E9F7B url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 10.5l3.4 3.4L15 7'/%3E%3C/svg%3E\") center/16px no-repeat}.adm2 .a2-selrow[aria-checked=true]{border-color:#0E9F7B;background:#F0FAF6}",
+    ".adm2 .a2-selrow .im{width:52px;height:52px;border-radius:10px;overflow:hidden;border:1px solid var(--a2-line);background:#fff}.adm2 .a2-selrow .im img{width:100%;height:100%;object-fit:contain}.adm2 .a2-selrow .tx{min-width:0;display:grid;gap:2px}.adm2 .a2-selrow b{font-size:15px;line-height:1.4;font-weight:600}.adm2 .a2-selrow small{color:var(--a2-muted);font-size:13px}.adm2 .a2-selto{margin:0;font-size:15px}",
+    ".adm2 .selecting>.card:not(:has(#aQ)),.adm2 .selecting .card>.hint,.adm2 .selecting #offProds,.adm2 .selecting #addProd,.adm2 .selecting [data-selmode]{display:none!important}.adm2 .selecting>.card:has(#aQ){position:sticky;top:var(--a2-top,57px);z-index:5;padding-block:10px!important;box-shadow:0 6px 14px rgba(20,32,43,.06)}.adm2 .selecting .adm-tools{margin:0}",
+    ".adm2 .a2-cat{display:grid!important;grid-template-columns:56px minmax(0,1fr) auto!important;gap:8px 12px!important;align-items:center;min-width:0}.adm2 .a2-cat .a2-ct{min-width:0;display:grid;gap:2px}.adm2 .a2-cat .a2-ct b{font-size:16px}.adm2 .a2-cat .a2-ct small{color:var(--a2-muted);font-size:13.5px}.adm2 .a2-cat .mv{grid-column:3!important;grid-row:1}.adm2 .a2-cat .cat-go,.adm2 .a2-cd{grid-column:1/-1!important}.adm2 .a2-cat .cat-go .btn{flex:1;min-height:44px}.adm2 .a2-cd summary{min-height:40px;display:flex;align-items:center;cursor:pointer;font-weight:600;font-size:14px;color:var(--a2-muted);list-style:none}.adm2 .a2-cd summary::after{content:'';width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);margin-inline-start:8px}.adm2 .a2-cd[open] summary::after{transform:rotate(-135deg)}.adm2 .a2-cd label{display:grid;gap:4px;margin-bottom:10px}.adm2 .a2-cd label.chk{display:flex;gap:8px;align-items:flex-start;white-space:normal}.adm2 .a2-cd input:not([type=checkbox]){width:100%;box-sizing:border-box}",
+    ".adm2 .selecting{padding-bottom:84px}.adm2 .a2-selbar{position:fixed;z-index:32;inset-inline:calc(248px + 24px) 24px;margin-inline:auto;max-width:560px;bottom:calc(16px + var(--sa-bottom,0px));background:#fff;border:1px solid var(--a2-line);border-radius:18px;box-shadow:0 8px 28px rgba(20,32,43,.18);padding:8px;display:flex;align-items:center;gap:8px;box-sizing:border-box}.adm2 .a2-selbar button{font:inherit;font-weight:700;font-size:15px;min-height:48px;border-radius:12px;border:0;padding:0 14px;cursor:pointer;background:transparent;color:var(--a2-ink)}.adm2 .a2-selbar .go{flex:1;min-width:0;background:#0E7A5F;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.adm2 .a2-selbar button:disabled{opacity:.45;cursor:default}.adm2 .a2-selbar .n{white-space:nowrap;background:#F2F4F6}.adm2 .a2-selbar .n span{font-weight:500;font-size:14px}",
+    ".adm2:has(.selecting:not([hidden])) .a2-savebar{bottom:calc(92px + var(--sa-bottom,0px))}",
+    ".adm2 .mvs{position:fixed;inset:0;z-index:60;background:rgba(20,32,43,.45);display:flex;align-items:flex-end;justify-content:center}.adm2 .mvs-in{background:#fff;color:var(--a2-ink);width:100%;max-width:640px;max-height:88vh;max-height:88dvh;border-radius:22px 22px 0 0;display:flex;flex-direction:column;box-sizing:border-box;padding:14px 14px calc(14px + var(--sa-bottom,0px))}.adm2 .mvs-h{display:flex;align-items:center;gap:10px}.adm2 .mvs-h>div{flex:1;min-width:0;display:grid}.adm2 .mvs-h b{font-size:18px}.adm2 .mvs-h small{color:var(--a2-muted);font-size:14px}.adm2 .mvs-b{font:inherit;font-weight:700;font-size:14px;min-height:44px;padding:0 14px;border:0;border-radius:12px;background:#F2F4F6;color:var(--a2-ink);cursor:pointer}",
+    ".adm2 .mvs-th{display:flex;gap:6px;align-items:center;padding:10px 0;overflow:hidden}.adm2 .mvs-th img{flex:none;width:38px;height:38px;object-fit:contain;border:1px solid var(--a2-line);border-radius:8px;background:#fff}.adm2 .mvs-th em{font-style:normal;color:var(--a2-muted);font-size:14px}.adm2 .mvs-g{overflow-y:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px;overscroll-behavior:contain}.adm2 .mvs-g button{font:inherit;display:grid;justify-items:center;align-content:start;gap:3px;padding:10px 6px;border:1px solid var(--a2-line);border-radius:14px;background:#fff;color:var(--a2-ink);cursor:pointer;min-width:0}.adm2 .mvs-g img{width:52px;height:52px;object-fit:contain}.adm2 .mvs-g b{font-size:14px;line-height:1.35}.adm2 .mvs-g small{color:var(--a2-muted);font-size:12.5px}.adm2 .mvs-l{overflow-y:auto;display:grid;gap:8px}.adm2 .mvs-l button{font:inherit;text-align:start;min-height:54px;padding:0 16px;border:1px solid var(--a2-line);border-radius:14px;background:#fff;color:var(--a2-ink);font-size:16px;cursor:pointer}.adm2 .mvs button:active{background:#F0FAF6;border-color:#0E9F7B}.adm2 .cat-go{display:flex;gap:8px;flex-wrap:wrap}",
     ".adm2 .a2-mini.off{opacity:1}.adm2 .a2-mini.off .a2-pn b{color:var(--a2-muted)}",
     ".adm2 #aProds>p,.adm2 #aProds>button,.adm2 .a2-full{grid-column:1/-1}",
     ".adm2 .openbox{display:grid!important;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px}.adm2 .openbox>button{width:auto!important;min-width:170px}",
@@ -3009,7 +3114,7 @@
     ".adm2 .a2-tabs button{background:none;border:0;font:inherit;color:var(--a2-muted);display:grid;justify-items:center;gap:2px;font-size:11px;font-weight:700;min-height:50px;padding:4px 0;cursor:pointer;position:relative}",
     ".adm2 .a2-tabs svg{width:22px;height:22px}.adm2 .a2-tabs button[aria-current=page]{color:var(--a2-brand)}.adm2 .a2-tabs button[aria-current=page] svg{stroke-width:2.4}",
     ".adm2 .a2-tabs .dot{position:absolute;top:4px;inset-inline-end:calc(50% - 18px);min-width:16px;height:16px;border-radius:8px;background:var(--a2-hot);color:#fff;font-size:10px;line-height:16px;padding:0 4px}",
-    ".adm2 .a2-savebar{inset-inline:12px;bottom:calc(74px + var(--sa-bottom,0px))}",
+    ".adm2 .a2-savebar{inset-inline:12px;bottom:calc(74px + var(--sa-bottom,0px))}.adm2 .selecting #aCat{grid-column:1/-1;flex:1 1 100%;width:100%}.adm2 .a2-full{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}.adm2 .a2-full>.imgbtn{grid-column:1/-1;width:84px;height:84px}.adm2 .a2-full .wide{grid-column:1/-1!important}.adm2 .a2-selbar{inset-inline:10px;bottom:calc(8px + var(--sa-bottom,0px))}",
     /* القائمة الكاملة (المزيد) */
     ".adm2.admin-menu-open .adm-side{position:fixed;inset:0;z-index:60;width:auto;max-width:none;height:100%;overflow:auto;padding:calc(16px + var(--sa-top,0px)) 16px calc(24px + var(--sa-bottom,0px));transform:none}",
     ".adm2 .admin-menu-close{background:rgba(255,255,255,.1)!important;color:#fff!important;border:0}",

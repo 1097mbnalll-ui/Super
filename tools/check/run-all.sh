@@ -40,6 +40,7 @@ for t in group-offer must-pack stock-snap staff-and-pos packs ops-features prep-
 done
 
 T=120 run "الحفظ التلقائي بمتصفح جوال" env PLAYWRIGHT_FROM="$(npm root -g)/" node server/test/autosave-browser.mjs
+T=120 run "نقل المنتجات بين الأقسام بمتصفح جوال" env PLAYWRIGHT_FROM="$(npm root -g)/" node server/test/bulk-move-browser.mjs
 
 echo "## ٤) المحاكاة"
 T=900 run "محاكاة ٤ أشهر (الأرقام والتحليل بصفر فروقات)" node server/test/sim-4-months.mjs
