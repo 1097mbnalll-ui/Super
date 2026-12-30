@@ -1,9 +1,9 @@
-# Antigrafti — خطة وروابط الصور الحقيقية للمنتجات (`dairy` + `cheese` + `drinks` + `juice` + `snacks` + `pantry` + `sweets` + `tea`)
+# Antigrafti — خطة وروابط الصور الحقيقية للمنتجات (`dairy` + `cheese` + `drinks` + `juice` + `snacks` + `pantry` + `sweets` + `tea` + `meat`)
 
 - **المستودع:** `1097mbnalll-ui/Super`
 - **الفرع:** `ag/dairy-50-images` (لم يُدمج في `main` أو `gh-pages` انتظاراً لأمر المالك «نزّله»)
 - **حالة الصور المولّدة السابقة:** **تم حذف جميع الـ 12 صورة المولّدة بالذكاء الاصطناعي بالكامل** واسترجاع `data.json` لنسخة `origin/main` الأصلية.
-- **إجمالي المنتجات الجاهزة بروابط صور حقيقية مطابقة بالباركود:** **1859 منتجاً** عبر أعلى الأقسام مبيعاً:
+- **إجمالي المنتجات الجاهزة بروابط صور حقيقية مطابقة بالباركود:** **1979 منتجاً** عبر أعلى الأقسام مبيعاً:
   - **قسم الألبان والبيض (`dairy`):** **160 منتجاً** (**59.7%** من أصل 268 منتجاً بلا صورة؛ المتبقي 108 أغلبها أصناف محلية أو باركودات داخلية).
   - **قسم الأجبان (`cheese`):** **79 منتجاً** (**67.5%** من أصل 117 منتجاً بلا صورة؛ المتبقي 38 تشمل أصنافاً محلية مثل الريع والعتش ومروج وكاكوفطيرة و5 أصناف بها تعارض بيانات موثّقة أدناه).
   - **قسم المشروبات والمياه (`drinks`):** **166 منتجاً** (**58.2%** من أصل 285 منتجاً بلا صورة؛ المتبقي 119 تشمل 22 صنفاً مصنّفاً بالخطأ داخل القسم من أدوات وحلويات وشاي جاف + تعارضي بيانات موثّقين أدناه + أصناف محلية/محدودة الفهرسة).
@@ -12,6 +12,7 @@
   - **قسم المعلبات والمطبخ (`pantry`):** **489 منتجاً** (**61.0%** من أصل 802 منتجاً بلا صورة؛ المتبقي أغلبها أصناف محلية/تعبئة متجر أو باركودات غير مفهرسة وأصناف بها ملاحظات تدقيق موثّقة أدناه).
   - **قسم الحلويات والشوكولاتة (`sweets`):** **395 منتجاً** (**48.2%** من أصل 819 منتجاً بلا صورة؛ المتبقي أغلبها أصناف محلية/أكياس وزن أو باركودات غير مفهرسة وأصناف بها ملاحظات تدقيق موثّقة أدناه).
   - **قسم الشاي والقهوة (`tea`):** **137 منتجاً** (**67.8%** من أصل 202 منتجاً بلا صورة؛ المتبقي أغلبها أظرف قهوة محلية وأكواد داخلية و3 أصناف غير غذائية موثّقة أدناه).
+  - **قسم اللحوم والدواجن (`meat`):** **120 منتجاً** (**58.3%** من أصل 206 منتجاً بلا صورة؛ المتبقي أغلبها أصناف لحوم/مفروم محلي أو باركودات غير مفهرسة وأصناف بها ملاحظات تدقيق موثّقة أدناه).
 - **تاريخ التحديث:** 2026-12-30
 
 ---
@@ -40,8 +41,8 @@
 
 في هذه البيئة السحابية، الاتصال المباشر بالمواقع الخارجية محجوب عن الطرفية والمتصفح، بينما البحث بالباركود يعمل. لإكمال التنزيل والتدقيق البصري هنا مباشرة (أو من جهازك):
 
-- **الخيار أ (تشغيل من هنا مباشرة):** فعّل الوصول الخارجي (Turbo mode) أو أضف هذه النطاقات (104 نطاقاً) إلى `allowed_hosts` ثم أخبرني، وسأنزّل الصور الـ 1859 وأفحصها بصرياً وحدة بوحدة وأعالجها وأرفعها على الفرع:
-  `abyati-warehouse.valantica.com`, `albrarii.com`, `alghoneim.com`, `aljouf.com`, `almmedia.almarai.com`, `api.dookanti.app`, `api.grocerjy.com`, `app-api.storeseco.com`, `appyshop.co.uk`, `arkhasalasaar.com`, `assets.wuiltstore.com`, `baja.com.sa`, `bf1af2.akinoncloudcdn.com`, `biofood.sa`, `blogsrl.it`, `buyzo.co`, `c8n.tradeling.com`, `calories-mall.com`, `careem-catalog-media.media.careem.com`, `cdn.files.salla.network`, `cdn.mafrservices.com`, `cdn.moshtare.com`, `cdn.salla.sa`, `cdn.sheeel.com`, `cdn.suppy.app`, `cdn.taw9eel.com`, `cdn276-fc.wadialnahilgroup.com`, `cdn4.moshtare.com`, `cheapbasket.com.cy`, `cloudinary.images-iherb.com`, `cstore-egy.com`, `d1c124wpoew66.cloudfront.net`, `d2j6dbq0eux0bg.cloudfront.net`, `deemah.com`, `doos-cdn-v2.imgix.net`, `durkignexzcpg.cloudfront.net`, `ecombe.nahdionline.com`, `ed0f1e.cdn.akinoncloud.com`, `exportaj.com`, `f.bflcdn.com`, `f.nooncdn.com`, `fazco.co`, `feshfashfood.com`, `files.grocerjy.com`, `floriamarket.com`, `furdtk.com`, `homeutensils.com.sa`, `hungerstation.dhmedia.io`, `i0.wp.com`, `i5.walmartimages.com`, `images.arla.com`, `images.matjrah.online`, `images.todoorstep.com`, `img.ananinja.com`, `img.balek.net`, `img.fattuta.com`, `img.zid.store`, `maqadhe.com`, `market.ghithak.com.sa`, `market.hypermousa.com`, `masterpoint.tajer.es`, `mcprod.hyperone.com.eg`, `media.ansargallery.com`, `media.mapp.sa`, `media.zid.store`, `meem.market`, `mkhzin-produc.s3.ap-south-1.amazonaws.com`, `mubarkiah.fra1.cdn.digitaloceanspaces.com`, `mudha.net`, `nada.com.sa`, `pinoyhyper.com`, `prod-spinneys-cdn-new.azureedge.net`, `quffastore.com`, `res.cloudinary.com`, `sallatyoo.com`, `shofankom.com`, `shop.alamer-market.com`, `shop.jx.sa`, `shuyukhcoffee.com`, `starrymart.co.uk`, `storeseco.com`, `sweetartstore.com`, `taha.bawasiq.com`, `tajerlink.com`, `tripolimarket.com`, `verde.care`, `wadifatma.com.sa`, `wave-grocery.s3.eu-central-1.amazonaws.com`, `waw.sa`, `www.alghoneim.com`, `www.dumyah.com`, `www.hajatelbait.com`, `www.jx.sa`, `www.mumzworld.com`, `www.nadec.com`, `www.osmanmarket.com`, `www.premierexports.co.uk`, `www.sadafco.com`, `www.sharjahcoop.ae`, `www.sweetstore-kw.com`, `www.thefreshmarketdubai.com`, `xbckakcpwkblubiuswvn.supabase.co`, `xzonemalta.com`, `yassin-store.com`
+- **الخيار أ (تشغيل من هنا مباشرة):** فعّل الوصول الخارجي (Turbo mode) أو أضف هذه النطاقات (106 نطاقاً) إلى `allowed_hosts` ثم أخبرني، وسأنزّل الصور الـ 1979 وأفحصها بصرياً وحدة بوحدة وأعالجها وأرفعها على الفرع:
+  `abyati-warehouse.valantica.com`, `albayanmarket.com`, `albrarii.com`, `alghoneim.com`, `aljouf.com`, `almmedia.almarai.com`, `api.dookanti.app`, `api.grocerjy.com`, `app-api.storeseco.com`, `appyshop.co.uk`, `arkhasalasaar.com`, `assets.wuiltstore.com`, `baja.com.sa`, `bf1af2.akinoncloudcdn.com`, `biofood.sa`, `blogsrl.it`, `buyzo.co`, `c8n.tradeling.com`, `calories-mall.com`, `careem-catalog-media.media.careem.com`, `cdn.files.salla.network`, `cdn.mafrservices.com`, `cdn.moshtare.com`, `cdn.salla.sa`, `cdn.sheeel.com`, `cdn.suppy.app`, `cdn.taw9eel.com`, `cdn276-fc.wadialnahilgroup.com`, `cdn4.moshtare.com`, `cdn5.moshtare.com`, `cheapbasket.com.cy`, `cloudinary.images-iherb.com`, `cstore-egy.com`, `d1c124wpoew66.cloudfront.net`, `d2j6dbq0eux0bg.cloudfront.net`, `deemah.com`, `doos-cdn-v2.imgix.net`, `durkignexzcpg.cloudfront.net`, `ecombe.nahdionline.com`, `ed0f1e.cdn.akinoncloud.com`, `exportaj.com`, `f.bflcdn.com`, `f.nooncdn.com`, `fazco.co`, `feshfashfood.com`, `files.grocerjy.com`, `floriamarket.com`, `furdtk.com`, `homeutensils.com.sa`, `hungerstation.dhmedia.io`, `i0.wp.com`, `i5.walmartimages.com`, `images.arla.com`, `images.matjrah.online`, `images.todoorstep.com`, `img.ananinja.com`, `img.balek.net`, `img.fattuta.com`, `img.zid.store`, `maqadhe.com`, `market.ghithak.com.sa`, `market.hypermousa.com`, `masterpoint.tajer.es`, `mcprod.hyperone.com.eg`, `media.ansargallery.com`, `media.mapp.sa`, `media.zid.store`, `meem.market`, `mkhzin-produc.s3.ap-south-1.amazonaws.com`, `mubarkiah.fra1.cdn.digitaloceanspaces.com`, `mudha.net`, `nada.com.sa`, `pinoyhyper.com`, `prod-spinneys-cdn-new.azureedge.net`, `quffastore.com`, `res.cloudinary.com`, `sallatyoo.com`, `shofankom.com`, `shop.alamer-market.com`, `shop.jx.sa`, `shuyukhcoffee.com`, `starrymart.co.uk`, `storeseco.com`, `sweetartstore.com`, `taha.bawasiq.com`, `tajerlink.com`, `tripolimarket.com`, `verde.care`, `wadifatma.com.sa`, `wave-grocery.s3.eu-central-1.amazonaws.com`, `waw.sa`, `www.alghoneim.com`, `www.dumyah.com`, `www.hajatelbait.com`, `www.jx.sa`, `www.mumzworld.com`, `www.nadec.com`, `www.osmanmarket.com`, `www.premierexports.co.uk`, `www.sadafco.com`, `www.sharjahcoop.ae`, `www.sweetstore-kw.com`, `www.thefreshmarketdubai.com`, `xbckakcpwkblubiuswvn.supabase.co`, `xzonemalta.com`, `yassin-store.com`
 - **الخيار ب (تشغيل فوري من جهازك عبر السكربت الجاهز):**
   ```
   git checkout ag/dairy-50-images
@@ -55,10 +56,11 @@
   #   tools/photos/raw_pantry/review_sheet_*.png
   #   tools/photos/raw_sweets/review_sheet_*.png
   #   tools/photos/raw_tea/review_sheet_*.png
+  #   tools/photos/raw_meat/review_sheet_*.png
   python3 tools/photos/fetch_dairy_50.py --sources all --apply
   python3 tools/photos/cutouts.py data.json
   ```
-  (ويمكن تشغيل قسم واحد فقط عبر `--sources dairy` أو `--sources cheese` أو `--sources drinks` أو `--sources juice` أو `--sources snacks` أو `--sources pantry` أو `--sources sweets` أو `--sources tea`).
+  (ويمكن تشغيل قسم واحد فقط عبر `--sources dairy` أو `--sources cheese` أو `--sources drinks` أو `--sources juice` أو `--sources snacks` أو `--sources pantry` أو `--sources sweets` أو `--sources tea` أو `--sources meat`).
 
 الملفات الجاهزة على الفرع:
 - `tools/photos/dairy_50_sources.json` — قائمة الـ **160 منتجاً** لقسم الألبان والبيض بروابطها الحقيقية الأساسية والبديلة.
@@ -69,7 +71,8 @@
 - `tools/photos/pantry_sources.json` — قائمة الـ **489 منتجاً** لقسم المعلبات والمطبخ بروابطها الحقيقية الأساسية والبديلة.
 - `tools/photos/sweets_sources.json` — قائمة الـ **395 منتجاً** لقسم الحلويات والشوكولاتة بروابطها الحقيقية الأساسية والبديلة.
 - `tools/photos/tea_sources.json` — قائمة الـ **137 منتجاً** لقسم الشاي والقهوة بروابطها الحقيقية الأساسية والبديلة.
-- `tools/photos/fetch_dairy_50.py` — سكربت التنزيل (يدعم `--sources {dairy,cheese,drinks,juice,snacks,pantry,sweets,tea,all}` والاستئناف التلقائي عبر الكاش) وفحص الجودة وتوليد لوحات المراجعة والمعالجة حسب `STANDARD.md`.
+- `tools/photos/meat_sources.json` — قائمة الـ **120 منتجاً** لقسم اللحوم والدواجن بروابطها الحقيقية الأساسية والبديلة.
+- `tools/photos/fetch_dairy_50.py` — سكربت التنزيل (يدعم `--sources {dairy,cheese,drinks,juice,snacks,pantry,sweets,tea,meat,all}` والاستئناف التلقائي عبر الكاش) وفحص الجودة وتوليد لوحات المراجعة والمعالجة حسب `STANDARD.md`.
 
 ---
 
@@ -1988,7 +1991,134 @@
 
 ---
 
-## 11) ملاحظات تدقيق بيانات ومنتجات استُبعدت حفاظاً على الدقة
+## 11) قائمة الـ 120 منتجاً الأعلى مبيعاً في قسم اللحوم والدواجن (`meat`)
+
+| # | المعرّف | الباركود | الاسم | الحجم | `rk` | عبوة بيضاء | رابط الصورة الحقيقية الأساسي |
+|---|---|---|---|---|---|---|---|
+| 1 | `x6281062358184` | `6281062358184` | الوطنية صدور دجاج فيليه بدون جلد | 450 جم | 195 | لا | [رابط الصورة](https://cdn.salla.sa/QdydVV/6d991900-d931-4cc8-a6ac-9af6feb9a30f-1000x1000-IBsAFaBneSGC5e8XYUtnWLyGeVkALmA6O5rUq4nr.png) |
+| 2 | `x6281102720049` | `6281102720049` | إنتاج دجاج | 800 جم | 83 | لا | [رابط الصورة](https://cdn.salla.sa/QdydVV/1b596ce3-bea2-402f-9e28-c34906f99b50-1000x1000-gSDSvqspnvQC4yCaKJlNVNyXMMPlzzTopB3olif7.png) |
+| 3 | `x6281007057882` | `6281007057882` | المراعي اليوم أفخاذ دجاج كاملة | 900 جم | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bb92d5758be5c4849b82.jpg?width=1440&quality=75&webp=true) |
+| 4 | `x6281007057899` | `6281007057899` | المراعي اليوم أفخاذ دجاج طازجة | 450 جم | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/699ed4b4f34827f568bd4760.png?width=1440&quality=75&webp=true) |
+| 5 | `x6281007059091` | `6281007059091` | المراعي اليوم دجاج كامل بالتتبيلة الحارة | 750 جم | 80 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/2b3b26d4-051d-4301-8025-7506189a6ef6-1000x714-eefugPbGKUHbUKglD5AgHiWHwD4cGcqflfz7SlGa.jpg) |
+| 6 | `x6281007061094` | `6281007061094` | المراعي دجاج متبل مندي | 750 جم | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/699ed8a04d2e6d458180b799.png?width=1440&quality=75&webp=true) |
+| 7 | `x6281007064811` | `6281007064811` | المراعي دجاج متبل نكهة الشواء | 650 جم | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6735f6fa83ee53e5153290e0.jpg?width=1440&quality=75&webp=true) |
+| 8 | `x6281050114280` | `6281050114280` | أمريكانا برجر دجاج بدون بقسماط 10 × 24 قطعة | حبة | 80 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/0009c5b7-a1d2-48bc-a700-e9c541139c5e-1000x1000-qhokIHS4siiMO8DFmFPDgKJT5a99OJeUErSYr9pI.webp) |
+| 9 | `x6281050114419` | `6281050114419` | أمريكانا فيليه الدجاج | 420 جم | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6866a91c51a43e92058a0dfa.png?width=1440&quality=75&webp=true) |
+| 10 | `x6281050114907` | `6281050114907` | أمريكانا فيليه دجاج كيس | 750 جم | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bba4d5758be5c484a19b.jpg?width=1440&quality=75&webp=true) |
+| 11 | `x6281050314666` | `6281050314666` | أمريكانا استربس دجاج | 320 جم | 80 | لا | [رابط الصورة](https://cdn.salla.sa/zvXnEg/71277e3b-90c0-4dab-8ecc-1f45746d4114-1000x1000-AUKo2ZIr6Q076fAc5NUs6AaGd2v9RE3gThBJmTyk.jpg) |
+| 12 | `x6281062350645` | `6281062350645` | الوطنية دجاج طازج | 1200 جم | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/685d13ebe85118e9e57f4dd9.png?width=1440&quality=75&webp=true) |
+| 13 | `x6281062350706` | `6281062350706` | الوطنية دجاج مبرد | 600 جم | 80 | لا | [رابط الصورة](https://cdn.salla.sa/onBjjB/JEl1Ofbn9KczeJJvUbLlG8fTSalffWkNIV6K6MaT.png) |
+| 14 | `x6281062351512` | `6281062351512` | الوطنية مفروم دجاج | 400 جم | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a941348f7392574d1bc7cad.jpg?width=1440&quality=75&webp=true) |
+| 15 | `x6281062358191` | `6281062358191` | الوطنية سيقان دجاج | 450 جم | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6866ab92d35f4cb212119c9e.png?width=1440&quality=75&webp=true) |
+| 16 | `x6281062358245` | `6281062358245` | الوطنية أرجل دجاج | 450 جم | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6866ab92d35f4cb212119c9a.png?width=1440&quality=75&webp=true) |
+| 17 | `x6281062359921` | `6281062359921` | الوطنية شاورما دجاج متبل حار | 500 جم | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689dfbd0eca7e0ad0dd2dbc2.png?width=1440&quality=75&webp=true) |
+| 18 | `x6281062371732` | `6281062371732` | الوطنية نقانق دجاج خضار | 375 جم | 80 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/92ce5207-6725-40dd-8725-8574f4e737be-1000x1000-m777D88XNIzygn1a8LqIGAPiJ9ccrAHaYaqjaxDf.png) |
+| 19 | `x6281062371756` | `6281062371756` | الوطنية أجزاء دجاج مشكلة | 900 جم | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bd98d5758be5c48537eb.jpg?width=1440&quality=75&webp=true) |
+| 20 | `x6281101340545` | `6281101340545` | المراعي اليوم دجاج كيس | 1100 جم | 80 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/BKukaeRa3stbjdbI8tMIMXzHcqMnefDaTPnPOzQg.jpg) |
+| 21 | `x6281101340552` | `6281101340552` | المراعي اليوم دجاج كيس | 1200 جم | 80 | لا | [رابط الصورة](https://www.sharjahcoop.ae/medias/6281101340552-1200Wx1200H-001.jpg?context=bWFzdGVyfHNjc3w5NTAxNnxpbWFnZS9qcGVnfGMyTnpMMmd3Tmk5b1pUQXZPRGc1T0RZek5qa3pPVEk1TkM1cWNHY3wyMTVhY2Q2NmIyZWI2YzUxNTJmZTY4MzlmMWIwYzEwN2JjMDI4NDVjYjQ0ZGI2MDI2NTRiOTU5NzJjNGVkZTBk) |
+| 22 | `x6281101341696` | `6281101341696` | المراعي اليوم كبدة دجاج | 400 جم | 80 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/urqSDWcQym60drzellLcoFeFxrmtN4V8GMqSyUKR.jpg) |
+| 23 | `x7891515538620` | `7891515538620` | ساديا برستد شرائح دجاج كلاسيك | 750 جم | 80 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/49fda4b1-d321-4e21-93a0-6c508c6b8235-1000x1000-D9mGOKpWRYWb4xJCvMBVF3KtbApcizS0D8vnc6K4.jpg) |
+| 24 | `x7891515538910` | `7891515538910` | ساديا بروستد فيليه | 750 جم | 80 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/1897fc1b-6f60-4cac-9887-abfde8cae4dc-1000x902.27272727273-YeAy5RC4smD2pIJ6dvWA7AfX4tCppI6FoFXm7jXo.jpg) |
+| 25 | `x7891515603427` | `7891515603427` | ساديا فيليه بروستد كلاسيك زينجز | 750 جم | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6b03f0c9b09a573acb9c5f04.jpg?width=1440&quality=75&webp=true) |
+| 26 | `x7891515603717` | `7891515603717` | ساديا ستربس زنجر | 750 جم | 80 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/5ee61947-9c07-4da0-95b6-fe70039ef9d4-1000x1000-DSPR3hpUKKoyzPgznJ7k9vCxuK0Mt15N2jemT9OB.jpg) |
+| 27 | `x7891515604318` | `7891515604318` | ساديا بروستيد دجاج هالابينو | 750 جم | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a941352f7392574d1bc8eab.jpg?width=1440&quality=75&webp=true) |
+| 28 | `x7893000452848` | `7893000452848` | ساديا برجر دجاج | 1344 جم | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a941352f7392574d1bc8eaf.jpg?width=1440&quality=75&webp=true) |
+| 29 | `x7893000456754` | `7893000456754` | ساديا صدور دجاج كبير | 2.5 كجم | 80 | لا | [رابط الصورة](https://alghoneim.com/Content/Images/20191022160917045_1121197%201.jpg) |
+| 30 | `x7893000557949` | `7893000557949` | ساديا دجاج | 1000 جم | 80 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ac0e1d990916bf09b2a0eb9.png?width=1440&quality=75&webp=true) |
+| 31 | `x7893000917828` | `7893000917828` | ساديا نقانق دجاج | 340 جم | 80 | لا | [رابط الصورة](https://pinoyhyper.com/cdn/shop/files/content_-_2026-09-28T174625.174.png?v=1790597800&width=1406) |
+| 32 | `x6281100181613` | `6281100181613` | الفروج الذهبي صدور دجاج فيليه مبرد | 450 جم | 62 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ac0ef16463a1e748a46b91b.png?width=1440&quality=75&webp=true) |
+| 33 | `x3280310020111` | `3280310020111` | دو دجاج | 1100 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bc5fd5758be5c484cc6d.jpg?width=1440&quality=75&webp=true) |
+| 34 | `x3280316016361` | `3280316016361` | داري نقانق دجاج حار ومتبلة | 400 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ac76488b7f7a664d6a966af.png?width=1440&quality=75&webp=true) |
+| 35 | `x3280316028531` | `3280316028531` | دو نقانق دجاج | 3 حبات | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68ad872bcfe5d66ed88020ad.jpg?width=1440&quality=75&webp=true) |
+| 36 | `x5033712160019` | `5033712160019` | الكبير شيش كباب دجاج | 320 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/a07f669d-c74f-4067-91f2-796aafa46ad2-1000x1000-fdUpAl2W1ZwAj046xD9x3hm0NPYsZ22xEmmJxNgR.png) |
+| 37 | `x5033712162297` | `5033712162297` | الكبير برجر دجاج 8 حبة | 400 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/gXhbPTuDhDWvzfeDTAcZvO2y7C7dgnq3ZTtqFTTz.jpg) |
+| 38 | `x5033712162334` | `5033712162334` | الكبير قطع دجاج | 400 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ad4bfc330fa8afde4574d89.png?width=1440&quality=75&webp=true) |
+| 39 | `x5033712176768` | `5033712176768` | الكبير كبة دجاج | 400 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ac7895e80914afcf57db65f.png?width=1440&quality=75&webp=true) |
+| 40 | `x5033712462069` | `5033712462069` | الكبير كفتة دجاج | 300 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/9b3a9e81-a6ba-467e-9a82-39791ce022da-1000x1000-lxVMlDFaAHB7svwfCgh9ryigr5xv4xVYPCvU9UuW.jpg) |
+| 41 | `x6251038601545` | `6251038601545` | يونيوم لانشون دجاج صغير | 200 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68af2d39c97953c774611a6c.png?width=1440&quality=75&webp=true) |
+| 42 | `x6253005355956` | `6253005355956` | سنيورة لانشون دجاج وسط | حبة | 55 | لا | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/6/2/6253005355956_1.jpg) |
+| 43 | `x6253005355970` | `6253005355970` | سنيورة القدس لانشون دجاج صغير | حبة | 55 | لا | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/6/2/6253005355970_1.JPG) |
+| 44 | `x6281007025256` | `6281007025256` | اليوم دجاج فاخر طازج | 800 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/f43e18f3-ac41-41e8-91c6-b52d8f598e4c-1000x1000-M7FqBMYyCW4m8rKEsqUphgUeJHZv5GZ8rmlroPOk.jpg) |
+| 45 | `x6281007025263` | `6281007025263` | اليوم دجاج فاخر طازج | 900 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/faaf63df-982c-498b-ac17-e2d44d59d9cc-1000x1000-ZPzcTYJLLeEaJkWZQKu5m0t6aZc0GvuyxWT8WaFT.jpg) |
+| 46 | `x6281007025287` | `6281007025287` | اليوم دجاج فاخر طازج | 1100 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/JSU6rl9doY0wICGtOo613Em5W0auCcTxdCVsvPVO.jpg) |
+| 47 | `x6281007028561` | `6281007028561` | قوانص اليوم | 300 جم | 55 | لا | [رابط الصورة](https://www.sharjahcoop.ae/medias/6281007028561-1200Wx1200H-001.jpg?context=bWFzdGVyfHNjc3w4NTg2MnxpbWFnZS9qcGVnfGFEaGxMMmhtWVM4NU1EWXlPVFk0TWprMU5EVTBMell5T0RFd01EY3dNamcxTmpGZk1USXdNRmQ0TVRJd01FaGZNREF4TG1wd1p3fGFlMWM3NTM4MTJiZjIwMmI1MjViMTg4ZDRiZWVjYTkxN2QzMzY5MTg4NTJjNWM3YjY1MDRkMWU4OGM1YjY1YTY) |
+| 48 | `x6281007030809` | `6281007030809` | اليوم دجاج مفروم | 400 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/699ed73f116bed0d0c0929a5.png?width=1440&quality=75&webp=true) |
+| 49 | `x6281007053471` | `6281007053471` | اليوم فيليه صدور 900 | حبة | 55 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/AaBXZ0VMOR3Sz89KDopjf8CMySkT2kbspv1gJQk0.jpg) |
+| 50 | `x6281007056717` | `6281007056717` | اليوم فيليه أفخاذ دجاج | 450 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/699ed5566aa09ef64bf2237b.png?width=1440&quality=75&webp=true) |
+| 51 | `x6281007057868` | `6281007057868` | اليوم أجنحة دجاج | 450 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/047915f8-6134-48d5-aee5-da2da8dee020-1000x1000-nOj4xqhDzY1JmRxnUlJBQCX4lEuDqakevkOYdlNl.jpg) |
+| 52 | `x6281007057875` | `6281007057875` | اليوم أفخاذ دجاج فاخر | 450 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/OZJNfYdwKIP9NR3d9dAPsahVfu3MdE1bqzok8VsE.jpg) |
+| 53 | `x6281007062220` | `6281007062220` | اليوم دجاجة متبلة كاملة | 750 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/a70a1ece-ca29-4695-9563-39cad6d3d357-1000x1000-lvQOiLgK3hNUo4UX1xPxGzwy30SKRgaWWg4BfvAi.jpg) |
+| 54 | `x6281007070089` | `6281007070089` | اليوم دجاجة كاري كاملة مبهرة | 750 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ac627045ebe172c0714cf83.png?width=1440&quality=75&webp=true) |
+| 55 | `x6281007071109` | `6281007071109` | اليوم أفخاذ دجاج طازج | 650 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/QdBRRa/nI27hsz0p5bc2ydAeShMckSb8tMzr5lGNZLzCr2N.jpg) |
+| 56 | `x6281007071116` | `6281007071116` | اليوم أجنحة دجاج | 900 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/ZVvPipXPGNcnocNDZ9UGtWUehNG18VBYeCt4M3ch.jpg) |
+| 57 | `x6281007071123` | `6281007071123` | اليوم قطع دجاج متنوعة | 900 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/dPNRyP/BkfGb9PBMPENQbqW2RfcLOxorOZbYcCYj4GE0xFK.png) |
+| 58 | `x6281007071130` | `6281007071130` | اليوم سيقان دجاج طازج | 900 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/6no042W9WSL7wWioixoDhW6WvJ7W0zwiNFZArfUR.jpg) |
+| 59 | `x6281050114105` | `6281050114105` | ناجت الدجاج المرحة | حبة | 55 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/1eba3a37-413d-4869-8f61-ab30a84b9d85-1000x754-myrh82yWLk2NnXZDdpAqh8uoK7NlOrxrtrgNgef7.jpg) |
+| 60 | `x6281050826022` | `6281050826022` | مفروم دجاج ممتاز | 400 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/5392ac5d-89bc-4d22-a1ab-3471e005f63b-1000x1000-GH0pFJY0hChF7NIFoHLqyWODk7sGZB0Ie4G6ypFb.webp) |
+| 61 | `x6281051001947` | `6281051001947` | داري نقانق دجاج | 340 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/hs-sa/carr1/SA4E0R37.jpg?width=1440&quality=75&webp=true) |
+| 62 | `x6281051001961` | `6281051001961` | داري نقانق دجاج بالجبن | 340 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/hs-sa/carr1/SA4818G4.jpg?width=1440&quality=75&webp=true) |
+| 63 | `x6281073132032` | `6281073132032` | السنبلة ستربس الدجاج عادي 750 جم | كيس | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6b0e85d597b63d91dab6a265.png?width=1440&quality=75&webp=true) |
+| 64 | `x6281100181071` | `6281100181071` | الفروج الذهبي دجاج مبرد | 800 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/kLihfK1a4VMYZLSdpUPt28DcTHb7wPMmayzunFQq.png) |
+| 65 | `x6281100181095` | `6281100181095` | الفروج الذهبي دجاج مبرد | 900 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ac6387c75fa2e2fff3949d0.png?width=1440&quality=75&webp=true) |
+| 66 | `x6281100181132` | `6281100181132` | الفروج الذهبي دجاج مبرد | 1100 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/LBKrwDciBQzYwQ24crjjblBsQtbN3CfzE8noqUJS.jpg) |
+| 67 | `x6281100181156` | `6281100181156` | فروج دجاج مبرد | 1200 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/25uaSrWKds72H9uSeBelzC5IaXyUu80uvOqaEsPc.jpg) |
+| 68 | `x6281100181569` | `6281100181569` | الفروج الذهبي قلوب دجاج | 350 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6866ab97d35f4cb212119e5a.png) |
+| 69 | `x6281100181576` | `6281100181576` | الفروج الذهبي قوانص دجاج | 350 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/eb25ec9b-ecbe-4328-a4e3-426220ac3ca3-1000x624-6ko2hz5whWRybx1lfMDbnu3v5LeR1WLQZzYRzJmD.png) |
+| 70 | `x6281100181736` | `6281100181736` | الفروج الذهبي دجاج مفروم | 400 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68e789661ec3dfaffbcc3f9f.png?width=1440&quality=75&webp=true) |
+| 71 | `x6281100182290` | `6281100182290` | الفروج الذهبي شاورما دجاج إيطالي | 400 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69300b342564ba011e903518.png?width=1440&quality=75&webp=true) |
+| 72 | `x6281100183723` | `6281100183723` | الفروج الذهبي قطع دجاج مشكل | 800 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6abff3be5751ce1abdade646.png?width=1440&quality=75&webp=true) |
+| 73 | `x6281100183952` | `6281100183952` | الفروج الذهبي دجاج متبل حار | 700 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/HZS0mSWeI8MZ6319h26wQoKsMy8CWWAFIhyMebP3.jpg) |
+| 74 | `x6281100183969` | `6281100183969` | الفروج الذهبي دجاجة كاملة متبلة | 700 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/0my7sEgaJxIuaYyFldP0kLvfhsLsWJPAxtzYUCl0.jpg) |
+| 75 | `x6281100930037` | `6281100930037` | الشهية مفروم دجاج | 350 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689dfe038fefcf4041db0c29.png?width=1440&quality=75&webp=true) |
+| 76 | `x6281102685065` | `6281102685065` | هرفي برجر دجاج | 840 جم · 15 قطعة | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/695e439d8a4c1fcd6a8afac8.png?width=1440&quality=75&webp=true) |
+| 77 | `x6281102685225` | `6281102685225` | هرفي دجاج بوب كورن | 400 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6afe93209e55711eae0afd53.png?width=1440&quality=75&webp=true) |
+| 78 | `x6281102685447` | `6281102685447` | هرفي مفروم دجاج | 400 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ac21775857bc0837c995bc0.png?width=1440&quality=75&webp=true) |
+| 79 | `x6281102685638` | `6281102685638` | هرفي استربس الدجاج حار | 350 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6aeb06af252cd59f4e393e0f.png?width=1440&quality=75&webp=true) |
+| 80 | `x6281102685799` | `6281102685799` | هرفي برجر دجاج مشوي | 672 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ac7aa63065e2429551d331e.png?width=1440&quality=75&webp=true) |
+| 81 | `x6281102686062` | `6281102686062` | هرفي بوب كورن دجاج هوريكا | 1 كجم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/AzAbWD/9227cd7e-a19a-4c08-b0b2-163380d19f4c-500x500-Rtj3zdgHdoxIYbGMcqZ7i6YiM1bsFh1WIkIdytET.jpg) |
+| 82 | `x6281102721213` | `6281102721213` | إنتاج دجاج متبل حار | 600 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ad4bfa730fa8afde45734a2.png?width=1440&quality=75&webp=true) |
+| 83 | `x6281102721718` | `6281102721718` | إنتاج أفخاذ دجاج | 450 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ac619bc1b558f607b91cfa8.png?width=1440&quality=75&webp=true) |
+| 84 | `x6281102721732` | `6281102721732` | إنتاج أجنحة دجاج | 450 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/251024be-526e-4a6f-b4bf-f5c9161d0774-1000x1000-NRS3kFdNfZhTBA5RhUlD1JMfFSbQsBcGkG3rPAQr.webp) |
+| 85 | `x6281102721770` | `6281102721770` | إنتاج كبدة دجاج | 450 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6abb8245b0e5f033099e25eb.png?width=1440&quality=75&webp=true) |
+| 86 | `x6281102721787` | `6281102721787` | إنتاج قوانص دجاج | 450 جم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6abb821a34f7db20f2108fa9.png) |
+| 87 | `x6281102721794` | `6281102721794` | إنتاج قلوب دجاج | 450 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/acafa1e3-ed19-4649-a838-ec0e4a30475c-1000x1000-9oZdXqN3KcgVYXiHyrndC8kNCRAhyeBDKpS4vyhk.png) |
+| 88 | `x6281102722739` | `6281102722739` | إنتاج أفخاذ دجاج مبرد متبل عادي | 500 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/035ff129-dd16-493a-a8c9-160ac89d4103-750x1000-vbnOqBG7ZxHvorRQQPod11OdS9mAWLo6huDU6w19.webp) |
+| 89 | `x6287005151102` | `6287005151102` | الأصول صدور دجاج فيليه | 400 جم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/onBjjB/u7hOZg73kVRR2CaTdRKqLpGzAD5KEb3H5Gjohpbn.jpg) |
+| 90 | `x6290361832554` | `6290361832554` | سيارا صدور دجاج | 2 كجم | 55 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/cb79cd81-db23-4dce-8bf6-95d972f99d7a-1000x1000-DYkaoiNUl50EBMBp65FyjjeBvJ8r9FBCZLBnYRI9.webp) |
+| 91 | `x6291107376172` | `6291107376172` | مايدا صدور دجاج | 1 كجم | 55 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ad4bfc830fa8afde4574f79.png?width=1440&quality=75&webp=true) |
+| 92 | `x6281007073905` | `6281007073905` | المراعي برجر شرائح جبن | 400 جم · 20 شريحة | 25 | لا | [رابط الصورة](https://cdn.salla.sa/dPKDdg/a33170e2-3a64-4ca8-8f95-f67da151e921-750x1000-X41azIs3aokEWKMU9OBx4a363VsKawGsDjfDYSFf.png) |
+| 93 | `x6281050113030` | `6281050113030` | أمريكانا برجر بهارات عربية | 24 حبة | 25 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bc70d5758be5c484d2e8.jpg?width=1440&quality=75&webp=true) |
+| 94 | `x6281050113047` | `6281050113047` | أمريكانا برجر بهارات | 8 قطع | 25 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/hs-sa/Farm/6281050113047.jpg?width=1440&quality=75&webp=true) |
+| 95 | `x6281050113146` | `6281050113146` | أمريكانا برجر غنم | 24 قطعة | 25 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bc87d5758be5c484dbc9.jpg?width=1440&quality=75&webp=true) |
+| 96 | `x6281050113399` | `6281050113399` | أمريكانا برجر بقري كلاسيك | حبة | 25 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/699d7375b2303c009cd08845.png?width=1440&quality=75&webp=true) |
+| 97 | `x6281050115041` | `6281050115041` | أمريكانا سوبر شيش كباب بقري | حبة | 25 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/695657d0655a47c62c8c7855.jpg?width=1440&quality=75&webp=true) |
+| 98 | `x6281050116031` | `6281050116031` | أمريكانا مفروم غنم ممتاز | 400 جم | 25 | لا | [رابط الصورة](https://app-api.storeseco.com/storage/products/6281050116031.jpeg) |
+| 99 | `x6281050117038` | `6281050117038` | أمريكانا نقانق بقري | 375 جم | 25 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6866aadfd35f4cb212116023.png?width=1440&quality=75&webp=true) |
+| 100 | `x6281050510822` | `6281050510822` | أمريكانا زينجز روبيان بالبقسماط | 400 جم | 25 | لا | [رابط الصورة](https://cdn.salla.sa/BErKw/MXM7aKV3F0PPGki5uNx15UV4WkFCMPmN9BuA7ghW.jpg) |
+| 101 | `x6281050510846` | `6281050510846` | أمريكانا روبيان بالبقسماط حار ومقرمش | 750 جم | 25 | لا | [رابط الصورة](https://cdn.salla.sa/zvXnEg/19123b41-9603-4f25-abc1-e56b0fe8f2b3-500x500-as5RvbH8xM53tu2ZKBjmY4L0yQ5AgsFWa985ARvA.jpg) |
+| 102 | `x6281050610164` | `6281050610164` | أمريكانا الصياد روبيان بالبقسماط | 750 جم | 25 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/69fa5de549e38ea9aacd51d1.png?width=1440&quality=75&webp=true) |
+| 103 | `x6281050826688` | `6281050826688` | أمريكانا برجر بقري أنجوس | 452 جم | 25 | لا | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/6/2/6281050826688_1.JPG) |
+| 104 | `x6281062358566` | `6281062358566` | الوطنية مرتديلا | 250 جم | 25 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68556ba2970b3561ec677325.png) |
+| 105 | `x7893000084995` | `7893000084995` | ساديا برجر | 1 كجم | 25 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ac1233fb14ee68c27fce7e8.png?width=1440&quality=75&webp=true) |
+| 106 | `x8690451709472` | `8690451709472` | ساديا نقانق جبنة | 340 جم | 25 | لا | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/8/6/8690451709472--.jpg) |
+| 107 | `x5010436600014` | `5010436600014` | لحم كورندبيف | 340 جم | 0 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689dfe428fefcf4041db3c74.png) |
+| 108 | `x5033712110021` | `5033712110021` | الكبير برجر بقري | 1200 جم · 24 قطعة | 0 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bcb4d5758be5c484f213.jpg?width=1440&quality=75&webp=true) |
+| 109 | `x5033712110090` | `5033712110090` | الكبير كباب لحم بقر | 320 جم | 0 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a4b49392c6fa0916f55db32.jpg?width=1440&quality=75&webp=true) |
+| 110 | `x5033712140059` | `5033712140059` | الكبير روبيان بالبقسماط مع الخبز | 250 جم | 0 | لا | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/5/0/5033712140059_1.jpg) |
+| 111 | `x5033712140806` | `5033712140806` | الكبير فيليه سمك بالبقسماط | 330 جم | 0 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6a71bc0bd5758be5c484bcdc.jpg?width=1440&quality=75&webp=true) |
+| 112 | `x5033712176751` | `5033712176751` | الكبير كبة لحم بقري | 400 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/jROPm/f1eb5eee-5d61-4459-94b0-cc30f1f43775-1000x1000-Rv5glEDNRawsIox5QbRq8iazEq3Sa6iEu0kRnv6y.jpg) |
+| 113 | `x5033712439900` | `5033712439900` | الكبير أصابع السمك | 300 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/GYNEpb/70bd1558-e098-4690-94c6-fac84dca7afd-1000x1000-2qc2ZlaouuS54QLNrxJcMWRFH7zCU6Q9ubl0RSSx.png) |
+| 114 | `x6281051098558` | `6281051098558` | دو برجر بالبقسماط | 660 جم | 0 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/694b9330655a47c62c8c10e7.jpg?width=1440&quality=75&webp=true) |
+| 115 | `x6281063632450` | `6281063632450` | فرشلي لوشن لحم كورنديف صغير | 198 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/Rwzaq/ec3c3a8e-f487-453a-9f23-aa222aa03205-890.75630252101x1000-6w9zAU0DlX7Q2AVtD2GkanlK6xkHVCd5lFLP0qOh.jpg) |
+| 116 | `x6281063661108` | `6281063661108` | فرشلي لانشون بقر | 320 جم | 0 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/692eaa3e322b7ea372427a45.png?width=1440&quality=75&webp=true) |
+| 117 | `x6281073131202` | `6281073131202` | السنبلة همبرجر | 672 جم | 0 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6b0e843c97b63d91dab6a13f.png?width=1440&quality=75&webp=true) |
+| 118 | `x6281100930013` | `6281100930013` | الشهية مفروم غنم | 400 جم | 0 | لا | [رابط الصورة](https://cdn.salla.sa/onBjjB/x5j64t7RUsTUAMJ1wTiTULqJWJ1xennXd2sfsWvC.png) |
+| 119 | `x6281100930020` | `6281100930020` | الشهية مفروم بقر | حبة | 0 | لا | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/690cb7ecbd0926dd48b76ca6.png?width=1440&quality=75&webp=true) |
+| 120 | `x6297000236223` | `6297000236223` | فيليه السمك الأبيض | 1 كجم | 0 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6aa6565aad0de2ef114048fd.png?width=1440&quality=75&webp=true) |
+
+---
+
+## 12) ملاحظات تدقيق بيانات ومنتجات استُبعدت حفاظاً على الدقة
 
 ### أ) قسم الألبان والبيض (`dairy`)
 
@@ -2116,3 +2246,20 @@
   - `x6285872000035`: مسجّل `250 جم` بسعر 20 ر.س بينما الباركود هو **شاي كرك الأصول 400 جم**؛ و`x9555021502619` مسجّل `20 جم` بينما الباركود هو **علي كافيه كلاسيك 2 في 1 بدون سكر 12 جم**.
   - `x4718000163057`: مسجّل بوحدة `100 جم` بسعر 4 ر.س بينما الباركود للظرف المفرد **10 جم**؛ `x8991002133242` مسجّل `25 جم` بينما الباركود للظرف **13 جم**؛ و`x6254000115026` مسجّل «غامق فاتح مع هيل» والباركود لـ **فاتح مع هيل**.
 - **أصناف بدون باركود أو باركودات داخلية أو محلية غير مفهرسة إلكترونياً (`xndcaf50fb94`، `xn68085515f9`، `x10100040`، `x2222220063162/179/186`، وأظرف قهوة «برديت» و«همس النجاح»):** لم تُضف لها صور التزاماً بمعيار المطابقة الصارمة بالباركود.
+
+### ط) قسم اللحوم والدواجن (`meat`)
+
+- **أطعمة قطط وحيوانات أليفة مصنّفة خطأً في اللحوم والدواجن (استُبعدت ويُنصح بنقلها إلى `misc`):**
+  - `x8684523298025` (لقمة قطع الدجاج والديك الرومي 400 جم)، `x8850511711238` (لقمة دجاج بالتونة 85 جم)، `x8007520086301` (موراندو قطيني سلمون 100 جم)، `x8007520086349` (موراندو قطيني لحم العجل 100 جم)، `x8850511711320` و`x8850511711337` (مستر كات سمك المحيط بالجيلي 60 جم).
+- **ألعاب أطفال وأدوات مطبخ مصنّفة خطأً بسبب كلمات «دجاجة / سمك / لحم» (استُبعدت ويُنصح بنقلها إلى `misc`):**
+  - `x6956320196470` (دجاجة صوت 9647)، `xB-9494` (دجاجة صوت كبير)، `x6283313038852` (سمك سنارة صيد 13038)، `x6283313953858` (سمك سنارة رقم S13953)، و`x6974083833319` (ساطور تقطيع لحم FC407).
+- **منتجات أجبان وتسالي ومعلبات مصنّفة داخل `meat`:**
+  - `x6281007073905` (المراعي شرائح جبن برجر 400 جم — أُدرجت صورتها بالباركود ويُنصح بنقلها إلى `cheese`)، و`x6281057007387` (نادك شرائح جبن برجر شيدر 400 جم → `cheese`).
+  - `x6084001000010` / `027` / `034` / `324` (زمزم بطاطس بشكل أفخاذ دجاج → `snacks`، بدون صور مفهرسة) و`x745178669047` (كوكو نكهة دجاج 18 جم → `snacks`).
+  - `x8855301218942` (المجلس لحم تونة خفيف 160 جم → `pantry`).
+- **تعارضات أسماء أو تصنيفات فرعية أو أوزان وباركودات تالفة (أُدرجت صورها حسب الباركود المطابق باستثناء التالف):**
+  - `x6281007071109100`: باركود تالف من 16 رقماً (نسخة مكررة من `6281007071109` بإضافة `100` — استُبعدت).
+  - `x3280316016361`: مسجّل باسم «داري نقانق دجاج حار ومتبلة» بينما الباركود يعود لـ **دو (Doux)** (الموزّعة عبر داري).
+  - `x7893000084995` (ساديا برجر 1 كجم)، `x6281051098558` (دو برجر بالبقسماط 660 جم)، و`x6281073131202` (السنبلة همبرجر 672 جم): مصنّفة فرعياً تحت `beef` بينما الباركود الفعلي لـ **برجر دجاج (`chicken`)**.
+  - `x6281050114419` (أمريكانا — مسجّل `420 جم` والعبوة الحالية `480 جم`)، `x6281007064811` (اليوم دجاج متبل شواء — مسجّل `650 جم` والعبوة الحالية `650–750 جم`)، `x6281102685638` و`x6281102685225` (هرفي — اختلاف 350/400 جم)، و`x6281102721770` / `787` / `794` (إنتاج — مسجّلة `450 جم` والعبوة الحالية `350–400 جم`).
+- **أصناف بلا باركود أو بأكواد داخلية/قصيرة (`x1741972`، `x240520`، `xPST00031VN`، `xn48fe37fa31`، `xnb02c2cb15a`، `xnc26584756a`، `xndf90ff1034`):** لم تُضف لها صور التزاماً بمعيار المطابقة الصارمة بالباركود.
