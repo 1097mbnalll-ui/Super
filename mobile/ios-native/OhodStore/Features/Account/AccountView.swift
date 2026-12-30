@@ -192,6 +192,7 @@ struct AccountView: View {
         let hasName = !orders.name.isEmpty, canJoin = !catalog.store.isOff("member")
         let phone = member.registered ? member.phone : orders.phone
         VStack(alignment: .leading, spacing: 14) {
+            if hasName || !phone.isEmpty || !canJoin {
             HStack(spacing: 14) {
                 Group {
                     if hasName { Text(tv: String(orders.name.prefix(1))).font(.kufi(24, .bold)) }
@@ -201,7 +202,7 @@ struct AccountView: View {
                 .frame(width: 58, height: 58)
                 .background(.white, in: Circle())
                 VStack(alignment: .leading, spacing: 3) {
-                    Text(tv: hasName ? orders.name : "حيّاك في \(catalog.store.name)").font(.kufi(18, .bold, relativeTo: .title3))
+                    Text(tv: hasName ? orders.name : catalog.store.name).font(.kufi(18, .bold, relativeTo: .title3))
                     Text(tv: phone.isEmpty ? "تطلب بدون تسجيل ولا كلمة سر" : phone).font(.ui(size: 14.5)).foregroundStyle(Theme.muted)
                 }
                 Spacer(minLength: 0)
@@ -212,12 +213,13 @@ struct AccountView: View {
                     }
                 }
             }
+            }
             if canJoin, !member.registered {
                 Button { showMember = true } label: {
                     HStack {
                         VStack(alignment: .leading, spacing: 2) {
                             Text(tv: "سجّل رقمك").font(.ui(size: 16, weight: .bold)).foregroundStyle(Theme.ink)
-                            Text(tv: "وتوصلك عروض وهدايا خاصة").font(.ui(size: 13.5)).foregroundStyle(Theme.muted)
+                            Text(tv: "عشان توصلك أقوى عروضنا").font(.ui(size: 13.5)).foregroundStyle(Theme.muted)
                         }
                         Spacer(minLength: 8)
                         Text(tv: "سجّل").font(.ui(size: 14.5, weight: .bold)).foregroundStyle(.white)

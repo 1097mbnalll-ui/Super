@@ -1,7 +1,6 @@
 // الترجمة الإنجليزية لنصوص التطبيق (نفس زر EN في الموقع). القالب العربي {} = قيمة متغيرة
 let EnglishTable: [(String, String)] = [
-    ("سجّل رقمك وتوصلك مزايا خاصة", "Add your number for special perks"),
-    ("نستخدم رقمك عشان نحفظه لطلباتك ونرسل لك عروض وهدايا خاصة داخل التطبيق. تقدر تحذفه متى ما تبغى.", "We use your number to pre-fill your orders and send you special offers and gifts in the app. Remove it any time."),
+    ("سجّل رقمك عشان توصلك أقوى عروضنا", "Add your number to get our best offers"),
     ("رقم جوالك", "Your mobile number"),
     ("احفظ رقمي", "Save my number"),
     ("احذف رقمي", "Remove my number"),
@@ -9,7 +8,7 @@ let EnglishTable: [(String, String)] = [
     ("ما فيه اتصال، جرّب بعد شوي", "No connection, try again shortly"),
     ("ما انحفظ، تأكد من النت وجرّب مرة ثانية", "Not saved. Check your connection and try again"),
     ("سجّل رقمك", "Add your number"),
-    ("وتوصلك عروض وهدايا خاصة", "Get special offers and gifts"),
+    ("عشان توصلك أقوى عروضنا", "To get our best offers"),
     ("سجّل", "Add"),
     ("تعديل", "Edit"),
     ("تطلب بدون تسجيل ولا كلمة سر", "Order with no sign-up or password"),

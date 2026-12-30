@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// خانة الرقم وزر الحفظ: نفسها في نافذة «حسابي» وفي آخر بطاقة من التعريف
+/// خانة الرقم وزر الحفظ: نافذة وحدة لأول فتحة (بعد التعريف) ولـ«حسابي»
 struct MemberSheet: View {
     @Environment(CatalogStore.self) private var catalog
     @Environment(OrderCenter.self) private var orders
@@ -12,8 +12,7 @@ struct MemberSheet: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
-            Text(tv: member.registered ? "رقم جوالك" : "سجّل رقمك وتوصلك مزايا خاصة").font(.kufi(20, .bold, relativeTo: .title3))
-            Text(tv: MemberSheet.note).font(.ui(size: 14.5)).foregroundStyle(Theme.muted).lineSpacing(4)
+            Text(tv: member.registered ? "رقم جوالك" : "سجّل رقمك عشان توصلك أقوى عروضنا").font(.kufi(20, .bold, relativeTo: .title3))
             MemberField(phone: $phone, error: error).focused($focused)
             Button {
                 Task {
@@ -33,11 +32,9 @@ struct MemberSheet: View {
         .frame(maxHeight: .infinity, alignment: .top)
         .onChange(of: phone) { _, _ in error = nil }
         .onAppear { phone = member.registered ? member.phone : orders.phone; focused = phone.isEmpty }
-        .presentationDetents([.medium, .large])
+        .presentationDetents([.height(member.registered ? 300 : 250), .large])
         .presentationDragIndicator(.visible)
     }
-
-    static let note = "نستخدم رقمك عشان نحفظه لطلباتك ونرسل لك عروض وهدايا خاصة داخل التطبيق. تقدر تحذفه متى ما تبغى."
 }
 
 struct MemberField: View {

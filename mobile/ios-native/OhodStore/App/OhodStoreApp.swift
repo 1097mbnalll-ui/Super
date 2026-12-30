@@ -45,6 +45,8 @@ struct RootView: View {
     /// تعريف أول فتحة (IntroView): يطلع فوق كل شي، وسؤال الإشعارات ينتظره
     @State private var showIntro = false
     @State private var introChecked = false
+    /// «سجّل رقمك» بعد التعريف: بدون زر تخطي، وتنسحب تحت
+    @State private var askMember = false
     @State private var showUpdate = false
     /// تحديث إجباري تأكدنا إنه نزل في App Store
     @State private var mustUpdate = false
@@ -88,7 +90,10 @@ struct RootView: View {
         .environment(\.liveTab, $tab)
         .overlay {
             if showIntro {
-                IntroView { withAnimation(.smooth(duration: 0.3)) { showIntro = false } }
+                IntroView {
+                    if !catalog.store.isOff("member"), !MemberCenter.shared.registered { askMember = true }
+                    withAnimation(.smooth(duration: 0.3)) { showIntro = false }
+                }
                     .transition(.opacity)
                     .zIndex(10)
             }
@@ -105,6 +110,7 @@ struct RootView: View {
             if let go = UserDefaults.standard.string(forKey: "push.go") { openGo(go) }
             await askToUpdate()
         }
+        .sheet(isPresented: $askMember) { MemberSheet() }
         .sheet(isPresented: $showUpdate) {
             if let u = catalog.store.update ?? (previewUpdate ? AppUpdate.sample : nil) { UpdateSheet(update: u).presentationDetents([.fraction(u.items.isEmpty ? 0.62 : 0.82), .large]).presentationDragIndicator(.visible) }
         }
@@ -114,7 +120,7 @@ struct RootView: View {
             try? await Task.sleep(for: .seconds(1.5))
             // التعريف مفتوح: سؤال آبل يطلع بعد ما يقفله (ما يطلع فوق البطاقات)
             if showIntro {
-                while showIntro, !Task.isCancelled { try? await Task.sleep(for: .milliseconds(300)) }
+                while showIntro || askMember, !Task.isCancelled { try? await Task.sleep(for: .milliseconds(300)) }
                 try? await Task.sleep(for: .seconds(0.6))
             }
             let ok = await Push.shared.enable()
@@ -212,7 +218,7 @@ struct RootView: View {
         guard let u = catalog.store.update, u.due, orders.current == nil, UserDefaults.standard.bool(forKey: "push.asked") else { return }
         if await u.storeCheck() == .notYet { return }
         try? await Task.sleep(for: .seconds(1.2))
-        guard !showIntro, !catalog.store.launchLocked, pendingSub == nil, !OfferCenter.shared.showSheet, tab == .home, homePath.isEmpty else { return }
+        guard !showIntro, !askMember, !catalog.store.launchLocked, pendingSub == nil, !OfferCenter.shared.showSheet, tab == .home, homePath.isEmpty else { return }
         u.markShown()
         showUpdate = true
     }
