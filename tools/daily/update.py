@@ -51,6 +51,15 @@ def read_rows(path):
 PACKS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'packs_map.json')
 HIDDEN = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hidden.json')
 # المنتجات المكررة اللي اندمجت (merged.json): باركود المكرر ← معرّف المنتج الباقي. كميتها تنضاف للباقي وما ترجع منتج منفصل
+def set_bcx(d, merged):
+    """bcx: باركودات ثانية لنفس المنتج (المدموج) تطلع للمجهز جنب باركوده."""
+    ex = {}
+    for k, v in merged.items(): ex.setdefault(v, []).append(k[1:] if k.startswith('x') else k)
+    for p in d['products']:
+        c = sorted({b for b in ex.get(p['id'], []) if b.isdigit() and len(b) >= 8 and b != str(p.get('bc') or '')})
+        if c: p['bcx'] = c
+        else: p.pop('bcx', None)
+
 MERGED = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'merged.json')
 # عروض الرف من المالك (السعر العادي والعرض)، ما يغيّرها ملف الكاشير
 _sp = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'shelf_offers.json')
@@ -196,6 +205,7 @@ def main(data_path, xlsx, dry=False):
         for p in ps:
             if p['id'] in LOCK and p.get('old') is None and abs(float(p.get('price') or 0) - float(LOCK[p['id']])) >= 0.01:
                 p['price'] = float(LOCK[p['id']]); rep['price_locked'] += 1
+    set_bcx(d, merged)
     if not dry: json.dump(d, open(data_path, 'w'), ensure_ascii=False, separators=(',', ':'))
     # الكميات بالعدد للخادم (D1 جدول stock): python3 tools/daily/d1_stock.py الملف_هذا
     out = next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--stock-out=')), None)
