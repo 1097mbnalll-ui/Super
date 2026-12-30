@@ -1347,6 +1347,37 @@ export default {
       return reply(s.ok ? 200 : 502, { ok: !!s.ok });
     }
 
+    // الحفظ التلقائي من الإدارة (المالك ٣٠ ديسمبر ٢٠٢٦): التعديل بس، ينطبق على آخر نسخة، فما يمسح تعديل جهاز ثاني ولا يحتاج رفع الملف كامل
+    if (path === "/save-patch") {
+      const patch = body.patch && typeof body.patch === "object" ? body.patch : {};
+      const stockSet = body.stock && typeof body.stock === "object" && Object.keys(body.stock).length ? body.stock : null;
+      const costSet = body.costs && typeof body.costs === "object" && Object.keys(body.costs).length ? body.costs : null;
+      if ((stockSet || costSet) && !env.DB) return reply(500, { ok: false, code: "config", missing: "DB" });
+      if (env.DB) await ensureSchema(env);
+      const oldStock = stockSet ? await readStock(env).catch(() => ({})) : {};
+      let old = null, next = null, exact = false;
+      try {
+        for (let i = 0; ; i++) {
+          const current = await readCatalog(env), was = JSON.stringify(current.data);
+          old = JSON.parse(was); next = applyCatalogPatch(current.data, patch);
+          const problem = validate(next); if (problem) return reply(400, { ok: false, code: "bad_data", detail: problem });
+          exact = typeof body.baseVersion === "string" && body.baseVersion === await dataVersion(old);
+          const text = JSON.stringify(next); if (text === was) break; // إعادة إرسال نفس التعديل: ما نسوي نسخة جديدة
+          if (text.length > MAX_BODY_BYTES) return reply(413, { ok: false, code: "too_large" });
+          const response = await fetch(current.url, { method: "PUT", headers: { ...githubHeaders(env), "Content-Type": "application/json" }, body: JSON.stringify({ message: "تحديث المتجر من صفحة الإدارة", content: toBase64(text), branch: env.BRANCH, sha: current.sha }) });
+          if (response.status === 409 && i < 3) continue;
+          if (!response.ok) throw { code: response.status === 409 ? "data_conflict" : [401, 403, 404].includes(response.status) ? "github_auth" : "github", status: response.status };
+          break;
+        }
+      } catch (e) { return reply(e.code === "data_conflict" ? 409 : 502, { ok: false, code: e.code || "github", status: e.status || 0 }); }
+      dataCache = { at: 0, data: null };
+      if (stockSet) { try { await setStock(env, stockSet); } catch { return reply(502, { ok: false, code: "stock" }); } }
+      if (costSet) { try { await setCosts(env, costSet); } catch { return reply(502, { ok: false, code: "stock" }); } }
+      if (env.DB) await logSave(env, staff(body), old, next, stockSet, oldStock, costSet, {}).catch(() => {});
+      // الإصدار يرجع بس لو نسخة الجهاز كانت هي الأخيرة، عشان الحفظ الكامل ما يكتب فوق تعديل ما شافه
+      return reply(200, { ok: true, version: exact ? await dataVersion(next) : undefined, stock: stockSet ? await readStock(env) : undefined });
+    }
+
     if (path === "/save") {
       const data = body.data;
       const problem = validate(data);
@@ -2168,6 +2199,26 @@ async function readCatalog(env) {
   return {url,sha:file.sha,data:JSON.parse(new TextDecoder().decode(bytes))};
 }
 // يغيّر سعر منتج واحد (أو خيار كرتون/علبة id~i) في data.json الأحدث، بدون ما يلمس أي شي ثاني. تعارض = يقرأ من جديد
+// patch = { store:{set,del}, top:{set,del}, imgs:{set,del}, products|cats:{ add:[{o,after}], set:{id:{set,del}}, del:[id], order:[id] } }. نفس الدالة في admin.js (asApply)
+function applyCatalogPatch(d, patch) {
+  const bad = (k) => k === "__proto__" || k === "constructor" || k === "prototype";
+  const obj = (o, c, skip) => { if (!c || typeof c !== "object") return; for (const k of Object.keys(c.set || {})) if (!bad(k) && !(skip && skip.includes(k))) o[k] = c.set[k]; for (const k of Array.isArray(c.del) ? c.del : []) if (!bad(k) && !(skip && skip.includes(k))) delete o[k]; };
+  obj(d.store, patch.store, ["pinHash"]); obj(d, patch.top, ["store", "products", "cats", "imgs", "pinHash"]); obj(d.imgs, patch.imgs); if (d.store) delete d.store.pinHash;
+  for (const key of ["products", "cats"]) {
+    const c = patch[key]; if (!c || typeof c !== "object") continue;
+    let L = d[key]; const at = new Map(L.map((x) => [x.id, x]));
+    for (const id of Object.keys(c.set || {})) if (at.has(id)) obj(at.get(id), c.set[id], ["id"]);
+    if (Array.isArray(c.del) && c.del.length) { const gone = new Set(c.del); L = L.filter((x) => !gone.has(x.id)); }
+    for (const a of Array.isArray(c.add) ? c.add : []) {
+      if (!a || !a.o || typeof a.o.id !== "string") continue;
+      const i = L.findIndex((x) => x.id === a.o.id); if (i > -1) { L[i] = a.o; continue; }
+      const j = a.after == null ? -1 : L.findIndex((x) => x.id === a.after); L.splice(a.after != null && j < 0 ? L.length : j + 1, 0, a.o);
+    }
+    if (Array.isArray(c.order)) { const n = new Map(c.order.map((id, i) => [id, i])); let last = -1; const w = new Map(L.map((x) => { if (n.has(x.id)) last = n.get(x.id); return [x, last]; })); L = L.map((x, i) => [x, w.get(x), n.has(x.id) ? 0 : 1, i]).sort((a, b) => a[1] - b[1] || a[2] - b[2] || a[3] - b[3]).map((x) => x[0]); }
+    d[key] = L;
+  }
+  return d;
+}
 async function fixStorePrice(env, id, price) {
   if (env.IS_TRIAL) return { ok: false, code: 'trial' };
   const m = /^([^~:]+)(?:~(\d+))?$/.exec(String(id || ''));

@@ -35,9 +35,11 @@ T=900 run "اختبار الصلاحيات (موظف ما يوصل للي مو �
 
 echo "## ٣) الاختبارات"
 T=900 run "اختبارات التشغيل والكاشير والاعتمادية" node --test server/test/operations.mjs server/test/pos.mjs server/test/reliability.mjs
-for t in group-offer must-pack stock-snap staff-and-pos packs ops-features prep-mode unified-login native-push promo-codes promo-push promo-sched save-limit push-segments apology-gift catalog-import hours print smart-home ratings free-items delivery-code pay-online visits features nudge weigh order-times app-launch-lock supervisor orders-many prep-price family; do
+for t in group-offer must-pack stock-snap staff-and-pos packs ops-features prep-mode unified-login native-push promo-codes promo-push promo-sched save-limit push-segments apology-gift catalog-import hours print smart-home ratings free-items delivery-code pay-online visits features nudge weigh order-times app-launch-lock supervisor orders-many prep-price save-patch family; do
   [ -f server/test/$t.mjs ] && run "اختبار $t" node server/test/$t.mjs
 done
+
+T=120 run "الحفظ التلقائي بمتصفح جوال" env PLAYWRIGHT_FROM="$(npm root -g)/" node server/test/autosave-browser.mjs
 
 echo "## ٤) المحاكاة"
 T=900 run "محاكاة ٤ أشهر (الأرقام والتحليل بصفر فروقات)" node server/test/sim-4-months.mjs
