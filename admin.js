@@ -122,14 +122,14 @@
         if (j.code === "not_found") { as.old = true; asUi(); return false; }   // خادم قديم: الحفظ بالزر مثل قبل
         asSay("err", asErr(j)); if (["bad_data", "too_large", "github_auth", "bad_pin", "session_expired"].indexOf(j.code) < 0) { as.tries++; as.t = setTimeout(function(){ asFlush(false); }, Math.min(60000, 4000 * Math.pow(2, as.tries - 1))); }
         return false; }
-      as.tries = 0; asApply(base, P); as.bRef = null; var nd = asApply(D, P); applyData(nd);
+      as.tries = 0; var tell = asTell(P, base, stock, was, costs, wasC); asApply(base, P); as.bRef = null; var nd = asApply(D, P); applyData(nd);
       if (j.version) adminCatalogVersion = j.version; if (j.stock) { STK = j.stock; LIVE = j.stock; }
       Object.keys(stock).forEach(function(k){ if (stockEdit[k] === stock[k]) delete stockEdit[k]; }); Object.keys(costs).forEach(function(k){ if (costs[k] == null) delete COST[k]; else COST[k] = costs[k]; if (costEdit[k] === costs[k]) delete costEdit[k]; });
       as.undo = as.back ? null : { p: inv, stock: was, costs: wasC }; var back = as.back; as.back = false; as.big = big;
       var left = asDiff(), more = left.n || Object.keys(stockEdit).length || Object.keys(costEdit).length;
       if (!more && !left.wait.length) asClean();
       if (as.re && !more) { as.re = false; if (mode === "admin") asAgain(); }
-      asSay("ok", back ? "رجع مثل ما كان" : big || (left.wait.length && !more ? "انحفظ. " + left.wait[0] : "انحفظ، ويوصل للزبائن خلال دقيقة"));
+      asSay("ok", back ? "رجع مثل ما كان" + (tell ? ". " + tell : "") : big || (tell ? "انحفظ. " + tell.replace(/^انحفظت /, "") : "انحفظ، ويوصل للزبائن خلال دقيقة") + (left.wait.length && !more ? ". " + left.wait[0] : ""));
       if (more) { if (now) return asFlush(true); asPlan(); }
       return !more && !left.wait.length;
     });
@@ -137,6 +137,27 @@
   function asClean(){ dirty = false; var s = $("aState"); if (s) { s.textContent = "كل شي محفوظ"; s.className = "adm-state"; } if ($("aSave")) $("aSave").disabled = true; }
   // سعر نط كثير (صفر زايد مثلاً): ننبهه مع «تراجع»
   function asBig(P, base){ var c = P.products && P.products.set, r = ""; if (!c) return ""; base.products.forEach(function(b){ var n = c[b.id] && c[b.id].set.price; if (!r && n > 0 && b.price > 0 && (n >= b.price * 3 || n <= b.price / 3)) r = "انتبه: سعر «" + b.name + "» صار " + mny(n) + " بدل " + mny(b.price); }); return r; }
+  // وش تغيّر: «كان كذا وصار كذا» بعد كل حفظ، وعلامة على المنتج نفسه لين تنقفل الإدارة (المالك ٣٠ ديسمبر ٢٠٢٦)
+  var AS_F = { price: "السعر", old: "السعر قبل الخصم", name: "الاسم", unit: "الوحدة", cat: "القسم", bc: "الباركود", max: "الحد لكل طلب", loc: "مكانه", badge: "الشارة", qty: "المخزون", cost: "سعر الشراء" },
+    AS_S = { fee: "رسوم التوصيل", freeOver: "التوصيل المجاني فوق", minOrder: "أقل طلب", maxKm: "أقصى مسافة", name: "اسم المحل", phone: "الجوال", wa: "الواتساب", openAt: "وقت الفتح", closeAt: "وقت الإقفال", hours: "الدوام", eta: "وقت التوصيل" };
+  as.first = {};
+  function asVal(f, v){ if (v == null || v === "") return "فاضي"; if (f === "cat") { var c = (draft.cats || []).filter(function(x){ return x.id === v; })[0]; return "«" + (c ? c.name : v) + "»"; } if (typeof v === "number") return f === "qty" ? num(v) : mny(v); v = String(v); return "«" + (v.length > 40 ? v.slice(0, 40) + "…" : v) + "»"; }
+  function asLine(f, a, b){ return f === "stock" ? (b ? "صار متوفر" : "صار غير متوفر") : f === "img" ? "تغيّرت الصورة" : f === "packs" ? "تغيّرت خيارات البيع" : !AS_F[f] ? "تعدّلت بياناته" : f === "old" && b == null ? "انشال الخصم (كان " + mny(a) + ")" : AS_F[f] + " كان " + asVal(f, a) + " وصار " + asVal(f, b); }
+  function asTell(P, base, stock, wasQ, costs, wasC){
+    var by = {}, L = [], c = P.products || {}, put = function(id, f, a, b){ (by[id] = by[id] || []).push([f, a, b]); }, nm = {};
+    if (c.set) base.products.forEach(function(p){ var x = c.set[p.id]; if (!x) return; Object.keys(x.set || {}).forEach(function(k){ put(p.id, k, p[k], x.set[k]); }); (x.del || []).forEach(function(k){ put(p.id, k, p[k], null); }); });
+    Object.keys(stock).forEach(function(id){ put(id, "qty", wasQ[id], stock[id]); }); Object.keys(costs).forEach(function(id){ put(id, "cost", wasC[id], costs[id]); });
+    draft.products.forEach(function(p){ if (by[p.id]) nm[p.id] = p.name; });
+    Object.keys(by).forEach(function(id){ var F = as.first[id] = as.first[id] || {}, T = []; by[id].forEach(function(x){ if (!asOwn(F, x[0])) F[x[0]] = [x[1]]; F[x[0]][1] = x[2]; });
+      Object.keys(F).forEach(function(k){ if (JSON.stringify(F[k][0] == null ? null : F[k][0]) === JSON.stringify(F[k][1] == null ? null : F[k][1])) delete F[k]; }); if (!Object.keys(F).length) delete as.first[id];
+      by[id].forEach(function(x){ var t = asLine(x[0], x[1], x[2]); if (T.indexOf(t) < 0) T.push(t); }); L.push("«" + (nm[id] || "منتج") + "»: " + T.slice(0, 2).join("، ") + (T.length > 2 ? "، و" + num(T.length - 2) + " غيرها" : "")); asMark(id); });
+    (c.add || []).forEach(function(a){ L.push("نزل منتج جديد «" + a.o.name + "» بسعر " + mny(a.o.price)); });
+    (c.del || []).forEach(function(id){ var p = base.products.filter(function(x){ return x.id === id; })[0]; L.push("انحذف «" + (p ? p.name : id) + "»"); });
+    var s = P.store && P.store.set || {}, sd = P.store && P.store.del || [], b = base.store; if ("closed" in s || sd.indexOf("closed") > -1) L.push(s.closed ? "وقفت الطلبات الجديدة" : "رجع استقبال الطلبات");
+    Object.keys(AS_S).forEach(function(k){ if (asOwn(s, k) || sd.indexOf(k) > -1) L.push(AS_S[k] + " كان " + asVal(k, b[k]) + " وصار " + asVal(k, s[k])); });
+    return !L.length ? "" : L.length === 1 ? L[0] : "انحفظت " + num(L.length) + " تعديلات. " + L[0]; }
+  function asMarkHTML(id){ var F = as.first[id], T = F ? Object.keys(F).map(function(k){ return asLine(k, F[k][0], F[k][1]); }).filter(function(x, i, a){ return a.indexOf(x) === i; }) : []; return T.length ? '<p class="a2-chg">' + ic("check") + '<span>' + esc(T.join("، ")) + '</span></p>' : ""; }
+  function asMark(id){ var r = document.querySelector('#aProds [data-row="' + id + '"]'); if (!r) return; var o = r.querySelector(".a2-chg"); if (o) o.remove(); var h = asMarkHTML(id); if (!h) return; var hd = r.querySelector(".a2-fullhead"); if (hd) hd.insertAdjacentHTML("afterend", h); else r.insertAdjacentHTML("beforeend", h); }
   function asUndo(){ var u = as.undo; if (!u || !draft) return; as.undo = null; asApply(draft, u.p); Object.assign(stockEdit, u.stock); Object.assign(costEdit, u.costs); as.back = true; as.re = true; dirty = true; asFlush(true); }
   document.addEventListener("focusout", function(e){ if (as.typed && e.target === as.typed) { as.typed = null; if (dirty) asPlan(); } });
   document.addEventListener("keydown", function(e){ if (e.key === "Enter" && as.typed && e.target === as.typed && e.target.tagName === "INPUT") e.target.blur(); });
@@ -714,7 +735,7 @@
       '<button type="button" class="a2-pn" data-a2open="' + p.id + '"><b>' + esc(p.name) + '</b><small>' + esc(p.unit || "") + (sale ? ' · عرض، كان ' + num(p.old) : '') + (q != null ? ' · المخزون ' + num(q) : '') + (p.stock ? '' : ' · مو متوفر') + '</small></button>' +
       '<label class="a2-price"><span>السعر</span><input data-f="price" type="number" min="0" step="0.25" inputmode="decimal" value="' + esc(p.price) + '" aria-label="سعر ' + esc(p.name) + '"></label>' +
       '<label class="a2-sw" title="متوفر"><input type="checkbox" data-f="stock"' + (p.stock ? ' checked' : '') + ' aria-label="' + esc(p.name) + ' متوفر"><span></span></label>' +
-      '<button type="button" class="a2-edit" data-a2open="' + p.id + '">تعديل</button></div>';
+      '<button type="button" class="a2-edit" data-a2open="' + p.id + '">تعديل</button>' + asMarkHTML(p.id) + '</div>';
   }
   document.addEventListener("click", function(e){
     if (mode !== "admin" || !draft) return;
@@ -732,7 +753,7 @@
     $("aProds").innerHTML = offHint + (all.length > 40 ? '<p class="hint">' + num(all.length) + ' منتج' + (all.length > shown ? '، معروض أول ' + num(shown) + '. استخدم البحث أو القسم عشان توصل للمنتج بسرعة.' : '') + '</p>' : '') + (list.length ? list.map(function(p){
       if (aFilter.open !== p.id) return a2Mini(p);
       return '<div class="a2-full arow' + (p.stock ? '' : ' off') + '" data-row="' + p.id + '">' +
-        '<div class="a2-fullhead"><b>تعديل المنتج</b><button type="button" class="btn btn-soft sm" data-a2open="">تم، سكّر</button></div>' +
+        '<div class="a2-fullhead"><b>تعديل المنتج</b><button type="button" class="btn btn-soft sm" data-a2open="">تم، سكّر</button></div>' + asMarkHTML(p.id) +
         '<button class="imgbtn" type="button" data-pick="prod:' + p.id + '" aria-label="تغيير صورة ' + esc(p.name) + '">' + imgTag(p.img, "") + '</button>' +
         '<label>الاسم<input data-f="name" value="' + esc(p.name) + '"></label>' +
         '<label>الاسم بالإنجليزي<input data-f="name_en" value="' + esc(p.name_en || "") + '" dir="ltr"></label>' +
@@ -2972,6 +2993,7 @@
     /* شريط الحفظ العائم */
     ".adm2 .a2-savebar{position:fixed;z-index:31;inset-inline:calc(248px + 24px) 24px;margin-inline:auto;width:fit-content;max-width:min(520px,calc(100% - 24px));bottom:calc(16px + var(--sa-bottom,0px));background:var(--a2-ink);color:#fff;border-radius:14px;padding:6px 8px 6px 14px;padding-inline:14px 8px;min-height:44px;box-sizing:border-box;display:flex;align-items:center;gap:8px;box-shadow:0 8px 24px rgba(20,32,43,.22)}.adm2 .a2-savebar[hidden]{display:none}",
     ".adm2 .a2-savebar span{font-weight:600;font-size:14px;line-height:1.5;padding-inline-end:6px}.adm2 .a2-savebar button{flex:none;min-height:36px;border:0;border-radius:10px;background:rgba(255,255,255,.16);color:#fff;font:inherit;font-size:14px;font-weight:700;padding:0 14px;cursor:pointer}.adm2 .a2-savebar button[hidden]{display:none}.adm2 .a2-savebar button:disabled{opacity:.6}",
+    ".adm2 .a2-chg{grid-column:1/-1;display:flex;align-items:flex-start;gap:6px;margin:8px 0 0;padding:7px 10px;border-radius:9px;background:#E7F5EF;color:#0B5B43;font-size:13px;font-weight:600;line-height:1.5}.adm2 .a2-chg svg{width:16px;height:16px;flex:none;margin-top:2px}.adm2 .a2-chg span{min-width:0;overflow-wrap:anywhere}",
     ".adm2 .a2-savebar[data-st=hold] button:not(.no){background:var(--a2-hot)}.adm2 .a2-savebar[data-st=err]{background:#9B1C1C}.adm2 .a2-savebar button:focus-visible{outline:3px solid #fff;outline-offset:1px}",
     /* الشريط السفلي (جوال) */
     ".adm2 .a2-tabs{display:none}",
