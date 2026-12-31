@@ -1,0 +1,2651 @@
+[
+  {
+    "id": "x6285009000013",
+    "bc": "6285009000013",
+    "name": "فونتي خبز أبيض لبناني",
+    "unit": "6 حبات",
+    "rk": 227,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/685d1383e85118e9e57f30a3.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281007049788",
+    "bc": "6281007049788",
+    "name": "لوزين خبز برجر بالبطاطس",
+    "unit": "حبة",
+    "rk": 217,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/wpzly/4iJygdXR4HicUSe8jrVZAQkFBK43yuUMbz0C6dfb.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281102740412",
+    "bc": "6281102740412",
+    "name": "كاكو خبز برجر سادة",
+    "unit": "حبة",
+    "rk": 216,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/BrBYGy/1ee6fbc0-59e2-47cd-96d7-a5c74faf4a29-1000x1000-59Ta7YSPN0280IFjxjfrZWomyoQstYocAIBNkjyK.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x5285000396468",
+    "bc": "5285000396468",
+    "name": "إندومي شعيرية مقلية فلفل حار",
+    "unit": "80 جم",
+    "rk": 185,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/d37ffcad-f8bf-4b71-b271-a7d161c8f441-750x1000-l6cF0NUGoW7kZsiAtTUKLhhhib22dSFRiRxkucYI.png",
+    "fallback_urls": [
+      "https://mudha.net/wp-content/uploads/2023/12/IMG_3949.jpeg"
+    ]
+  },
+  {
+    "id": "x6287018520018",
+    "bc": "6287018520018",
+    "name": "خبز السلطان",
+    "unit": "حبة",
+    "rk": 170,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/BrBYGy/fe34ba2b-10b7-4b81-858e-8be456e2b628-1000x750-8XJLRBuqFlwPbwr01yJaJQj8ynwb603Adsdbxm5i.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287019640104",
+    "bc": "6287019640104",
+    "name": "غوار أصلي خبز مرقوق حنطة",
+    "unit": "حبة",
+    "rk": 149,
+    "sub": "rice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.files.salla.network/products/1397192497/696a7d60-10db-4d9d-8cd0-2af84444334f-original.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281041021016",
+    "bc": "6281041021016",
+    "name": "طحينية النخلة حلواني بدون سكر",
+    "unit": "500 جم",
+    "rk": 144,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/59dfed11-be88-4580-ab0a-26831400adbf-1000x1000-lNzMk5F3wKT8nSn9R71S2nx2D7nrP4YiJbqNd5kb.png",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/689dfb71eca7e0ad0dd2a039.png?width=1440&quality=75&webp=true",
+      "https://www.sharjahcoop.ae/medias/1200Wx1200H-00000-6281041021016-001.jpg?context=bWFzdGVyfGltYWdlc3wyMTI0MTZ8aW1hZ2UvanBlZ3xhRGt3TDJobVlpOHhNREF6TlRZM05UQXdORGsxT0M4eE1qQXdWM2d4TWpBd1NGOHdNREF3TUY4Mk1qZ3hNRFF4TURJeE1ERTJYekF3TVM1cWNHY3w4YzVhOTg5MjI4MTIwNjIyOGEwNjdmOThiMTVmNjBhMTlkNzhmYzQyNjgyNzliNmRjYmE5YTA5NTNhNTgxNWM0"
+    ]
+  },
+  {
+    "id": "x89686010718",
+    "bc": "89686010718",
+    "name": "إندومي شعيرية مقلية فلفل أخضر صغير",
+    "unit": "85 جم",
+    "rk": 102,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/76e3a5eb-b94a-4961-8152-e92ce6540d31-750x1000-oXw2asZdHAV3tcANJKIlyam5FWZXmQt7QncSONG8.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8994963002251",
+    "bc": "8994963002251",
+    "name": "إندومي شعيرية حار أسود",
+    "unit": "حبة",
+    "rk": 77,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/683d6806c2d14899c64c7bd6.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/OZbXg/9df20273-ad46-4c0f-a135-869e70e8d920-1000x1000-FcrGyXUvsztfcBb3ZdMK9v26iv4VzAhPwv717m32.png",
+      "https://media.ansargallery.com/media/catalog/product/8/9/8994963002251_1.jpg"
+    ]
+  },
+  {
+    "id": "x6281100410096",
+    "bc": "6281100410096",
+    "name": "أبو كاس أرز زكاة الفطر",
+    "unit": "3 كجم",
+    "rk": 70,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPNRyP/BtrNxYTydmcmrmaTjhcrpHI4Kq3mbsF9tqqExcAS.png",
+    "fallback_urls": [
+      "https://files.grocerjy.com/files/946804855.jpg"
+    ]
+  },
+  {
+    "id": "x6281100411239",
+    "bc": "6281100411239",
+    "name": "أبو كاس أرز عنبر كلاسيك",
+    "unit": "5 كجم",
+    "rk": 70,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6968c3f861f87bfc37327954.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100412113",
+    "bc": "6281100412113",
+    "name": "أبو كاس أرز عنبر",
+    "unit": "10 كجم",
+    "rk": 70,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/onvrZQ/b736e21a-ef0c-4d7e-81ea-4df8dbb3345d-1000x1000-JLLdK13ate4lfwJibx0WexYh89yjDx8yJbk0POOp.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281105121225",
+    "bc": "6281105121225",
+    "name": "الشعلان أرز بنجابي أزرق",
+    "unit": "1 كجم",
+    "rk": 70,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvXnEg/775a4b54-cbb0-4354-926a-9e0b394ed83b-700x1000-6Y5hWlszVKcKMG1kEoBqXSxtQO4L1oy9QxXS1YfS.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8906001090076",
+    "bc": "8906001090076",
+    "name": "الشعلان أرز",
+    "unit": "40 كجم",
+    "rk": 70,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://tawselah.4hoste.com/wp-content/uploads/2021/03/uc-53.jpeg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8906001090083",
+    "bc": "8906001090083",
+    "name": "الشعلان أرز فطرة",
+    "unit": "3 كجم",
+    "rk": 70,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/34d98412-6f5c-4701-9b2e-0b3fdfb77494-750x1000-0wx3YkDhiHzbKacUwm6O2x8tjtXNStkLhiggZjiz.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPNRyP/B7KEZ3p3N3VhmtLuBUcsd62FoItuCO0S8UTvEb0Y.png"
+    ]
+  },
+  {
+    "id": "x8906001090496",
+    "bc": "8906001090496",
+    "name": "الشعلان أرز بنجابي عنبر",
+    "unit": "10 كجم",
+    "rk": 70,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6abffbcdd25cec0c746e7195.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://app-api.storeseco.com/storage/products/8906001090496.webp",
+      "https://cdn.salla.sa/jROPm/0zhviPcMYlPbk5AkqpH3EqMd8wmtjUPuGQy3Vajm.jpg"
+    ]
+  },
+  {
+    "id": "x8906001090502",
+    "bc": "8906001090502",
+    "name": "الشعلان أرز بنجابي عنبر أخضر",
+    "unit": "10 كجم",
+    "rk": 70,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/c0AP6IcnU37kG8BlMkY5RX9cWKbBwzfU2CiTKaJr.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8906001090526",
+    "bc": "8906001090526",
+    "name": "الشعلان أرز بنجابي عنبر أخضر",
+    "unit": "5 كجم",
+    "rk": 70,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/be02485b-8be8-4d6e-baa9-ea14d9fd81b8-952.7665317139x1000-2TOKFJqNHkwwMsEKa6xQFZB798xrGZqdN7mlUxmR.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8906009590394",
+    "bc": "8906009590394",
+    "name": "أرز جالكسي جامبو بنجابي أزرق",
+    "unit": "5 كجم",
+    "rk": 70,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/3d1576d0-8787-4c37-a5dc-70c10d37e5da-1000x1000-W7vrARKeliv4fIuTBCdqsyxu7sOx4YRERk0bNyKS.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/79e26bd2-7c8c-441b-b73e-86f6ec59a7c5-666.40625x1000-qqxfVqPHMrO5BiSr6aarNpfZAKEBknqNIbKKGXzK.png"
+    ]
+  },
+  {
+    "id": "x8906009590707",
+    "bc": "8906009590707",
+    "name": "أرز جالكسي عنبر كلاسيك ذهبي",
+    "unit": "1 كجم",
+    "rk": 70,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/o4NuNC19i41Lhuf6jqo6KpIpb6bOWVx4z8ztobts.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8906009590714",
+    "bc": "8906009590714",
+    "name": "أرز جالكسي بنجابي كلاسيك أصفر",
+    "unit": "5 كجم",
+    "rk": 70,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/12a6f7c2-6960-4ea3-b1b8-5922f3a4ce57-749.73767051417x1000-1Iy37OswMC1JAhUbN3ql7CJA9AkUBDri1C445IXg.jpg",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/6b1f9c70ba390bb8882e9303.jpg?width=1440&quality=75&webp=true"
+    ]
+  },
+  {
+    "id": "x89686171679",
+    "bc": "89686171679",
+    "name": "إندومي شعيرية مقلية حارة",
+    "unit": "80 جم",
+    "rk": 70,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68c3cd087062ae1a9d27bbe8.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8994963002060",
+    "bc": "8994963002060",
+    "name": "إندومي أكواب شعيرية مقلية متبلة حارة",
+    "unit": "70 جم",
+    "rk": 70,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://app-api.storeseco.com/storage/products/8994963002060.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/lvqEA/72979eb2-0728-409e-96a9-3c1286df1929-1000x1000-l9MubHbYJlxPirh4oFMNwBY2MrHgqcPqQCPKcgC3.jpg"
+    ]
+  },
+  {
+    "id": "x8994963002725",
+    "bc": "8994963002725",
+    "name": "إندومي شعيرية حار أسود",
+    "unit": "83 جم",
+    "rk": 70,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68d94bcf93d9cc11ab3e1387.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzaNxD/9ecfb914-ab92-4f1d-a69e-f6cef5c33770-1000x1000-sAWrFAr6SxpYnxHk7kLtsUJQ4QV2oIPKoZM9J7Ri.png",
+      "https://cdn.salla.sa/dPKDdg/153da5cb-5b87-4ef9-ad64-9035cce90310-750x1000-3gGWkKIXG2HeA9tiDJHe65kFFCwUs11Z4nRqUJGQ.png"
+    ]
+  },
+  {
+    "id": "x6281073111785",
+    "bc": "6281073111785",
+    "name": "السنبلة براتا فطير مشلتت",
+    "unit": "400 جم",
+    "rk": 68,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/5dca091f-4792-456c-bf70-cc7585837779-1000x1000-jo7DB6qiBysmYPrOWopMjPsBnD8TAgYRcgrS9HoP.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281062350508",
+    "bc": "6281062350508",
+    "name": "الوطنية حشوة سمبوسة",
+    "unit": "500 جم",
+    "rk": 65,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/12d368ea-2379-4588-a956-401b26022ee6-1000x926.72413793103-HUz8lmOoLndLmhATXWRIRXJWXRMu48wH9rMuzHUh.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287019070062",
+    "bc": "6287019070062",
+    "name": "دقيق بر 10 كجم",
+    "unit": "كيس",
+    "rk": 61,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6b17c3415150583a93993276?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvlWQP/e261ec84-5247-40fe-9dc2-71f440268b90-1000x1000-gxXvWvjctMKpurlxM1NWwwyMflWY9IrsEDwAepQD.jpg"
+    ]
+  },
+  {
+    "id": "x6920389300024",
+    "bc": "6920389300024",
+    "name": "خميرة فورية",
+    "unit": "125 جم",
+    "rk": 61,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/onvrZQ/b0ea4fce-5121-4d52-bac1-b5d46b13bb62-500x500-wZ0P0jG2s7oPEQXw9g2K5tqQN6ENoaElwP101UUe.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285009000280",
+    "bc": "6285009000280",
+    "name": "فونتي خبز برجر سادة",
+    "unit": "400 جم",
+    "rk": 54,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/689dff8f8fefcf4041dc38e8.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100171423",
+    "bc": "6281100171423",
+    "name": "فوشية خبز برجر سادة كعك النرويجي",
+    "unit": "حبة",
+    "rk": 47,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6866ab97d35f4cb212119e4c.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/330cbdd6-26be-458b-90d7-bfbea71ffaec-1000x1000-RfUOLSFD2Eprc3zvL5O0n6kqrkBF8oinltNQJrzF.jpg"
+    ]
+  },
+  {
+    "id": "x6281102740405",
+    "bc": "6281102740405",
+    "name": "كاكو خبز برجر بالسمسم",
+    "unit": "حبة",
+    "rk": 47,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/VUDrkaZ6heCLgkSOItG8Y0j9qGPmmTB5SNTTTyEp.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285009000099",
+    "bc": "6285009000099",
+    "name": "فونتي خبز همبرجر بالسمسم صغير",
+    "unit": "حبة",
+    "rk": 47,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/I7IuU2TU2aKtOR8YdLhNY8s30jq2aXfEXxMo2CP8.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287019400241",
+    "bc": "6287019400241",
+    "name": "قوت اند روت دقيق بر",
+    "unit": "1 كجم",
+    "rk": 47,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/685d13e0e85118e9e57f4aab.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x1120131205774",
+    "bc": "1120131205774",
+    "name": "مجنون ليلى أرز",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/NNKNq/f83fb6b6-18c7-4a5f-92e8-de5b2b3754fd-1000x1000-gAtkf3pf5UB2xAstlxUyqVKDzpd0BCn3FeLVri0f.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/2184eccd-d1ef-4a50-96e9-5d29c7b8b533-1000x1000-cKcs6b0AQ7pKGI3Ojr8lURwa9M8pFLUzUX9ZfNNZ.jpg",
+      "https://cdn.salla.sa/BrBYGy/vsfXjBBCoFPiNQ9mhgI8jhhw3UUYU0h6oQfijJ7I.jpg"
+    ]
+  },
+  {
+    "id": "x1120131210778",
+    "bc": "1120131210778",
+    "name": "مجنون ليلى أرز",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/PrYrB/ekOjT0pQA897fVt2lqyW9kRyR0td4SSsBigxEUVi.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvlWQP/Il9Ljhv8nJ4d8ZS560hgXBq9qreGnT1WM4WvdTCz.png"
+    ]
+  },
+  {
+    "id": "x5033712150782",
+    "bc": "5033712150782",
+    "name": "الكبير ذرة حلوة",
+    "unit": "400 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/5071dd70-7343-45b1-b38c-7ba3ca138e17-982.35294117647x1000-GVs7rxwnXSXmxCgnqwNTGpo0zYgcSSkUu2CWMZ7b.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/87f6ff86-f1d5-4d1c-95fe-e92aa8391e2b-500x500-UgEGrjRYAcYQERdMjZbT1jk7rpquB5PIesgQM3U8.jpg"
+    ]
+  },
+  {
+    "id": "x5601474556007",
+    "bc": "5601474556007",
+    "name": "هايل حمص حب زجاج",
+    "unit": "560 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPNRyP/f47a9c74-1c71-449f-8659-94257a599630-500x500-NSGIJ4Fn5DntGTvvgZsZTp4iFppaQy0VX1p92Yyj.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281014402606",
+    "bc": "6281014402606",
+    "name": "برفيتو شعيرية شكل 260",
+    "unit": "حبة",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bc77d5758be5c484d5eb.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/DZTIvoSM78lQcpurLO136JEgwjW1DiRh6VUzC0nc.jpg",
+      "https://cdn.salla.sa/AzAbWD/fCafwm1agmdzQJCsgHniHy5BvmC6RuFR6JOL8nke.jpg"
+    ]
+  },
+  {
+    "id": "x6281020239401",
+    "bc": "6281020239401",
+    "name": "أبو سنبلتين أرز",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bd05d5758be5c4850258.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/BErKw/sDbKD8tfsTFjk2HcCgoKHvYXBcy9OVDDD7jcMhd8.png"
+    ]
+  },
+  {
+    "id": "x6281044333017",
+    "bc": "6281044333017",
+    "name": "وفرة شعيرية",
+    "unit": "250 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/onBjjB/JukuzYsa76bsno40IJ2zey2Ry81ajnlZFQqxITh3.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281051005716",
+    "bc": "6281051005716",
+    "name": "داري ذرة حلوة",
+    "unit": "400 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wWPlEB/4YUTwCFPSRHsCA18zyncOeJnXg0mSAtCmAt1cPge.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281055001998",
+    "bc": "6281055001998",
+    "name": "هناء شوفان توت",
+    "unit": "400 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/bb6ff0c4-9e36-464e-b56d-fc49404a5fc3-1000x1000-nMTbZ0vzfNDlhzRaVIqLzLv42xtQ338P4Aa06usS.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wWPlEB/a75d0448-4731-4640-8006-66aa5b4ca6f3-1000x667.1875-EDH4IpIH1N6MZcQovwZGuIPTieVelV3GUPdDu0oN.jpg"
+    ]
+  },
+  {
+    "id": "x6281055049112",
+    "bc": "6281055049112",
+    "name": "هناء حبوب الذرة السكرية صغير",
+    "unit": "180 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/10792ed1-340f-4342-905a-96fe4938d45c-666.66666666667x1000-CNo0byILRcu4xK4vBmEpRMpaRzP3Q4RiE9gfyxe7.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281055049129",
+    "bc": "6281055049129",
+    "name": "هناء حبوب الذرة السكرية كبير",
+    "unit": "340 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/056a74ac-133d-4d41-a594-dcca7815a0b6-666.66666666667x1000-XTGwP0hzXm13jLSExfQHx2TkUvhPlUAHZ28c8HI0.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x62810631058",
+    "bc": "62810631058",
+    "name": "فرشلي ذرة حب",
+    "unit": "340 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/ncRp4uFob50fO5mPHJtg7rTCcLGRYFBwpHyeTVEr.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281063882527",
+    "bc": "6281063882527",
+    "name": "فرشلي ذرة حب",
+    "unit": "185 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/Vw5iqERSWd8ecI3RKzwfR7YrvgOoAxWNdRvrA6LJ.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281063882749",
+    "bc": "6281063882749",
+    "name": "فرشلي ذرة حب بالملح بدون سكر",
+    "unit": "340 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/a3ac61cf-ea26-4cb0-9422-205318dc49c2-1000x714.04399323181-1s50Vsf8uQtlQEtsrUOXSkGv1dyyktPdHiZ2wZsH.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281063883579",
+    "bc": "6281063883579",
+    "name": "فرشلي ذرة حلوة",
+    "unit": "180 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/3T9BnSWnB8cWaxX6cVZLbcuWxHDkSxgKYVcZDeYj.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281073150746",
+    "bc": "6281073150746",
+    "name": "السنبلة ذرة أكواز",
+    "unit": "4 حبات",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": true,
+    "primary_url": "https://www.sharjahcoop.ae/medias/1200Wx1200H-00000-6281073150746-001.jpg?context=bWFzdGVyfGltYWdlc3wyMTY5Nzh8aW1hZ2UvanBlZ3xhR0V3TDJoaVppOHhNREF6TlRrd01EQTRPRE0xTUM4eE1qQXdWM2d4TWpBd1NGOHdNREF3TUY4Mk1qZ3hNRGN6TVRVd056UTJYekF3TVM1cWNHY3w5YjRiYWFkYzU2MWViZWQwZWIyMjhlZWQ2NDhkZmVmYWFmYzZhMzljZTA4N2FkMDkzZDJlM2I3MWMzMzAxOTRk",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281074340146",
+    "bc": "6281074340146",
+    "name": "الوسام أرز",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/gbrT4Nz9pfupTmUvaT6rETSDuXuZxZC4tap6BJwz.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281091002638",
+    "bc": "6281091002638",
+    "name": "أبو حسين أرز بسمتي بنجابي",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://app-api.storeseco.com/storage/products/6281091002638.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onBjjB/XfBzB2dZe5BPP4exwT1xEbEYkV6SG2OKHVKhDfln.png"
+    ]
+  },
+  {
+    "id": "x6281091002850",
+    "bc": "6281091002850",
+    "name": "تاج الهند أرز",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ac7a72505985e55baae6258.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/BErKw/2QzRP426eBg77HFGGqigqu33dECZc1kE8CbujC67.jpg",
+      "https://cdn.salla.sa/RADej/4391ccc5-9471-43d8-a0bf-07370f656257-612.53309796999x1000-0zGxIQdOOoKAubQOKDlBpy8s0Zj5WfLqBJ0tIs9x.jpg"
+    ]
+  },
+  {
+    "id": "x6281091002966",
+    "bc": "6281091002966",
+    "name": "موده أرز مزة",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/onBjjB/qKTpNUtihM5Lay2XJA6eniub5Zxztay4DTqKCF8S.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281091003321",
+    "bc": "6281091003321",
+    "name": "تاج الهند أرز",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bc80d5758be5c484d955.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/qp9uoU5O8h01YimMjrXmHGSQcvDly8Yf6LgTRSXT.png",
+      "https://cdn.salla.sa/BErKw/ffda14e0-dbb2-41ba-b402-185101e9f1d7-1000x1000-x1C30j9EzucD5j3fFhdYqcPR0cB1l8NflaU06j6k.jpg"
+    ]
+  },
+  {
+    "id": "x6281100118893",
+    "bc": "6281100118893",
+    "name": "وادي فاطمة أرز بسمتي",
+    "unit": "1 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/jBjjKIaW6F021MKyyjbl4E3esVbiEHo3dFSLgArk.png",
+    "fallback_urls": [
+      "https://app-api.storeseco.com/storage/products/6281100118893.jpg"
+    ]
+  },
+  {
+    "id": "x6281100200574",
+    "bc": "6281100200574",
+    "name": "المضياف أرز",
+    "unit": "3 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/3fcef59c-7aa4-4ede-b992-9c0ca26247af-750x1000-P54uTK8m6jdPXfn5W52G2EkUW5i6rrriVLW34AIW.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/095799bc-7619-4d86-9627-1c9f533d0ed9-670.43847241867x1000-KuIpHee9c0udOUzau6MjvWd4Fmbg6aup6BZT6Dx8.jpg"
+    ]
+  },
+  {
+    "id": "x6281100203490",
+    "bc": "6281100203490",
+    "name": "العائلة أرز",
+    "unit": "3 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/c6e2fa68-90dd-4510-a91d-a7814b43baf2-750x1000-ngv4v9O74Ft5UDNP1lgVLLoVkXoug9MsuvrCfvBS.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100204299",
+    "bc": "6281100204299",
+    "name": "الوليمة أرز",
+    "unit": "40 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/B6HHjlmm0crBI1mtS9bHMfLxDt8Dpzz5HBiYU3ew.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100204718",
+    "bc": "6281100204718",
+    "name": "المضياف أرز بسمتي",
+    "unit": "1 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/21aaea14-36e4-448a-8b93-b08d063a02b7-1000x1000-tj0CmgFXsA4GzWPPV2MHMKUbn2xUG5AYCLZNAQrD.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onBjjB/41si2EhjjzuTaWMohuKc6zF3j4KkD8LKMZ8krNVt.jpg"
+    ]
+  },
+  {
+    "id": "x6281100204831",
+    "bc": "6281100204831",
+    "name": "هيمالايا أرز",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a9ffba04e1ddb2273cb15ff.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onBjjB/E8naXaFsnz8X4W0cSIFPoxs41rl570HBbTBYAn6d.jpg"
+    ]
+  },
+  {
+    "id": "x6281100205852",
+    "bc": "6281100205852",
+    "name": "العائلة أرز بلاستيك",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a9fff1c4e1ddb2273cb165c.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/27d98781-b214-4a51-a40d-a218a7fad994-1000x1000-omQyM39jGJAmhvqx1CCFiZdv0JAGYwUwDfBZX0Fx.jpg",
+      "https://media.ansargallery.com/media/catalog/product/6/2/6281100205852_1.JPG",
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/427e9ea6-4c19-4418-a8df-7767bf96bd37.jpg"
+    ]
+  },
+  {
+    "id": "x6281100206132",
+    "bc": "6281100206132",
+    "name": "المضياف أرز",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a9fff554e1ddb2273cb16bb.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/af530a93-698b-4042-adee-722c5b423040-668.62745098039x1000-ZzLNcUynr418hf5sM0e3SDe5bbTnLC9fT4RrhI8c.png",
+      "https://cdn.salla.sa/onBjjB/YgSghI2GzL85k0rRPqNR7KnSkIkIiLhN9x7wZ2HH.png"
+    ]
+  },
+  {
+    "id": "x6281100206163",
+    "bc": "6281100206163",
+    "name": "العائلة أرز",
+    "unit": "40 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/K33PUiKLDBA9NLq5yEECzV2tdIOxQPmOJeeSdd5E.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100410256",
+    "bc": "6281100410256",
+    "name": "أبو منارة أرز فطرة",
+    "unit": "3 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/onBjjB/tZbbTluQBsH7KWTBcMjlgVyjFSIxIkSR2pSoK4vu.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100411130",
+    "bc": "6281100411130",
+    "name": "تيجان أرز 10 كجم",
+    "unit": "كيس",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68556ba5970b3561ec6773e3.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://app-api.storeseco.com/storage/products/6281100411130.webp"
+    ]
+  },
+  {
+    "id": "x6281100680314",
+    "bc": "6281100680314",
+    "name": "السفير أرز",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/689df835eca7e0ad0dd099d1.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/78dca2de-c32b-476e-94d1-6d2d309ea52b-1000x1000-3ML4ApaUSuozSculwnB3quDEWQ464BFaIuZfVefu.webp",
+      "https://mudha.net/wp-content/uploads/2023/12/IMG_3932-1.jpeg"
+    ]
+  },
+  {
+    "id": "x6281100680819",
+    "bc": "6281100680819",
+    "name": "الباخرة أرز برمل",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://mudha.net/wp-content/uploads/2023/12/71al205-o1L._AC_UF10001000_QL80_.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100680994",
+    "bc": "6281100680994",
+    "name": "أبو بنتين أرز أمريكي",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvXnEg/ff9e8448-38c3-44ed-be05-c4be184686d0-1000x1000-GwwyenDQJNqLISEkKy2P3goH9sO8gfDU2f356Dvk.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/a0fabc85-66ad-4dba-87d6-c7f4c28f923b-557.14285714286x1000-VRHY0eDZVPdnuzrTUJo4H3TWGrYWruKEfBoIxfRK.jpg"
+    ]
+  },
+  {
+    "id": "x6281100681717",
+    "bc": "6281100681717",
+    "name": "الطائي أرز بسمتي جورمية",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/689c661869ba76de2e632472.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onBjjB/LKRrj4TDWPTFQGHpwiaRKlJWkJBHVN1rzYp2MYlT.png"
+    ]
+  },
+  {
+    "id": "x6281100681809",
+    "bc": "6281100681809",
+    "name": "بونتا أرز بنجابي",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/RADej/848fb393-3c5a-4e93-99c8-9ef14ca318d3-1000x1000-OZmyscCLL612SJJqEc1MFTKIPAc6yPMHWLCDK9Qk.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281102380076",
+    "bc": "6281102380076",
+    "name": "أبو صقر أرز سيلا بسمتي",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/PrYrB/3fc27014-ccbf-47e1-81f5-3e19d2c68881-1000x1000-DEp5jzfxjUQRJ4IJstouqfI0iawSpQjwHpbFYv6H.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onBjjB/7C0qOTtNPtisvMwx5iJp21YXsBCbGwaXZuuANwyj.png"
+    ]
+  },
+  {
+    "id": "x6281102380410",
+    "bc": "6281102380410",
+    "name": "تاج محل أرز سيلا",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/PrYrB/384af9d6-dc26-4e31-b1cd-d14df6466baf-1000x1000-wDOXPuGF2KPrtLxcXVyTYYc1X65QzHnZdO0VRtaq.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/N6fXTugNZIkNIfGm07peqrlrkZcno7sR84WlS22m.jpg"
+    ]
+  },
+  {
+    "id": "x6281102381257",
+    "bc": "6281102381257",
+    "name": "تاج محل أرز",
+    "unit": "1 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/jYrjnIoJOcStizxSyUXDA3coMDCQfVrkF2g9Sfy4.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281102740528",
+    "bc": "6281102740528",
+    "name": "كاكو برجر القمح الكامل",
+    "unit": "400 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/VC1FOoRXnoIvyC33CDsHeji1TFASJhLpA6Kleicl.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281123038956",
+    "bc": "6281123038956",
+    "name": "سويتز تورتيلا ذرة",
+    "unit": "208 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/wpzly/67c907ad-63c0-4c37-b046-6b0bae9fa023-1000x1000-XklQWPb14dHxNHiUBI1BwJ2uDclmCVSs0UYBO6aJ.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/a20ab5bf-56fc-4ba4-aeef-8c6480c2eca0-943.47826086957x1000-rbh1H1fuMtHRCrIUi1PgSY6EXPI4TFYMkEmd7IK4.jpg"
+    ]
+  },
+  {
+    "id": "x6285009001201",
+    "bc": "6285009001201",
+    "name": "فونتي توست القمح الكامل",
+    "unit": "665 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/7c2c95dc-4697-4efd-86c5-bba9486b5c5f-752.30898404702x1000-ZwvMMzUVrAL8asqxvQNLMtRn5hfrK07hqVscbzid.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285910000966",
+    "bc": "6285910000966",
+    "name": "سنابل الخير شعيرية",
+    "unit": "400 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://app-api.storeseco.com/storage/products/6285910000966.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287002860038",
+    "bc": "6287002860038",
+    "name": "الفخامة أرز كلاسيك أخضر",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BErKw/f84b2ef5-a76b-429d-a5d3-aba78f6bac9e-1000x1000-GPO1IC8sBTUBzQdGOzfEZLTDTWB7n6bmcafCSOak.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/RADej/86de6087-c1c2-43d8-9a4a-42d024c5aecd-1000x1000-kEaSCrVl2FjcODgUZN5pxwD1HhSIecVIfgOr59E3.jpg",
+      "https://cdn.salla.sa/Rwzaq/1e9b3acd-3f19-43b7-a61b-fa118ca34b90-1000x1000-n9AVYTXk0NKYDNfwlemgWsyZCGEt0NB6aw50HMFm.webp",
+      "https://cdn.salla.sa/onBjjB/jTFWvdCApsq4euDVCIJUzZq4uqIMBpX70Nh8vMsr.webp"
+    ]
+  },
+  {
+    "id": "x6287002860083",
+    "bc": "6287002860083",
+    "name": "الفخامة أرز كلاسيك أخضر",
+    "unit": "1 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BErKw/58d43540-2d35-40c8-ac57-faa233511e58-1000x1000-wzBmCOUaK1MEDrxESsgk2AMxstpSKmPtl0RiMyql.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/3c9e13ae-d0f0-4b0b-b16c-a3f932a8d2e3-1000x1000-ITXvkSJNIemdIeJ6c3ygHKuKNLq1asuM8Nczmswm.jpg",
+      "https://app-api.storeseco.com/storage/products/6287002860083.jpeg"
+    ]
+  },
+  {
+    "id": "x6287002861547",
+    "bc": "6287002861547",
+    "name": "الربان أرز أبيض كلاسيك",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/BErKw/81f9037f-2073-493b-946b-b77e56cdabda-1000x1000-DyzRuTofBJgC6qqeI12Bo4h2hddL879HiYvIzozd.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onvrZQ/72389c07-8462-406e-a47d-6585fa29fb6a-1000x1000-CNiQKPmMqnQFA27mrjpVQvhJJGmh7z3tmRtGQCnS.jpg",
+      "https://app-api.storeseco.com/storage/products/6287002861547.jpeg"
+    ]
+  },
+  {
+    "id": "x6287002861578",
+    "bc": "6287002861578",
+    "name": "الربان أرز أبيض كلاسيك",
+    "unit": "1 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/onvrZQ/58bcbffa-ff55-4fb0-a2f5-8450215ff92a-1000x1000-B2xGEOekzgD3ceOIEihYXa0OAuRCYpgtkzTHqEF9.jpg",
+    "fallback_urls": [
+      "https://app-api.storeseco.com/storage/products/6287002861578.jpeg",
+      "https://cdn.salla.sa/Rwzaq/a6edf701-33dc-458b-aa61-737ab2fa57b4-500x500-cnM7fa4OP9bvjGUOdv21WxYr9oOP3BaSHsZuIFqE.jpg"
+    ]
+  },
+  {
+    "id": "x6287003390060",
+    "bc": "6287003390060",
+    "name": "ملك الأرز بسمتي مزة",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69fa5de249e38ea9aacd50af.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvlWQP/bf95791a-42b9-40c8-905e-d6582122b252-1000x1000-Zp4wKrDu10B2oHzeyA2P5bP9nyFUcPWwsUoBgxfe.png",
+      "https://cdn.salla.sa/onBjjB/VNFyrlq1Lv6cbwvnNUK7p3rWR57b2y5UvDVgtZXk.webp"
+    ]
+  },
+  {
+    "id": "x6287003390220",
+    "bc": "6287003390220",
+    "name": "ملك الأرز بنجابي أبيض طويل الحبة",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/7NbGeilNfhNOgLPU8fxfDkDPzdbhmPnbjQuq0YDH.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287003390336",
+    "bc": "6287003390336",
+    "name": "ملك الأرز طويلة بلاستيك أخضر",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68a18f6d726e97ab0fd13f67.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/SYyfVDqtKcqaFTOYQtgb1W19WYcIpTYlD21ozR2K.jpg",
+      "https://abyati-warehouse.valantica.com/storage/catalog/products/70663/CUXLHj2fauAy0AgYSWvOxiTRyM1MLJygn9vHdAD1.png"
+    ]
+  },
+  {
+    "id": "x6287009340014",
+    "bc": "6287009340014",
+    "name": "خبز تنور شعير دايت",
+    "unit": "240 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/152da64b-7bc6-406e-a822-58547587bb4a-1000x1000-qsbd4zA6sie5IINwk8LerJkKcqbRAUJXbPtS6aHG.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287009340106",
+    "bc": "6287009340106",
+    "name": "خبز تنور دخن",
+    "unit": "240 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/93d2c227-350f-46be-a5a3-fa9b99246aa0-750x1000-tXqKNOh2V8JMWjiVApknFjDhtXTuflvHogrTiDBf.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/a4cc5ed4-89d1-4de1-a93f-d1332334ef84-750x1000-WZrwtDkpk2mV8S1Jm7Di9hvi2nvdfttdPEguPcU0.jpg"
+    ]
+  },
+  {
+    "id": "x6287014280855",
+    "bc": "6287014280855",
+    "name": "فلوتشي منفخات ذرة حار وشرار",
+    "unit": "145 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/30a0e82c-d9ce-40d2-a499-778e9988d594-1000x1000-woVfn6RcnWb2pLwacJaSdyKVktkvxWiHS0C7O4IZ.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/97ae68d9-d140-4ff6-ad63-f18ff69c0342-749.95440452307x1000-B10rtf2RAIvGkJG50iLFMgbl9iSFnoUbeCpZ5KW2.jpg",
+      "https://cdn.salla.sa/jGbEB/0kfZlgp3JCcSLVTBSYXh7aJo7YM49PPSzWVeJfXp.jpg"
+    ]
+  },
+  {
+    "id": "x6287014280879",
+    "bc": "6287014280879",
+    "name": "فلوتشي منفخات ذرة حامض حلو",
+    "unit": "145 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/lZa7fqtHsymegkJzlts79CmuhaLQBrHzHPUmoCqf.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/149063f4-15f4-4720-9851-70374887fbf5-500x500-KPHp6cJ8cqtgk1sn1dkaZHF2rexJCkbSIUghC5sU.png",
+      "https://media.zid.store/96101b1a-8f44-4580-b691-0bc79515078b/7a497c8b-35c5-405d-a2a3-70b46ef2b55a.jpg"
+    ]
+  },
+  {
+    "id": "x6287021750297",
+    "bc": "6287021750297",
+    "name": "رز راسخ",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://app-api.storeseco.com/storage/products/6287021750297.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287026170564",
+    "bc": "6287026170564",
+    "name": "بابل أرز باكستاني",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/969aaff4-b667-4f28-be4e-713e1977b550/ffc38e53-3536-4b6d-acd9-e304d56cc72f.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287026170823",
+    "bc": "6287026170823",
+    "name": "بابل أرز هندي",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/5068219f-b7ad-4b7a-96af-74cc4c484b9c-1000x789.453125-46ttpfM9bjndK1owVzno7dW7tYaLtsjlfSWUAIJN.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287026171264",
+    "bc": "6287026171264",
+    "name": "واق واق أرز الياسمين",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://shop.jx.sa/10622-large_default/wag-wag-royal-jasmine-rice-5kg-pack-of-1.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287044070099",
+    "bc": "6287044070099",
+    "name": "الوسام أرز 10 كجم",
+    "unit": "كيس",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/8c70f423-6aff-4178-97d4-83a3d1cf3aaa-1000x1000-CuGyA2hMcAyM2nZlD51TRcIAs7ckRendMKeNg32H.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6294001832485",
+    "bc": "6294001832485",
+    "name": "أبو سيوف أرز أمريكي",
+    "unit": "2.2 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6866a87651a43e920589dc5e.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/products/qh5IUeUjxdB8biywuWqnqq3trAyf5mnVqS5EA80C.png"
+    ]
+  },
+  {
+    "id": "x633152002112",
+    "bc": "633152002112",
+    "name": "مهران أرز بسمتي",
+    "unit": "1 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/d2409962-fd75-4b12-9938-8409e7725ce9-1000x523.56020942408-W3lxVFD31MInAHm2bAZBOTGZiS0dYurbJouglwwY.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x633152002129",
+    "bc": "633152002129",
+    "name": "مهران أرز جولد",
+    "unit": "2 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/df47122c-f02b-4b9c-8add-e23a38b40c29-1000x1000-VQkTKx7s2cnr5wGcgk5IdvlmR2DpD97UabazqpvC.png",
+    "fallback_urls": [
+      "https://media.ansargallery.com/media/catalog/product/0/6/0633152002129_11.jpg"
+    ]
+  },
+  {
+    "id": "x633152002143",
+    "bc": "633152002143",
+    "name": "مهران أرز برياني",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/d848f22f-da1b-4584-b734-65808df9e13c-666.66666666667x1000-yL5vvD1HB5z1X5B3MjRYLWrMnGzJJ2XmXB1JMBLM.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x690225304900",
+    "bc": "690225304900",
+    "name": "إنديا جيت أرز كلاسيك",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/a4b8b776-dd3d-4320-9341-eea9c8c77cef-666.66666666667x1000-FbG7DgpMUCK03pSAiE4AsMmqAAkvhRuAYTKqtGQa.jpg",
+    "fallback_urls": [
+      "https://files.grocerjy.com/files/199767503.jpg",
+      "https://app-api.storeseco.com/storage/products/690225304900.webp"
+    ]
+  },
+  {
+    "id": "x690225304924",
+    "bc": "690225304924",
+    "name": "باب الهند أرز",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/PrYrB/d0a53482-2d4e-45ec-84e6-eb2003cfabad-1000x993-nN28QI5frIsSBdG3mKcaROhXdJqP1jkiimpQRUme.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x690225304931",
+    "bc": "690225304931",
+    "name": "باب الهند أرز",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/PrYrB/7135a24d-cbbb-4f35-96f5-b27fff454092-1000x993-FrpI3Pqz2b3RpRhIk3UHbP7LltfC6aT91v2ctGLv.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x690225305068",
+    "bc": "690225305068",
+    "name": "إنديا جيت أرز كلاسيك",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/PrYrB/1dbad567-66f2-43e4-bad3-4ec0fd661591-1000x1000-QwIutaGrAbwB71a1gvOlQNvkfRIEWUR0p9AY9O6y.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/ab7ff240-758d-46be-b2aa-0c9e5f92f263-666.58716909134x1000-VLrnlxvEkGMwbCuOlemdpbftXrFNFbEuDmVPyTz0.jpg"
+    ]
+  },
+  {
+    "id": "x690225305679",
+    "bc": "690225305679",
+    "name": "باب الهند أرز بسمتي أبيض",
+    "unit": "1 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/QdydVV/1afaa8b3-6797-4fa8-a847-be694eda5418-1000x1000-Q4iip591XEJlwFMTNI4iXRPmHjdv1JQjubjghFxy.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x690225305686",
+    "bc": "690225305686",
+    "name": "باب الهند أرز أبيض عنبر بلاستيك",
+    "unit": "2 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/onBjjB/gazU67xsBRC5GwFIUJNgKNczVmZGVXTL7NLQnlK6.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x690225305693",
+    "bc": "690225305693",
+    "name": "باب الهند أرز كلاسيك إنديا جيت",
+    "unit": "1 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/onBjjB/88214628-78f2-447d-9ad8-73787349cf1e-366.5x500-9ziPUxJEQYZvHm3KB3ig7u8yLnpqsCdYEmwvn50Y.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x690225305709",
+    "bc": "690225305709",
+    "name": "باب الهند أرز كلاسيك إنديا جيت",
+    "unit": "2 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/497dfa53-41d8-4d7c-819d-de59d0697883-1000x1000-a1tQpAzAjmhXgevpewXC3ZQCOjwFc5nRAPXxu7so.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onBjjB/i7MDhlIG7T31Z0RhPPmhDtcxU5K00IpT97x3d67O.png"
+    ]
+  },
+  {
+    "id": "x6982025112606",
+    "bc": "6982025112606",
+    "name": "راكي ذرة حلوة",
+    "unit": "340 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://app-api.storeseco.com/storage/products/6982025112606.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x70787007950",
+    "bc": "70787007950",
+    "name": "صنوايت أرز",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/6c6c0931-2ff2-46da-bfd6-d3549ed6d97e-750x1000-7dyunkwezfYYdI0rAOmbUsOlUDTZUAq3hazgBgno.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x71771554269",
+    "bc": "71771554269",
+    "name": "أبو بنت أرز",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/ed182835-21a4-4737-88f8-8ce355bd0ce9-1000x1000-D3JetUGtKP8I1t4loTztDiImfKEPbdcdrDPxGt7p.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/cef5b7e8-e8f0-4ac7-9ece-8aa3c55228a3-1000x682.77010947168-g50JKs1r90sOSnSf5uNZ7dwDmMnTkW2DcjY0d8LD.jpg",
+      "https://cdn.salla.sa/GYNEpb/products/TvqnKBrBIlPVap2HNOKAjyoy9sbQgWCTbNZcJgmE.png",
+      "https://cdn.salla.sa/PrYrB/ce90a28c-8c4a-4e28-900f-bba4cee0a10b-1000x527.34375-DhL31wucvW3a4pqpz3uJg0KT3o9HSbforSeKH6m3.jpg"
+    ]
+  },
+  {
+    "id": "x71771554283",
+    "bc": "71771554283",
+    "name": "أبو بنت أرز",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/PrYrB/02145ffa-8c1a-4ad1-85a0-cb1e00134ba3-747.265625x1000-7DNOHmZOxlcjK6teGBs86m8c3liyo8m0iDqt2uPY.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x739988188935",
+    "bc": "739988188935",
+    "name": "جلوريا ذرة حلوة",
+    "unit": "160 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/x7IoAr56XO2QWEQCQTg3JCeY3uTOCB10LRR76BA0.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x7616100005079",
+    "bc": "7616100005079",
+    "name": "سيريلاك قمح وحليب",
+    "unit": "400 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/a297324a-a1c1-4bed-987b-48e70e2c22a2-1000x1000-zB5I85G9CXjYRZILiKcKMkncJbbZrntkMaoOhpyS.jpg",
+    "fallback_urls": [
+      "https://i.ebayimg.com/images/g/hOEAAOSwRfNeQmAa/s-l500.jpg"
+    ]
+  },
+  {
+    "id": "x7616100046539",
+    "bc": "7616100046539",
+    "name": "سيريلاك أرز",
+    "unit": "400 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": true,
+    "primary_url": "https://media.zid.store/caddf466-1b7a-4155-8a9b-3495ba54d825/65896c49-306d-42cb-aea6-e935470b3a9c.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/F3ZI9mvsuj4wuSjwdH7vxUM7O81diIb5h8iAq7n5.jpg"
+    ]
+  },
+  {
+    "id": "x7616100756865",
+    "bc": "7616100756865",
+    "name": "سيريلاك قمح وعسل",
+    "unit": "400 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jGbEB/d63d536b-8400-425b-a774-e40b1a0c23f3-1000x1000-oah01m9Tku3bmrPVqFZAtNO21rUAq9Ez53FclVWH.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/vXQVyO/c092a7dd-08c8-4024-b94f-f93ed7f1fb37-1000x1000-Cp1tMjX83EUg2AJipG1Ulzkyq8zJP9xn1Ye635dc.jpg",
+      "https://cdn.salla.sa/EZGPrG/e7b8184e-cd52-4500-a404-195f26f11082-1000x1000-YPqJTIuzTv1Qt4ASGaBmHIgXN9PjhImhBscx6Kfg.jpg",
+      "https://media.zid.store/caddf466-1b7a-4155-8a9b-3495ba54d825/a5ff66d2-af53-4c12-ae51-e7b0ed8a155b.webp"
+    ]
+  },
+  {
+    "id": "x788821003584",
+    "bc": "788821003584",
+    "name": "شان شعيرية باكستاني",
+    "unit": "150 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/b4492533-b69f-4808-9455-fdbe5e477f2b-666.66666666667x1000-SYjpD8Vk8DhCMUpH8Yea5FKnai9ExdkrT9EXHDlF.png",
+    "fallback_urls": [
+      "https://careem-catalog-media.media.careem.com/catalogs/3b891d626c8d61152bb6c4a73daed13c.jpg",
+      "https://cdn.salla.sa/AzAbWD/LV7Un5leSZ0tJ1Qi13MPfHWB17A1g2uXFTaRGLFN.png",
+      "https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/2fadb5c9-9aab-4de8-b604-50b29082fbc5.jpeg"
+    ]
+  },
+  {
+    "id": "x8004030352513",
+    "bc": "8004030352513",
+    "name": "سلاتونة ذرة",
+    "unit": "160 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wWPlEB/61913602-277f-45c4-9bf9-243ff0e99dfc-500x333.59375-Xg3zgz8il1D064Yltg3mplqhKgxB0EmdxaJRpCNb.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8410100181509",
+    "bc": "8410100181509",
+    "name": "سيريلاك قمح وفواكه",
+    "unit": "400 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/dPjDGj/732e3e04-8afd-4bda-8fb9-33496ce509cc-1000x918.7898089172-btyKfuoAxIod5ckasutNSBC3rVBmNjBDCxaWy9hU.png",
+    "fallback_urls": [
+      "https://files.grocerjy.com/files/626342705.jpg",
+      "https://cdn.salla.sa/EZGPrG/76140102-cf57-430e-8cbb-0d656d35722b-500x500-1Xz0V7rpIlkBoK5qF6wXIs3FStvUuHILJ9ztHYxn.jpg"
+    ]
+  },
+  {
+    "id": "x8682530221081",
+    "bc": "8682530221081",
+    "name": "كورن فلكس رقائق الذرة",
+    "unit": "350 جم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": true,
+    "primary_url": "https://files.grocerjy.com/files/FDBFCEKE0107.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8850187400047",
+    "bc": "8850187400047",
+    "name": "رويال أمبريلا أرز أحمر",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://res.cloudinary.com/family-food-centre/image/upload/w_3840,q_auto,f_auto/v1777357936/prod-ecom-v2/products/22010235/1777357935352.jpg",
+    "fallback_urls": [
+      "https://default-webapp-endpoint-4234bb96-agdpg3hgdwhme0cm.a02.azurefd.net/cds-retail/store/8/storeCatalogue/images/843ef475-8666-43dd-b7bc-c2bc642f4a6f.webp?width=600&quality=85&format=webp"
+    ]
+  },
+  {
+    "id": "x8906076275781",
+    "bc": "8906076275781",
+    "name": "مجنون ليلى أرز بشاور",
+    "unit": "1 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/7740fa08-09cb-4a20-a2f9-9cac19a3ea2a-1000x1000-w5o2HxiErPA2Ot3WGcCfEUFLoK8WcFyK1QGmoeA8.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8906081910011",
+    "bc": "8906081910011",
+    "name": "الرشيد أرز",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/onBjjB/jRgaVB6dn5QnuvMeRTgL7RakvoGUz2w1e0ev2hzG.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8906081910035",
+    "bc": "8906081910035",
+    "name": "الرشيد أرز",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/PrYrB/554d0bc9-cc8b-4e5b-9898-825c7f20c0c7-1000x1000-JTngLhzNqKItOvGN9KUQhaWXemkdv7x1st9cCRyS.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/zs8mVIp1y7MOCdO2DpHCeUWxq7MdkoTdEqRFdeur.png",
+      "https://media.zid.store/9c931769-905f-47c8-a1de-f267ab63dd03/891f90c1-8f2b-4aba-9cab-1d4d4758b1bb.png"
+    ]
+  },
+  {
+    "id": "x8906081910066",
+    "bc": "8906081910066",
+    "name": "الرشيد أرز بنجابي",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvlWQP/d3479f40-a04e-4be7-880b-cb91e1b5121b-1000x1000-ojBHo4pg0KDgbdoEXouChfULZMd2McsVsrhW7CEb.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onBjjB/1XQp6yW1GFf3yqycBZqWspMaaKJivaY6HbAJV3rB.png",
+      "https://cdn.salla.sa/AzAbWD/IMg6maNeJ9E3UEJiY2wbuDMnEK3HY1m3whba7HbK.jpg",
+      "https://app-api.storeseco.com/storage/products/8906081910066.webp"
+    ]
+  },
+  {
+    "id": "x8906081910097",
+    "bc": "8906081910097",
+    "name": "الرشيد أرز بنجابي",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://app-api.storeseco.com/storage/products/8906081910097.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/0441d21f-f4a1-4b72-9782-3887059fa40b-1000x1000-JpVrNVCL9OIaOEGV5i8h7Ziikv3MZFaT9f6H7D42.jpg",
+      "https://cdn.salla.sa/PrYrB/01085bba-9240-421e-9664-6a4472c19572-1000x1000-OLCXYIQ0j4lwHTFJwd4UCetXFwD8zfUlMbqps9Kq.png"
+    ]
+  },
+  {
+    "id": "x8906081910196",
+    "bc": "8906081910196",
+    "name": "الرشيد أرز نثرية",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/NNKNq/4b0c4fcb-bf51-4fb1-bc3c-120dba4014bb-1000x1000-4oqwZNQlbit0bR8KuTyhS5WeIIYWObuPUuJfh1vq.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/rqR0YSU7jkdHpIBybfrLiBCaLLOwHcwt3leZzLeQ.png"
+    ]
+  },
+  {
+    "id": "x8906081910219",
+    "bc": "8906081910219",
+    "name": "الرشيد أرز بسمتي هندي",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/5R0TuTaUjThztxysCJNIEAQN9HOialAB6VEwIbq2.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8906117003670",
+    "bc": "8906117003670",
+    "name": "حاتم أرز كلاسيك",
+    "unit": "1 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/NNKNq/9debb887-9f23-4150-a139-61c9526e63be-1000x1000-efaYzFQni8z6BCkUjI0SDouXBWmRDEbSZ55BZRNV.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/c5f8c9fe-3150-4f91-8d5c-2548c6caa2e8-1000x1000-EoGZ0f11PfCCB5BblOIjncFY4tYrSI8N1zw4sC2c.jpg",
+      "https://cdn.salla.sa/zvXnEg/f66933d5-a5ff-4a8e-80d3-d131bc94cbea-745x1000-GXoqATJvbaCibDfLOJLM6whL3jkyAZuLD3UENC3P.jpg"
+    ]
+  },
+  {
+    "id": "x8906117003687",
+    "bc": "8906117003687",
+    "name": "حاتم أرز بسمتي كلاسيك كيس عنابي",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvXnEg/c966b85b-b7a5-4c4a-b52a-3e74c75b65f4-1000x1000-w0Vc0UU6S1vOvPUeIVWGaqwCoQykqWX6VRICOSax.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8908007146658",
+    "bc": "8908007146658",
+    "name": "الراجحي أرز مزة",
+    "unit": "5 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/PrYrB/33282d69-7472-454b-a899-391f9075caf7-1000x1000-zUP1WGUB26UMd4J05w85l704c86Bci0Hw5hCgnOS.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/49f606d6-d305-485a-a571-60822d7fcbf2-1000x1000-9gLVSuWM5Ms8E8QFXkrDCKJn3E9LxCzreoH4mIrU.jpg",
+      "https://cdn.salla.sa/onBjjB/f1uNIgSOhnX76gh2U65H7seba0rxEWPsTrSEKFQS.png",
+      "https://cdn.salla.sa/AzAbWD/LfvTk1JnU51EWSxVGrqeZusgq1BkWyYuUwnqQ69e.jpg",
+      "https://app-api.storeseco.com/storage/products/8908007146658.jpeg"
+    ]
+  },
+  {
+    "id": "x9310140010571",
+    "bc": "9310140010571",
+    "name": "صنوايت أرز",
+    "unit": "10 كجم",
+    "rk": 45,
+    "sub": "rice",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/PrYrB/14ba246f-de40-46d6-9c52-b47b91c5b094-1000x1000-7WrsUXl0JNQxZ3Iufb1GmChWcWEBzJDfg749XEb8.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/KZZTHYYG981uI0e0ytdKvxcoKLs8dH08Yn2iPIMl.jpg",
+      "https://cdn.salla.sa/dPNRyP/6jlF35wjirXIPm1Z72TRAkVr3ciNwlBWkOl7X6pZ.png"
+    ]
+  },
+  {
+    "id": "x16000437708",
+    "bc": "16000437708",
+    "name": "خليط كيك بيتي كروكر ابيض",
+    "unit": "500 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/3d9cee7d-169d-46b1-bd25-dc110e979adc.jpg",
+    "fallback_urls": [
+      "https://homeutensils.com.sa/cdn/shop/files/016000437708-611219.jpg?v=1734018279&width=700",
+      "https://cdn.salla.sa/AzAbWD/68b99a59-47d4-440c-9a42-02f7ee473b69-500x500-reRxx05JHMoN40F8vNJiBgBCF2hedbHkOLhpEZ5n.jpg",
+      "https://cdn.salla.sa/PrYrB/cfc68669-ab78-486a-aefd-916783daf8c9-500x500-wVcfFTTY1bnkFy9G6mrAXmERjmULi5JFXzMZzSFY.jpg"
+    ]
+  },
+  {
+    "id": "x16000437906",
+    "bc": "16000437906",
+    "name": "بيتي كروكر خليط كيك أصفر",
+    "unit": "500 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/bpivr8mafv0eRfp1vibBTyVOUeO9FtufK88SNJ4h.jpg",
+    "fallback_urls": [
+      "https://homeutensils.com.sa/cdn/shop/files/016000437906-314866.jpg?v=1734018279&width=700"
+    ]
+  },
+  {
+    "id": "x16000438002",
+    "bc": "16000438002",
+    "name": "بيتي كروكر خليط كيك برتقال",
+    "unit": "500 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/699d6ed9df29101e3635db77.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/a8654981-3831-46d8-a0e7-7dc23077bc76-1000x1000-Rkr7TILThTeD6T1DeMpNO960pm6X7JBCmNlmMuSu.jpg",
+      "https://cdn.salla.sa/GYNEpb/7899f504-d88d-418b-9ebc-c4d378135bb7-1000x1000-cR22hy0skH89d6I6VbUyPJ88J0eRT7emLTTgeGAz.png",
+      "https://cdn.salla.sa/wpzly/uObgjqDfMqNYRnUdmbQtb0YFBNYWgUtLvuS1FvBQ.jpg"
+    ]
+  },
+  {
+    "id": "x16000438903",
+    "bc": "16000438903",
+    "name": "بيتي كروكر خليط كيك ليمون",
+    "unit": "500 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bc8dd5758be5c484df02.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/gnhvHff65Kup9a7dSXtUs4QXmMqWmayTCzreA7gl.jpg",
+      "https://cdn.salla.sa/wWPlEB/KBe7ZLu4lFSvs2ajE9AYBkxrkDPbX3EShiNsuFDA.jpg",
+      "https://cdn.salla.sa/GYNEpb/b431497e-6d31-4b21-940f-70364d173a48-500x500-nxxHPhLD6jIZocM1y5HKU1SEcfmY5jZRDbtXeajL.png"
+    ]
+  },
+  {
+    "id": "x16000790704",
+    "bc": "16000790704",
+    "name": "بيتي كروكر خليط كيك فانيليا",
+    "unit": "500 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/zvXnEg/22008047-c6c7-4eb5-b6df-8ed1e58242ec-1000x1000-DVJyO99XpKZpDr1Kk1mrDpNIFhSVQ6H7VcBwRJB0.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/Pd4IvAER75UjQPlvUA9BJ9dhMAmDvYuYPK2Cxsrw.jpg",
+      "https://mudha.net/wp-content/uploads/2024/08/35.jpg"
+    ]
+  },
+  {
+    "id": "x5010084907831",
+    "bc": "5010084907831",
+    "name": "خليط كيك بيتس كروكر شوكولاتة داكنة",
+    "unit": "510 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/NNKNq/5bc2687a-30ba-4e3e-b920-c50fcbb7b6fa-1000x1000-MYtRUcOS8tpTRwMDDKFp5lw96ys6uqUS4y0IuMLm.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/BrBYGy/2c376ac4-d90c-45c2-b20c-6a038edb7228-1000x992.30769230769-nqFjGlm5URz3hMFEfrg8eshnNg7fMUKFgG4q9LQK.jpg",
+      "https://cdn.salla.sa/PrYrB/5f52b329-4577-460b-8341-0a45b703bc22-725.45757071547x1000-W1PmzjTQO7B1jmTm8Q0gFTYn7qh2wJ2zqjHz4Upe.jpg",
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/c937fca8-690d-4b9e-b921-b51dccbac832.jpg"
+    ]
+  },
+  {
+    "id": "x5010084907862",
+    "bc": "5010084907862",
+    "name": "بيتي كروكر خليط كيك نكهة فانيليا",
+    "unit": "500 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/691b33bffe0b375d06eb239d.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/5c3d1699-d088-4889-9927-90ec52405c47-1000x1000-46VVXTaKvCMArNmtOU5NoXvQ6NAeGXL05EKHSr5V.jpg",
+      "https://cdn.salla.sa/PrYrB/HOD1Dms7mowJdKhNqXfRAhBawmoBiIWplkOzDSOq.png"
+    ]
+  },
+  {
+    "id": "x5033712120075",
+    "bc": "5033712120075",
+    "name": "الكبير سمبوسة لحم الغنم",
+    "unit": "240 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a04752b41e173d7e783ad72.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/450857c8-41f0-4583-b3d1-65c026724c2a-666.66666666667x1000-UUps7w6BgOXwtJylaOgBZY7rik9sspdT61YwFNkJ.jpg"
+    ]
+  },
+  {
+    "id": "x5352101003523",
+    "bc": "5352101003523",
+    "name": "فوستر كلاركس خليط كيك ليمون",
+    "unit": "430 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6866aaf5d35f4cb21211672b.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/a4dc7028-92fd-4f7e-bab6-31859c8f4909-1000x1000-xRrzk9OEDh4ml16LGSlBa2BM47ftGZX2zFselsR8.jpg",
+      "https://app-api.storeseco.com/storage/products/5352101003523.jpg"
+    ]
+  },
+  {
+    "id": "x5352101003554",
+    "bc": "5352101003554",
+    "name": "فوستر كلاركس خليط كيك شوكولاتة داكنة",
+    "unit": "500 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/YoOGIMYWxCrngNFUjltxcQgupLIIWOhBpPUnisQ7.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x5352101013010",
+    "bc": "5352101013010",
+    "name": "فوستر كلاركس باكنج باودر",
+    "unit": "450 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/c4e7fdd2-937c-448e-8f49-a69b80f0601d-999.70405445398x1000-4XHkIiXoqZc2n37zENQFyj8yCVqxEgx095NkSH4m.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x617241003778",
+    "bc": "617241003778",
+    "name": "الكسيح حمص بالطحينة 135 جم",
+    "unit": "ربطة",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/0Fo5JXh7a47mzPBnbynm4KD4LkWghoc8YgMvz3Du.png",
+    "fallback_urls": [
+      "https://cdn11.bigcommerce.com/s-gtep4891us/images/stencil/1280x1280/products/6878/5991/617241003778__61032.1639427819.jpg?c=1"
+    ]
+  },
+  {
+    "id": "x617241010035",
+    "bc": "617241010035",
+    "name": "فكتوريا حمص بالطحينة",
+    "unit": "135 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/PrYrB/7704c17c-faed-45e9-a6f9-148513d96e87-1000x1000-akE7dHsWUadDYr6hECNHcUjKrhw1e23AVgTlDOxp.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/2dc51e93-b573-494c-bef8-85be0dd78e08-1000x1000-VdUKt46eoFlginPw6Kymi5R0bA0RxBRxaomFoa6U.jpg",
+      "https://cdn.salla.sa/jROPm/3bL4coL7A6frxCweoBr8QypNTrO8H1fPdioCw4cR.jpg",
+      "https://cdn.salla.sa/wpzly/1QeYAPDkW8YtBWv6tJUzLKtEDXXMqxIqVv2gxYJS.jpg"
+    ]
+  },
+  {
+    "id": "x6271003014026",
+    "bc": "6271003014026",
+    "name": "دقيق كويتي",
+    "unit": "5 كجم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://res.cloudinary.com/family-food-centre/image/upload/w_3840,q_auto,f_auto/v1777182851/prod-ecom-v2/products/29050106/1777182850890.jpg",
+    "fallback_urls": [
+      "https://www.sharjahcoop.ae/medias/1200Wx1200H-00000-6271003014026-001.jpg?context=bWFzdGVyfGltYWdlc3wxNDYxNzZ8aW1hZ2UvanBlZ3xhRGxrTDJneFpTOHhNREF6TXpZNU9EUTNNVGsyTmk4eE1qQXdWM2d4TWpBd1NGOHdNREF3TUY4Mk1qY3hNREF6TURFME1ESTJYekF3TVM1cWNHY3w5MDc2OTdlNDhjYTU5N2FmM2EwNzNlZWRjNWM5ZWVjNjU5NzIyMzU3OGQwMmFlYWUzMTkxMGZjOWYyMWRkMTNl",
+      "https://cdn3.take.app/media/cm3pl9m0x00040ckx2rng9r59.jpg?width=1200"
+    ]
+  },
+  {
+    "id": "x6281007050159",
+    "bc": "6281007050159",
+    "name": "لوزين خبز توست بر 275",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/d3cdabab-3845-4ef1-a05f-24a962643211-1000x1000-iGpmn4dEewEifmLbq0YJLPAegnsCZsMZHw9RiPNx.jpg",
+    "fallback_urls": [
+      "https://careem-catalog-media.media.careem.com/catalogs/291f53cd8eb8057445168f571ef7f81b.png"
+    ]
+  },
+  {
+    "id": "x6281007050166",
+    "bc": "6281007050166",
+    "name": "لوزين خبز توست بر بالحبوب 275",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://careem-catalog-media.media.careem.com/catalogs/2e5d062094a204cebe4f1492122148dd.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281007050173",
+    "bc": "6281007050173",
+    "name": "لوزين خبز توست بالحليب 275",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/20d9bd83-1b92-44e9-a971-c3ffcc4ca80f-1000x1000-4sizGthplAZTWMnV1sPkLj33jBCYM6tSnOMScstu.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281007060455",
+    "bc": "6281007060455",
+    "name": "لوزين توست بر",
+    "unit": "600 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/465e0013-15d8-4d98-9679-295b56d5aac1.jpeg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281007068802",
+    "bc": "6281007068802",
+    "name": "خبز التورتيلا بر",
+    "unit": "240 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69fa5dea49e38ea9aacd540b.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/7009e016-ed70-4e14-a000-9745fe2d97e8-1000x1000-17VvAeLCTQuidoSeUYw3fyGltAXab4zr1SKfIBpE.jpg",
+      "https://cdn.salla.sa/wpzly/bda12f10-ecea-4847-9598-2269a3ac9cc4-1000x1000-IyINzbendBNLjMXchAECODxBQlIO6nZayFBcOJFp.jpg"
+    ]
+  },
+  {
+    "id": "x6281007069922",
+    "bc": "6281007069922",
+    "name": "لوزين خبز ميني بريوش رولز مع قطع الشوكولاتة",
+    "unit": "175 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://www.sharjahcoop.ae/medias/1200Wx1200H-00000-6281007069922-001.jpg?context=bWFzdGVyfGltYWdlc3wxODQzNjF8aW1hZ2UvanBlZ3xhR1U0TDJnelpTOHhNREF6T0RJMk56a3pOamM1T0M4eE1qQXdWM2d4TWpBd1NGOHdNREF3TUY4Mk1qZ3hNREEzTURZNU9USXlYekF3TVM1cWNHY3xhYjE1NmQ0YTdiZTRhZTI3YjFkMDc2OWE2OWE3NDAzNTE4NTA5ZWNhZmNmY2I0YjFjY2MzMjUzYTEwOTIyZTZj",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281007070393",
+    "bc": "6281007070393",
+    "name": "لوزين خبز ساندويتش بروش",
+    "unit": "330 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/Ch1DWGn2eAC21WAz1puGQwh5qg2HX0s5ApdcCBZN.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281025001331",
+    "bc": "6281025001331",
+    "name": "كوينز خليط كيك أبيض",
+    "unit": "500 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://app-api.storeseco.com/storage/products/6281025001331.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/products/ucXCNqJNByOwSTqy0gOX8KiocCD9PA6ajyvVZGwn.png"
+    ]
+  },
+  {
+    "id": "x6281025743101",
+    "bc": "6281025743101",
+    "name": "كوينز خليط كيك شوكولاتة",
+    "unit": "500 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/4ae36f70-cb10-4378-9721-d11e2cb56e14-1000x1000-DJ1Q75IEq0TgJ6JR5NdOFfwMzMLOKbjfYFAyoI2W.png",
+    "fallback_urls": [
+      "https://app-api.storeseco.com/storage/products/6281025743101.jpg"
+    ]
+  },
+  {
+    "id": "x6281025748106",
+    "bc": "6281025748106",
+    "name": "كوينز خليط كيك فانيليا",
+    "unit": "500 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/8ab52032-0a3d-48d1-b299-32e3792e5364-1000x1000-5Aq9Rw2cH09SXyy8c3QPAjoNAyGUTww4yDSmPFTi.png",
+    "fallback_urls": [
+      "https://app-api.storeseco.com/storage/products/6281025748106.png"
+    ]
+  },
+  {
+    "id": "x6281025769507",
+    "bc": "6281025769507",
+    "name": "كوينز خليط كيك جوز الهند",
+    "unit": "500 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://app-api.storeseco.com/storage/products/6281025769507.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281041027919",
+    "bc": "6281041027919",
+    "name": "حلواني طحينية سائلة",
+    "unit": "1 كجم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/PrYrB/fa3a8a65-5416-4114-aacd-a92b3c734da7-1000x1000-AvCYf9TIFYXBe9PIWy46jXbytT9iDAfC9JyTtJJL.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/hF8SPGE7QjmJQFWa0ELlcRs3YfRSLZkt7lil8eP3.jpg"
+    ]
+  },
+  {
+    "id": "x6281073110146",
+    "bc": "6281073110146",
+    "name": "السنبلة رقائق هشة بف باستري قليل الدسم",
+    "unit": "400 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6b0eac60cd041098a9038bee.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/FQnEDL9NnEK7VndQVys8NGwYM8y9a5dihgqzSL2F.jpg"
+    ]
+  },
+  {
+    "id": "x6281073110542",
+    "bc": "6281073110542",
+    "name": "السنبلة عجينة جلاش",
+    "unit": "500 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/0d276d29-51d4-4e82-9cb3-922546f25a6e-1000x1000-MoLyufPLwaaybYwyZ6qlB0e8UfWF9bD5mtU7PbSv.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/QhDILR4DIabbFXge6UuLyskfqgps3tB0X6dy6RK1.png"
+    ]
+  },
+  {
+    "id": "x6281073112829",
+    "bc": "6281073112829",
+    "name": "السنبلة براتا فطيرة آسيوية",
+    "unit": "400 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/693143cf2a67dea98910ad08.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100171683",
+    "bc": "6281100171683",
+    "name": "فوشية توست أبيض خبز ساندويتش",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/b043b658-e1fb-400f-ba78-1d04ce180ba5-1000x1000-XC7Wn27wDGu4Te2rySVq3Z9mPH9YhYQ5ktzBM4le.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvXnEg/70232b03-3753-4649-a1c7-728f458a1d37-1000x1000-WjyEF8VLS1ASCaoz6mrq1J0vxzz7BmNVTYfZqOBD.jpg",
+      "https://cdn.salla.sa/wpzly/UrvoqoyWxajqw8W421h0STaa22Eskg5rDoc0OELW.jpg"
+    ]
+  },
+  {
+    "id": "x6281100176565",
+    "bc": "6281100176565",
+    "name": "فوشية توست مدعم بالحبوب التسعة",
+    "unit": "600 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69523cb86c3b2a5347bb6da8.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281102680220",
+    "bc": "6281102680220",
+    "name": "هرفي ساندويتش صامولي رول أبيض هوت دوق",
+    "unit": "8 قطع",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/EBdRB/1ed20928-636c-484e-9df0-243a386889e6-1000x1000-WOlG0egsDB0LqF2a6Wj7ysvhoMygggv6LSOWdB1D.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281102680305",
+    "bc": "6281102680305",
+    "name": "هرفي توست بر جامبو",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/onBjjB/SEXsZ4keISWAvQfmDhYBQI2KMgO7eJzF8yz9p2Rf.png",
+    "fallback_urls": [
+      "https://riyadastore.com/wp-content/uploads/2026/07/shopping-24.webp",
+      "https://cdn.moshtare.com/images/originals/04-04-2023_0832pm86e04f7c933e466e0fb0.jpg"
+    ]
+  },
+  {
+    "id": "x6281102680510",
+    "bc": "6281102680510",
+    "name": "هرفي خبز بيتيت",
+    "unit": "400 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/xHsj34bwAnUmUQYAmC7divai6PZF0H5jfwCBia6z.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281102680589",
+    "bc": "6281102680589",
+    "name": "هرفي توست أبيض",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/3ab2636b-5c3c-4fac-bcd2-ff77c2eef730-1000x1000-WHiQO0KWeOmKMGRIHV9Ew0mHkYMnjuV4YjQa4jEw.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/EBdRB/0cf98074-fa1c-49a4-9f99-3fa853a4ca62-1000x1000-352vJFjhiQoGtKV19Txi9EPFGcPJVxoOslJ7d24L.jpg"
+    ]
+  },
+  {
+    "id": "x6281102694371",
+    "bc": "6281102694371",
+    "name": "سخية كرات تمر بالمكسرات وحشوه طحينية سنابل الشهد",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://sallatyoo.com/assets/media/products/753/fb8505edcf22-card.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281102694388",
+    "bc": "6281102694388",
+    "name": "سخية كرات بالطحينية والسمسم سنابل الشهد",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/lvqEA/89de4047-30da-4842-9ba5-9e5c5caca6dd-1000x1000-AxCar4L1f6igKwFRv9dlCanJh2UKPX8yL3LkQUqg.jpg",
+    "fallback_urls": [
+      "https://sallatyoo.com/assets/media/products/754/5c7c00c479e0-card.webp"
+    ]
+  },
+  {
+    "id": "x6281105681460",
+    "bc": "6281105681460",
+    "name": "فن لولي كرات التمر بسمسم بحشوة الطحينة",
+    "unit": "400 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/zvlWQP/529849f2-7f35-4108-b810-a34d14382c63-1000x1000-EQlNxOAqsGdhxDBuZUMB6dyhl9mI6NNbZ9k62pAa.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onvrZQ/4074d724-71d3-45d4-878d-a209a6bc6a26-1000x1000-fRUOUf034LMZMd2mMeDBbrrMeRRtxuJxc1ZTuAJ9.jpg",
+      "https://cdn.salla.sa/EZGPrG/e7df43c0-6f30-45ea-990a-eb96c47e48b9-1000x1000-bL7zBdCwGhlq5qtZHUNEN141zJhLwVqBhefOW8Tl.jpg"
+    ]
+  },
+  {
+    "id": "x6281123031001",
+    "bc": "6281123031001",
+    "name": "سويتز عجينة سمبوسة ميني",
+    "unit": "500 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/49938a49-f950-4ffe-99df-0681f042e26e-667.05882352941x1000-T1e2ZoTj3JomauJJZXp1ok10gZHckknGwJCG745Y.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/SpM2qP3PiqdLrIUblpolAmoIaJV0I88A4AXQpSxU.jpg",
+      "https://cdn.salla.sa/onBjjB/5BRmJnSJmv3ydp4Nu7PNGpE4pRYIq4D9bdzOPnNM.jpg"
+    ]
+  },
+  {
+    "id": "x6281123031018",
+    "bc": "6281123031018",
+    "name": "سويتز عجينة سمبوسة",
+    "unit": "1 كجم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/e180a9c2-30d6-4522-ad64-afacae9607c9-666x1000-v8Hh2G7qt4d8upT0cLxrXZzsBq92wySDWgRhhJLf.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/U2AvelWsSGfLSmxy8EwD5fY07wahNOQpYSklFS1j.jpg",
+      "https://cdn.salla.sa/onBjjB/5BRmJnSJmv3ydp4Nu7PNGpE4pRYIq4D9bdzOPnNM.jpg",
+      "https://cdn.salla.sa/wpzly/jPu8uFXEydEauDHsgiV7KL93RdJ6t9gqAI07CzfH.png"
+    ]
+  },
+  {
+    "id": "x6281123031032",
+    "bc": "6281123031032",
+    "name": "سويتز مطبق",
+    "unit": "1 كجم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bc0bd5758be5c484bced.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/e97017e4-805e-4504-bbe4-634c02f89bfd-667.05882352941x1000-UNJYF22hvRKPsGYqxVNFlfJIuFsffGjaHT8Txzvq.jpg",
+      "https://cdn.salla.sa/jROPm/du7pSKqsW5SHqyi1MEsoDtpolyoSf30MFoGeqK6i.jpg",
+      "https://cdn.salla.sa/xwZpe/6d1224a3-e667-4246-a5aa-9fc62adcd0be-1000x955.44554455446-jY429rNwt7jlwOsIVtLt9y1Lvc5yaqUPPtioSPrU.jpg"
+    ]
+  },
+  {
+    "id": "x6281123031414",
+    "bc": "6281123031414",
+    "name": "سويتز عجينة سمبوسة بنت البلد",
+    "unit": "1 كجم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/369a749e-681b-479b-83a2-04f6f356410b.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281123031872",
+    "bc": "6281123031872",
+    "name": "سويتز عجينة بلدي سمبوسة",
+    "unit": "1 كجم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/5931d9ad-3c8e-45e3-94ad-2928fc5e4dbb-1000x1000-OSYmsQq4ytFPQCRDo0rtC95oVRFCyIDpDWeFUHN5.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/1ZTxnexfG45g4MDi55xR6baeuXWdyGRvAsA1ApLf.png",
+      "https://cdn.salla.sa/onBjjB/tCCSR6jBPx1X4l8rg6515mfIikWjo8r9B5cyG5cr.png",
+      "https://cdn.salla.sa/xwZpe/201dba0b-520b-4efd-895c-ecad37eb2cf1-1000x630.4347826087-ZB72vkFynWoWYDnNdbJCuciO5PSm7UiHiOCorFYI.jpg"
+    ]
+  },
+  {
+    "id": "x6281123038932",
+    "bc": "6281123038932",
+    "name": "سويتز خبز تورتيلا صغير",
+    "unit": "250 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/eee5fe4b-7804-4afe-9559-2cb18336f1a8-1000x1000-YvGydeEq5OlOkze6jjSCrHMNRl02pnKqtLHGkx0o.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/8166a44a-d8d3-4269-9397-25d07dc6165b-1000x1000-H4kwni6wd9sbJqHKw31DGJY2lk3bpmIgTCfNYU0e.jpg",
+      "https://cdn.salla.sa/QdydVV/e04879d7-0830-4b31-96f6-03967045d218-1000x1000-GYdpEkSJHdQkefMC4enhGeixAbUgqOfbkWqyeK97.png",
+      "https://cdn.salla.sa/BErKw/Hn056yaJjgU62A5CoBufHgYl2CBKxbWhFpLCmtOI.png"
+    ]
+  },
+  {
+    "id": "x6285009000051",
+    "bc": "6285009000051",
+    "name": "فونتي توست أبيض شرائح",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68c3cd077062ae1a9d27bb9f.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/hrNCWLKpL2nQtn2nVPGa7HRoQz7EQr4NTogQUSa1.jpg"
+    ]
+  },
+  {
+    "id": "x6285009000075",
+    "bc": "6285009000075",
+    "name": "فونتي توست نخالة",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/zvXnEg/f34a90d5-786b-4cc0-8513-664cd77a47e5-1000x1000-bBrAfK5VvVe6B38gcZjycA6DOEeNPXKZ79FChREE.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/4098dac6-bbf3-4cce-9e7f-275fa7e6dc30-849.13793103448x1000-sDZxYrh0hlBIW5sd5doLt1wEvzumczEVEQ16esAT.jpg"
+    ]
+  },
+  {
+    "id": "x6285009002154",
+    "bc": "6285009002154",
+    "name": "فونتي خبز البريوش 500",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/689dff538fefcf4041dc0a2c.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/GyAsBcXLF5WA8y3DCnJW0TyXQOytlDIlwcxF4xq8.jpg"
+    ]
+  },
+  {
+    "id": "x6285579005111",
+    "bc": "6285579005111",
+    "name": "عجينة تمور فاخرة",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://media.zid.store/e110ffe1-08a0-450c-bea5-df0516cab867/fd86c79b-a897-4ee6-9296-5ef8a5515e1c.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287002130209",
+    "bc": "6287002130209",
+    "name": "كودو توست أسمر",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://mubarkiah.fra1.cdn.digitaloceanspaces.com/10304/1726065209268-screenshot_29.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287002130506",
+    "bc": "6287002130506",
+    "name": "كودو خبز بطاطس 4 إنش",
+    "unit": "420 جم · 6 قطع",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68e634a4452a70e61c53ff09.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287002600900",
+    "bc": "6287002600900",
+    "name": "السنبلة عجينة سمبوسة سولو",
+    "unit": "360 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/1e213f6f-1127-4fc8-aaf3-dd95be92e1d8-1000x1000-prEUIPFMcphNwaeL69BLyYOq4W6axrHHHMnyhWow.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/lY8ys44pN3PXPbvCATabDEUdAEdVC8ZiAgjMOnrm.jpg"
+    ]
+  },
+  {
+    "id": "x6287004090068",
+    "bc": "6287004090068",
+    "name": "وردة طحينية سادة",
+    "unit": "250 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://riyadastore.com/wp-content/uploads/2026/07/u2o7dIDTwJOM3fPX1Oxta7XoNvKXjx8CeAGeUnLC.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287004380169",
+    "bc": "6287004380169",
+    "name": "عجينة تمر",
+    "unit": "1 كجم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/52fa0a8b-d5ff-40d2-b8e1-ba02f0e994e0.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287011310937",
+    "bc": "6287011310937",
+    "name": "الجميل طحينية سادة تنك",
+    "unit": "4 كجم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jZXBxQ/0ffa4c27-d39f-4f93-96bd-7180d99c4427-1000x1000-tYlPbES1Z6PfIpchcI9MWS9tnbRx8Hw4SjCCezWp.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/4bfdbb86-8118-4a5f-87cd-0900105000c5-1000x1000-EtfwgWGAoAYISjsBiLEtA4sGT5x3C6Oc2uQG1xTf.jpg",
+      "https://cdn.salla.sa/PrYrB/7125bb03-d4b1-4a22-9005-fd2332bdb622-500x500-vL3P6sRAi64LPMD6JKEi5h5r6sUbu59obl0NKob9.jpg"
+    ]
+  },
+  {
+    "id": "x6287011980208",
+    "bc": "6287011980208",
+    "name": "مستاف سمبوسة مقرمش",
+    "unit": "1 كجم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/NNKNq/977264ed-62de-49dc-b595-a7c5f4e61ac4-1000x1000-Aa7sjMfrvr5kiE4btLOoWM0qHHTTBp7hpn10EO6S.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287014390042",
+    "bc": "6287014390042",
+    "name": "سلة الخبز تورتيلا أبيض",
+    "unit": "8 قطع",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://mubarkiah.fra1.cdn.digitaloceanspaces.com/10304/1724937973684-%D8%B3%D9%84%D8%A9-%D8%A7%D9%84%D8%AE%D8%A8%D8%B2-%D8%AE%D8%A8%D8%B2-%D8%AA%D9%88%D8%B1%D8%AA%D9%8A%D9%84%D8%A7-%D8%A7%D8%A8%D9%8A%D8%B6-8-%D8%AD%D8%A8%D8%A9.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287014390080",
+    "bc": "6287014390080",
+    "name": "سلة الخبز تورتيلا بر",
+    "unit": "8 إنش",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://app-api.storeseco.com/storage/products/6287014390080.jpg",
+    "fallback_urls": [
+      "https://mubarkiah.fra1.cdn.digitaloceanspaces.com/10304/1724937986421-%D8%B3%D9%84%D8%A9-%D8%A7%D9%84%D8%AE%D8%A8%D8%B2-%D8%AE%D8%A8%D8%B2-%D8%AA%D9%88%D8%B1%D8%AA%D9%8A%D9%84%D8%A7-%D8%A8%D8%B1-8-%D8%AD%D8%A8%D8%A9.webp"
+    ]
+  },
+  {
+    "id": "x6287017150568",
+    "bc": "6287017150568",
+    "name": "المطاحن الأولى طحين سوبر فاخر",
+    "unit": "2 كجم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69a7d5aa96094a496cdcd250.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://res.cloudinary.com/family-food-centre/image/upload/w_3840,q_auto,f_auto/v1791892784/prod-ecom-v2/products/100346617/1791892783542.jpg"
+    ]
+  },
+  {
+    "id": "x6287017150605",
+    "bc": "6287017150605",
+    "name": "المطاحن الأولى طحين بر",
+    "unit": "2 كجم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://app-api.storeseco.com/storage/products/6287017150605.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287017970050",
+    "bc": "6287017970050",
+    "name": "السنبلة سولو عجين سمبوسة فرن",
+    "unit": "360 جم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69820a0dec8d4fa6bd19f6dd.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/53F0CLkKxJxt9jNkgzBHqwEDP5euBJ1C7TXnfcz8.jpg",
+      "https://cdn.salla.sa/wpzly/6A03fpec7YIlIlCU6m6bOkHF29lHID71NVVN92ky.png",
+      "https://cdn.salla.sa/QdBRRa/S6azbvBjKMijNZhtuvrfOHAJ9zlYnvorKOgrQAvS.jpg"
+    ]
+  },
+  {
+    "id": "x6287019070550",
+    "bc": "6287019070550",
+    "name": "دقيق فينه 10 كجم",
+    "unit": "كيس",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/zvlWQP/92203bac-afaf-4296-a2e5-86f0375a1499-1000x1000-y62fImkMqfQtqAgBrwxjsxuey8QW685kSW7vz4Ig.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPNRyP/df841c0c-9ec5-40bd-94b2-c09198709b1f-499.30362116992x500-i70lmg3l7lPkgd1OLyRuXsTxyRUsv1sCh43w4jqG.png"
+    ]
+  },
+  {
+    "id": "x6287019400128",
+    "bc": "6287019400128",
+    "name": "دقيق أبيض 10 كجم",
+    "unit": "كيس",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://axvpvthrjz64.compat.objectstorage.me-jeddah-1.oraclecloud.com/modernmills-assets/wp-content/uploads/2026/12/Bakeries-Flour-10KG-1024x1005.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/RADej/61e0fb92-571e-4f6c-b62b-5d467b13b5ad-1000x1000-vYRNS3Ft0RCfHJENp7jRTmkU0MCvd9BSUA9IrZqW.jpg"
+    ]
+  },
+  {
+    "id": "x6287034430056",
+    "bc": "6287034430056",
+    "name": "خبز التنور الريفي ببذور الشيا",
+    "unit": "حبة",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/0OL2Hycm9emKKQZDLBXFy2fQzygLr5ibUKxc1IHg.jpg",
+    "fallback_urls": [
+      "https://app-api.storeseco.com/storage/products/6287034430056.jpg"
+    ]
+  },
+  {
+    "id": "x6287038930422",
+    "bc": "6287038930422",
+    "name": "وناسة الشرق طحين فاخر",
+    "unit": "1 كجم",
+    "rk": 40,
+    "sub": "flour",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/wpzly/dlN6YMZEwjzynlutGWQOgmVsMdMcqj3A0fHlEMbt.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281033317011",
+    "bc": "6281033317011",
+    "name": "أمريكانا شابورة بحبة البركة والشمر",
+    "unit": "حبة",
+    "rk": 32,
+    "sub": "bread",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/70789859-fd92-489c-a9b2-93a3c73db46a-1000x1000-MqyS0Usq8NyOvggCIPUmPeehMQm8k6GuGNCkfF0c.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/BErKw/38df1249-3e4f-4e74-89b1-ffd20ec53c10-1000x1000-ywmj3KZwca3ULLmDxmjtmlpcG0jxpFA6Ak25VDWw.png",
+      "https://cdn.salla.sa/BErKw/5jl6j2exnKQoY3KzfHxmM9YBCLWmm9KdLyQyRi1L.jpg"
+    ]
+  },
+  {
+    "id": "x6281033317073",
+    "bc": "6281033317073",
+    "name": "أمريكانا شابورة دايت",
+    "unit": "حبة",
+    "rk": 25,
+    "sub": "bread",
+    "white_packaging": true,
+    "primary_url": "https://pinoyhyper.com/cdn/shop/files/americana-fresh-diet-rusk-350g-pinoyhyper-2.png?v=1738875320",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281073122026",
+    "bc": "6281073122026",
+    "name": "السنبلة فطيرة مشلتت سادة",
+    "unit": "400 جم",
+    "rk": 0,
+    "sub": "bread",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/fc899e00-019f-44ad-b843-b12d83919367-837.98882681564x1000-0ECHDXVYC8KwsSpTru4u9Luh91BQtyPyFYFpTXZL.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100171300",
+    "bc": "6281100171300",
+    "name": "فوشية شابورة بالحليب",
+    "unit": "24 قطعة",
+    "rk": 0,
+    "sub": "bread",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/6d37c6f7-21d1-48e0-b8d4-deb845a6e694-1000x1000-ZlD91wn7lkO808tJ2cUNcjtZQGFTaNqqBK6mUn15.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/caAl7GKtucJj41RhYRSHm3YbC8tWUQLK1CRSoMWS.jpg"
+    ]
+  },
+  {
+    "id": "x6281100174080",
+    "bc": "6281100174080",
+    "name": "فوشيه جامبو سنادوتش بالسمسم 3 حبات",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "bread",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/wpzly/ade1881b-8417-430b-aa6f-6029a06aa596-1000x1000-SjtPLtFLXDObJQHx7utx8DyNIfhGn9OJtKVrIxR4.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281102680152",
+    "bc": "6281102680152",
+    "name": "هرفي هامبورجر كبير بالسمسم",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "bread",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/942aab7b-1148-45eb-83f1-0838fe6ea8b9-1000x785-fhLrLaDRh1Sz7PVVlsqReRu1lHADKpueZL7t7LaP.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/vt4fdlzjmlvZ4xjXNChWAfihJUAFkgVtGjQfZoRc.jpg"
+    ]
+  },
+  {
+    "id": "x6281102680480",
+    "bc": "6281102680480",
+    "name": "هرفي شابورة نخالة بدون سكر",
+    "unit": "375 جم",
+    "rk": 0,
+    "sub": "bread",
+    "white_packaging": true,
+    "primary_url": "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/cabb9136-ef36-4a32-a30f-c7273f6609e1.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/Rpwa1GDPZgHgPHBmmcE6e7p8ZPTi3cEJpfpaAyws.jpg"
+    ]
+  },
+  {
+    "id": "x6281102740573",
+    "bc": "6281102740573",
+    "name": "كاكو تورتيلا برونتو",
+    "unit": "390 جم",
+    "rk": 0,
+    "sub": "bread",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/689dfe028fefcf4041db0c00.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281102741044",
+    "bc": "6281102741044",
+    "name": "كاكو تورتيلا بر",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "bread",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/690cb81abd0926dd48b7799c.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/hGsmZcMNwd8JzdXSiLpUV8k5fgVxTfLM0jpvytF3.jpg",
+      "https://cdn.salla.sa/AzAbWD/hYhIthhXAtWkMgTUiKdFP7z0veEuRZUPRSq1CVvC.jpg"
+    ]
+  },
+  {
+    "id": "x6285009000631",
+    "bc": "6285009000631",
+    "name": "فونتي هوت دوغ",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "bread",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a2e6d94635c68ec6e0b259c.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/7VgHbapFZd7o7IaMknHXaC323mTrtgygjc8QYtCE.jpg",
+      "https://cdn.salla.sa/AzAbWD/wubCdnZu3EGcDHNuNcFVSP7KjEH9ftwq3I550VfG.jpg",
+      "https://cdn.salla.sa/QdydVV/af62a6d3-4891-463a-80fc-0268ac8e9cb4-500x500-KcsKyFgVYFJEJsaDdpYySxgzzowyCE1wdpip8Xbh.png"
+    ]
+  },
+  {
+    "id": "x6285009002277",
+    "bc": "6285009002277",
+    "name": "فونتي تورتيلا أبيض",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "bread",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ac63bb975fa2e2fff395105.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/Rwzaq/2d687bc5-bbce-47b3-813c-cc299aff2ff0-1000x1000-Ln1014UcLYFDp4CeYWYLiBM9JivGndMiZqMtfzxa.jpg",
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/2cad50b2-dabe-4af3-bf6d-90a9ac29cdd8.jpg",
+      "https://cdn.salla.sa/jROPm/8ZyLw1gjwOefjhwuNHkAae7Mfr56solWzxB6UgiI.jpg"
+    ]
+  },
+  {
+    "id": "x6285009002406",
+    "bc": "6285009002406",
+    "name": "فونتي تورتيلا بر",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "bread",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bcd0d5758be5c484fa56.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/ARm9T5E9Mjzy3nU8lAG7sXPbIUS6esUrNaBurNl7.jpg",
+      "https://cdn.salla.sa/AzAbWD/vnZej10TPJjEEH46TtKW3k53OspXqNdqX30ZSJLE.jpg"
+    ]
+  },
+  {
+    "id": "x6287002130681",
+    "bc": "6287002130681",
+    "name": "كودو تورتيلا بر",
+    "unit": "250 جم",
+    "rk": 0,
+    "sub": "bread",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/QdydVV/fb2a9614-a063-4d49-9fa4-8b44c1d46be6-1000x1000-VF0lYglVgLKxXSEWi6L6Q8obByB8CR5tbhthuxVm.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287004590018",
+    "bc": "6287004590018",
+    "name": "المثالي خبز تنور",
+    "unit": "260 جم",
+    "rk": 0,
+    "sub": "bread",
+    "white_packaging": true,
+    "primary_url": "https://cdn.files.salla.network/other/2044577251/1cd336a2-af00-4daa-bd65-7eb833c722f5-original.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287004590025",
+    "bc": "6287004590025",
+    "name": "المثالي خبز مفرود",
+    "unit": "260 جم",
+    "rk": 0,
+    "sub": "bread",
+    "white_packaging": true,
+    "primary_url": "https://cdn.files.salla.network/other/2044577251/59fe97fc-bfc8-42d1-a475-94aca713218a-original.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287004590322",
+    "bc": "6287004590322",
+    "name": "المثالي ميني صامولي 230 جم 6 حبات",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "bread",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/e2c702c9-c3ec-456d-be0f-677f60c3f848-1000x1000-HgnP5Wmf7zdNABgCb9IrrL5dtxI2nVYosKdoGyKw.webp",
+    "fallback_urls": [
+      "https://cdn.files.salla.network/other/2044577251/3600540e-8f6f-4b4f-965d-a463dc0b1ec7-original.webp"
+    ]
+  },
+  {
+    "id": "x6287004590384",
+    "bc": "6287004590384",
+    "name": "المثالي خبز صامولي 4 قطع",
+    "unit": "300 جم",
+    "rk": 0,
+    "sub": "bread",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/6a45b5c5-338b-4150-b083-078cc08a9d91-1000x1000-ffUKl0PM3aLQaLWjK8BHhPtxVaS8AEmB4cXsAuY2.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287004590407",
+    "bc": "6287004590407",
+    "name": "المثالي توست صحي",
+    "unit": "600 جم",
+    "rk": 0,
+    "sub": "bread",
+    "white_packaging": true,
+    "primary_url": "https://cdn.files.salla.network/other/2044577251/290480e6-2e68-49c7-95f2-5c4caa186502-original.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/039c2c30-e931-4378-86e8-5ea2a397b976-285.95600676819x500-pozjlE8mVa4fg2edlXH5zCKGgWIGpbOyYd8a7yPg.jpg"
+    ]
+  },
+  {
+    "id": "x6287004590414",
+    "bc": "6287004590414",
+    "name": "المثالي خبز باجيت",
+    "unit": "400 جم",
+    "rk": 0,
+    "sub": "bread",
+    "white_packaging": true,
+    "primary_url": "https://cdn.files.salla.network/other/2044577251/45486331-1807-446f-88ed-db62110fd9df-original.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/710cb072-3211-48cc-8e5d-301a979b599e-729.54924874791x1000-OOtAK1k8tFOt3xvciu7MuDLDsd5qFuNnjhhZtgQT.jpg"
+    ]
+  },
+  {
+    "id": "x6287006941818",
+    "bc": "6287006941818",
+    "name": "ميكستا تورتيلا حلو و حامض",
+    "unit": "180 جم",
+    "rk": 0,
+    "sub": "bread",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/3bafbda3-ce6a-44c7-b8be-023db9019920-1000x1000-T4LbxU5ceCw70mPqOTZhwV9t3rx1hV2kqHE3kJHn.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/rsnV3d164VnNMJRgfRBG0ttBAZrgjVbZ5Fm2g4pk.png",
+      "https://media.ansargallery.com/media/catalog/product/6/2/6287006941818_1.jpg"
+    ]
+  }
+]
