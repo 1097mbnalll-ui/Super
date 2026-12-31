@@ -1,9 +1,9 @@
-# Antigrafti — خطة وروابط الصور الحقيقية للمنتجات (`dairy` + `cheese` + `drinks` + `juice` + `snacks` + `pantry` + `sweets` + `tea` + `meat`)
+# Antigrafti — خطة وروابط الصور الحقيقية للمنتجات (`dairy` + `cheese` + `drinks` + `juice` + `snacks` + `pantry` + `sweets` + `tea` + `meat` + `icecream`)
 
 - **المستودع:** `1097mbnalll-ui/Super`
 - **الفرع:** `ag/dairy-50-images` (لم يُدمج في `main` أو `gh-pages` انتظاراً لأمر المالك «نزّله»)
 - **حالة الصور المولّدة السابقة:** **تم حذف جميع الـ 12 صورة المولّدة بالذكاء الاصطناعي بالكامل** واسترجاع `data.json` لنسخة `origin/main` الأصلية.
-- **إجمالي المنتجات الجاهزة بروابط صور حقيقية مطابقة بالباركود:** **1979 منتجاً** عبر أعلى الأقسام مبيعاً:
+- **إجمالي المنتجات الجاهزة بروابط صور حقيقية مطابقة بالباركود:** **2076 منتجاً** عبر أعلى الأقسام مبيعاً:
   - **قسم الألبان والبيض (`dairy`):** **160 منتجاً** (**59.7%** من أصل 268 منتجاً بلا صورة؛ المتبقي 108 أغلبها أصناف محلية أو باركودات داخلية).
   - **قسم الأجبان (`cheese`):** **79 منتجاً** (**67.5%** من أصل 117 منتجاً بلا صورة؛ المتبقي 38 تشمل أصنافاً محلية مثل الريع والعتش ومروج وكاكوفطيرة و5 أصناف بها تعارض بيانات موثّقة أدناه).
   - **قسم المشروبات والمياه (`drinks`):** **166 منتجاً** (**58.2%** من أصل 285 منتجاً بلا صورة؛ المتبقي 119 تشمل 22 صنفاً مصنّفاً بالخطأ داخل القسم من أدوات وحلويات وشاي جاف + تعارضي بيانات موثّقين أدناه + أصناف محلية/محدودة الفهرسة).
@@ -13,6 +13,7 @@
   - **قسم الحلويات والشوكولاتة (`sweets`):** **395 منتجاً** (**48.2%** من أصل 819 منتجاً بلا صورة؛ المتبقي أغلبها أصناف محلية/أكياس وزن أو باركودات غير مفهرسة وأصناف بها ملاحظات تدقيق موثّقة أدناه).
   - **قسم الشاي والقهوة (`tea`):** **137 منتجاً** (**67.8%** من أصل 202 منتجاً بلا صورة؛ المتبقي أغلبها أظرف قهوة محلية وأكواد داخلية و3 أصناف غير غذائية موثّقة أدناه).
   - **قسم اللحوم والدواجن (`meat`):** **120 منتجاً** (**58.3%** من أصل 206 منتجاً بلا صورة؛ المتبقي أغلبها أصناف لحوم/مفروم محلي أو باركودات غير مفهرسة وأصناف بها ملاحظات تدقيق موثّقة أدناه).
+  - **قسم المثلجات (`icecream`):** **97 منتجاً** (**47.1%** من أصل 206 منتجاً بلا صورة؛ المتبقي أغلبها أصناف آيس كريم محلية أو نكهات محدودة الفهرسة وأصناف بها ملاحظات تدقيق موثّقة أدناه).
 - **تاريخ التحديث:** 2026-12-30
 
 ---
@@ -41,8 +42,8 @@
 
 في هذه البيئة السحابية، الاتصال المباشر بالمواقع الخارجية محجوب عن الطرفية والمتصفح، بينما البحث بالباركود يعمل. لإكمال التنزيل والتدقيق البصري هنا مباشرة (أو من جهازك):
 
-- **الخيار أ (تشغيل من هنا مباشرة):** فعّل الوصول الخارجي (Turbo mode) أو أضف هذه النطاقات (106 نطاقاً) إلى `allowed_hosts` ثم أخبرني، وسأنزّل الصور الـ 1979 وأفحصها بصرياً وحدة بوحدة وأعالجها وأرفعها على الفرع:
-  `abyati-warehouse.valantica.com`, `albayanmarket.com`, `albrarii.com`, `alghoneim.com`, `aljouf.com`, `almmedia.almarai.com`, `api.dookanti.app`, `api.grocerjy.com`, `app-api.storeseco.com`, `appyshop.co.uk`, `arkhasalasaar.com`, `assets.wuiltstore.com`, `baja.com.sa`, `bf1af2.akinoncloudcdn.com`, `biofood.sa`, `blogsrl.it`, `buyzo.co`, `c8n.tradeling.com`, `calories-mall.com`, `careem-catalog-media.media.careem.com`, `cdn.files.salla.network`, `cdn.mafrservices.com`, `cdn.moshtare.com`, `cdn.salla.sa`, `cdn.sheeel.com`, `cdn.suppy.app`, `cdn.taw9eel.com`, `cdn276-fc.wadialnahilgroup.com`, `cdn4.moshtare.com`, `cdn5.moshtare.com`, `cheapbasket.com.cy`, `cloudinary.images-iherb.com`, `cstore-egy.com`, `d1c124wpoew66.cloudfront.net`, `d2j6dbq0eux0bg.cloudfront.net`, `deemah.com`, `doos-cdn-v2.imgix.net`, `durkignexzcpg.cloudfront.net`, `ecombe.nahdionline.com`, `ed0f1e.cdn.akinoncloud.com`, `exportaj.com`, `f.bflcdn.com`, `f.nooncdn.com`, `fazco.co`, `feshfashfood.com`, `files.grocerjy.com`, `floriamarket.com`, `furdtk.com`, `homeutensils.com.sa`, `hungerstation.dhmedia.io`, `i0.wp.com`, `i5.walmartimages.com`, `images.arla.com`, `images.matjrah.online`, `images.todoorstep.com`, `img.ananinja.com`, `img.balek.net`, `img.fattuta.com`, `img.zid.store`, `maqadhe.com`, `market.ghithak.com.sa`, `market.hypermousa.com`, `masterpoint.tajer.es`, `mcprod.hyperone.com.eg`, `media.ansargallery.com`, `media.mapp.sa`, `media.zid.store`, `meem.market`, `mkhzin-produc.s3.ap-south-1.amazonaws.com`, `mubarkiah.fra1.cdn.digitaloceanspaces.com`, `mudha.net`, `nada.com.sa`, `pinoyhyper.com`, `prod-spinneys-cdn-new.azureedge.net`, `quffastore.com`, `res.cloudinary.com`, `sallatyoo.com`, `shofankom.com`, `shop.alamer-market.com`, `shop.jx.sa`, `shuyukhcoffee.com`, `starrymart.co.uk`, `storeseco.com`, `sweetartstore.com`, `taha.bawasiq.com`, `tajerlink.com`, `tripolimarket.com`, `verde.care`, `wadifatma.com.sa`, `wave-grocery.s3.eu-central-1.amazonaws.com`, `waw.sa`, `www.alghoneim.com`, `www.dumyah.com`, `www.hajatelbait.com`, `www.jx.sa`, `www.mumzworld.com`, `www.nadec.com`, `www.osmanmarket.com`, `www.premierexports.co.uk`, `www.sadafco.com`, `www.sharjahcoop.ae`, `www.sweetstore-kw.com`, `www.thefreshmarketdubai.com`, `xbckakcpwkblubiuswvn.supabase.co`, `xzonemalta.com`, `yassin-store.com`
+- **الخيار أ (تشغيل من هنا مباشرة):** فعّل الوصول الخارجي (Turbo mode) أو أضف هذه النطاقات (113 نطاقاً) إلى `allowed_hosts` ثم أخبرني، وسأنزّل الصور الـ 2076 وأفحصها بصرياً وحدة بوحدة وأعالجها وأرفعها على الفرع:
+  `abyati-warehouse.valantica.com`, `albayanmarket.com`, `albrarii.com`, `alghoneim.com`, `aljouf.com`, `almmedia.almarai.com`, `api.crystalfrozen.com`, `api.dookanti.app`, `api.grocerjy.com`, `app-api.storeseco.com`, `appyshop.co.uk`, `arkhasalasaar.com`, `assets.wuiltstore.com`, `baja.com.sa`, `bf1af2.akinoncloudcdn.com`, `biofood.sa`, `blogsrl.it`, `buyzo.co`, `c8n.tradeling.com`, `calories-mall.com`, `careem-catalog-media.media.careem.com`, `cdn.files.salla.network`, `cdn.mafrservices.com`, `cdn.moshtare.com`, `cdn.salla.sa`, `cdn.sheeel.com`, `cdn.suppy.app`, `cdn.taw9eel.com`, `cdn276-fc.wadialnahilgroup.com`, `cdn4.moshtare.com`, `cdn5.moshtare.com`, `cheapbasket.com.cy`, `cloudinary.images-iherb.com`, `cstore-egy.com`, `d1c124wpoew66.cloudfront.net`, `d2j6dbq0eux0bg.cloudfront.net`, `deemah.com`, `doos-cdn-v2.imgix.net`, `durkignexzcpg.cloudfront.net`, `ecombe.nahdionline.com`, `ed0f1e.cdn.akinoncloud.com`, `exportaj.com`, `f.bflcdn.com`, `f.nooncdn.com`, `fazco.co`, `feshfashfood.com`, `files.grocerjy.com`, `floriamarket.com`, `furdtk.com`, `homeutensils.com.sa`, `hungerstation.dhmedia.io`, `i0.wp.com`, `i5.walmartimages.com`, `images.arla.com`, `images.matjrah.online`, `images.todoorstep.com`, `img.ananinja.com`, `img.balek.net`, `img.fattuta.com`, `img.nedostavka.net`, `img.zid.store`, `madinamarketoman.com`, `maqadhe.com`, `market.ghithak.com.sa`, `market.hypermousa.com`, `masterpoint.tajer.es`, `mcprod.hyperone.com.eg`, `media.ansargallery.com`, `media.mapp.sa`, `media.zid.store`, `meem.market`, `mkhzin-produc.s3.ap-south-1.amazonaws.com`, `mubarkiah.fra1.cdn.digitaloceanspaces.com`, `mudha.net`, `nada.com.sa`, `pinoyhyper.com`, `prod-spinneys-cdn-new.azureedge.net`, `quffastore.com`, `res.cloudinary.com`, `sallatyoo.com`, `salva.ams3.cdn.digitaloceanspaces.com`, `shofankom.com`, `shop.alamer-market.com`, `shop.jx.sa`, `shopforlessprice.myshopify.com`, `shuyukhcoffee.com`, `souqalbuhair.com`, `starrymart.co.uk`, `storeseco.com`, `sweetartstore.com`, `taha.bawasiq.com`, `tajerlink.com`, `tripolimarket.com`, `verde.care`, `wadifatma.com.sa`, `wave-grocery.s3.eu-central-1.amazonaws.com`, `waw.sa`, `www.alghoneim.com`, `www.dumyah.com`, `www.hajatelbait.com`, `www.jx.sa`, `www.mumzworld.com`, `www.nadec.com`, `www.osmanmarket.com`, `www.premierexports.co.uk`, `www.q8basket.com`, `www.sadafco.com`, `www.sharjahcoop.ae`, `www.sweetstore-kw.com`, `www.thefreshmarketdubai.com`, `xbckakcpwkblubiuswvn.supabase.co`, `xzonemalta.com`, `yassin-store.com`
 - **الخيار ب (تشغيل فوري من جهازك عبر السكربت الجاهز):**
   ```
   git checkout ag/dairy-50-images
@@ -57,10 +58,11 @@
   #   tools/photos/raw_sweets/review_sheet_*.png
   #   tools/photos/raw_tea/review_sheet_*.png
   #   tools/photos/raw_meat/review_sheet_*.png
+  #   tools/photos/raw_icecream/review_sheet_*.png
   python3 tools/photos/fetch_dairy_50.py --sources all --apply
   python3 tools/photos/cutouts.py data.json
   ```
-  (ويمكن تشغيل قسم واحد فقط عبر `--sources dairy` أو `--sources cheese` أو `--sources drinks` أو `--sources juice` أو `--sources snacks` أو `--sources pantry` أو `--sources sweets` أو `--sources tea` أو `--sources meat`).
+  (ويمكن تشغيل قسم واحد فقط عبر `--sources dairy` أو `--sources cheese` أو `--sources drinks` أو `--sources juice` أو `--sources snacks` أو `--sources pantry` أو `--sources sweets` أو `--sources tea` أو `--sources meat` أو `--sources icecream`).
 
 الملفات الجاهزة على الفرع:
 - `tools/photos/dairy_50_sources.json` — قائمة الـ **160 منتجاً** لقسم الألبان والبيض بروابطها الحقيقية الأساسية والبديلة.
@@ -72,7 +74,8 @@
 - `tools/photos/sweets_sources.json` — قائمة الـ **395 منتجاً** لقسم الحلويات والشوكولاتة بروابطها الحقيقية الأساسية والبديلة.
 - `tools/photos/tea_sources.json` — قائمة الـ **137 منتجاً** لقسم الشاي والقهوة بروابطها الحقيقية الأساسية والبديلة.
 - `tools/photos/meat_sources.json` — قائمة الـ **120 منتجاً** لقسم اللحوم والدواجن بروابطها الحقيقية الأساسية والبديلة.
-- `tools/photos/fetch_dairy_50.py` — سكربت التنزيل (يدعم `--sources {dairy,cheese,drinks,juice,snacks,pantry,sweets,tea,meat,all}` والاستئناف التلقائي عبر الكاش) وفحص الجودة وتوليد لوحات المراجعة والمعالجة حسب `STANDARD.md`.
+- `tools/photos/icecream_sources.json` — قائمة الـ **97 منتجاً** لقسم المثلجات بروابطها الحقيقية الأساسية والبديلة.
+- `tools/photos/fetch_dairy_50.py` — سكربت التنزيل (يدعم `--sources {dairy,cheese,drinks,juice,snacks,pantry,sweets,tea,meat,icecream,all}` والاستئناف التلقائي عبر الكاش) وفحص الجودة وتوليد لوحات المراجعة والمعالجة حسب `STANDARD.md`.
 
 ---
 
@@ -2118,7 +2121,111 @@
 
 ---
 
-## 12) ملاحظات تدقيق بيانات ومنتجات استُبعدت حفاظاً على الدقة
+## 12) قائمة الـ 97 منتجاً الأعلى مبيعاً في قسم المثلجات (`icecream`)
+
+| # | المعرّف | الباركود | الاسم | الحجم | `rk` | عبوة بيضاء | رابط الصورة الحقيقية الأساسي |
+|---|---|---|---|---|---|---|---|
+| 1 | `x6281039597516` | `6281039597516` | السعودية آيسكريم كوب مانجو | 125 مل | 86 | نعم | [رابط الصورة](https://cdn.salla.sa/dPNRyP/ROHlmqUPoRq8zATwvPgZKv1YxAWYjo71u6q2vvFi.png) |
+| 2 | `x6281039594010` | `6281039594010` | السعودية آيسكريم بابو فانيليا كاسات | 120 مل | 71 | نعم | [رابط الصورة](https://cdn.salla.sa/zvXnEg/13b8fcea-af6d-4ed2-babc-bc956e485803-1000x1000-v2OAyezJxbK518c7hf2n7RPrH2nO43lcio1MCRpI.jpg) |
+| 3 | `x6281039551914` | `6281039551914` | السعودية آيسكريم بابو مخروط كوتون كاندي | 110 مل | 61 | نعم | [رابط الصورة](https://cdn.salla.sa/GYNEpb/78eae447-f207-41e9-99db-bcac1b44f434-561.56156156156x1000-yXFkp5LETFHLEaiTUOllo4rQffVFT0rdxYyyegpd.png) |
+| 4 | `x6281007067195` | `6281007067195` | المراعي آيسكريم كون شوكولاتة | 120 مل | 50 | نعم | [رابط الصورة](https://cdn.salla.sa/jROPm/c9719a1f-704c-4562-a24f-a190590e0762-1000x1000-rNid3v4uSRjuOpX4Fmo9lz4kAISF0Fx9CQH7epGx.jpg) |
+| 5 | `x6281007067218` | `6281007067218` | المراعي آيسكريم ستك فان بيضاء | 90 مل | 50 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ac60fe81b558f607b91bc28.png?width=1440&quality=75&webp=true) |
+| 6 | `x6281007067256` | `6281007067256` | المراعي آيسكريم ستيك كراميل مملح | 90 مل | 50 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ac6104b1b558f607b91bcb5.png?width=1440&quality=75&webp=true) |
+| 7 | `x6281007067355` | `6281007067355` | المراعي آيسكريم مينيز فانيليا كوكيز | 128 مل | 50 | نعم | [رابط الصورة](https://cdn.salla.sa/jGbEB/YLeXUTqduHMpHFAFdRlHfr3xPzaGROUOuWoqODUV.jpg) |
+| 8 | `x6281007067379` | `6281007067379` | المراعي آيسكريم عائلي فانيليا | 900 جم | 50 | نعم | [رابط الصورة](https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/e3c9dd8f-e5ad-4d69-8c37-bdc020d2be27.webp) |
+| 9 | `x6281007067416` | `6281007067416` | المراعي آيسكريم عائلي فراولة | 900 جم | 50 | نعم | [رابط الصورة](https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/2e1f7f1d-6cae-45ac-acb5-6dc51cb6ed68.webp) |
+| 10 | `x6281007072816` | `6281007072816` | المراعي آيسكريم مينيز كراميل | 128 جم | 50 | نعم | [رابط الصورة](https://cdn.salla.sa/QdydVV/9aa3b033-afe9-431c-9bc8-1168fe831dd4-1000x1000-GalBzDooHdEOFVmwzXlDSdxESLSlL1I28PqWFEHo.png) |
+| 11 | `x6281007072823` | `6281007072823` | المراعي آيسكريم ميني كونز | 196 مل | 50 | نعم | [رابط الصورة](https://cdn.salla.sa/jGbEB/81cd6c46-1654-43a3-a9d7-89249f6a23d1-977.09923664122x1000-HlbFZHR54LFO2G53mkAZuq3Oetval22ZeI1ke6cA.jpg) |
+| 12 | `x6281007074995` | `6281007074995` | المراعي آيسكريم ميني بالفستق | 120 جم | 50 | نعم | [رابط الصورة](https://cdn.salla.sa/jROPm/d24e2b99-5972-41b5-9ddb-14e911451105-500x469.80676328502-23nowtjhMBrxY5KQU26udBfzZkmOjFPBPgKiaKXC.webp) |
+| 13 | `x6281007075619` | `6281007075619` | المراعي آيسكريم ساندويتش فانيليا | حبة | 50 | نعم | [رابط الصورة](https://cdn.salla.sa/AzAbWD/BqUPY18dzgPchSFaGtLUhRMSQEiG6FHWj2qos26p.jpg) |
+| 14 | `x6281039525212` | `6281039525212` | السعودية آيسكريم فانيليا | 0.5 لتر | 50 | نعم | [رابط الصورة](https://cdn.salla.sa/jROPm/SCXkPlUvUR2nZ8Mvroh11hAaLVvH4pOdZjaXQjXm.jpg) |
+| 15 | `x6281039525618` | `6281039525618` | السعودية آيسكريم فراولة | 0.5 لتر | 50 | نعم | [رابط الصورة](https://cdn.salla.sa/jROPm/prk7QOx0T5LTPWGZy9oJa1GAXKBZC5BDmeYe5KrU.png) |
+| 16 | `x6281039525816` | `6281039525816` | السعودية آيسكريم مانجو | 0.5 لتر | 50 | نعم | [رابط الصورة](https://mudha.net/wp-content/uploads/2024/08/6281039525816_2.webp) |
+| 17 | `x6281039557213` | `6281039557213` | السعودية آيسكريم بابو أعواد فانيليا | 65 جم | 50 | نعم | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/6/2/6281039557213_1.jpg) |
+| 18 | `x6281039560213` | `6281039560213` | السعودية آيسكريم تورنيدو كرز | 80 مل | 50 | نعم | [رابط الصورة](https://cdn.salla.sa/GYNEpb/142c0d90-de88-4dde-b32e-3b9c725b7592-1000x1000-roQwfy6r5soEGm1u20j7PZMmxER1WM6SJehUjkj0.png) |
+| 19 | `x6281039564013` | `6281039564013` | السعودية آيسكريم مانجو عود | 70 جم | 50 | نعم | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/6/2/6281039564013_1.jpg) |
+| 20 | `x6281039564815` | `6281039564815` | السعودية آيسكريم أعواد كلفي فستق ولوز | 65 مل | 50 | نعم | [رابط الصورة](https://cdn.salla.sa/AzAbWD/uqIkBsnYLdyP2tzGugoGIeuNFDCwOQLysCM0EgrT.jpg) |
+| 21 | `x6281039567014` | `6281039567014` | السعودية آيسكريم بوش أب كولا | 110 مل | 50 | نعم | [رابط الصورة](https://cdn.salla.sa/GYNEpb/513e72f5-e8a9-4117-8bee-2a9a304aee88-1000x1000-oc9CnmwtLHGoTUfHu1Zp24vVOtPYshbbpm6A332e.png) |
+| 22 | `x6281039572315` | `6281039572315` | السعودية آيسكريم ساندويتش | 100 مل | 50 | نعم | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/6/2/6281039572315_1.jpg) |
+| 23 | `x6281039572612` | `6281039572612` | السعودية آيسكريم ساندويتش نتي ويتش | 105 مل | 50 | نعم | [رابط الصورة](https://cdn.salla.sa/wWZjln/43a7f2db-38e7-4ad1-9e4c-82d0578ed3e9-1000x1000-RqOa0sITOO05Ng8ZuElfPTaxZY0MGGn41QY9HgkG.jpg) |
+| 24 | `x6281039582314` | `6281039582314` | السعودية آيسكريم سنسيشنز كوكيز | 100 مل | 50 | نعم | [رابط الصورة](https://cdn.salla.sa/wWZjln/2375a8de-fd6f-4f72-8c0b-b0e8423eba8d-1000x1000-YZjajQhBqCCw6J9yYMzUd7ex0ggnPaSColn63xwA.jpg) |
+| 25 | `x6281039594614` | `6281039594614` | السعودية آيسكريم بابو فراولة كاسات | 120 مل | 50 | نعم | [رابط الصورة](https://cdn.salla.sa/zvXnEg/f4187c71-5136-4151-acfd-04c6e79c9616-1000x1000-WPHD8MqHH6pY1erst6X6w6MXZsugVcDvE0J0H4dF.jpg) |
+| 26 | `x6281100776307` | `6281100776307` | كواليتي آيسكريم فريجنتو كون مخروط شوكولاتة | 150 مل | 33 | نعم | [رابط الصورة](https://cdn.salla.sa/QdBRRa/d5e60962-a6e7-48fc-9c71-0eb55400d576-400x500-HRdkdl9oDMnbKLP48Y7HP7yKtBVnExrDP1hfhrK6.png) |
+| 27 | `x6291003096204` | `6291003096204` | بن زقر آيسكريم لندن فانيليا كوب | 125 مل | 33 | نعم | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/6/2/6291003096204_1.jpg) |
+| 28 | `x6291003603525` | `6291003603525` | بن زقر آيسكريم إيجلو كوب توت العليق | 150 مل | 33 | نعم | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/6/2/6291003603525_1.jpg) |
+| 29 | `x6271002320319` | `6271002320319` | كددي آيسكريم بيلتيز فانيليا وتوت | حبة | 32 | نعم | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/6/2/6271002320319.jpg) |
+| 30 | `x6281100777021` | `6281100777021` | كواليتي آيسكريم كوالي اب التوت الأحمر | حبة | 32 | نعم | [رابط الصورة](https://cdn.salla.sa/QdydVV/fd7efc73-ca47-401a-a12e-4c9592dec443-1000x1000-z4N4ax26IzT7u0X2CMYqMmWHHIdhzWBZ45HnJKvN.png) |
+| 31 | `x6291003095085` | `6291003095085` | بن زقر آيسكريم إيجلو كينج كون الحلوى مخروط | 120 مل | 32 | نعم | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/6/2/6291003095085_1.JPG) |
+| 32 | `x6291003099168` | `6291003099168` | بن زقر آيسكريم إيجلو أبولو | 60 مل | 32 | نعم | [رابط الصورة](https://cdn.salla.sa/wWZjln/ad4221f3-8c97-4df6-9141-b940bcf1e59e-1000x1000-aF6t2jfv8dOyR0S1j5e7gLiWM0rEB5xK5m18WlNs.jpg) |
+| 33 | `x2003601534293` | `2003601534293` | سي سي ستيك حلوى | 16 جم | 25 | لا | [رابط الصورة](https://cdn.salla.sa/yjEOZ/ce21c3af-5b09-41bf-bcb9-1c1997308f22-751.20939875605x1000-ztVzgLTpQUESHb8Fv8A0PhC2ZjVeVH0Re0SJTcVK.jpg) |
+| 34 | `x34000151271` | `34000151271` | ريسيس ستيكس | 42 جم | 25 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/e12c645b-0bef-4119-9048-17d5b2179a70-1000x1000-2vnbv50zY5jHyrXF17cdDl2Me8CgOnfN3qFDeata.jpg) |
+| 35 | `x5000159311373` | `5000159311373` | سنكرز آيسكريم | حبة | 25 | نعم | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/5/0/5000159311373_1.jpg) |
+| 36 | `x5000159347242` | `5000159347242` | إم آند إمز آيسكريم | 110 مل | 25 | نعم | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/5/0/5000159347242-1.jpg) |
+| 37 | `x5000159515481` | `5000159515481` | ايسكريم سنكرز | 73.50 جم | 25 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68af2fdac97953c77462d53c.png?width=1440&quality=75&webp=true) |
+| 38 | `x5000159570565` | `5000159570565` | سنكرز آيسكريم جولد | 40.8 جم | 25 | نعم | [رابط الصورة](https://xbckakcpwkblubiuswvn.supabase.co/storage/v1/object/public/product-images/5056357999608-5fc7742c.webp?v=5fc7742c) |
+| 39 | `x6271002302209` | `6271002302209` | كددي آيسكريم لولي توت عود | 62.5 مل | 25 | نعم | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/6/2/6271002302209_1.jpg) |
+| 40 | `x6271002310914` | `6271002310914` | كددي آيسكريم فضه مخروط | 130 جم | 25 | نعم | [رابط الصورة](https://www.q8basket.com/wp-content/uploads/2025/02/6271002310914.jpeg) |
+| 41 | `x6271002311317` | `6271002311317` | كددي آيسكريم فراولة كاسة | 100 مل | 25 | نعم | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/6/2/6271002311317_1.jpg) |
+| 42 | `x6271002321118` | `6271002321118` | كددي آيسكريم شوكو رايكو حليب | حبة | 25 | نعم | [رابط الصورة](https://mubarkiah.fra1.cdn.digitaloceanspaces.com/10304/1718294402488-%D8%B4%D9%88%D9%83%D9%88-%D8%B1%D9%8A%D9%83%D9%88-%D9%85%D8%AB%D9%84%D9%88%D8%AC-%D8%AD%D9%84%D9%8A%D8%A8-62.5-%D9%85%D9%84.webp) |
+| 43 | `x6271002322115` | `6271002322115` | كي دي دي آيسكريم صاروخ | 64 جم | 25 | نعم | [رابط الصورة](https://mubarkiah.fra1.cdn.digitaloceanspaces.com/10304/1718294687089-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D9%85%D8%AB%D9%84%D9%88%D8%AC-%D9%85%D8%A7%D8%A6%D9%8A-62.5-%D9%85%D9%84.webp) |
+| 44 | `x6271002322535` | `6271002322535` | كددي آيسكريم لولو فانيليا بالنوغا مخروط | 132 مل | 25 | نعم | [رابط الصورة](https://res.cloudinary.com/family-food-centre/image/upload/w_3840,q_auto,f_auto/v1777107596/prod-ecom-v2/products/101602115/1777107595465.jpg) |
+| 45 | `x6281100770152` | `6281100770152` | كواليتي آيسكريم دبل توت | حبة | 25 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/692c3d2b3ac016bc69576970.png?width=1440&quality=75&webp=true) |
+| 46 | `x6281100770411` | `6281100770411` | كواليتي آيسكريم سوينقر التوت | 140 مل | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/QdydVV/a5154c2f-9126-4b31-b4dc-26c9cc2d088a-1000x1000-hPloXXLUmZCxnx1kx04InDPXFXrQcyTuBr9ni8g1.png) |
+| 47 | `x6281100771296` | `6281100771296` | كواليتي آيسكريم بسكويت ساندويتش | 80 مل | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/jROPm/3cd1a01b-31d0-4962-b956-078a574eaf56-1000x1000-u0Mh9Fjmcq9XOqGf9pjnwDDaF4LYjZlQlKfR650C.png) |
+| 48 | `x6281100772088` | `6281100772088` | كواليتي آيسكريم ميني ماجستك | حبة | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/dPNRyP/Zgir2zF4yP48eEbZYhfFLRhdPL8krjTx9c9wVMqf.png) |
+| 49 | `x6281100772392` | `6281100772392` | كواليتي آيسكريم سوينقر التوفي | 140 مل | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/QdydVV/ea2a5611-43dc-45e9-817a-749cc2438da3-1000x1000-ZMCnTZeVOhAsoE0qla8gNcm9bTmyiRfngR3aOX6N.png) |
+| 50 | `x6281100772415` | `6281100772415` | كواليتي آيسكريم مثلوج التوت الأزرق | حبة | 25 | نعم | [رابط الصورة](https://mudha.net/wp-content/uploads/2024/08/1347323b-7a47-43e7-a303-1037e93956dd-1000x714-oyyKENSyItP8WT8fL6cmTl07wNRc9rtvVSNV50Xt.webp) |
+| 51 | `x6281100775843` | `6281100775843` | كواليتي آيسكريم ديلوكس كرز بالفانيليا | 85 مل | 25 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/689dfc9c8fefcf4041d9ee1c.png?width=1440&quality=75&webp=true) |
+| 52 | `x6281100777014` | `6281100777014` | كواليتي آيسكريم كوالي اب ليمون | حبة | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/dPNRyP/XMWJJFXl3teqSjNYX4rNmjvKbOEADOfrCQDZkFIH.png) |
+| 53 | `x6281104110022` | `6281104110022` | المنصوري آيسكريم كون كورنيش فانيليا | 100 مل | 25 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/694a7c3eed48bec5b4d62cd7.png?width=1440&quality=75&webp=true) |
+| 54 | `x6281104110039` | `6281104110039` | المنصوري آيسكريم كورنيش فراولة | حبة | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/zvXnEg/99506eed-6825-41a6-a140-abfee79043a7-1000x1000-OAVyrRycN5r0t6k3VGG1BwIHVVHQZRXnT468fyFY.jpg) |
+| 55 | `x6281104110046` | `6281104110046` | المنصوري آيسكريم كورنيش شوكولاتة | 120 مل | 25 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/67c8eba563025e21e6f3031e.jpg?width=1440&quality=75&webp=true) |
+| 56 | `x6281104110817` | `6281104110817` | المنصوري آيسكريم آيس جاز | 70 مل | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/zvXnEg/2692a2f0-f018-4330-90a4-b10605e51fcc-1000x1000-XGyI9m7XyeMzqy4Y6676tySmyTnXeKErYuQJEBvJ.png) |
+| 57 | `x6281104110824` | `6281104110824` | فاديكو آيسكريم مكس ماكس | حبة | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/AzAbWD/3xlZFmVCZiCSIohN8MsKPRYw4MeBvrKqAZ3Ie6ue.jpg) |
+| 58 | `x6281104110862` | `6281104110862` | المنصوري آيسكريم شوايس | حبة | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/QdydVV/4e50f899-8133-4e9d-ad04-925d9240108e-1000x1000-Ksv6KosFwgnSc6EQu57vM240RbC4dUsuCfjyHZhY.png) |
+| 59 | `x6281104110893` | `6281104110893` | فادكو آيسكريم تويست ساندويتش | حبة | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/AzAbWD/8MQnFbGUJHOLrQWkddIdgpQlacA5sqRbEBL3QwHl.jpg) |
+| 60 | `x6281105500075` | `6281105500075` | الأمل آيسكريم كون فانيليا | 120 مل | 25 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ac1182eb14ee68c27fcde0c.png?width=1440&quality=75&webp=true) |
+| 61 | `x6281105500082` | `6281105500082` | الأمل آيسكريم كون فراولة | 120 مل | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/zvXnEg/df95d5dd-a7b0-4dc6-bd4c-1dab4ca8b329-562.5x1000-fzRpg9atqZoUfhR5z9MvBOJhDiGh1eghsyFHusG5.jpg) |
+| 62 | `x6281105500099` | `6281105500099` | الأمل آيسكريم كون شوكولاتة | 120 مل | 25 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6908abed6c2c6e5a18783b1f.png?width=1440&quality=75&webp=true) |
+| 63 | `x6281105500235` | `6281105500235` | الأمل آيسكريم عود مانجو | 55 مل | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/zvXnEg/41156379-79ca-4e1b-a2d5-6ed2a2cb860e-1000x1000-VVknsTkfPcu42BiR9dj9fsea4UuvKtETDAzdvJHU.png) |
+| 64 | `x6281105500242` | `6281105500242` | الأمل آيسكريم عود كرز | 55 مل | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/zvXnEg/d6877bd4-adc6-4f50-97d9-ea2de6c0f80a-1000x1000-h4vISV4hAZLwMCPxQ4bFMUCyx5F2ARybHLglaEFj.jpg) |
+| 65 | `x6281105500280` | `6281105500280` | الأمل آيسكريم فانيليا | 500 جم | 25 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ac10b13463a1e748a46ce8c.png?width=1440&quality=75&webp=true) |
+| 66 | `x6281105500297` | `6281105500297` | الأمل آيسكريم بالفراولة | 500 جم | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/QdydVV/products/9tFSvlm4WKFUruTiLYUG9jT7U0tXs74QrXXgvXSc.png) |
+| 67 | `x6281105500310` | `6281105500310` | الأمل آيسكريم شوكولاتة | 500 جم | 25 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ab9034355bc8a17322516f5.png?width=1440&quality=75&webp=true) |
+| 68 | `x6281105500372` | `6281105500372` | الأمل آيسكريم كاسة فانيليا | 120 مل | 25 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ab90cecba2126699519acf7.png?width=1440&quality=75&webp=true) |
+| 69 | `x6281105500389` | `6281105500389` | الأمل آيسكريم كاسة شوكولاتة | 120 مل | 25 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/6ab90d1455bc8a17322523ff.png?width=1440&quality=75&webp=true) |
+| 70 | `x6281105500402` | `6281105500402` | الأمل آيسكريم كاسة فراولة | 120 مل | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/zvXnEg/0900d20c-e30c-49bd-8fd7-6c22e0ca6fca-1000x741.61073825503-ktbGZUVFOtE7kcLGEG4KMqPM0RLljjLCCB92fc1H.jpg) |
+| 71 | `x6281105500440` | `6281105500440` | الأمل آيسكريم توتي بار عود | 55 مل | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/zvXnEg/8c0f0d57-3ac1-4597-b59b-651f0d1288ea-1000x1000-X5PBDGTa60kJYdn6UcwXLuNdmlkI6obr8RKBk6Dw.png) |
+| 72 | `x6281105500501` | `6281105500501` | الأمل آيسكريم شوكو بار سادة | 100 مل | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/dPNRyP/31XWQ2cQBT6AxgZ5ilngDJNYIrzCyGahJfdM8syb.png) |
+| 73 | `x6281105500822` | `6281105500822` | الأمل آيسكريم ساندويتش كراميل سوايرلز | 100 مل | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/QdydVV/a401a345-75f3-4611-b303-698bf8c2ede4-1000x1000-IyNOUAuCOj5RmKu9iYZpm5KGcMZAly8d2JiCzCIg.png) |
+| 74 | `x6281105501096` | `6281105501096` | الأمل آيسكريم سنوي فروتي توت وأناناس | 65 مل | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/zvXnEg/83d0c47c-e5da-4d09-8acf-dd0cba46848c-525.86206896552x1000-ADdd4F3PFWOUtk9AGvs5X0jXlT0CzlwAN8xzSieo.jpg) |
+| 75 | `x6281105501119` | `6281105501119` | الأمل آيسكريم كون قطن كاندي | 120 مل | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/zvXnEg/ab90cc6a-0fe6-43c7-afda-2f70c7cc837b-1000x1000-zzgsO61zhAqYnwTrL3q1cxJeFZeiSkDWmLtn09yA.jpg) |
+| 76 | `x6281105501164` | `6281105501164` | الأمل آيسكريم بيناكولادا | 55 مل | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/wWZjln/cb1dcf3b-2e87-4d5e-b9e6-7e4f1680bc45-750x1000-X7XitvHXZFtsx7RvLhCf64XcYGqx7T0ZQmtAWIxb.jpg) |
+| 77 | `x6281105501225` | `6281105501225` | الأمل آيسكريم فراولة لبانة | 80 مل | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/zvXnEg/4210dc2f-0537-4d34-b7b5-b5579cd0cd16-1000x1000-6Z2rFT5gMjYdpG4LMpSWPqNzd5KmkGbJGVYrcRly.jpg) |
+| 78 | `x6291003096174` | `6291003096174` | بن زقر آيسكريم دبل شوكولاتة | 125 جم | 25 | نعم | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/6/2/6291003096174_1.jpg) |
+| 79 | `x6291003096419` | `6291003096419` | بن زقر آيسكريم إيجلو كوفي تب | 1 لتر | 25 | نعم | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/6/2/6291003096419_1.jpg) |
+| 80 | `x6291003097836` | `6291003097836` | بن زقر آيسكريم لندن ديري شوكولاتة بسكويت | 120 مل | 25 | نعم | [رابط الصورة](https://www.sharjahcoop.ae/medias/6291003097836-1200Wx1200H-001.jpg?context=bWFzdGVyfHNjc3wyNTA4OTd8aW1hZ2UvanBlZ3xjMk56TDJnM1lpOW9OVFF2T0RnMk5EWXlORFUwTVRjeU5pNXFjR2N8YWZlNjFhYTFjMmU0Zjg3NWI4ZDUwZGQzOWQyMTM1OWZlNmIzY2Q1OTVkY2E4MWRhNWJlYWM2MDg0OGUxZTllMg) |
+| 81 | `x6291003098529` | `6291003098529` | بن زقر آيسكريم كونتا باللوز عصا | 90 مل | 25 | نعم | [رابط الصورة](https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/1a865bbe-3d33-4845-8de5-ea214fd206a7.jpg) |
+| 82 | `x6291003098604` | `6291003098604` | بن زقر آيسكريم مارك اب | 60 مل | 25 | نعم | [رابط الصورة](https://madinamarketoman.com/assets/products/original/products_r4cwcc1.jpg) |
+| 83 | `x6291003098635` | `6291003098635` | بن زقر آيسكريم إيفنز | 90 مل | 25 | نعم | [رابط الصورة](https://www.thefreshmarketdubai.com/cdn/shop/files/6291003098635_36c4da48-70db-47f9-ae27-9fcecd8a9e20.jpg?v=1763101219) |
+| 84 | `x6291003099717` | `6291003099717` | بن زقر آيسكريم لندن ديري بينت سربرايز | 57 مل | 25 | نعم | [رابط الصورة](https://hungerstation.dhmedia.io/image/product-information-management/68e3dd73e739c0da7348f8ce.png?width=1440&quality=75&webp=true) |
+| 85 | `x6291003099724` | `6291003099724` | بن زقر آيسكريم لندن كراميل | 75 مل | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/AzAbWD/Vc0sBdvFelDeAxPQJTImnShVLgH0I078THMMUE8Y.jpg) |
+| 86 | `x6291003100505` | `6291003100505` | بن زقر آيسكريم إيجلو دويت توت العليق | 65 جم | 25 | نعم | [رابط الصورة](https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/aabf994d-369f-4620-8c56-b324681f4d22.JPG) |
+| 87 | `x6291003100536` | `6291003100536` | بن زقر آيسكريم دويت مانجو وفانيليا | 65 جم | 25 | نعم | [رابط الصورة](https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/2c4cfdf9-c393-4b2e-be17-219f0853f88f.JPG) |
+| 88 | `x6291003240058` | `6291003240058` | بن زقر آيسكريم كونتا بينت فول سوداني عصا 90 مل | 100 مل | 25 | نعم | [رابط الصورة](https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/d9deed08-de2d-4b8b-a324-fbc69873169f.jpg) |
+| 89 | `x6291003242786` | `6291003242786` | بن زقر آيسكريم كونتا تريبل عصا | 90 مل | 25 | نعم | [رابط الصورة](https://www.thefreshmarketdubai.com/cdn/shop/files/6291003242786_af7d893d-fdea-4289-a9f8-17f7ba59c9cf.jpg?v=1763101648) |
+| 90 | `x6291003243905` | `6291003243905` | بن زقر آيسكريم يامي بار إيجلو | 65 مل | 25 | نعم | [رابط الصورة](https://cdn.salla.sa/BrBYGy/441afd9e-9a98-4c57-a1e3-553c9c8efee8-1000x1000-KKwKWoXJXE9w4EpRsvbBijwnMx6LYF9R84MevsbU.jpg) |
+| 91 | `x6291003600487` | `6291003600487` | بن زقر آيسكريم إيجلو لوح كوكيز وكريمة | 100 مل | 25 | نعم | [رابط الصورة](https://media.ansargallery.com/media/catalog/product/6/2/6291003600487_1.JPG) |
+| 92 | `x6291003607547` | `6291003607547` | كونتا آيسكريم بالم بتش | 90 مل | 25 | نعم | [رابط الصورة](https://img.nedostavka.net/682cf3353eae83dff9e06945) |
+| 93 | `x6291003607899` | `6291003607899` | بن زقر آيسكريم ساندويتش جوبار | 85 مل | 25 | نعم | [رابط الصورة](https://shopforlessprice.myshopify.com/cdn/shop/files/F55ED70C-179F-4149-81F5-5C780744CF79.jpg?v=1726670530&width=900) |
+| 94 | `x6943090420430` | `6943090420430` | الهبة آيسكريم مانجو الأصلي | 75 جم | 25 | نعم | [رابط الصورة](https://salva.ams3.cdn.digitaloceanspaces.com/production/tenants/nassarmarket/picture/2/29f674fb-e13b-4160-ac7d-4bbb93c779a7/thumb.webp?_dc=1744749009) |
+| 95 | `x6943090420577` | `6943090420577` | الهبة آيسكريم ليمون الأصلي | 75 جم | 25 | نعم | [رابط الصورة](https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/068c4858-7cf0-4832-964f-e051e0fcd7ac.jpeg) |
+| 96 | `x6968100301165` | `6968100301165` | أعواد شوكو ستيك | 16 جم | 25 | لا | [رابط الصورة](https://cdn.salla.sa/zvXnEg/795f9f1c-4fc3-452d-90c7-ebcbccce734b-1000x864.97064579256-nEQKOobKNIstC1Wakwctctfvo1G1QScpK2Gh81FZ.jpg) |
+| 97 | `x8691707140025` | `8691707140025` | بسكوامادا ستيك جوز الهند | 32 جم | 25 | لا | [رابط الصورة](https://cdn.salla.sa/jGbEB/299e3020-f7da-4818-a5b7-36af7bd83533-1000x1000-hVfGzW4aLWmxOvznhODQ5jkoWPyU3cB0TPgbPQGY.jpg) |
+
+---
+
+## 13) ملاحظات تدقيق بيانات ومنتجات استُبعدت حفاظاً على الدقة
 
 ### أ) قسم الألبان والبيض (`dairy`)
 
@@ -2246,7 +2353,6 @@
   - `x6285872000035`: مسجّل `250 جم` بسعر 20 ر.س بينما الباركود هو **شاي كرك الأصول 400 جم**؛ و`x9555021502619` مسجّل `20 جم` بينما الباركود هو **علي كافيه كلاسيك 2 في 1 بدون سكر 12 جم**.
   - `x4718000163057`: مسجّل بوحدة `100 جم` بسعر 4 ر.س بينما الباركود للظرف المفرد **10 جم**؛ `x8991002133242` مسجّل `25 جم` بينما الباركود للظرف **13 جم**؛ و`x6254000115026` مسجّل «غامق فاتح مع هيل» والباركود لـ **فاتح مع هيل**.
 - **أصناف بدون باركود أو باركودات داخلية أو محلية غير مفهرسة إلكترونياً (`xndcaf50fb94`، `xn68085515f9`، `x10100040`، `x2222220063162/179/186`، وأظرف قهوة «برديت» و«همس النجاح»):** لم تُضف لها صور التزاماً بمعيار المطابقة الصارمة بالباركود.
-
 ### ط) قسم اللحوم والدواجن (`meat`)
 
 - **أطعمة قطط وحيوانات أليفة مصنّفة خطأً في اللحوم والدواجن (استُبعدت ويُنصح بنقلها إلى `misc`):**
@@ -2263,3 +2369,21 @@
   - `x7893000084995` (ساديا برجر 1 كجم)، `x6281051098558` (دو برجر بالبقسماط 660 جم)، و`x6281073131202` (السنبلة همبرجر 672 جم): مصنّفة فرعياً تحت `beef` بينما الباركود الفعلي لـ **برجر دجاج (`chicken`)**.
   - `x6281050114419` (أمريكانا — مسجّل `420 جم` والعبوة الحالية `480 جم`)، `x6281007064811` (اليوم دجاج متبل شواء — مسجّل `650 جم` والعبوة الحالية `650–750 جم`)، `x6281102685638` و`x6281102685225` (هرفي — اختلاف 350/400 جم)، و`x6281102721770` / `787` / `794` (إنتاج — مسجّلة `450 جم` والعبوة الحالية `350–400 جم`).
 - **أصناف بلا باركود أو بأكواد داخلية/قصيرة (`x1741972`، `x240520`، `xPST00031VN`، `xn48fe37fa31`، `xnb02c2cb15a`، `xnc26584756a`، `xndf90ff1034`):** لم تُضف لها صور التزاماً بمعيار المطابقة الصارمة بالباركود.
+
+### ي) قسم المثلجات (`icecream`)
+
+- **ألعاب ومكياج أطفال مصنّفة خطأً في المثلجات (استُبعدت ويُنصح بنقلها إلى `misc`):**
+  - `x6901238810512` (مكياج ايسكريم 88105) و`x6901238810611` (مكياج ايسكريم 88106).
+- **حلويات وأعواد بسكويت ومارشميلو مصنّفة خطأً داخل `icecream` بسبب كلمات «آيسكريم / ستيك / كونو» (يُنصح بنقلها إلى `sweets`؛ أُدرجت صورها الحقيقية بالباركود لما وُجدت له صورة موثّقة مثل `x2003601534293` و`x34000151271` و`x6968100301165` و`x8691707140025`):**
+  - `x2003601534293` (سي سي ستيك)، `x34000151271` (ريسيس ستيكس 42 جم)، `x6968100301165` (أعواد شوكو ستيك 16 جم)، `x8691707140025` (بيسكولاتا أمادا ستيكس جوز الهند 32 جم)، `x8411402187343` (فريسكيتو)، `x8024431005238` (كونو بسكويت كراميل 25 جم)، `x9555319110557` (تومو ستيك 40 جم)، `x9555319111141` (جوي ستيكس فراولة 40 جم)، `x5060222510669`، `x6222024100342`، `x6281100355571`، `x6906911136835`، `x6921101237352`، `x6923985478241`، `x6961965903475`، `x6972885415993`، `x6972885417225`، `x6978030991046`، `x6990257831295`، `x6991128578394`، `x6991547821330`، `x6999114552380`، و`x6999114552434`.
+- **منتج زبادي/حلى مبرد بدون تصنيف فرعي (`sub=""`):**
+  - `x6281022131345` (الصافي جيلاتو بالشوكولاتة يوناني 280 مل — يُنصح بنقله إلى `dairy` أو إضافة `sub`).
+- **تعارضات أسماء أو شركات أو أحجام مقابل الباركود الفعلي (أُدرجت صورها حسب الباركود المطابق باستثناء ما لم يتوفر بدقة كافية):**
+  - `x6281104110022`، `x6281104110039`، `x6281104110046`، `x6281104110817`، `x6281104110824`، `x6281104110862`، و`x6281104110893`: مسجّلة جزئياً في المتجر باسم «المنصوري» بينما باركودات البادئة `628110411...` تعود لشركة **فاديكو (Fadeco)**.
+  - `x6291003096419`: مسجّل باسم «بن زقر آيسكريم إيجلو كوفي تب 1 لتر» بينما الباركود يعود لـ **إيجلو مالاي كولفي (Igloo Malai Kulfi) 1 لتر** (خطأ إملائي: كولفي → كوفي).
+  - `x6291003097904`: مسجّل «لندن ديري آيسكريم بلجيكي عصا» بينما الباركود يعود لـ **لندن ديري سوربيه توت (Raspberry Sorbet Stick)** (استُبعدت صورتها لعدم توفر نسخة عالية الدقة).
+  - `x6281100776307`: مسجّل «كواليتي فريجنتو كون مخروط شوكولاتة 150 مل» بينما الباركود الفعلي هو **كواليتي فريجنتو نوغة بالكراميل 125 مل**.
+  - `x6281100772088`: مسجّل «كواليتي ميني ماجستك» بينما الباركود هو **كواليتي ماجستك بالقهوة 85 مل**.
+  - `x6281105500822`: مسجّل «الأمل ساندويتش كراميل سوايرلز 100 مل» بينما الباركود لـ **الأمل عود شوكوبار/كراميل سويرلز 100 مل**.
+  - اختلافات أحجام طفيفة في البيانات: `x6291003099717` (مسجّل `57 مل` والفعلي `75 مل`)، `x6281007067379` / `416` (مسجّلة `900 جم` وهي `900 مل`)، `x6281105500280` / `297` / `310` (مسجّلة `500 جم` وهي `500 مل`)، و`x6281105500372` / `389` / `402` (مسجّلة `120 مل` وهي `100 مل`).
+- **ماركات محلية غير مفهرسة إلكترونياً بالباركود:** المنصوري (`6287029...` / `628703697...`)، كون زون (`628110412...`)، وبعض نكهات الهبة وسي سي ستيك.
