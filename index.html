@@ -5723,7 +5723,7 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
       if (!j.ok) { if (badge) badge.textContent = '؟'; box.innerHTML = '<div class="card"><p class="status err">تعذر تحميل التنبيهات. تحقق من تحديث الخادم واتصالك.</p><button class="btn btn-soft" type="button" id="retryAlerts">إعادة المحاولة</button></div>'; $('retryAlerts').onclick = loadOrderAlerts; return; }
       alertOrders = j.orders; lateOrderIds = {}; alertOrders.forEach(function(o){ lateOrderIds[o.no] = o; });
       if (badge) badge.textContent = num(alertOrders.length);
-      box.innerHTML = '<div class="card"><div class="sec-head"><h2>الطلبات المتأخرة</h2><button class="btn btn-soft" type="button" id="refreshAlerts">تحديث</button></div><p class="hint">تنبيه داخل اللوحة: قبول الطلب بعد ١٠ دقائق، والتجهيز بعد ٣٠ دقيقة، والتوصيل بعد ٤٥ دقيقة من بداية المرحلة. يُحدَّث كل دقيقة أثناء فتح الإدارة.</p><p class="hint">آخر تحديث: ' + esc(new Date(j.now).toLocaleTimeString('ar-SA')) + '</p>' + (alertOrders.length ? '<div class="olist2">' + alertOrders.map(function(o){ return '<button class="orow2" type="button" data-alertorder="' + esc(o.no) + '"><b dir="ltr">' + esc(o.no) + '</b><span>' + esc(o.name || 'زبون') + '</span><span>' + OST[o.status] + '</span><span class="status err">' + num(o.waitingMinutes) + ' دقيقة</span></button>'; }).join('') + '</div>' : '<p class="empty">لا توجد طلبات متأخرة.</p>') + '</div>';
+      box.innerHTML = '<div class="card"><div class="sec-head"><h2>الطلبات المتأخرة</h2><button class="btn btn-soft" type="button" id="refreshAlerts">تحديث</button></div><p class="hint">يظهر هنا الطلب إذا: مضت ١٠ دقائق ولم يستلمه أحد، أو مضت ٣٠ دقيقة على استلامه ولم يخرج، أو مضت ٤٥ دقيقة على خروجه ولم يصل. يُحدَّث كل دقيقة.</p><p class="hint">آخر تحديث: ' + esc(new Date(j.now).toLocaleTimeString('ar-SA')) + '</p>' + (alertOrders.length ? '<div class="olist2">' + alertOrders.map(function(o){ return '<button class="orow2" type="button" data-alertorder="' + esc(o.no) + '"><b dir="ltr">' + esc(o.no) + '</b><span>' + esc(o.name || 'زبون') + '</span><span>' + OST[o.status] + '</span><span class="status err">' + num(o.waitingMinutes) + ' دقيقة</span></button>'; }).join('') + '</div>' : '<p class="empty">لا توجد طلبات متأخرة.</p>') + '</div>';
       $('refreshAlerts').onclick = loadOrderAlerts;
       if (aTab === 'olist' && !$('oSheet') && !document.activeElement?.closest('#aOList')) renderOList();
     });
@@ -5832,6 +5832,8 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
     var box=$('aSettlement');if(!box)return;
     box.innerHTML='<div class="card"><h2>حساب المندوب</h2><div id="simpleSettlementResult">جارٍ تحميل الحساب…</div></div><div class="card" id="appBonusCard"><h2>مكافأة طلبات التطبيق والموقع</h2><p class="hint">جارٍ التحميل…</p></div><details class="card" id="settlementAdvanced"><summary>التفاصيل والإقفال المحاسبي</summary><p class="hint">يسجّل تأكيد تسليم المندوب الاستلام تلقائيًا؛ فلا تسجّل المبلغ نفسه مرة أخرى هنا.</p><div id="aSettlementDetails"></div></details>';
     $('settlementAdvanced').ontoggle=function(){if(this.open)renderSettlementDetails();};
+    // الاستلام اليدوي وتطبيق المندوب مع حساب المندوبين (كانوا في «الإشعارات»)
+    if(fullAdminRoot()&&ADMX&&ADMX.drvCards)ADMX.drvCards(box);
     renderAppBonus();
     api('/admin/settlement-requests',{pin:adminPin}).then(function(j){var x=$('simpleSettlementResult');if(!x)return;if(!j.ok){x.innerHTML='<p class="status err">'+opError(j)+'</p>';return;}
       settleDrivers=(j.cash.drivers||[]).filter(function(d){return d.id!=='';});
@@ -6062,14 +6064,17 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
   }
 
   // The same panels and actions remain available; navigation follows daily work.
+  // ١٢ صفحة بدل ٢٩ (المالك ١ يناير ٢٠٢٧ «اختصر الأقسام»): الشاشات المتشابهة في صفحة وحدة، والتنقل بينها بأزرار فوق (data-atab نفسها ما تغيّرت)
   var ADMIN_SECTIONS=[
-    {name:'المتابعة اليومية',primary:true,items:[['over','اليوم'],['olist','الطلبات'],['prep','تجهيز الطلبات'],['alerts','الطلبات المتأخرة'],['settlement','حساب المندوبين']]},
-    {name:'المنتجات والعروض',items:[['prods','المنتجات والأسعار'],['cats','الأقسام'],['kit','الوصفات والميزات'],['offers','العروض'],['codes','رموز الخصم'],['costs','التكاليف ومستشار العروض']]},
-    {name:'العملاء والمحافظ',items:[['cust','التواصل مع العملاء'],['bulk','رسالة جماعية عبر واتساب'],['rates','التقييمات والاقتراحات'],['asked','ما كتبه الزبائن'],['members','المسجّلون بأرقامهم'],['wallets','المحافظ والاسترداد النقدي']]},
-    {name:'التقارير والمتابعة',items:[['visits','الزوار والتحويل'],['feats','أداء الميزات'],['otimes','أوقات الطلبات'],['stats','تحليل المبيعات'],['log','سجل التعديلات']]},
-    {name:'مظهر المتجر والطباعة',items:[['layout','ترتيب الصفحة الرئيسية'],['bans','اللافتات والمنتجات المقترحة'],['look','الألوان واللغة'],['sign','طباعة ورقة عرض']]},
-    {name:'الإعدادات والموظفون',items:[['store','بيانات المتجر والتوصيل'],['orders','المندوبون والإشعارات'],['staff','الموظفون والصلاحيات']]}
+    {name:'المتابعة اليومية',primary:true,pages:[['اليوم','home',[['over','اليوم']]],['الطلبات','cart',[['olist','كل الطلبات'],['prep','التجهيز'],['alerts','المتأخرة'],['otimes','أوقات الطلبات']]],['المندوبون','truck',[['settlement','حساب المندوبين']]]]},
+    {name:'المنتجات والعروض',pages:[['المنتجات','box',[['prods','المنتجات والأسعار'],['cats','الأقسام']]],['العروض','tag',[['offers','المنتجات المخفّضة'],['codes','رموز الخصم'],['sign','ورقة عرض للطباعة']]]]},
+    {name:'الزبائن',pages:[['الزبائن','user',[['members','المسجّلون'],['cust','لم يعودوا'],['bulk','رسالة واتساب جماعية'],['wallets','المحافظ']]],['آراء الزبائن','spark',[['rates','التقييمات والاقتراحات'],['asked','منتجات طلبوها']]],['الإشعارات','bell',[['orders','الإشعارات']]]]},
+    {name:'التقارير',pages:[['التقارير','chart',[['stats','المبيعات'],['visits','زوار الموقع'],['feats','استخدام الميزات'],['costs','التكاليف والأرباح'],['log','سجل التعديلات']]]]},
+    {name:'الإعدادات',pages:[['مظهر المتجر','grid',[['layout','ترتيب الرئيسية'],['bans','اللافتات'],['look','الألوان واللغة'],['kit','الوصفات والميزات']]],['بيانات المتجر','pin',[['store','بيانات المتجر']]],['الموظفون','user',[['staff','الموظفون']]]]}
   ];
+  function adminPages(){var L=[];ADMIN_SECTIONS.forEach(function(g){g.pages.forEach(function(p){var subs=p[2].filter(function(x){return adminHas[x[0]];});if(subs.length)L.push({name:p[0],ic:p[1],subs:subs,group:g});});});return L;}
+  function adminPageOf(id){return adminPages().filter(function(p){return p.subs.some(function(x){return x[0]===id;});})[0];}
+  var adminHas={};
   var ADMIN_HINTS={prep:'جهّز الطلبات بنفسك: صورة كل منتج وباركوده، وحدّد ما أخذته.',members:'زبائن سجّلوا أرقامهم. أرسل لأي منهم إشعارًا أو هدية خاصة.',asked:'كل ما كتبه الزبائن في «ما لقيت غرضك؟»، وما إذا كان متوفرًا لدينا أم لا.',kit:'أضف وصفة أو مربعًا أو صفحة جديدة، وشغّل أو أوقف أي ميزة في الموقع والتطبيق.',feats:'كل ميزة أضفناها: من شاهدها، ومن استخدمها، وكم طلبًا حققت.',bulk:'ألصق أرقام الزبائن واكتب الرسالة، وكل ضغطة تفتح واتساب للرقم التالي.',otimes:'المدة التي استغرقها كل طلب لدى المجهّز، ومدة استلام المندوب، ومدة التوصيل.',visits:'عدد الزبائن الذين زاروا الموقع، ومن أين جاؤوا، وأين يتوقفون قبل إتمام الطلب.',codes:'رموز خصم يدخلها الزبون في صفحة الدفع.',rates:'آراء الزبائن بعد التوصيل، مع البدء بالتقييمات المنخفضة.',over:'تابع الطلبات وابدأ المهمة التي تحتاجها.',olist:'ابحث عن الطلب وافتحه لمتابعته أو تعديله.',prep:'راجع الأصناف، وسجّل الناقص، ثم سلّم الطلب للمندوب.',pos:'راجع طلب التوصيل واطبع إيصالًا بأسعاره المعتمدة.',alerts:'ابدأ بالطلبات المتأخرة وتابع سبب التأخير.',settlement:'راجع المبالغ النقدية لدى كل مندوب وأكّد المبلغ الذي استلمته فعليًا.',prods:'عدّل الاسم أو السعر أو الصورة، ويُحفظ تلقائيًا.',cats:'رتّب أقسام المتجر وسمِّها بشكل واضح.',offers:'اختر المنتجات والأسعار، وتظهر للزبائن تلقائيًا.',cust:'ابحث عن العملاء وتواصل معهم عند الحاجة.',wallets:'ابدأ برقم العميل، ثم اختر العملية المطلوبة لمحفظته.',stats:'راجع نتائج الفترة وافتح التفاصيل التي تحتاجها.',log:'تعرّف على من عدّل البيانات ومتى.',layout:'غيّر ترتيب أقسام الصفحة الرئيسية، ويُحفظ تلقائيًا.',bans:'عدّل اللافتات والاقتراحات التي تظهر في المتجر، ويُحفظ تلقائيًا.',look:'اختر الألوان واللغة، ويُحفظ تلقائيًا.',sign:'اختر المنتج والتصميم، ثم اطبع ورقة العرض.',store:'بيانات التواصل والتوصيل واستقبال الطلبات في مكان واحد.',orders:'الوصول إلى تطبيق المندوب وإعداد الإشعارات.',staff:'أضف العامل وحدّد دوره. الحسابات الإضافية للوحة الإدارة موجودة أسفل الصفحة.'};
   var ADMIN_NAV_WORDS={prep:'تجهيز أجهز مجهز باركود طلب عامل ناقص نواقص',members:'رقم جوال مسجل أعضاء هدية خاصة رسالة زبون مميز اعضاء',asked:'مكتوب كتابة كتبوا ناقص غير موجود غرضك متوفر نواقص مو',kit:'وصفة وصفات طبخة ميزة ميزات خدمة خدمات صفحة صفحات تطبيق إضافة تشغيل إيقاف اضافة',feats:'ميزة ميزات جديدة أداء تحليل استخدام قائمة مشترياتي لبيتك اداء',bulk:'رسالة رسائل جماعية جماعي واتساب إرسال أرقام زبائن إعلان ارسال ارقام اعلان',otimes:'وقت أوقات مدة سرعة تجهيز توصيل مندوب تأخير',visits:'زوار زيارات زائر تحويل مصدر دقة',codes:'رمز كوبون خصم برومو تخفيض كود',over:'الرئيسية متابعة',olist:'طلب طلبات شراء فاتورة',prep:'عامل تجهيز ناقص نواقص',pos:'أمين صندوق كاشير فاتورة فواتير إيصال طباعة ايصال',alerts:'متأخر تأخير تنبيه',settlement:'مندوب مندوبون نقد كاش حساب تسوية استلام مبالغ مناديب فلوس',prods:'سعر أسعار صنف أصناف بضاعة مخزون كمية صور صورة اسعار',cats:'قسم تصنيف',offers:'عرض عروض خصم تخفيض',cust:'عميل زبون جوال اتصال واتساب',rates:'تقييم تقييمات نجوم رأي شكوى شكاوى ملاحظات شكاوي',wallets:'محفظة رصيد عميل استرداد نقدي كاش باك محفظ كاشباك',stats:'تحليل مبيعات ربح أرباح تقرير تقارير',log:'سجل عمليات تعديل موظف',layout:'تصميم مظهر ترتيب رئيسية شكل',bans:'لافتة بنر إعلان مقترح اقتراح اعلان',look:'لون ألوان لغة إنجليزي انجليزي',sign:'ورقة طباعة عرض تصميم',store:'متجر محل توصيل هاتف جوال ضريبة دوام أوقات ساعات رسوم اوقات',orders:'مندوب مندوبون كاشير تطبيق تنزيل إشعار مناديب تحميل اشعار',staff:'موظف موظفون عامل عمال فريق صلاحية صلاحيات رقم سري دخول حساب موظفين'};
   function adminSearchTerm(text){return String(text||'').normalize('NFKD').replace(/[\u064B-\u065F\u0670]/g,'').replace(/ى/g,'ي').replace(/ة/g,'ه').toLowerCase();}
@@ -6079,23 +6084,25 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
     if(staffAuth){var costBtn=document.querySelector('[data-atab="costs"]');if(costBtn)costBtn.remove();}
     if(ordersOnly())return;var nav=document.querySelector('.adm-nav'),root=nav&&nav.closest('.adm');if(!nav||!root)return;
     if(supervisorOnly()){nav.querySelectorAll('[data-atab]').forEach(function(b){if(SUP_TABS.indexOf(b.dataset.atab)<0)b.remove();});}
-    root.dataset.simpleAdmin='true';var existing={};nav.querySelectorAll('[data-atab]').forEach(function(b){existing[b.dataset.atab]=b;});nav.innerHTML='';
-    ADMIN_SECTIONS.forEach(function(group){var entries=group.items.filter(function(x){return !!existing[x[0]];});if(!entries.length)return;
-      var container=document.createElement(group.primary?'section':'details');container.className='admin-nav-group';container.dataset.primary=group.primary?'true':'false';
-      var heading=document.createElement(group.primary?'h2':'summary');heading.textContent=group.name;container.appendChild(heading);
-      var list=document.createElement('div');list.className='admin-group-links';container.appendChild(list);
-      entries.forEach(function(item){var button=existing[item[0]],label=button.querySelector('span');if(label)label.textContent=item[1];else{var count=button.querySelector('#lateCount');button.textContent=item[1]+' ';if(count)button.appendChild(count);}
-        button.dataset.navName=item[1];list.appendChild(button);TAB_TITLE[item[0]]=item[1];delete existing[item[0]];});nav.appendChild(container);
+    root.dataset.simpleAdmin='true';var existing={};nav.querySelectorAll('[data-atab]').forEach(function(b){existing[b.dataset.atab]=b;});var late=nav.querySelector('#lateCount');nav.innerHTML='';adminHas=existing;
+    var pages=adminPages(),known={};
+    ADMIN_SECTIONS.forEach(function(group){var mine=pages.filter(function(p){return p.group===group;});if(!mine.length)return;
+      var container=document.createElement('section');container.className='admin-nav-group';container.dataset.primary=group.primary?'true':'false';container.innerHTML='<h2>'+group.name+'</h2><div class="admin-group-links"></div>';var list=container.lastChild;
+      mine.forEach(function(p){var main=document.createElement('button');main.type='button';main.dataset.apage=p.subs[0][0];main.innerHTML=ic(p.ic)+'<span>'+p.name+'</span>';if(late&&p.subs[0][0]==='olist')main.appendChild(late);list.appendChild(main);
+        // الشاشات الداخلية تطلع في القائمة وقت البحث بس
+        p.subs.forEach(function(item){var button=existing[item[0]];known[item[0]]=1;button.innerHTML=ic(p.ic)+'<span>'+item[1]+'</span>';button.dataset.navName=item[1]+' '+p.name;button.hidden=true;list.appendChild(button);TAB_TITLE[item[0]]=item[1];});});
+      nav.appendChild(container);
     });
+    if(late&&!late.isConnected){late.hidden=true;nav.appendChild(late);}
     // Preserve future panels rather than silently dropping a new feature.
-    Object.keys(existing).forEach(function(k){nav.appendChild(existing[k]);});
+    Object.keys(existing).forEach(function(k){if(!known[k])nav.appendChild(existing[k]);});
     var aside=root.querySelector('.adm-side');aside.insertAdjacentHTML('afterbegin','<button type="button" id="adminMenuClose" class="btn btn-soft admin-menu-close">إغلاق القائمة</button>');
     aside.querySelector('.adm-brand').insertAdjacentHTML('afterend','<label class="admin-nav-search">ابحث عن قسم<input id="adminSectionSearch" type="search" placeholder="مثال: أسعار، موظفون…"></label>');
     root.querySelector('.adm-top').insertAdjacentHTML('afterbegin','<button type="button" class="btn btn-soft admin-menu-toggle" id="adminMenuToggle" aria-expanded="false" aria-controls="adminSideMenu">الأقسام</button>');aside.id='adminSideMenu';
-    root.querySelector('.adm-title').insertAdjacentHTML('beforeend','<p class="admin-page-hint" id="adminPageHint"></p>');
+    root.querySelector('.adm-title').insertAdjacentHTML('beforeend','<p class="admin-page-hint" id="adminPageHint"></p>');root.querySelector('.adm-body').insertAdjacentHTML('afterbegin','<div class="a2-pg" id="adminSubs" role="group" aria-label="شاشات القسم" hidden></div>');
     root.insertAdjacentHTML('beforeend','<button type="button" class="admin-nav-backdrop" id="adminMenuBackdrop" aria-label="إغلاق قائمة الإدارة" hidden></button>');
     $('adminMenuToggle').onclick=function(){toggleAdminMenu(true);};$('adminMenuClose').onclick=function(){toggleAdminMenu(false);};$('adminMenuBackdrop').onclick=function(){toggleAdminMenu(false);};
-    $('adminSectionSearch').oninput=function(){var q=this.value.trim();nav.querySelectorAll('.admin-nav-group').forEach(function(g){var any=false;g.querySelectorAll('[data-atab]').forEach(function(b){var hay=adminSearchTerm(b.dataset.navName+' '+(TAB_TITLE[b.dataset.atab]||'')+' '+(ADMIN_NAV_WORDS[b.dataset.atab]||'')+' '+g.querySelector('h2,summary').textContent);var match=!q||adminSearchTerm(q).split(/\s+/).every(function(word){return hay.includes(word);});b.hidden=!match;any=any||match;});g.hidden=!any;if(g.tagName==='DETAILS')g.open=!!q||!!g.querySelector('[aria-current="page"]');});};
+    $('adminSectionSearch').oninput=function(){var q=this.value.trim();nav.querySelectorAll('.admin-nav-group').forEach(function(g){var any=false;g.querySelectorAll('[data-apage]').forEach(function(b){b.hidden=!!q;});g.querySelectorAll('[data-atab]').forEach(function(b){var hay=adminSearchTerm(b.dataset.navName+' '+(ADMIN_NAV_WORDS[b.dataset.atab]||'')+' '+g.querySelector('h2').textContent);var match=!!q&&adminSearchTerm(q).split(/\s+/).every(function(word){return hay.includes(word);});b.hidden=!match;any=any||match;});g.hidden=!!q&&!any;});};
     if(!adminNavMedia){adminNavMedia=window.matchMedia('(max-width:980px)');adminNavMedia.addEventListener('change',syncAdminViewport);}
     if(adminSaveObserver)adminSaveObserver.disconnect();
     if($('aState')){adminSaveObserver=new MutationObserver(syncAdminChrome);adminSaveObserver.observe($('aState'),{childList:true,characterData:true,subtree:true,attributes:true,attributeFilter:['class']});}
@@ -6104,8 +6111,15 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
   }
   function syncAdminViewport(){var root=fullAdminRoot();if(!root)return;var mobile=adminNavMedia.matches;root.querySelector('.adm-side').hidden=mobile;$('adminMenuToggle').hidden=!mobile;$('adminMenuClose').hidden=!mobile;$('adminMenuBackdrop').hidden=true;$('adminMenuToggle').setAttribute('aria-expanded','false');root.classList.remove('admin-menu-open');}
   function toggleAdminMenu(open){var root=fullAdminRoot();if(!root||!adminNavMedia.matches)return;var side=root.querySelector('.adm-side');side.hidden=!open;$('adminMenuBackdrop').hidden=!open;root.classList.toggle('admin-menu-open',open);$('adminMenuToggle').setAttribute('aria-expanded',String(open));if(open)$('adminMenuClose').focus();else $('adminMenuToggle').focus();}
+  // أزرار التنقل بين شاشات الصفحة نفسها + عنوان الصفحة + تعليم الصفحة الحالية بالقائمة والشريط السفلي
+  function syncAdminPage(root){
+    var p=adminPageOf(aTab),box=$('adminSubs');if(!box)return;var many=p&&p.subs.length>1,key=many?p.name+aTab:'';
+    if(box.dataset.k!==key){box.dataset.k=key;box.hidden=!many;box.innerHTML=many?p.subs.map(function(x){return '<button type="button" data-atab="'+x[0]+'"'+(x[0]===aTab?' aria-current="page"':'')+'>'+x[1]+'</button>';}).join(''):'';var on=box.querySelector('[aria-current]');if(on)box.scrollLeft+=on.getBoundingClientRect().left-box.getBoundingClientRect().left-(box.clientWidth-on.clientWidth)/2;}
+    if(p&&$('aTitle')&&$('aTitle').textContent!==p.name)$('aTitle').textContent=p.name;
+    root.querySelectorAll('[data-apage]').forEach(function(b){var hit=p&&p.subs.some(function(x){return x[0]===b.dataset.apage;});if(hit)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
+  }
   function syncAdminChrome(){
-    var root=fullAdminRoot();if(!root)return;var writable=['prods','cats','offers','layout','bans','look','store'].includes(aTab),save=$('aSave'),state=$('aState');
+    var root=fullAdminRoot();if(!root)return;syncAdminPage(root);var writable=['prods','cats','offers','layout','bans','look','store'].includes(aTab),save=$('aSave'),state=$('aState');
     if(save){save.hidden=!dirty&&!writable;if(!dirty||adminProtectionCheck)save.disabled=true;save.textContent=!catalogSaveAvailable()&&dirty?'تحقّق واحفظ التغييرات':'حفظ تغييرات المتجر';}var pause=$('aToggleOpen');if(pause)pause.disabled=!catalogSaveAvailable();
     if(state){state.hidden=!dirty&&!writable;var text=dirty?'لديك تغييرات غير محفوظة في المتجر':'تغييرات المتجر محفوظة';if(state.textContent!==text)state.textContent=text;if(state.classList.contains('dirty')!==dirty)state.classList.toggle('dirty',dirty);}
     if($('adminPageHint'))$('adminPageHint').textContent=ADMIN_HINTS[aTab]||'';
@@ -6121,12 +6135,13 @@ html.android .kq-nav{box-shadow:0 -1px 0 var(--line),0 8px 24px rgba(13,20,32,.1
     box.insertAdjacentHTML('afterbegin','<section class="admin-start"><div><h2>متابعة وإدارة المتجر</h2><p>تابع العمل والنتائج، وأدر المنتجات والموظفين.</p></div><div class="admin-task-grid"><button type="button" data-atab="olist">'+ic('cart')+'<b>تابع الطلبات</b><span>جديد، وجارٍ، ومكتمل</span></button><button type="button" data-atab="stats">'+ic('chart')+'<b>المبيعات والتحليل</b><span>النتائج والأرباح</span></button><button type="button" data-atab="prods">'+ic('box')+'<b>المنتجات والأسعار</b><span>المخزون والعروض</span></button><button type="button" data-atab="settlement">'+ic('truck')+'<b>حساب المندوبين</b><span>المبالغ النقدية والتسوية</span></button></div></section>');
     var intro=box.querySelector('.admin-start'),latest=$('aOrders')?.closest('.card'),openBox=box.querySelector('.openbox');
     if(latest)intro.after(latest);if(openBox&&latest)latest.after(openBox);
-    foldAdminCard($('aToday'),'أرقام اليوم والتحليل',false);
-    foldAdminCard($('aTips'),'نصائح من أرقامك',false);
+    if(supervisorOnly()){box.querySelectorAll('.admin-task-grid [data-atab]').forEach(function(b){if(SUP_TABS.indexOf(b.dataset.atab)<0)b.remove();});if(!box.querySelector('.admin-task-grid button:nth-child(2)'))intro.remove();[$('aToday'),$('aTips'),box.querySelector(':scope > .stats')].forEach(function(x){if(x)x.hidden=true;});}
+    else foldAdminCard($('aToday'),'أرقام اليوم والتحليل',false);
+    if(!supervisorOnly())foldAdminCard($('aTips'),'نصائح من أرقامك',false);
     var staff=box.querySelector('.staffask');var staffFold=foldAdminCard(staff,'اسم منفّذ التعديلات (اختياري)',false);if(staffFold)box.appendChild(staffFold);
-    foldAdminCard(box.querySelector(':scope > .stats'),'ملخص المنتجات والأقسام',false);
+    if(!supervisorOnly())foldAdminCard(box.querySelector(':scope > .stats'),'ملخص المنتجات والأقسام',false);
     var map=foldAdminCard($('aDrvLoc'),'موقع المندوب الآن (على الخريطة)',true);if(map){var lastO=Array.from(box.querySelectorAll(':scope > .card')).find(function(c){return c.querySelector('h2')&&c.querySelector('h2').textContent.indexOf('آخر الطلبات')>-1;});if(lastO&&lastO.nextSibling)box.insertBefore(map,lastO.nextSibling);}if(map)map.ontoggle=function(){if(this.open)loadDrvLoc();else clearTimeout(admTimer);};
-    var quick=Array.from(box.querySelectorAll(':scope > .card')).find(function(c){return c.querySelector('h2')?.textContent==='اختصارات';});if(quick)foldAdminCard(quick,'إدارة المنتجات ومظهر المتجر',false);
+    var quick=Array.from(box.querySelectorAll(':scope > .card')).find(function(c){return c.querySelector('h2')?.textContent==='اختصارات';});if(quick&&supervisorOnly())quick.hidden=true;else if(quick)foldAdminCard(quick,'إدارة المنتجات ومظهر المتجر',false);
     box.querySelectorAll('[data-over-order]').forEach(function(b){b.onclick=function(){oState.q=b.dataset.overOrder;oState.f='all';oState.range=0;showTab('olist');};});
   }
   function simplifyStoreSettings(){
