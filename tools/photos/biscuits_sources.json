@@ -1,0 +1,3833 @@
+[
+  {
+    "id": "x6281100173571",
+    "bc": "6281100173571",
+    "name": "فوشيه دونات",
+    "unit": "حبة",
+    "rk": 194,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/685d13f9e85118e9e57f51af.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/LAyN3LUr09YhxKaLkztSCXWirWhNGhLZBQs9B4Xt.png",
+      "https://media.ansargallery.com/media/catalog/product/6/2/6281100173571_1.jpg"
+    ]
+  },
+  {
+    "id": "x5203912390770",
+    "bc": "5203912390770",
+    "name": "بيتي كروكر خليط كوكيز بالشوكولاتة وقطع الشوكولاتة",
+    "unit": "496 جم",
+    "rk": 171,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6aa7a468dba31b1dbd84beb1.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/NNKNq/339f8bef-45d5-4b1b-901a-025ccbf7ce49-1000x1000-GoKVJ4o96bPG0EU3RlaJX2qJeEV6Ig0aw2t5cmLb.jpg",
+      "https://homeutensils.com.sa/cdn/shop/files/khlyt-kokyz-byty-krokr-bhbybat-alshokolat-almzdog-496-gram-7928688.jpg?v=1783124589&width=720"
+    ]
+  },
+  {
+    "id": "x6281183001082",
+    "bc": "6281183001082",
+    "name": "سفن دايز ميني",
+    "unit": "44 جم",
+    "rk": 160,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/57bc6b5e-f519-4592-bda3-6bc8f5315d96-1000x1000-ZW9Vqn4V24eQnfPrIwUh1WoqUaOeQQ1wYbNxZCzD.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/R1KAXSo3HmbaZPM6UYWV5wep0UVvGORABEgZZ37v.png"
+    ]
+  },
+  {
+    "id": "x6281100173007",
+    "bc": "6281100173007",
+    "name": "فوشيه سويت رول",
+    "unit": "حبة",
+    "rk": 153,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/DNNTSmkgswk47sz8rUAkXwue4R7267UCpzeDsMPd.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/K5jeD1rPTcrlllIHfwnTKdYsvNWSBEQk6vksT0EP.png",
+      "https://cdn.salla.sa/zvXnEg/b4d56c9c-9f66-44c8-b317-6b55466c76ba-500x500-0eANTXPpXZXv47GNfyngHtpQjXcNm0JzzKzaDVKc.jpg"
+    ]
+  },
+  {
+    "id": "x80001782",
+    "bc": "80001782",
+    "name": "ويفر لواكر",
+    "unit": "حبة",
+    "rk": 146,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/b24d05ec-ffd1-4b57-be61-10974809bfbc-1000x1000-COsfCcUOcN9Y83Dd5zP9BPKcUpFT2qaj83cGRO8A.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onBjjB/1CYqw8qqOzXtYWs7JAg1gLqdkrofgvH86M5GmOI9.png"
+    ]
+  },
+  {
+    "id": "x6285602015254",
+    "bc": "6285602015254",
+    "name": "ديمة بسكويت النجمة بالكراميل",
+    "unit": "26 جم",
+    "rk": 107,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/fcc6d8ef-9c83-4a67-b783-661d9c159722-1000x1000-aITJuvB4cvKgcrHEM5SkvoMmO4cTLEOfdfzqQv8g.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285602015247",
+    "bc": "6285602015247",
+    "name": "ديمة بسكويت النجمة",
+    "unit": "26 جم",
+    "rk": 67,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/38b6e0c0-6afb-49f0-9187-37316a38a01a-1000x1000-QRus0tN7WdaPzX7bpcIrhajpg8M3KiltrX3x9RSG.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x5010029227451",
+    "bc": "5010029227451",
+    "name": "أوريو حبوب إفطار أزرق",
+    "unit": "320 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/41350ec6-287b-4867-922b-4f4894f7f588-1000x1000-KuVyUuGXcn8UDzR43icfX6lGRfZO60vUGIhfrwPO.jpg",
+    "fallback_urls": [
+      "https://files.grocerjy.com/files/168438502.jpg"
+    ]
+  },
+  {
+    "id": "x5060402907296",
+    "bc": "5060402907296",
+    "name": "كوكيز جالكسي",
+    "unit": "180 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://files.grocerjy.com/files/802234261.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281016905792",
+    "bc": "6281016905792",
+    "name": "تيشوب بسكويت أبو ولد فانيليا",
+    "unit": "30 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/wpzly/vP7I1k5ILDfoGxxCOLg6yxGbpoVbpP24qI4rnE3R.jpg",
+    "fallback_urls": [
+      "https://mudha.net/wp-content/uploads/2024/08/p7RPtwE0BfOJxTbV7p8Y80xg5CYrJFvDWVf0JimW.webp"
+    ]
+  },
+  {
+    "id": "x6281033213016",
+    "bc": "6281033213016",
+    "name": "أمريكانا بترو كوكيز علبة صفيح كبير أزرق",
+    "unit": "908 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/3460c11f-bfe5-47d0-b4bb-4cf2009ad693-1000x1000-BdX0vWWmt3UbnkeozNUr89Up7KSDJzNJABH0lC0M.png",
+    "fallback_urls": [
+      "https://media.ansargallery.com/media/catalog/product/6/2/6281033213016_1.jpg"
+    ]
+  },
+  {
+    "id": "x6281033213023",
+    "bc": "6281033213023",
+    "name": "أمريكانا بترو كوكيز علبة صفيح صغير أزرق",
+    "unit": "454 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/695105c7655a47c62c8c27c6.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://app-api.storeseco.com/storage/products/6281033213023.webp",
+      "https://cdn.salla.sa/GYNEpb/products/MmH4BtsUuxcNJSDb1GUx5tfjkShmS3PcHS63Nb6R.png",
+      "https://cdn.salla.sa/lvqEA/701b6fa1-f174-4489-87f2-f3de4f9de279-1000x1000-6H03FYljmiCgaMgT5jIJBGpUVNb1EMztyyaKFa3R.jpg"
+    ]
+  },
+  {
+    "id": "x6281033214921",
+    "bc": "6281033214921",
+    "name": "أمريكانا شوكو كوكيز علبة صفيح صغير أصلي 605 جم",
+    "unit": "علبة",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/416ef524-2921-4c77-be2d-c413d440fef9-1000x1000-FhkMxhCXpomDZ0KWOZEsJFe7dsk8tXpNDDTUz5W3.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281033215218",
+    "bc": "6281033215218",
+    "name": "أمريكانا هيرشي شوكو كوكيز علبة",
+    "unit": "504 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bc9bd5758be5c484e54f.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281033215225",
+    "bc": "6281033215225",
+    "name": "أمريكانا هيرشي شوكو كوكيز علبة شوكولاتة",
+    "unit": "504 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/f533e68b-d9aa-4188-9f2d-78aa2966eaf7-1000x965.34148827727-GW4wSFSkcxwbJjwxLPIKxywUYtWV4wPrfycfJmGS.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvXnEg/ffef0c7c-4126-4bbe-bc20-89fa7d712247-1000x1000-MjYzvm8UOA3bD4hGx5PgvKHPn6XuGvSzwdeGZEZd.jpg",
+      "https://www.sharjahcoop.ae/medias/1200Wx1200H-00000-6281033215225-001.jpg?context=bWFzdGVyfGltYWdlc3wzMzMxMDV8aW1hZ2UvanBlZ3xhREJoTDJnMVlTOHhNREEwTURrd016TTJPRGN6TkM4eE1qQXdWM2d4TWpBd1NGOHdNREF3TUY4Mk1qZ3hNRE16TWpFMU1qSTFYekF3TVM1cWNHY3w5MTkwMzg5MGZmODRhM2ZiOGMwMGM3NDIzMjMyMWVkNDczMjJhOTQ0NTFmNDM5N2NhMzExYzZiODRiZTllOTRi"
+    ]
+  },
+  {
+    "id": "x6281033215829",
+    "bc": "6281033215829",
+    "name": "امريكانا كويكز طرية بقطع زبدة الفول السوداني 40 جم × 4 علبة",
+    "unit": "حبة",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/99223f0c-cde9-402c-844a-037a4f5f9762-377.39130434783x500-GCgc78RnLeXKuTnEIHNKSUUVYZYGN0gpAHLVf27H.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281033414116",
+    "bc": "6281033414116",
+    "name": "أمريكانا بتر كويكز",
+    "unit": "44 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/969aaff4-b667-4f28-be4e-713e1977b550/91f87978-038c-46f2-b37b-f80a7b6fe810.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281033414949",
+    "bc": "6281033414949",
+    "name": "أمريكانا شوكو كوكيز فاخرة 180 جم",
+    "unit": "علبة",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/a98443f2-dc0e-41c6-b79b-384baf5f4f43-1000x1000-ZGlQX12iKxrNksgZS2tXN32OsgOeWcBfOye9Z8pW.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281033415434",
+    "bc": "6281033415434",
+    "name": "أمريكانا كوكيز بزبدة الفول السوداني",
+    "unit": "100 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/94d27b89-be70-4575-9106-456692c5db67-1000x861.90917516219-criuF8f0Jd0yCPz7eYusPXmXjjPCdceVED69rXK4.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281033415472",
+    "bc": "6281033415472",
+    "name": "أمريكانا هيرشي ميني شوكو كوكيز شوكولاتة",
+    "unit": "35 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://www.alghoneim.com/Content/Images/20210216105354402_1242136.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285602010389",
+    "bc": "6285602010389",
+    "name": "ديمة بسكويت نيو بكريم الفانيليا",
+    "unit": "30 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69fa5dec49e38ea9aacd5497.png",
+    "fallback_urls": [
+      "https://superdokan.com/cdn/shop/files/gCYGzN80akc7VpaOC2BcIg2PagM1yZdzvnTb6wCG_800x_ebcdcad8-7193-4674-bb1b-3b512e69d089.jpg?v=1753427787"
+    ]
+  },
+  {
+    "id": "x6285602010877",
+    "bc": "6285602010877",
+    "name": "ديمة بسكويت نيو فانيليا",
+    "unit": "68 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/61c6454e-face-4a4a-8414-b64c0a466705-1000x1000-NIWr5tX1LV8q9Xc6P0GJiV6GH8PmgIyXwXVz8CNt.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvXnEg/cae8de7c-b514-4c7d-a19b-55d81e6bc77b-1000x1000-jTpA8jhk7wlfuFlnlKB8jL0xuISvjTJXSHI2fWux.png"
+    ]
+  },
+  {
+    "id": "x6285602011041",
+    "bc": "6285602011041",
+    "name": "ديمة بسكويت كريمة الشوكولاتة والبندق",
+    "unit": "60 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://app-api.storeseco.com/storage/products/6285602011041.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wWZjln/843b68f8-9d36-47fe-b277-b64aecbc7b5a-750x1000-pevRHGdCORlvNHWkrFOnnbin6zdBeBgHOVaT9nDm.webp"
+    ]
+  },
+  {
+    "id": "x6285602011256",
+    "bc": "6285602011256",
+    "name": "ديمة معمول بالتمر بالبر الفاخر",
+    "unit": "16 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://calories-mall.com/web/image/product.template/291549/image_1920?unique=cc025b8",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285602011706",
+    "bc": "6285602011706",
+    "name": "ديمة بسكويت سوفتي بالتمر",
+    "unit": "21 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://market.hypermousa.com/45150-large_default/%D8%AF%D9%8A%D9%85%D9%87-%D8%A8%D8%B3%D9%83%D9%88%D9%8A%D8%AA-%D8%B3%D9%88%D9%81%D8%AA%D9%89-%D8%A8%D8%A7%D9%84%D8%AA%D9%85%D8%B1-21-%D8%AC%D8%B1%D8%A7%D9%85.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285602011744",
+    "bc": "6285602011744",
+    "name": "ديمة بسكويت سوفتي بالتمر",
+    "unit": "126 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvXnEg/353e173b-cd61-4da0-abcf-ba561dd28bde-1000x810-PVYOIndSEe4YVjfJtwrndSNSBotOYpGTN05R6e2V.jpg",
+    "fallback_urls": [
+      "https://files.grocerjy.com/files/171444653.jpg",
+      "https://media.ansargallery.com/media/catalog/product/6/2/6285602011744_1.jpg",
+      "https://cdn.salla.sa/xwZpe/ed9976d3-181b-4b51-817a-7fe97fc29e87-1000x530.06681514477-4bbUzrMuHphQ2FL1kUNzODHCRqw08sL30Jo1Hi4x.jpg"
+    ]
+  },
+  {
+    "id": "x6285602011935",
+    "bc": "6285602011935",
+    "name": "ديمة بسكويت حشوة التين",
+    "unit": "63 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/s1aLaxLRd8GDKO5mg5DmC8JZCZ4bZNTY4Nh470zF.jpg",
+    "fallback_urls": [
+      "https://media.ansargallery.com/media/catalog/product/6/2/6285602011935_1.jpg"
+    ]
+  },
+  {
+    "id": "x6285602011966",
+    "bc": "6285602011966",
+    "name": "ديمة بسكويت بالتين",
+    "unit": "21 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68deb03ae02071aa8759a810.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285602012307",
+    "bc": "6285602012307",
+    "name": "ديمة بسكويت جليكوز",
+    "unit": "40 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvXnEg/f1bfa81e-2ee4-4954-a3eb-44166e0ef612-1000x1000-qN8pAbSL873VLCs7ceGxwqnTet4FKVnXMWjHeui2.jpg",
+    "fallback_urls": [
+      "https://media.ansargallery.com/media/catalog/product/6/2/6285602012307_1.jpg",
+      "https://market.hypermousa.com/47453-large_default/%D8%AF%D9%8A%D9%85%D9%87-%D8%A8%D8%B3%D9%83%D9%88%D9%8A%D8%AA-%D8%AC%D9%84%D9%88%D9%83%D9%88%D8%B2-40-%D8%AC%D8%B1%D8%A7%D9%85-%D8%A8%D8%A7%D9%83%D9%88.jpg"
+    ]
+  },
+  {
+    "id": "x6285602012420",
+    "bc": "6285602012420",
+    "name": "ديمة بسكويت نايس",
+    "unit": "40 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://market.hypermousa.com/45247-large_default/%D8%AF%D9%8A%D9%85%D9%87-%D8%A8%D8%B3%D9%83%D9%88%D9%8A%D8%AA-%D9%86%D8%A7%D9%8A%D8%B3-%D8%A8%D8%AC%D9%88%D8%B2-%D8%A7%D9%84%D9%87%D9%86%D8%AF-%D8%A8%D8%A7%D9%83%D9%88-40-%D8%AC%D8%B1%D8%A7%D9%85.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285602017968",
+    "bc": "6285602017968",
+    "name": "ديمة بسكويت كليجا خالي من السكر",
+    "unit": "230 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/1ef0ea57-b74f-45f4-ae97-123690fc9fe6-1000x1000-eR15msV1BWP9d69yXrkfTPFEy1PnUfffQURGKZx0.jpg",
+    "fallback_urls": [
+      "https://files.grocerjy.com/files/806621656.jpg"
+    ]
+  },
+  {
+    "id": "x6285602018002",
+    "bc": "6285602018002",
+    "name": "ديمة بسكويت شوفان التمر علبة",
+    "unit": "21 جم × 15",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/b91da3d4-9d4d-47fb-a513-29996bbba74d-1000x1000-1X2vxJCTPJdisTOQdlJK2ZMhvG0LQ2fFtaCOlEeN.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x7622202357978",
+    "bc": "7622202357978",
+    "name": "ديري ميلك بابلي أوريو",
+    "unit": "28 جم",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://market.hypermousa.com/40187-large_default/%D9%83%D8%A7%D8%AF%D8%A8%D9%88%D8%B1%D9%89-%D8%B4%D9%8A%D9%83%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D8%A8%D8%A7%D8%A8%D9%84%D9%89-%D8%A7%D9%88%D8%B1%D9%8A%D9%88-27-%D8%AC%D8%B1%D8%A7%D9%85.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x776992050056",
+    "bc": "776992050056",
+    "name": "ديمة بسكويت بالزنجبيل",
+    "unit": "حبة",
+    "rk": 60,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://mudha.net/wp-content/uploads/2024/08/1094895_0.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281025223108",
+    "bc": "6281025223108",
+    "name": "هلال بسكويت شاي",
+    "unit": "75 جم",
+    "rk": 56,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6b1fa29947a9fcca7e900c9a.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/ce6107d4-6b1f-41ee-b504-6e90a1d00c49-1000x1000-Mxwj0Yc56wjFluVuBPRNhKEPoVAEFFO1KOLIN8wj.jpg",
+      "https://media.zid.store/9c931769-905f-47c8-a1de-f267ab63dd03/f763fb4c-3733-45e3-aa7e-c2fdc2244f31.png"
+    ]
+  },
+  {
+    "id": "x7622201458362",
+    "bc": "7622201458362",
+    "name": "كادبوري تايم أوت بسكويت قطعتين",
+    "unit": "41.6 جم",
+    "rk": 56,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68af2c0dc97953c774607192.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x725765711076",
+    "bc": "725765711076",
+    "name": "فيردي ويفر بكريمة الفول السوداني بدون سكر",
+    "unit": "60 جم",
+    "rk": 46,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/43890378-ed53-4df5-b164-460b389fc260-1000x1000-JfYRdE9MHZWJQVbMJgIZunbbl6iTD3kkuIDqqEoZ.jpg",
+    "fallback_urls": [
+      "https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/ce75cf13-1f50-49b2-a8ff-7b10bfce9675.jpg"
+    ]
+  },
+  {
+    "id": "x8410376051216",
+    "bc": "8410376051216",
+    "name": "جولن بسكويت هش ليدي فنجر",
+    "unit": "200 جم",
+    "rk": 46,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://app-api.storeseco.com/storage/products/8410376051216.webp",
+    "fallback_urls": [
+      "https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/6198d4c3-d29b-4321-8e85-05744b7992b3.jpg",
+      "https://files.grocerjy.com/files/335485376.jpg",
+      "https://cdn.salla.sa/nEGAVD/products/WC8ONWXMWQhWu487OE3MZGgEBeaeT3n2hHfYl5bo.png"
+    ]
+  },
+  {
+    "id": "x5711953118111",
+    "bc": "5711953118111",
+    "name": "قهوة فانيليا ستاريكس كوكيز",
+    "unit": "250 مل",
+    "rk": 43,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://careem-catalog-media.media.careem.com/catalogs/5784b3cf3bbc28a1146a5d48ea69cb14.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287044601279",
+    "bc": "6287044601279",
+    "name": "ماما كليجا حقن ميني بالدبس الطبيعي",
+    "unit": "550 جم",
+    "rk": 42,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/399988fe-9915-4269-869a-47f48bb539ad-1000x887.13910761155-lde0288uOHeTaOWt2BXMgYyxHJmhBYzDamjgiqqx.jpg",
+    "fallback_urls": [
+      "https://4or.co/store/storage/stores/2/products/01M8GQKQXRSYM8QJFTW734PP2B.png"
+    ]
+  },
+  {
+    "id": "x725765711137",
+    "bc": "725765711137",
+    "name": "فيردي بسكويت الشوفان جوز الهند",
+    "unit": "180 جم",
+    "rk": 42,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/179b7469-eebb-40b3-aa98-a321138ad8e8-1000x1000-SVR6NJxt8cIk8eXF4v3kyTduD8IZCerfphFnn2H2.jpg",
+    "fallback_urls": [
+      "https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/3608966d-bf92-4aeb-8cad-2ecf68d0d2bc.webp",
+      "https://files.grocerjy.com/files/574534232.jpg"
+    ]
+  },
+  {
+    "id": "x8690562007788",
+    "bc": "8690562007788",
+    "name": "كراكرز بريتزل مالح مشكل",
+    "unit": "150 جم",
+    "rk": 42,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/0892823c-9881-46cc-aa99-4b2c25ac622d-843x1000-lyx3zOU7m1lxmhvnJ9mBFqgsDbTD7yGZwAa5JypZ.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/EZGPrG/345f5eab-5aad-4cad-b36b-9f91e0a8b510-843.06569343066x1000-C8GVYjAFtGSAUc9HUUpylRA61bg0jL8KhxeLBj8j.jpg"
+    ]
+  },
+  {
+    "id": "x34000152599",
+    "bc": "34000152599",
+    "name": "ريسيز فاست بريك",
+    "unit": "51 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://careem-catalog-media.media.careem.com/catalogs/b44a306cada5730f28f7311eabb9fced.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x40144061",
+    "bc": "40144061",
+    "name": "ويفر مقرمش مع الحليب",
+    "unit": "25 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://media.ansargallery.com/media/catalog/product/4/0/40144061_1.JPG",
+    "fallback_urls": [
+      "https://careem-catalog-media.media.careem.com/catalogs/d0f12a8c49994d10bbe3d1afd5a6640a.png"
+    ]
+  },
+  {
+    "id": "x4017100248214",
+    "bc": "4017100248214",
+    "name": "بيك أب بسكويت شوكولاتة وحليب",
+    "unit": "28 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ac7d54f065e2429551d49ff.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://media.ansargallery.com/media/catalog/product/4/0/4017100248214_1_1.jpg",
+      "https://cdn.salla.sa/GYNEpb/ccfd564b-9b70-4fa0-8389-4fa85c98c81f-1000x1000-KZ6zIIJSXBxCcoQSBPmblklzG4GdR4Hf9MHMlYY6.webp"
+    ]
+  },
+  {
+    "id": "x4017100263101",
+    "bc": "4017100263101",
+    "name": "بيك أب بسكويت أصلي",
+    "unit": "28 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://media.ansargallery.com/media/catalog/product/4/0/4017100263101_1.JPG",
+    "fallback_urls": []
+  },
+  {
+    "id": "x4823077635588",
+    "bc": "4823077635588",
+    "name": "روشن جوني كروكر ويفر شوكولاتة 1 كجم",
+    "unit": "ربطة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/6856276a-14bf-4e88-8d4a-fc654a880319-1000x1000-oqDUxb28zPqt7wlcrUGivhOBRmJamZP9OHWY1KOX.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x4823077635625",
+    "bc": "4823077635625",
+    "name": "روشن جوني كروكر ويفر شوكولاتة حليب",
+    "unit": "1 كجم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jGbEB/da0f5775-4b8d-4cab-ab1f-6aef377be57c-1000x1000-h8vCSzX3t016sN22aQ3RWKQbRiGyfAtDxTTqU04m.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/lvqEA/dc3f660b-463e-47e0-9725-a6838d71b8eb-750x1000-uKq1Z3BhhhgJeiL7W1NH2rQVIbTHVgI5lLsM8Qx0.jpg"
+    ]
+  },
+  {
+    "id": "x4823077641060",
+    "bc": "4823077641060",
+    "name": "كاكو لوفيتا سوفت كريم كوكيز",
+    "unit": "127 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://media.ansargallery.com/media/catalog/product/4/8/4823077641060_1.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x5000159559485",
+    "bc": "5000159559485",
+    "name": "توكس أصابع كبير",
+    "unit": "50 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/7717a22b-1044-4816-9b6d-4e2d6942d19c-1000x1000-TP1Qw35nGRWaVj2DxkgSuWNIgKtKj8IWDrkzKDES.png",
+    "fallback_urls": [
+      "https://d2j6dbq0eux0bg.cloudfront.net/images/107970525/products/844368936/5849361249.jpg",
+      "https://forkin-off.b-cdn.net/images/products/500/015/955/9485/front_tr.35.400.jpg"
+    ]
+  },
+  {
+    "id": "x5000396022315",
+    "bc": "5000396022315",
+    "name": "أولكر ماكفيتيز بسكويت هوبي نوب الشوفان شوكولاتة",
+    "unit": "300 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvlWQP/41b29859-19e2-45dd-a200-fb734bbf1e48-1000x1000-kGSE1HAVPC8Qfowmn4lyuh73shyOrFcFO9zQVD0a.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/7zZNEyQpuVF9KDqk8C62yGSrcgFCqXWZ249VwOjg.jpg",
+      "https://maxmartonline.com/images/thumbs/0008282_mcvities-milk-chocolate-hobnobs-300g_510.jpeg"
+    ]
+  },
+  {
+    "id": "x5410126106183",
+    "bc": "5410126106183",
+    "name": "لوتس بسكويت",
+    "unit": "300 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68c7f0d50ec2e9d8a3407507.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://files.grocerjy.com/files/760757333.jpg"
+    ]
+  },
+  {
+    "id": "x5410126716016",
+    "bc": "5410126716016",
+    "name": "لوتس بسكويت",
+    "unit": "250 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/d4ebdf0f-4382-41ac-8df3-05538439b5af-1000x1000-J9VyFVDWw25XlijIJUOkih7h82yXo8hjMaWdXzE8.png",
+    "fallback_urls": [
+      "https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/6458cf68-0a55-4f4e-8a13-82443974be56.PNG",
+      "https://www.treasure-orbit.com/arabic/up/pr/og/Lotus-Biscoff-250g.webp",
+      "https://sweetartstore.com/wp-content/uploads/2025/01/Photoroom-20241205_000338_4.png"
+    ]
+  },
+  {
+    "id": "x5902978005191",
+    "bc": "5902978005191",
+    "name": "المداح بسكويت",
+    "unit": "حبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/824a88c3-a50a-480f-8516-d21685ac88bf.jpg",
+    "fallback_urls": [
+      "https://mudha.net/wp-content/uploads/2024/08/c7f3c309-40de-4f69-b1ea-457315f54ad3-thumbnail-770x770-70.jpg",
+      "https://cdn.salla.sa/zvXnEg/a83e3c21-7e5a-4bfb-b2f8-6683878a2be4-500x500-f7CoxSFmRn7YxqKT15OHHzVK67qJljlcodaAV7wV.jpg"
+    ]
+  },
+  {
+    "id": "x5902978005276",
+    "bc": "5902978005276",
+    "name": "بسكويت المداح 30 قطعة",
+    "unit": "14 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/4d237ddc-c536-4995-ab5c-f0b186111330-1000x1000-dFOc26SXcn24TWvCqKPJitBT6XxFnha5ZyaOKZ1N.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/OZbXg/780002c6-ea79-4afb-b5f3-f6b504a2ad8b-1000x1000-wCtK0Rdi2ohsRcEKEbTANfsYFkeCE36pNrzLZHQB.png",
+      "https://files.grocerjy.com/files/630674140.jpg",
+      "https://media.zid.store/8f69c530-5ef7-4fb3-9818-b6e9078616bc/343fbc5e-9044-4823-9167-cde6c6342a58.webp"
+    ]
+  },
+  {
+    "id": "x6135712000858",
+    "bc": "6135712000858",
+    "name": "قود داي بسكويت كريمة فانيليا مغلف",
+    "unit": "160 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/PrYrB/07347e92-8ef0-4c8a-8324-96df8efcf716-771.875x1000-sFQ9ALMGYEiOCc5Hv7bt93zKf3XgydeM4CffkthI.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6222024100229",
+    "bc": "6222024100229",
+    "name": "أولكر ديلوكس شوكو بندق",
+    "unit": "28 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://media.ansargallery.com/media/catalog/product/6/2/6222024100229_1.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6222024101110",
+    "bc": "6222024101110",
+    "name": "دايجستيف بسكويت خالي من السكر",
+    "unit": "250 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/c8210e35-e07e-4d1f-b927-a0a2596e8192-1000x1000-UlfVJVd67b7FeAxyeNWNLLvZn01jevaE8WTdxMP2.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/e08bc019-ef44-4f2d-89a2-2a05ad44c70e-666.25x1000-ifScj7P0pGg4jCN3m7plLaif26gDVfrGvM0lJczf.png"
+    ]
+  },
+  {
+    "id": "x6222024101288",
+    "bc": "6222024101288",
+    "name": "ماكفيتيز نبلز دارك شوكولاتة",
+    "unit": "37 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/XhYK5cPENcXWNXcIgfZajvT5Fv9ScYk27WO76Nw7.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6222024106993",
+    "bc": "6222024106993",
+    "name": "أولكر بسكويت فينجر",
+    "unit": "48 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/khOwjok1S3s3ManEwbvZIBKoVfLVI1zAXVTi1OdZ.jpg",
+    "fallback_urls": [
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/c6b51c51-efc6-477b-b54d-217e62fcb57b.webp"
+    ]
+  },
+  {
+    "id": "x6223011811234",
+    "bc": "6223011811234",
+    "name": "لينو بروتين بار كوكيز شوفان",
+    "unit": "70 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/d84f60e1-f947-4958-9372-bd481dff243a-1000x1000-I8lCIiqrdlaxxUvRpcXe3stUrIMhhnADAZNPSdUp.jpg",
+    "fallback_urls": [
+      "https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/9b4e246b-eac4-470f-8032-73ff68f52449.jpg",
+      "https://res.cloudinary.com/pu3vy0ar/image/upload/v1793894431/zamzm_products/single_product/ivmjtku9kfaj49lda9bm.jpg"
+    ]
+  },
+  {
+    "id": "x6271028080396",
+    "bc": "6271028080396",
+    "name": "ميمو ويفر موز",
+    "unit": "25 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/75271e24-407b-466a-8711-c77236b64662.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281004607035",
+    "bc": "6281004607035",
+    "name": "غندور بسكويت بالقشة",
+    "unit": "28 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPNRyP/pzJhKYlrW5N9xtknEfqcSrQYCsSiiUGFZNNn0J7P.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281007039994",
+    "bc": "6281007039994",
+    "name": "لوزين ساندويتش بالحليب",
+    "unit": "200 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68af2ffcc97953c77462e8e2.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/products/XIkvvmHVGNHDd60mqlQQbP3tmNqv8sYkcpgB8OKt.png",
+      "https://cdn.salla.sa/dPKDdg/5763ee4a-c3ba-41ab-b449-c0bde1c221d0-1000x571.875-ytVjSdVPfDSrWLTpWPdI8n4CRmYUw0exigEMnbYg.jpg",
+      "https://cdn.salla.sa/jROPm/zDhvo9tjLltmSFdAZZfoTHFUrPqH8h9flQImYTvZ.jpg"
+    ]
+  },
+  {
+    "id": "x6281016002446",
+    "bc": "6281016002446",
+    "name": "تيشوب بسكويت قشطة",
+    "unit": "25 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/07049a0f-7b59-496d-ab76-7cfc65a01005-1000x714-onltMjrrV9yFAdnOCTYJVp2Ck6jiCx93627UxXLv.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281016011035",
+    "bc": "6281016011035",
+    "name": "ميموريز معمول بر",
+    "unit": "40 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/685d30f32c3f1fd36a79ea47.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281016012254",
+    "bc": "6281016012254",
+    "name": "رينجو بسكويت بكريمة الفانيليا",
+    "unit": "علبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68556ada970b3561ec67354f.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPNRyP/gplhBot4zGX4YESM4Wq8Z3GLH08HJJ3YbkhTd5NY.png",
+      "https://cdn.salla.sa/DGRyKY/products/q2NFclT22yV6uDwezKDmLlSgIWvLYFIDl3fRtYxT.jpg"
+    ]
+  },
+  {
+    "id": "x6281016014432",
+    "bc": "6281016014432",
+    "name": "ميموريز محشوة بمربى التوت البري",
+    "unit": "40 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/36b606ef-ad3d-4dc7-b67d-70a1ca66b2e8-500x500-yZocYLVlwdvLfIuXnHEWnqKp2N83ODhpVreg6cIA.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281016100616",
+    "bc": "6281016100616",
+    "name": "تيشوب بسكويت شاي",
+    "unit": "75 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/09033ee9-e68a-4d88-9b04-d877b86c6226-750x1000-HCRhopRNEEgtnDsM51rZpcZr9k0OlowFyyGhdqPq.png",
+    "fallback_urls": [
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/295d2589-8a43-46da-bdc4-491ee7c7c8df.webp",
+      "https://mudha.net/wp-content/uploads/2023/04/As1otGP8FmCpbP3Iy0PsnEsIp1fxRYgMAPcRXzsC.png"
+    ]
+  },
+  {
+    "id": "x6281016130644",
+    "bc": "6281016130644",
+    "name": "تيشوب بسكويت ذكريات محشي بالتمر",
+    "unit": "17 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPNRyP/bJmkVdCmJNcIUVPcM2c3Ys6YkzJfxPndyNV1G3Xc.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281016192345",
+    "bc": "6281016192345",
+    "name": "تيشوب ابراج الذهب مغطى",
+    "unit": "16 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPNRyP/1Km8nbKeP4AdKj7ET4l9aqIhxvsRqfDbrBjIGxqA.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281016905044",
+    "bc": "6281016905044",
+    "name": "ميموريز كوكيز بالفراولة",
+    "unit": "100 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/692c3a51dc773c8ba90d2f81.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/aee3cdc4-450f-49b4-8ea1-0e76f8a3c475-1000x1000-kS7wS7pKfrgb8ckif6FFi4vH9630kCrWsyPF8jfX.jpg",
+      "https://cdn.salla.sa/zvlWQP/5f35a126-919a-4c39-8e5d-0996aec8555c-1000x1000-VaJNtyIZ9OgLf5CyNjNQXijJuxScruhlZoA3XtGk.jpg",
+      "https://cdn.salla.sa/dPNRyP/7DSLEj6lL6CilNW8XKIU4Q4IM2VOTnvQmqYAb6WR.png"
+    ]
+  },
+  {
+    "id": "x6281025000051",
+    "bc": "6281025000051",
+    "name": "هلا بسكويت بكريمة الشوكولاتة",
+    "unit": "110 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/vjQiMcnmNiHaRS0UInVBVKflaygoJIKSM6EUDIFF.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281025000136",
+    "bc": "6281025000136",
+    "name": "هلا بسكويت بكريمة الفراولة",
+    "unit": "110 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/4gGnTDX1HUCMklDgamg30SMvmv07NGudhVpRFlHK.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281033414956",
+    "bc": "6281033414956",
+    "name": "شوكو كوكيز",
+    "unit": "علبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/71ebef51-c2ad-4718-bbf5-ca618957f599-1000x1000-ZiJ4XPew1ZEhBc49fdoTfC2lJ9LkX1uvGoBOaoyA.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/ff5c8642-2170-49fb-9f73-e90f94744f0f-500x500-4OTgc769XjsYEOg2GBvBrbPcdS58yvHYFheyUTwJ.png"
+    ]
+  },
+  {
+    "id": "x6281041269524",
+    "bc": "6281041269524",
+    "name": "معمول بالجوز والتين",
+    "unit": "288 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68c9710039b4188c67d1284f.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281063490142",
+    "bc": "6281063490142",
+    "name": "كلاون أعواد بسكويت شوكولاتة",
+    "unit": "55 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/eb5c3665-9566-4090-b382-cea0962a0830-1000x1000-3bS8JbGbKtgmog4maeT29x9fsB3Tz22OHcMxAgW7.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100174677",
+    "bc": "6281100174677",
+    "name": "فوشيه معمول بالتمر",
+    "unit": "288 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/0de54857-c22b-4f15-b91a-6a82e6de572b-1000x1000-F4bUo039YmdMXnTwrHte77Sa0a8YVQiaeVpgNhNE.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/BErKw/fdb22ce8-7863-42d5-8fea-90c8c3edf500-1000x1000-BlIIsagV2EB729YYcNyouhO7VALd1uOKkv98Xnsw.png",
+      "https://cdn.salla.sa/jROPm/2dc191c3-83d0-46d8-9ccb-7b24e96bda20-500x500-zu0Z2xr5XHWZnalde9rYy7wRe5YIIFKq5zOlKK6b.jpg"
+    ]
+  },
+  {
+    "id": "x6281100350156",
+    "bc": "6281100350156",
+    "name": "أولكر بسكويت هالي سنجل",
+    "unit": "26 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/218dd689-2d98-4804-8e7b-84de3435f7a5.png",
+    "fallback_urls": [
+      "https://media.zid.store/8f69c530-5ef7-4fb3-9818-b6e9078616bc/1b9b46a5-9386-4fbd-97d8-283a6c3626ef.jpg",
+      "https://cdn.salla.sa/dPKDdg/50557857-5aa5-452c-9060-fe314d11d458-667.05882352941x1000-CDiDgf6SNSrU8mYEqwuQwFTaLykGuN65lj7hGFLq.jpg",
+      "https://cdn.salla.sa/dPNRyP/2yqnuyPlHLkSUkXsZXWC5iVvNsMlRfAnA55o2PP5.png"
+    ]
+  },
+  {
+    "id": "x6281100355472",
+    "bc": "6281100355472",
+    "name": "رنا ريكو ويفر",
+    "unit": "30 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/4537dc2c-3ca6-4f75-b5cc-3b4ba53ea1a8.jpeg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100355663",
+    "bc": "6281100355663",
+    "name": "مكفتز اولكر شاي تايم زبدة",
+    "unit": "100 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPNRyP/g9W6xZYpOtZ78g52S7NmnNeSkRDHLveEzjGjgFki.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/N2v7L62fc5yZ4A6itFW9oqhuBqPXYhtH24vk6FlD.jpg",
+      "https://media.ansargallery.com/media/catalog/product/6/2/6281100355663_1.jpg"
+    ]
+  },
+  {
+    "id": "x6281100356042",
+    "bc": "6281100356042",
+    "name": "البيلا ويفر 17.6",
+    "unit": "حبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/GDsSgaO8rZ21iXT7ajC4fIvjL5q2uArtunAu2esY.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/9b5e168a-018b-4843-ba16-71130b2d00a7-1000x1000-O2UX5qynXGOkQJj8G9bBM187lh4J63fSb5Xmthjx.jpg",
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/fb29930e-4a32-4a4c-a8b8-65c7c6046ab9.webp",
+      "https://cdn.salla.sa/wWZjln/ddb9f050-3b14-40d9-ac9b-51c49b285af6-1000x826-UQpLWeZJGt6I5kHvV2BDAKDohwBvZrvLybBXEb52.jpg"
+    ]
+  },
+  {
+    "id": "x6281100356202",
+    "bc": "6281100356202",
+    "name": "أولكر بسكويت بجوز الهند",
+    "unit": "70 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/VK04P5wD6ShtKfJVvOagplSjjtf7kLaOFdy3PBAm.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvXnEg/0a07baaa-b443-447b-b465-0307eee5c9fb-1000x653.33333333333-N9m3tg4KE2N6jM0SgTBHb4cGX34xrNenfOQPydwO.jpg"
+    ]
+  },
+  {
+    "id": "x6281100357025",
+    "bc": "6281100357025",
+    "name": "أولكر بسكويت شاي بالقرفة",
+    "unit": "70 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/686fdc7b1289c220eb1edc13.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/MtELyRto4k4sLLnXSEceX4YWQCrTZPflcPDUrXWp.jpg",
+      "https://cdn.salla.sa/dPKDdg/5a4fca5d-5f1f-4ecd-8473-3819df978bf2-667.05882352941x1000-bhKcXzAau5St2Dny7gkHREMBO8RWrRqqhLKbykKj.jpg"
+    ]
+  },
+  {
+    "id": "x6281100357445",
+    "bc": "6281100357445",
+    "name": "أولكر بسكويت بالقهوة",
+    "unit": "58 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://media.ansargallery.com/media/catalog/product/6/2/6281100357445_1.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/oRRVtAvnfpvBBILrHDNrlPFfcwlH1Z8jcI7CKxQy.jpg",
+      "https://cdn.salla.sa/zvXnEg/a2c57c26-5d23-49ba-8760-264bdcf79c0b-1000x1000-0697Ltv52x6XfrLSdyqzvAOTuk5XWDhAfHAg0rWm.jpg"
+    ]
+  },
+  {
+    "id": "x6281100720959",
+    "bc": "6281100720959",
+    "name": "رنا هايدي ويفر بالبندق",
+    "unit": "20 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/685d1496e85118e9e57f8066.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281101430604",
+    "bc": "6281101430604",
+    "name": "أم صالح كليجا دبس سطل بني",
+    "unit": "450 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/b36ddf3e-2bba-424c-b42e-0a56725a264f-1000x1000-tpP0otQl22NnJnoSQHeupB28yvkjTXqPG2eALRRb.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/EZGPrG/6f688cbc-91b0-473d-af5a-725e3902079d-1000x1000-JMJN92VSfvMfqZGahqlM9hM3J4GNAyTLNYo1wjwH.png"
+    ]
+  },
+  {
+    "id": "x6281101431342",
+    "bc": "6281101431342",
+    "name": "أم صالح معمول توفي",
+    "unit": "450 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/ee2ea27e-d703-4d86-940d-020d97bd2b3e-1000x1000-6F6icZgIJXctEjY8141MNhp4ZI3CF8yqqZptLIfX.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onBjjB/bd0aac34-1025-44e4-a8be-1a3712853f04-500x500-cqr5Mhc5miazJZwqqKapMayTIrNvypW5cgZKMugg.webp"
+    ]
+  },
+  {
+    "id": "x6281101431434",
+    "bc": "6281101431434",
+    "name": "روائع أم صالح معمول بر برطمان",
+    "unit": "600 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/94816d93-95ae-4ce9-9e67-d5be01c4c35a-1000x1000-B3PQgVUfapb9DFkpctUtYSsKzsv7nesAfFfQyNES.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281101711253",
+    "bc": "6281101711253",
+    "name": "فوشيه ساندويتش رول",
+    "unit": "حبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/697210def23b52df818506f6.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/9bbd7ba0-51cd-4a2b-abcc-eef6506cab94-1000x1000-8fUPRgNieXZtdyNIQZLfkHn14zIJqbTW8AM7k1HH.webp",
+      "https://cdn.salla.sa/wpzly/7bcN6XVgbEfX61Gl6V681IORtQ0tKpFz21B7Ya0Y.png"
+    ]
+  },
+  {
+    "id": "x6281102690090",
+    "bc": "6281102690090",
+    "name": "سنابل الشهد معمول بجوز الهند",
+    "unit": "600 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/3c8ced35-3f73-48d4-99bc-758d97841297-1000x1000-Zn8eW7EKqcaucTu4NFeGrFYzJWDHuA9P1h3Z5iGY.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/lvqEA/products/TYf3XPj3Hcp3lQW8xQeyFQOsgUKWhdezAqouez2C.jpg",
+      "https://cdn.salla.sa/onvrZQ/2d618f5e-9abb-46e1-81eb-1eb75b497297-500x500-JqVt9acaorTRhVWRlEDZDN9IyJmT1k9VARRnu1vJ.jpg"
+    ]
+  },
+  {
+    "id": "x6281102690182",
+    "bc": "6281102690182",
+    "name": "الشهد كليجا لوكس",
+    "unit": "500 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/d129e657-26e0-4a83-8106-3446acff18c1-1000x1000-qWWrlDWQsAQBqIQ7RMOuMC7nPYpIdX9AlIoGb0Rq.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onvrZQ/9b4118a1-8d79-41a3-b38f-384d03e1a8a8-1000x1000-Jw6HYcrlP1Qo5hIN4R3PlTzHyOelhFhRGX1eSdyu.jpg"
+    ]
+  },
+  {
+    "id": "x6281102690229",
+    "bc": "6281102690229",
+    "name": "سنابل الشهد معمول كور جوز الهند سطل",
+    "unit": "حبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://sanabelalshahed.sa/media/prods/2/17215363950.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281102690243",
+    "bc": "6281102690243",
+    "name": "سنابل الشهد معمول تمر بنكهة الكابتشينو",
+    "unit": "450 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/d7caa23b-9fc2-4581-bc87-5961d6fa6646/de13a283-8d77-460b-a53e-32c52377709c.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/nEGAVD/c82ea67b-d922-4ef3-9039-22f0a4dc079f-1000x1000-P2WyBdppyFnt9nbaXYYxnbC8DJAw8yZ8WxkhOzBz.png"
+    ]
+  },
+  {
+    "id": "x6281102690250",
+    "bc": "6281102690250",
+    "name": "سنابل الشهد معمول التوفي",
+    "unit": "450 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/d7caa23b-9fc2-4581-bc87-5961d6fa6646/d0934529-48b3-4499-9eb7-aba5214afa2b.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/lvqEA/products/HTnS2WFEWBLUNPSliKD7sRMSrA4uFTZvSW3i2IYO.jpg"
+    ]
+  },
+  {
+    "id": "x6281102690267",
+    "bc": "6281102690267",
+    "name": "سنابل الشهد معمول التمر",
+    "unit": "400 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://sanabelalshahed.sa/media/prods/1/17215322352.webp",
+    "fallback_urls": [
+      "https://media.zid.store/d7caa23b-9fc2-4581-bc87-5961d6fa6646/f96c3bba-e204-4881-9ccd-afdbc00b0f45.jpg",
+      "https://cdn.salla.sa/wpzly/c59bdd66-9ea9-4d7f-8b79-c0c7bfd102a7-1000x1000-Tc4VEirNYRJmeLQHlHuvx73eQSiLwdSyjlp7xjsH.jpg",
+      "https://cdn.salla.sa/onvrZQ/a112bd17-03ab-4721-a093-9104370672ca-1000x1000-ByitgH9PoSUXg8wwPiTdsBCdZ9K2VQtRYpSpiTph.jpg"
+    ]
+  },
+  {
+    "id": "x6281102690281",
+    "bc": "6281102690281",
+    "name": "سنابل الشهد معمول أصابع التمر",
+    "unit": "400 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/d7caa23b-9fc2-4581-bc87-5961d6fa6646/3392fe15-b075-4949-9794-276132a7b829.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/nEGAVD/dff9c3cd-93d0-47dd-97db-d811d30bdc82-1000x1000-2pBovsZIqdeikr9IMQ6YCtKo7NCAQ64jPD5zZHYq.png",
+      "https://cdn.salla.sa/lvqEA/products/rl79iQR1Y1DyyIuGCqOn0jNo00zKQD1d69keWXgr.jpg"
+    ]
+  },
+  {
+    "id": "x6281102690328",
+    "bc": "6281102690328",
+    "name": "الشهد معمول بالسمسم",
+    "unit": "حبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/28463c03-eb77-433c-a59d-a41f49c9c68b-1000x1000-vdOPRrPyEry0BUMSyO2W3ywVLiQ5RqVJ6xinMuY3.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281102690359",
+    "bc": "6281102690359",
+    "name": "سنابل الشهد معمول الدخن بدون السكر",
+    "unit": "حبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/onvrZQ/d792f9a2-4a77-47a5-a8a2-288fe4975832-1000x1000-Z2D5thLyC8jEy9QYMKrdZ8DaDg2AWYYf2fww9Aya.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/lvqEA/products/BCYFE6XuHNnHVi3HCUogxe0zTxvtiXsgBAq7vCLv.jpg"
+    ]
+  },
+  {
+    "id": "x6281102690823",
+    "bc": "6281102690823",
+    "name": "سنابل الشهد معمول بر",
+    "unit": "400 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/30e42de7-e6db-4ff9-ae70-33e838ffc559-1000x1000-YoKiR3IMQYoMGgJ2rPa6wzSroQZzVzt1gp6SGuju.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/82fcbdb4-d76d-4ff9-82a0-1e7185c9f356-1000x1000-UrIjF6loXhttilk6DPdKdqFADCepW1vxWkKZUWVY.jpg",
+      "https://cdn.salla.sa/onvrZQ/cde5551d-f666-4cbe-aa47-6468b5954718-1000x1000-hcGy0bZYWA6L7UA8cRKKO8GpFXxeiQnCj4UtfhTO.jpg"
+    ]
+  },
+  {
+    "id": "x6281102690830",
+    "bc": "6281102690830",
+    "name": "سنابل الشهد معمول قرفة",
+    "unit": "400 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/0597d92f-d8eb-402e-b767-5047a6c48a8e-1000x1000-dwcjJMjxGdHH5bo3eQBSgIOZBDNApNazGONifuCA.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onvrZQ/e38a242c-abc7-4a4b-94cf-e79b51054117-500x500-JQFOifAjgqEiJPfMVHIdydbkEiEZWk8i5KHPO4Wc.jpg"
+    ]
+  },
+  {
+    "id": "x6281102740634",
+    "bc": "6281102740634",
+    "name": "برونتو كوكيز الشوفان والتوت البري",
+    "unit": "40 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://app-api.storeseco.com/storage/products/6281102740634.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/e78cb72a-4234-45ca-95f4-d7db24ef2ba7-500x500-GDijEcyWkp2iGQNp0rXnnjHAzFSUHqpXTXDucR7s.jpg"
+    ]
+  },
+  {
+    "id": "x6281102741204",
+    "bc": "6281102741204",
+    "name": "برونتو ميني كوكيز شوكولاتة",
+    "unit": "55 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://app-api.storeseco.com/storage/products/6281102741204.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281102741235",
+    "bc": "6281102741235",
+    "name": "برونتو كوكيز شوكولاتة",
+    "unit": "55 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://app-api.storeseco.com/storage/products/6281102741235.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281105470088",
+    "bc": "6281105470088",
+    "name": "أولكر هوبي ويفر",
+    "unit": "23 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/a5f1faa4-252c-4a29-a08a-eb7f0eb0ebd7.jpeg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281105470972",
+    "bc": "6281105470972",
+    "name": "بسكريم بسكويت",
+    "unit": "54 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://app-api.storeseco.com/storage/products/6281105470972.webp",
+    "fallback_urls": [
+      "https://media.ansargallery.com/media/catalog/product/6/2/6281105470972_1.jpg",
+      "https://cdn.salla.sa/AzAbWD/D7NHxgq1iB6mIAmu4EnJuD2SfWwmLyC8S7fePLLs.jpg",
+      "https://calories-mall.com/web/image/product.template/170984/image_1920?unique=cc025b8"
+    ]
+  },
+  {
+    "id": "x6281105680319",
+    "bc": "6281105680319",
+    "name": "أم صالح معمول بالتمر الفاخر",
+    "unit": "450 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/onBjjB/f6b7352d-65b7-4674-9846-2e9c7ba07342-500x500-t7XJkO78eSib4n2aYr8re1vw0TUTPSRdh0XrqYKA.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281105680524",
+    "bc": "6281105680524",
+    "name": "الفاخرات معمول بدون سكر بالبر سطل",
+    "unit": "500 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/6fb13e78-aeb1-434a-b85b-a0545c572abe-1000x1000-VEj872NjDsp5t2tHae6spoStR5hvQW6CmncRdyDX.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onvrZQ/9ec7fd24-1f9c-4a5f-af6c-ffc356663604-1000x1000-CHRAcYKTzV1BbnBRCMfIpm30UsvSo0S5b55LQ0Jg.jpg",
+      "https://cdn.salla.sa/lvqEA/64a79fba-b2fd-483a-9018-e13433a8d96f-1000x1000-VyyWNV6dQUXOYMGQg3AfQ55v44hnHrvhpRYslOY0.jpg",
+      "https://mubarkiah.fra1.cdn.digitaloceanspaces.com/10304/1718207149053-%D8%A7%D9%84%D9%81%D8%A7%D8%AE%D8%B1%D8%A7%D8%AA-%D9%85%D8%B9%D9%85%D9%88%D9%84-%D8%A8%D8%B1-%D8%A8%D8%AF%D9%88%D9%86-%D8%B3%D9%83%D8%B1-500-%D8%AC%D8%B1%D8%A7%D9%85.webp"
+    ]
+  },
+  {
+    "id": "x6281105680753",
+    "bc": "6281105680753",
+    "name": "روائع معمول بيضاوي بر سطل",
+    "unit": "450 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lvqEA/products/EIu3n2aWQWwgH7BdyyhFJDaDjDZjGgnRkHqGGWrl.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281105681958",
+    "bc": "6281105681958",
+    "name": "ماما معمول بر سطل 430 جم",
+    "unit": "علبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/249658e4-cf17-4ab0-a361-ad4fe8bb085c-1000x1000-0u2oJVfTGZahSYuaDVuCGbqdCJKc1RaRuAWpoZzx.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/1iLrdXxOGN9FUP7rm7T0d7pcOxuOhZ5GPoZ86Num.jpg",
+      "https://cdn.salla.sa/onvrZQ/6bec5d8d-b1fb-4cbc-b87a-68a383432730-1000x1000-FGp5GvpWPKsEEs24PcuR76Rujbl6Jiq47DFPrSM1.jpg"
+    ]
+  },
+  {
+    "id": "x6281105681965",
+    "bc": "6281105681965",
+    "name": "ماما معمول تمر سطل",
+    "unit": "430 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/bb12334f-9756-4bac-bb65-86bc5c3cffa2-1000x1000-sJbcv495tusITOhzw0tuwvjg6djfFt7C078vFl1k.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/fQ6XcB1NJelj8xT1vwj5TH1S2N9wwZArQWJvIMYz.jpg",
+      "https://cdn.salla.sa/onvrZQ/9aea1ae7-4f9a-4da6-bc7e-ce7e7a6cc676-1000x1000-HV2wUtWYbH0U4uSWSzoOqceCDeoCeUODp5IEuHfT.jpg"
+    ]
+  },
+  {
+    "id": "x6281105681972",
+    "bc": "6281105681972",
+    "name": "ماما معمول توفي سطل 430 جم",
+    "unit": "علبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/2dd73751-0bd8-438f-b28d-e17205d761e3-1000x1000-IpNihwmZr1W2L8TdyugF3iH4icZlkIjCn4k3nJLc.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/EZGPrG/57fc8f51-261a-46e6-8067-288998fcebeb-1000x977.04081632653-lC0lFGsjisu5XLj2uO0dRJTHgLWqc1oAKAvPhsZG.jpg",
+      "https://cdn.salla.sa/wpzly/GJsWFK5obmrXAfUqZATspPHURBy0tbzME2oKpV1v.jpg",
+      "https://cdn.salla.sa/jROPm/XY7pkVAAbCcdGUQIiOUKViIsyxKZMKBmctH2413j.jpg"
+    ]
+  },
+  {
+    "id": "x6281105682238",
+    "bc": "6281105682238",
+    "name": "ماما كليجا",
+    "unit": "600 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/onvrZQ/5b37307f-1389-4f2c-afe1-eeefb9de81cb-1000x1000-2MVvIa8PkdQvmH4sFwYafez4XqqpcW1vHyNgAKl3.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281105682252",
+    "bc": "6281105682252",
+    "name": "قرمشني مكعبات ويفر بالشوكولاتة",
+    "unit": "400 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/7d4dca13-10a4-4c3b-8514-a3c961ad5d6b-1000x1000-wZegrN3mDwr0H2v7rsCCCfjm4sxoOM9GSgW9ElQh.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/lvqEA/54106bdb-fad6-4f03-882b-4f226aa5a35e-1000x1000-4ZSUEPGdytn2PnLlLOOYP5TyoDmGPy51XvNt84TS.jpg",
+      "https://mubarkiah.fra1.cdn.digitaloceanspaces.com/10304/1730103812518-screenshot_23.jpg"
+    ]
+  },
+  {
+    "id": "x6281123034200",
+    "bc": "6281123034200",
+    "name": "سويتز كعك ماديرا",
+    "unit": "حبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/aeecb925-2480-44e9-9feb-147ef449e13d-666.25x1000-pKhCVV3XnldApMoltQkFEHYVhsCSrHiczfmqHRzT.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/dfn38jK7JAj6YH4FviDsHBjBB7lgdlyIj21QA83m.jpg"
+    ]
+  },
+  {
+    "id": "x6281123052389",
+    "bc": "6281123052389",
+    "name": "شابورة قراميش لايت",
+    "unit": "375 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/ebdcdc12-2d4d-41de-8289-822ba87c8d35-1000x1000-1wLuu6tWM9k0VtGhvdsTdbBIigdnMiAx60KPwq6k.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/Yycq2lFElSuvM2raXcRVL8Sq9oC4y7p78JMOn7Qe.png",
+      "https://cdn.salla.sa/BErKw/WLQCNWMuxvkEdTiTvewNLbyaUYljAOZ0pgrJ1akJ.jpg",
+      "https://cdn.salla.sa/jROPm/vAE9kdLgs7AtJEa7cCBezsWDyNmW0P4nT2JqjP3I.jpg"
+    ]
+  },
+  {
+    "id": "x6287004590100",
+    "bc": "6287004590100",
+    "name": "المثالي برازق",
+    "unit": "250 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/a39193ba-502f-44fe-945c-4afdffd8143b.jpg",
+    "fallback_urls": [
+      "https://homeutensils.com.sa/cdn/shop/files/brazk-almthaly-balkmh-alkaml-oalshaayr-bdon-skr-mdaf-250-gm-8500322.jpg?v=1792642988&width=1000"
+    ]
+  },
+  {
+    "id": "x6287005013264",
+    "bc": "6287005013264",
+    "name": "يوليفا بسكويت كريمة",
+    "unit": "200 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/wWpggR/3fe28987-b41b-4248-9713-83bf55dd9ca9-1000x1000-WdCDkRrNR3CKt8Zq18t4LIgh97skhnAn8hyYlUCh.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287006610882",
+    "bc": "6287006610882",
+    "name": "أم صالح أصابع",
+    "unit": "350 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/onvrZQ/c6ad1954-dda4-4d66-9859-443cd8a743a5-1000x1000-tcLLrgBlcm6QGN7huOBh39QUuHYK8TjnIUuACCF6.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/RPPBx/OJhE9sHUwO0tesRQZ98xz1X3t8icrB1nbvIF2a8A.jpg"
+    ]
+  },
+  {
+    "id": "x6287006611216",
+    "bc": "6287006611216",
+    "name": "قرمشني ويفر فانيليا",
+    "unit": "400 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/28e3cc57-a16e-4579-acdf-62ee1f1c590e-1000x1000-DBeBcrchSl0OW9rgXFjfc2x1bMu8LoYYBCf3a4TG.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/EZGPrG/40a8a240-e79f-44e5-b1d0-e713589a362a-1000x1000-acUWMs1DKLqKJpKpW9DM6r0NWTQpg68SQwsz5HA0.jpg",
+      "https://cdn.salla.sa/wpzly/f7b27251-1ff8-4266-bec5-6a6169582a86-1000x1000-ncLZXwU3xCaiDwt1jTslwDTETWuF3md9xIIz7oUr.png",
+      "https://media.zid.store/a0059ad0-6a76-4522-b209-a4abe618dd50/53585613-f722-46ac-a36a-97976f67a191.jpg"
+    ]
+  },
+  {
+    "id": "x6287006941627",
+    "bc": "6287006941627",
+    "name": "كتكو بلس أصابع الخضروات الهشة الكريمي",
+    "unit": "150 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/QdBRRa/SNHLtk03N9bzQkdHrupCSYzEcufop9oS5AYWWpgi.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287016880442",
+    "bc": "6287016880442",
+    "name": "بنتي معمول التمر",
+    "unit": "500 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/ab12c716-c91b-4475-aa72-ca9bcdc5e73b-1000x1000-spAfo0ybDi5W86e0krd3wfBavUKOfVe6opq0zoSr.png",
+    "fallback_urls": [
+      "https://media.zid.store/a0059ad0-6a76-4522-b209-a4abe618dd50/b2f867d9-9ee8-4426-90cf-bcca9ae98c3c.jpg"
+    ]
+  },
+  {
+    "id": "x6287016880459",
+    "bc": "6287016880459",
+    "name": "بنتي معمول بر",
+    "unit": "500 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/e97de62d-fbc0-4dba-8051-da3138d482f4-1000x1000-8BzC3jFmvO9YBR62Dkaul3j0bdgDsnLeYtu4ztWC.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/NNKNq/HJATa5HvBhqgxvtDyHdwPwuzVULfHqmlfhcK9jZW.png",
+      "https://cdn.salla.sa/lvqEA/d96774cd-86dd-452a-856c-3ec8eaf8f99d-500x492-5egzlALTJ0JI7oX536HTFdHb7QxWunCuvj8Oifu0.jpg"
+    ]
+  },
+  {
+    "id": "x6287016880473",
+    "bc": "6287016880473",
+    "name": "بنتي معمول دخن",
+    "unit": "500 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/8b77f6a3-99e7-464f-bb4c-4facca4bda50-1000x1000-LOB8MKo5zlxXCQUvZ0c4RCI2Z8CnyIMAA130Bc8e.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wWpggR/5c1cd5f8-57cb-4708-b700-1136e5a59b9a-1000x1000-4RnXkXtDkrv2kkjr7eclWmQp6HAJk2bMGHUzC1cn.jpg",
+      "https://media.zid.store/a0059ad0-6a76-4522-b209-a4abe618dd50/19c589a3-71ca-4d93-b24b-1eda8a228c83.jpg"
+    ]
+  },
+  {
+    "id": "x6287016882125",
+    "bc": "6287016882125",
+    "name": "بنتي معمول الكليجا",
+    "unit": "500 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/NNKNq/QsSs7jVPkQ9lxBmim71pK0PhrdCVPqqfYVgeMyGY.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/EBdRB/fvyMXk44TUkhlNK0jir2VzvdIji2qAQJOj9JevBm.jpg"
+    ]
+  },
+  {
+    "id": "x6287016884037",
+    "bc": "6287016884037",
+    "name": "بنتي كليجا بالتوفي أسطواني ميني",
+    "unit": "حبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/onvrZQ/75ba48d1-9864-4731-8121-38f2ed3c2c35-1000x1000-8Jv7PPzRkCl4IWDve1Amxme2n5ouGB6pBEGnrJod.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/lvqEA/c26a1bfa-87c8-4936-af1d-bbb0e0f5e6a5-500x500-FEB7huPbp8geH4g34aerkNjiHhjjz7VsZsw76vfV.jpg"
+    ]
+  },
+  {
+    "id": "x6287044600722",
+    "bc": "6287044600722",
+    "name": "معمول ماما تمر",
+    "unit": "800 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/04484111-6540-461d-a66c-30a7677ced0d-1000x1000-QgrFSS588bgfbQHwRLvDuIjKarf5SPywhEeaKyer.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287044600739",
+    "bc": "6287044600739",
+    "name": "ماما معمول تمر بر",
+    "unit": "800 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/3a057b4f-2caa-42bf-af73-a33314b85101-1000x1000-3hbSNlz0BJ2WU5UnROQ32uyDrebP7V96ETwLQ3Pl.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/bfad2d61-0432-45b0-950a-ea66add8be58-1000x525.8064516129-xBi1DVpBoN0mGRbTTa8ei8mLNClGCc917ITt8p4c.jpg"
+    ]
+  },
+  {
+    "id": "x6291003005152",
+    "bc": "6291003005152",
+    "name": "نتي بايتس بسكويت كاجو",
+    "unit": "90 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/gRLLcJNbPKRtew3o7KoX4LYZJy0KewM8b2YCKwdu.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6291003010583",
+    "bc": "6291003010583",
+    "name": "تيفاني ديلايتس كوكيز رقائق الشوكولاتة",
+    "unit": "33 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/47eb2d82-02c3-4b53-8bd6-36ff43b19d1b-1000x1000-RrNaL7PAENyAOWjRu30mmpSgInJfCLKnla94Ed0Y.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6291003015519",
+    "bc": "6291003015519",
+    "name": "تيفاني شنكوز كوكيز 6 × 24 × 20 جم",
+    "unit": "باكت",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lvqEA/41619dec-f91a-4af4-b4f9-355e1081a92e-1000x1000-OmYF1WkR3hdrO6Z74wKWfZvwInNAJh3sgxfeqxJi.jpg",
+    "fallback_urls": [
+      "https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/9f8e3d36-caca-45d7-b359-d2c72b8acbf1.jpeg",
+      "https://cdn.salla.sa/jROPm/5faa9ff6-1aa4-4804-a48b-e53a8b07384c-1000x615.38461538462-vS85UhSLu8nFUGH42dm5S2fMRRfRp5o3cQNEacOd.jpg"
+    ]
+  },
+  {
+    "id": "x6291003026744",
+    "bc": "6291003026744",
+    "name": "تيفاني بسكويت كريمة شوكولاتة",
+    "unit": "84 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/7a76117b-8426-48a0-a554-169dfd5a6880-1000x1000-sQYa3ODhnRAmMXbUtddjaoIxnE1YIf4g4UzVXNgS.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/f7d66841-8658-4352-8781-92742f76aaeb-1000x780-2ro0ea09Wm5jVm98dJDBEKmWvTb5z7CAGlBMuRXf.webp"
+    ]
+  },
+  {
+    "id": "x6291003026768",
+    "bc": "6291003026768",
+    "name": "تيفاني بسكويت كريمة جوز الهند",
+    "unit": "84 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/2e5335ac-a8aa-420e-975f-3b5a9a895079-1000x1000-CAVZnEoIu5ZT0pYhLLop6K9yNzNlToan0uXfhviL.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/8dQLcBAbx5sZcIHqXq22W03YV1M7OdZY1o3jhrGD.jpg"
+    ]
+  },
+  {
+    "id": "x6291003026782",
+    "bc": "6291003026782",
+    "name": "تيفاني بسكويت كريمة مانجو",
+    "unit": "84 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/eae9999a-6716-479f-a7ad-2c25cb32ab85-1000x666-e6nQU3HY5SFpH7ThKlNoA1f1J7qQh07fzOwipjJM.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/331791bf-9144-4051-8dfd-2aa09da06cdc-750x1000-suRR36iAiuXBMrHBYGMmZsE2HlkwOgxLgSH2pgxP.jpg"
+    ]
+  },
+  {
+    "id": "x6291003026805",
+    "bc": "6291003026805",
+    "name": "تيفاني بسكويت كريمة برتقال",
+    "unit": "84 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/c43554ae-112a-4bfc-81cc-5e0ce0128cdf-1000x1000-qUrmiKp382PWNebVxZHuHHOqiZzbYFDMFlLJHTra.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/8f8a22f6-a3ba-4332-8c8c-669c025ed22f-1000x1000-g6KuST29N1NeZlcgVO3Yf9V7sIPd7eSXmQW8T0wP.jpg",
+      "https://cdn.salla.sa/dPNRyP/8ymPVyvGiowMCB5cvgzLPUqoufcZ2qvx4mEhR4sO.png"
+    ]
+  },
+  {
+    "id": "x6291003026829",
+    "bc": "6291003026829",
+    "name": "تيفاني بسكويت كريمة فراولة",
+    "unit": "84 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/10646aaf-800f-4770-b316-cae06760108f-750x1000-BZXJYLvzRmaZO2CGnNpbJ9mNtnmhN0D6pKzd8XoA.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/dc17325f-7978-44f9-9b60-f4d123873236-750x1000-n8g8m8rHGn8fL8PiiJzGyMOROjMszFPjEhfj5oQz.jpg",
+      "https://cdn.salla.sa/dPNRyP/P60nXhPu7EIWx0OfsMzKH3AUMfKIbHkAknGPikrv.png"
+    ]
+  },
+  {
+    "id": "x6291003026843",
+    "bc": "6291003026843",
+    "name": "تيفاني بسكويت كريمة فانيليا",
+    "unit": "84 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/1f75691b-dbd0-45d7-aa5f-101de53f2766-750x1000-jwAMf2rNZ8998E7jkSFIKljERD5vaOk2fK0Nc2Ug.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6291003074462",
+    "bc": "6291003074462",
+    "name": "بريك سوبا",
+    "unit": "19 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvXnEg/5e71d395-09c6-4015-9a46-6e37860267de-1000x1000-scTEIlHs10eD257PVkEJgMQAQYljODo1odDx0HMg.jpg",
+    "fallback_urls": [
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/ddc1dfb5-08c0-425e-b9a5-22d4110dfda7.webp"
+    ]
+  },
+  {
+    "id": "x6291003075384",
+    "bc": "6291003075384",
+    "name": "بيكاديلي بسكويت فانيليا",
+    "unit": "75 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jGbEB/7e24e98b-56a0-44a8-b800-b105f02ee464-1000x1000-wXZ6oa5tQYRWa8j2EZBktvYfSAz21dpISjTy8w6N.jpg",
+    "fallback_urls": [
+      "https://files.grocerjy.com/files/948155696.jpg",
+      "https://takesnackjo.com/Admin_Site/Products/Images/c1eab2e4-a10f-4feb-a34b-5abff0ca8ce3.jpg"
+    ]
+  },
+  {
+    "id": "x6291003075391",
+    "bc": "6291003075391",
+    "name": "بيكاديلي بسكويت فراولة",
+    "unit": "حبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/300b1c3e-f45e-4cbd-a873-f246d43ebf40-1000x1000-LNnLQeJH3cdXjtBBCzZ4wgxiU78ZYNTjMrTJTrR6.jpg",
+    "fallback_urls": [
+      "https://files.grocerjy.com/files/601279284.jpg",
+      "https://takesnackjo.com/Admin_Site/Products/Images/5399fbaf-5110-495b-94c2-5e995307028c.JPG"
+    ]
+  },
+  {
+    "id": "x6291003081569",
+    "bc": "6291003081569",
+    "name": "بيكاديلي ويفر واو بندق",
+    "unit": "20 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://mudha.net/wp-content/uploads/2024/08/07-09-2024_1140am26a5ad675fc955425d0d.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6291003081903",
+    "bc": "6291003081903",
+    "name": "تيفاني بريك ريزو",
+    "unit": "28 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/LOrDVUUVr8bOsSItuDXbB5c0IwOxEKNEEayqTQLT.jpg",
+    "fallback_urls": [
+      "https://market.hypermousa.com/189-large_default/tyfana-bryk-ryzw-28-gram.jpg"
+    ]
+  },
+  {
+    "id": "x6291003084256",
+    "bc": "6291003084256",
+    "name": "بريك ميني فن أكياس",
+    "unit": "384 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://www.dukakeen.com/wp-content/uploads/2025/08/Tiffany-Break-Mini-Fun-Pouch-316g.jpg",
+    "fallback_urls": [
+      "https://pinoyhyper.com/cdn/shop/files/download_-_2026-12-05T162018.276.png?v=1796467833"
+    ]
+  },
+  {
+    "id": "x6291003085864",
+    "bc": "6291003085864",
+    "name": "تيفاني فارو ويفر شوكولاتة",
+    "unit": "45 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/f89e12f6-928c-4027-9e4e-4fedf2225bf9-1000x1000-GbmAEoymSB5jK7OuO8jlJik9Bhmz6mOQuijOe6mC.png",
+    "fallback_urls": [
+      "https://market.hypermousa.com/695-large_default/tyfana-bryk-farw-wyfr-shykwlath-40-gram.jpg"
+    ]
+  },
+  {
+    "id": "x6291007901016",
+    "bc": "6291007901016",
+    "name": "بريتانيا بسكويت بالزبدة",
+    "unit": "81 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/1fc06836-a04b-4a6d-8460-e8aab8105a07-667.05882352941x1000-cTEsbY7v4FrVH9VNfV8B62noktP9QQirr66BitLA.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvXnEg/1d155a78-b361-4fee-bef1-6c77a6e698ae-500x500-mpMSZsnxiFmVaIPEWuqGdQyCTTbxO0dOp5FC1gYM.jpg"
+    ]
+  },
+  {
+    "id": "x6291007901030",
+    "bc": "6291007901030",
+    "name": "بريتانيا بسكويت بالفستق واللوز",
+    "unit": "81 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/23560dde-fb39-4a2d-b185-cc95207c233c-1000x1000-p0HovXirdI64fR8ROFjhEaJ8BWL82DPXg6nbXnEN.png",
+    "fallback_urls": [
+      "https://superdokan.com/cdn/shop/files/1TcRoeeVfJS7GTu-KIkV_skWPHYTHxapc_80a64fdb-c3df-40dc-9d4d-3d263ed19405_500x.png?v=1704378055"
+    ]
+  },
+  {
+    "id": "x6291007901054",
+    "bc": "6291007901054",
+    "name": "ميلك بيكيس بسكويت",
+    "unit": "77 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://media.ansargallery.com/media/catalog/product/6/2/6291007901054_2.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/y5JV6RFXsAK02sm9SEHM0bBWDhvaMGy48Vhnz8Pr.png"
+    ]
+  },
+  {
+    "id": "x6291007901085",
+    "bc": "6291007901085",
+    "name": "بريتانيا بسكويت بالزبدة",
+    "unit": "55 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/cd87e69f-25b6-4ce0-9cfa-5c4e99a4bec9-667.05882352941x1000-Re0SDYgW7vYuKn8YqaZtlGHsRbyov0ETQTI7ordu.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6291007901092",
+    "bc": "6291007901092",
+    "name": "بريتانيا بسكويت مالح حلو",
+    "unit": "55 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvXnEg/b826f076-8519-455d-a86e-46de4bd30294-1000x1000-VXzFpTjxkkZAhNNvNwfqvGSHciVIWbm6PJCGLEjP.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x725765711090",
+    "bc": "725765711090",
+    "name": "فيردي بسكويت الشوفان",
+    "unit": "180 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/8ffe35ad-26a9-4d3a-8fbb-17b623baa14a-1000x800-OhiWsz9ri6FdTPaoN2X8ZqDgvMV1RzXQpTUqDhBH.jpg",
+    "fallback_urls": [
+      "https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/b015a4f7-d032-4866-a1b3-838540a55af8.jpg"
+    ]
+  },
+  {
+    "id": "x725765711106",
+    "bc": "725765711106",
+    "name": "فيردي بسكويت الشوفان فانيليا",
+    "unit": "180 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://homeutensils.com.sa/cdn/shop/files/m_2000_57d8a655-fae4-4e52-91a8-04fad2f50a26.jpg?v=1776494946&width=2048",
+    "fallback_urls": [
+      "https://files.grocerjy.com/files/489740527.jpg",
+      "https://mabsoot.app/wp-content/uploads/2026/11/324424-500x450.png"
+    ]
+  },
+  {
+    "id": "x725765711113",
+    "bc": "725765711113",
+    "name": "فيردي بسكويت الشوفان قرفة",
+    "unit": "180 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/f879d161-8020-4027-9865-72cc258fe8ab.jpg",
+    "fallback_urls": [
+      "https://files.grocerjy.com/files/364606917.jpg"
+    ]
+  },
+  {
+    "id": "x725765711120",
+    "bc": "725765711120",
+    "name": "فيردي بسكويت الشوفان شوكولاتة",
+    "unit": "180 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/2b5d81f1-0c1a-430f-bbb6-a1d71591f827.jpg",
+    "fallback_urls": [
+      "https://cdn.shopify.com/s/files/1/0251/0156/6027/files/Screenshot_3_49513de7-8d11-45db-a96b-eb3d2636d842.png?v=1791370064",
+      "https://files.grocerjy.com/files/FDNDSNPH1009.png",
+      "https://cdn.files.salla.network/other/597348287/216e17c3-62d7-47f0-94e5-cef8773bdedc-standard.webp"
+    ]
+  },
+  {
+    "id": "x725765711298",
+    "bc": "725765711298",
+    "name": "فيردي بروتين بار كوكيز",
+    "unit": "50 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/80d7d24b-bdc7-4ed2-9728-1999ee1b70ca-1000x1000-xYCiEHOR8HQzrT6dQs0vdKcdkMWfDjPBtCrfUrrX.png",
+    "fallback_urls": [
+      "https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/38bd50bb-cd04-43fe-95c0-a23ffbabfb8a.jpg"
+    ]
+  },
+  {
+    "id": "x725765711540",
+    "bc": "725765711540",
+    "name": "فيردي ويفر بكريمة الشوكولاتة",
+    "unit": "60 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/c4a9a22a-cfd9-42d3-aa0e-dc759929adff.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/EZGPrG/d585b496-77e6-4e52-8fb7-729145f168f6-1000x1000-Dt9zKrb857j6YDgHWQBa2NRtme5jGxRecamQtJIB.jpg",
+      "https://cdn.salla.sa/AzAbWD/DUdtkyIivAZmKqF1ynEnlx0pvKJUHlEhfGBKkTN0.png"
+    ]
+  },
+  {
+    "id": "x726165731077",
+    "bc": "726165731077",
+    "name": "أبولو بسكويت",
+    "unit": "حبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/OZbXg/4a8db0c7-0fe5-4860-abaa-6a6cd7910dc4-500x500-M56fUfVxj5D3lcpe2ihn8JsIweUqFoZ7kmjpuE4Y.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x732542002715",
+    "bc": "732542002715",
+    "name": "الكرامة معمول تمر",
+    "unit": "320 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BpbNA/b3e2fc4a-2b52-4caf-a93e-58138fe95409-1000x1000-0etX41lpMosz1PL2sCM5IXSPFCmGoF0ehh5uIkIY.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x732542002722",
+    "bc": "732542002722",
+    "name": "الكرامة معمول تمر وبر",
+    "unit": "320 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BpbNA/7ba14ffe-8737-479f-bafe-2db1d21a61d3-1000x1000-qnaeIfctem5BvIinEfz5XB5UmcJkNZDg3TrqXv9N.jpg",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/689dfc628fefcf4041d9c04c.png?width=1440&quality=75&webp=true"
+    ]
+  },
+  {
+    "id": "x7613036080118",
+    "bc": "7613036080118",
+    "name": "رولو بسكويت 4 أصابع",
+    "unit": "حبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/jSTGGBNP7fJqmB2RDfVLFNKs8ZhuSOPQXWiChfmJ.jpg",
+    "fallback_urls": [
+      "https://media.zid.store/96101b1a-8f44-4580-b691-0bc79515078b/74d633ce-4e65-469a-af3d-cb4a15caa28e.jpg",
+      "https://cdn.salla.sa/EZGPrG/37a20afc-70d8-4f97-b265-d99b500e9302-1000x666-g5AToDpADMXtiNZCwqdHl3uAGYP8pguQeA040zXG.jpg"
+    ]
+  },
+  {
+    "id": "x76222276",
+    "bc": "76222276",
+    "name": "ميلكا ليو بسكويت مربع",
+    "unit": "33.3 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/634dc8f9-df35-4f18-9e03-88c9a18bcf39-1000x1000-sHHHfvXZYnHJVxYSDkgM06SQJKMWHsLOEoQ4NLZj.jpg",
+    "fallback_urls": [
+      "https://media.zid.store/96101b1a-8f44-4580-b691-0bc79515078b/ccabf369-1ccb-49a2-9a0c-15bcd067fcc1.jpg",
+      "https://cdn.salla.sa/zvlWQP/4e8c98cd-2b1f-406f-83ae-8729c99ff2e2-1000x1000-G4SbPbwKEZpfuSKcPouCyIq0sev5EbBxcW3BYuXq.jpg",
+      "https://xbckakcpwkblubiuswvn.supabase.co/storage/v1/object/public/product-images/76222276-90220af3.webp?v=90220af3"
+    ]
+  },
+  {
+    "id": "x80001331",
+    "bc": "80001331",
+    "name": "لواكر تورتينا دارك",
+    "unit": "حبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/6e056cfc-3d99-477e-b7f2-ca346c3f05c7-1000x1000-zykkpFT7e0px3CCo5nCuzmnoQKlIv6aqixfExfi2.png",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/69fc3a5111b1c4bdb3662ca3.png?width=1440&quality=75&webp=true",
+      "https://cdn.salla.sa/jGbEB/xoE69GXjaSbF4Ly75RIPBn3mAHt5T2gZd2oshP8i.png"
+    ]
+  },
+  {
+    "id": "x8000380003723",
+    "bc": "8000380003723",
+    "name": "لواكر باستري بسكويت بالبندق",
+    "unit": "100 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/41df0fae-6e99-4c12-82c3-f00705145fd0-1000x750-NWsxQIpQjZs6oQaIYkqH5RcWycf3Mra2orRb4Xml.jpg",
+    "fallback_urls": [
+      "https://www.sharjahcoop.ae/medias/1200Wx1200H-00000-8000380003723-001.jpg?context=bWFzdGVyfGltYWdlc3wxMjQ3NTV8aW1hZ2UvanBlZ3xhRFpoTDJneE1pOHhNREF6T0RjeE56VTNPVEk1TkM4eE1qQXdWM2d4TWpBd1NGOHdNREF3TUY4NE1EQXdNemd3TURBek56SXpYekF3TVM1cWNHY3wzOGZlOGM3NGM2MDBkNmYwNzM0OGViMmM5N2VkN2FlMjIxYWE5MDlmNWRhNDlmNzk1YWY3NzkzNmFmZTJiODEy",
+      "https://cheapbasket.com.cy/media/3f/79/3b/1765971366/8000380003723.jpg?ts=1765971366"
+    ]
+  },
+  {
+    "id": "x8000380003754",
+    "bc": "8000380003754",
+    "name": "لواكر باستري كابتشينو ويفر مغطى",
+    "unit": "100 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvXnEg/ac113168-d4f8-45f4-ace2-56c440d9a737-1000x1000-vyvpXKjNYvQk4yLnSkM4ZkW3JIubCanE8fXAJm4p.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8000380003761",
+    "bc": "8000380003761",
+    "name": "لواكر باستري جوز الهند ويفر مغطى",
+    "unit": "100 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/QdBRRa/PbeuwrAs0GzVZj6d7K0UCU4aDq0obvQNgUx2M8Zq.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/DGzDloVaPKtpW4diiiRQ6SfrF6HAQZ2nPMI1dcWW.jpg"
+    ]
+  },
+  {
+    "id": "x8000380004669",
+    "bc": "8000380004669",
+    "name": "لواكر ويفر كاكاو شنطة",
+    "unit": "200 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wWpggR/02bff36e-5362-46f2-bece-9b50cd0162a9-1000x1000-8oJuBsaIpZC9SMgAbi0Vhm0116piaoUEF378TR6o.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/PF96dV9kHUNtBFVPtK5CjoaGwT2Mv3thGmCVk8o0.jpg"
+    ]
+  },
+  {
+    "id": "x8000380005567",
+    "bc": "8000380005567",
+    "name": "لواكر ويفر كاكاو",
+    "unit": "75 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/afc047d4-c880-4690-b8e0-a49b64ba273f.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8000380005949",
+    "bc": "8000380005949",
+    "name": "لواكر ويفر بالفانيليا شنطة",
+    "unit": "125 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jGbEB/d8fdd3d2-62bf-4e68-98ed-926152094a6b-1000x1000-rrzsCzj225XtxvqWf1iIniRpWDnOkpMN85BWXCa0.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wWpggR/209933e9-1337-4f82-8362-f6b24f83e9dd-1000x1000-ujMBJh9vM6qLcfeUuqLQ45Ll6mKLMjLlUvVEUcOg.jpg",
+      "https://cdn.salla.sa/jROPm/7gmkc4BQw7jlFzsduZ0W7xN5AO3DiEMTBmwNfRn5.jpg",
+      "https://files.grocerjy.com/files/356316067.jpg"
+    ]
+  },
+  {
+    "id": "x8000380142996",
+    "bc": "8000380142996",
+    "name": "لواكر ويفر محشو الشوكولاتة 25 جم",
+    "unit": "علبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/NPO6RhQql9Ss8MG7APyUkPY0jpkVHwemRgfYapGk.jpeg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvXnEg/51f866fc-f369-42a8-8f64-23cdc319fb0f-500x500-Yw6AYYFn0yb7yo9c05hcdmIeb4r9yrNb181iVVNo.jpg"
+    ]
+  },
+  {
+    "id": "x8000500003787",
+    "bc": "8000500003787",
+    "name": "فيرو روشية علب",
+    "unit": "200 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/3301c6fd-9b6d-49db-84aa-2aa578e23c9a-1000x1000-BxGumZiksfP9nVl8W3o8JBgSkul8yE30biBncvHt.jpg",
+    "fallback_urls": [
+      "https://media.ansargallery.com/media/catalog/product/8/0/8000500003787_1.jpg",
+      "https://cdn.salla.sa/EZGPrG/0c0eb6ea-3c2f-4f19-97d9-470ab364e86c-1000x1000-XqXgkMNWM8sr6O5UnwlbG0u9cCCmBavjCYVKK4TD.jpg"
+    ]
+  },
+  {
+    "id": "x8000500009673",
+    "bc": "8000500009673",
+    "name": "فيرو روشية",
+    "unit": "300 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/65614a47-6da0-4289-856b-a35fe6ccd178-1000x1000-OIP2Hc4Qu8KOvbxy7r3KNCcOFxbhRjAFiMunyt0H.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/43907038-7c23-4997-ba88-5f60acc0a810-666.66666666667x1000-EkYnXXB2yL4E6aNxL9Cff1HWxAxNGf4gYSKluYBu.jpg",
+      "https://cdn.salla.sa/jROPm/LlSsqhskW4LmwZ0gZCmIH0Yu2Km5poIGPm4BLeWK.jpg",
+      "https://cdn.salla.sa/jGbEB/wB5AUuwqyK3CWqHVvwVm65mSal2I2h7OEgU2Na2x.jpg"
+    ]
+  },
+  {
+    "id": "x8000500310427",
+    "bc": "8000500310427",
+    "name": "نوتيلا بسكويت أكياس",
+    "unit": "304 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/fce5654c-c155-4f94-83b5-b97c7fadf2b6-815.94202898551x1000-c6dqfBvuStw2YQ4bskawrikQrqBfMk26z6pvRL1v.jpg",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/695e47aa1218b2102fd7130c.png?width=1440&quality=75&webp=true",
+      "https://files.grocerjy.com/files/487959138.jpg"
+    ]
+  },
+  {
+    "id": "x80050278",
+    "bc": "80050278",
+    "name": "فيرو روشية 3 حبة",
+    "unit": "37.5 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/fZS9iYpanO356BG2ir7XmeWfRAXXMVn5kqNqpdv3.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/products/MjgKbhFmkEhdnjO9VBp6Qjct6zM8xCpQheavYpmO.png",
+      "https://media.zid.store/96101b1a-8f44-4580-b691-0bc79515078b/6429f16f-5508-4a26-9dd3-366f30429410.jpg"
+    ]
+  },
+  {
+    "id": "x80940272",
+    "bc": "80940272",
+    "name": "لواكر بريك 3",
+    "unit": "19 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/products/WFFOCshzwco39mP1jBJz8yfb0kv9gofEI20fekUr.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/NrOH91OxwKyvnnIomWlwRCzrAW9acuppSrAZBHXP.jpg"
+    ]
+  },
+  {
+    "id": "x8410376010701",
+    "bc": "8410376010701",
+    "name": "جولن زيرو بسكويت ماري بدون سكر",
+    "unit": "400 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/c2113255-ebdf-4a22-a721-c91b53de16fc-1000x1000-AKkkEnSaqXMMrauksM2iCOZeWh1fHXhESwf3xZx6.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/PdOzyO/1074500d-15b9-4065-b931-f574114e33ee-1000x1000-74NyZdDfu4zFk80R655hmeqfnXyOTDKiTD8JXih5.jpg",
+      "https://cdn.salla.sa/EZGPrG/c37642a9-d3e5-4d57-8c71-e5e1e8cec542-1000x1000-pOlwP5Z6gaiSbesdqmg9pgwRqdBg0Nz19xZWaC5B.jpg",
+      "https://cdn.salla.sa/wpzly/d8e6d0f4-46ae-4a63-97d0-2dd23f2707fc-1000x1000-i5ixlay2cCPpK6ECfkhns0OazSuZ8XXI1eQVem1O.webp"
+    ]
+  },
+  {
+    "id": "x8410376042887",
+    "bc": "8410376042887",
+    "name": "جولن بسكويت ساندويتش حبوب كاملة بالزبادي والفواكه",
+    "unit": "220 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/zVM23fdSthvZ5MDzKPCp9cI08uZihDIuMNcQkFE8.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/EZGPrG/079c13a6-21c6-4d41-9351-666905ee9493-1000x692-znvX8GtTxx7wuDDq38LyorXUwGuBxDKhaZtJVsRj.jpg"
+    ]
+  },
+  {
+    "id": "x8410376048162",
+    "bc": "8410376048162",
+    "name": "جولن أصابع شوفان بالفواكه",
+    "unit": "240 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/PdOzyO/7Unon6MlL76MiC1wsMRnoB5ITUSaC4CTSJhtIhJq.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/zgWcDNVasAkYTrD8MZwYg7SNnuiftM0NkuFJIlMj.jpg",
+      "https://hungerstation.dhmedia.io/image/product-information-management/6ac1312c0f54ba4e691cf542.png?width=1440&quality=75&webp=true"
+    ]
+  },
+  {
+    "id": "x8410376057805",
+    "bc": "8410376057805",
+    "name": "جولن زيرو بسكويت شوفان بالشوكولاتة الداكنة",
+    "unit": "275 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/PdOzyO/5d1b9340-3a31-4acc-9a34-3618428a5059-1000x999.07407407407-YGk1ckWD0C2Vm7FOS7HY3o5UKWm0Zn7YXsqVtPpO.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/af58455e-4b0e-42dc-9da3-5870459cd767-1000x1000-tQHcN9sNvTUkzCM209EjZgTPX0PHxKY9U1EJNTwA.jpg"
+    ]
+  },
+  {
+    "id": "x8410376058260",
+    "bc": "8410376058260",
+    "name": "جولن بسكويت حبوب كاملة بالشوكولاتة",
+    "unit": "200 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/741af7aa-a335-445f-adc6-52942d3e5fbd-1000x709.25925925926-ig1LK5S6eA0s5lZMCdsYUFAbSVaglWNV2LODakqu.jpg",
+    "fallback_urls": [
+      "https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/babc0bb8-3095-4de4-8cf0-104932ac6f8f.jpg",
+      "https://cdn.salla.sa/EZGPrG/4b065a19-6778-4742-be08-a067c065f2fc-1000x1000-nWSn4a1wWTIpLt16fy3LJhbTvUS8OmaUaATjHByK.jpg"
+    ]
+  },
+  {
+    "id": "x8410376059380",
+    "bc": "8410376059380",
+    "name": "جولن ويفر فانيليا بدون سكر",
+    "unit": "180 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jGbEB/vIkrLDnY4FwAAT4qabsrJ10GcVO7RV71VLPlhOhy.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/nEGAVD/products/zBAD7d2UUJOxZuDvKxKwwyATwrtoX6udXAfhvWc8.png",
+      "https://cdn.salla.sa/lvqEA/5f5cfc2d-583e-4734-933c-485d7d6d8b22-500x500-Xyh1jsW4iBtGAQ3I0kT5bEGhTH26EkcyGTsEvnme.jpg"
+    ]
+  },
+  {
+    "id": "x8410376059397",
+    "bc": "8410376059397",
+    "name": "جولن زيرو ويفر بالشوكولاتة بدون سكر",
+    "unit": "180 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/PT1JiwFiz01uiNoEccoHQKfDgxWhmJkNAdx875uS.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/EZGPrG/3813f5b1-986c-40a7-b8ff-c51061434294-1000x1000-jEpTLZSXuRQddP1Qx8YON7bApH6UojTTRlkIbOtH.jpg",
+      "https://cdn.salla.sa/nEGAVD/products/RefF1fNvE45FaSPNjTrvKBKdKTnME5sSGZOyIWv4.png"
+    ]
+  },
+  {
+    "id": "x8410376061772",
+    "bc": "8410376061772",
+    "name": "جولن بسكويت شوفان بالشوكولاتة",
+    "unit": "220 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6866ae60d35f4cb21211e691.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://images.matjrah.online/1404/image/catalog/1693839912-360280784-550x550.jpg"
+    ]
+  },
+  {
+    "id": "x8410376061789",
+    "bc": "8410376061789",
+    "name": "جولن بسكويت ساندويتش شوكولاتة",
+    "unit": "225 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/73985451-e87d-49c6-ab66-ad35b1cd2c71-1000x1000-c5JN6qYCZwLeBbzlqvHJILvnVGta8gPU2GaF5A2y.jpg",
+    "fallback_urls": [
+      "https://images.matjrah.online/1404/image/catalog/1701279553-gullon-sandwich-keksz-gm-550x550w.jpg"
+    ]
+  },
+  {
+    "id": "x8410376064353",
+    "bc": "8410376064353",
+    "name": "جولن بسكويت خالي من الجلوتين بكريمة الشوكولاتة",
+    "unit": "230 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jGbEB/08d73782-c09d-44e1-ac91-d41c6d89b5a3-1000x1000-hOPCOC4aENgazlBO20JbTgJKdYGAsZoOJpabxECR.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8410376064438",
+    "bc": "8410376064438",
+    "name": "جولن رقائق بسكويت شوكولاتة بدون سكر",
+    "unit": "150 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/deb2a940-853d-46fc-a8e9-54ee00104a93-1000x1000-tbWpEQiYXN3NQFKxviD8WkWM1hdTiQyWcf3V897n.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/nEGAVD/products/MPGrrn2UEc0aPvSnWEp2qmOPZ7ASd32B9Bo02gOf.png",
+      "https://media.zid.store/4db7f442-f30a-4d15-9b40-9d70eb3cfa7c/345b4fe6-7c7b-409d-b829-f35270f76157.png"
+    ]
+  },
+  {
+    "id": "x8683923556179",
+    "bc": "8683923556179",
+    "name": "شوكو ميكو بسكويت بالشوكولاتة كاسات",
+    "unit": "110 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lvqEA/8c9c2d19-dd31-4e1b-92f2-737b30b2b19f-1000x1000-Z7iMrHgjUL5oLUiqntXmh3yKl9SrbuvewXQWhOCJ.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8690120167183",
+    "bc": "8690120167183",
+    "name": "تام بسكويت",
+    "unit": "46 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/8092bdc1-81ae-4e8c-938a-3e3ae32153a0-938.51132686084x1000-4CIxScoLLVp3L106RcKuHo2DXoG6p6xf4xlv0QYN.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/EZGPrG/0aaf51e3-68e4-4559-b207-c8675df3dfcd-1000x1000-BuRuXJui00bOxlZ9kQsSqonfuCq1lmg67CuSx1Ob.jpg"
+    ]
+  },
+  {
+    "id": "x8690504156086",
+    "bc": "8690504156086",
+    "name": "جوديفا بسكويت بندق",
+    "unit": "30 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/QdydVV/46914b31-cc38-462c-b39d-cb96a9f86e48-1000x1000-EsTvCKqB1DWIOGnRSSD4vxSB6Hm7Usn6lN3iwzlJ.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/wpzly/H8Kw6efGkrJjP2u721W0U4rP9YnYdcakXGbeGPJM.jpg"
+    ]
+  },
+  {
+    "id": "x8690526003412",
+    "bc": "8690526003412",
+    "name": "بسكويت مارشميلو",
+    "unit": "حبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/b7680809-70f3-4fa6-83a3-6ac337036460-885.77154308617x1000-lhTMnRei82my1cBYXq9QOAZY73kh20Omc7F8S6oA.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/tOqD079nE7NYK1ZYTr952lJxYjDg9eBhdcIC6rAD.jpg"
+    ]
+  },
+  {
+    "id": "x8690526005362",
+    "bc": "8690526005362",
+    "name": "ويف أب ويفر",
+    "unit": "حبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/8af5e12c-1350-40b0-b5c7-c02b473106e0-1000x1000-s99m2ijV4p3WKljqTiX8XB3ZqmNNhYjBjFTIDAz9.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/fnRYHtKQzuquM4O0gdqiMYTQPci6SSipUVF0IDXF.png"
+    ]
+  },
+  {
+    "id": "x8690562403740",
+    "bc": "8690562403740",
+    "name": "فيروزه بسكويت راس عنتر ملون",
+    "unit": "18 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/e85996a1-13fb-4544-914f-c28dde1ba215-1000x1000-yT9vcJPgvmwkQ1RsW5KywZgF4jVR5zSrbtlKGz2h.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8691066111155",
+    "bc": "8691066111155",
+    "name": "سوبر رول ويفر",
+    "unit": "12 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/rayeFmL4f9C6xDSg3g6IVkh7l97x3wqj46uMRlmI.jpg",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/686fdae91289c220eb1e5b5b.png?width=1440&quality=75&webp=true",
+      "https://mudha.net/wp-content/uploads/2024/08/16-3-1.webp"
+    ]
+  },
+  {
+    "id": "x8691066111643",
+    "bc": "8691066111643",
+    "name": "مستر ويفر",
+    "unit": "120 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/VqAAme/zfrC6UqtnUMxtU6QEA2GZTZQ9UJKxQEkUtXj2nVy.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8691066112435",
+    "bc": "8691066112435",
+    "name": "تايم هاي بسكويت",
+    "unit": "علبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://media.ansargallery.com/media/catalog/product/8/6/8691066112435-1.JPG",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8691066212838",
+    "bc": "8691066212838",
+    "name": "هاي هاي بسكويت جوز الهند",
+    "unit": "20 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/CPzh1JU35ndHRU4jUCDrhnDAJ1OysLp0oaSiNBTh.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8691707062471",
+    "bc": "8691707062471",
+    "name": "أمادا بسكويت",
+    "unit": "حبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/QdydVV/e1a6fb9d-fa70-43d1-806c-b4db9931b823-1000x1000-mnMBDoWJBWhTWOMScjgICMEIBDPBDKNF5KQMNz9j.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8691707140032",
+    "bc": "8691707140032",
+    "name": "بسكويت امادا ستكس بندق",
+    "unit": "32 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/179eba9c-35a3-471d-9816-b4fbd18a22f8-1000x1000-z9yrAQPLXwTyIfQCqh1it9NSJGf5o8n6Al6O7Qow.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/8b59ba25-d678-48fb-8aaa-1d28bab16dec-1000x1000-DLPfoxNYEbIfYGYPiFsXssQGC0oSON01Yk8ISPQO.jpg",
+      "https://media.ansargallery.com/media/catalog/product/8/6/8691707140032-1.jpg",
+      "https://res.cloudinary.com/family-food-centre/image/upload/w_3840,q_auto,f_auto/v1757863187/prod-ecom-v2/product/0/4/0/4/04015339.jpg"
+    ]
+  },
+  {
+    "id": "x8699141055073",
+    "bc": "8699141055073",
+    "name": "أمادا بسكويت ستار نجمة بالحليب",
+    "unit": "82 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/1f6e4b27-3d1d-459f-b751-02f157ac4610-1000x1000-IWNVczBhwiEHGQGdEEIyjmnwM5Vkk2uf6uJ9MzFx.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvXnEg/7b6371b0-9477-4436-8409-dae4e97c64ec-1000x1000-z53w7UYJ6qF6H3tu3TiJXNJwgXo9JfexaChGM002.jpg",
+      "https://hungerstation.dhmedia.io/image/product-information-management/68c3cd0c7062ae1a9d27be85.png?width=1440&quality=75&webp=true"
+    ]
+  },
+  {
+    "id": "x8801062140152",
+    "bc": "8801062140152",
+    "name": "كانشو بسكويت",
+    "unit": "34 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/8d5LI0ZQ3EDr2BMrnxLKdmX7dkYP0258CZb762io.jpg",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/685d1483e85118e9e57f7a97.png?width=1440&quality=75&webp=true",
+      "https://cdn.salla.sa/EZGPrG/7f15c7ee-692c-478d-b899-f9556aa3fe6f-1000x1000-gnkE5a9ARb5fpOyHhLyNyT1noKQZa4TcsdCb3nEp.jpg",
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/93cf99dd-0a7a-49c9-8c48-4e6f147e98ea.jpg",
+      "https://files.grocerjy.com/files/653130011.jpg"
+    ]
+  },
+  {
+    "id": "x8801062636358",
+    "bc": "8801062636358",
+    "name": "بيبيرو بسكويت",
+    "unit": "32 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://media.ansargallery.com/media/catalog/product/8/8/8801062636358_1.jpg",
+    "fallback_urls": [
+      "https://shop.vmbros.com/image/cache/catalog/Lotte%20/8801062636358-406x516.jpg"
+    ]
+  },
+  {
+    "id": "x8901063030022",
+    "bc": "8901063030022",
+    "name": "بسكويت بوربون",
+    "unit": "100 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/d1758789-1edd-4ab2-858a-9637570739e3-667.05882352941x1000-SVtwlpByPg4HynI339DCAllLMbfGoDgeRZ07uaqL.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/YaPi0WKY3fw2z9be7XzN5efTyKIJjMqZgYKythFo.png",
+      "https://media.ansargallery.com/media/catalog/product/8/9/8901063030022-1.JPG"
+    ]
+  },
+  {
+    "id": "x8996001301715",
+    "bc": "8996001301715",
+    "name": "كوفي جوي بسكويت قهوة",
+    "unit": "45 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvXnEg/65a231f8-ef14-47d1-8b50-de22f7394bcc-1000x1000-WL8KxZ5x6T5T5CJLDctc1ucLpwhrBO6YV3QpBIZv.png",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/685d14dfe85118e9e57f95ed.png?width=1440&quality=75&webp=true",
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/6db316b9-d852-4cc0-9dfe-209af11de6ed.webp",
+      "https://cdn.salla.sa/EZGPrG/c318ed3f-5d65-4a9e-bb69-87af3ffb8d6b-1000x727-Rxyqw2JsVWwSLyv07JqtOgb1uBmzGnv3Wu0PQ3St.jpg",
+      "https://cdn.salla.sa/jGbEB/GG3YrPO7ubDaQLlOVj1rQSZCBi36OsBtjU7S7rZu.jpg"
+    ]
+  },
+  {
+    "id": "x9556085318406",
+    "bc": "9556085318406",
+    "name": "هويك بسكويت خضار 110 جم",
+    "unit": "علبة",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/96f5f029-e514-43da-8b58-1722c8fe4179-1000x1000-nPPxnEDtBlPUxTmkOVFuXzEXjg1g4znoSz847ih6.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/2ozbiMK818pFtRHQCUFYisfjFhFA39MpR7970to7.png"
+    ]
+  },
+  {
+    "id": "x9556085508364",
+    "bc": "9556085508364",
+    "name": "هويك بسكويت جبن",
+    "unit": "110 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/e2397f1d-e587-4dc6-ac33-ccd21963b3fb-1000x1000-h6EgEoygFfoUy1YdVLQtpLbiemoOOKD2RkLOQfu4.jpg",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/686fdafc1289c220eb1e60d8.png?width=1440&quality=75&webp=true",
+      "https://cdn.salla.sa/GYNEpb/59e51d8a-81b3-41ce-8b0f-0ab144329b08-1000x1000-mD9sxb2gFyXbnks3Ax5LRs7p0cPbJ99x2MsiVRNp.png"
+    ]
+  },
+  {
+    "id": "x9556439880641",
+    "bc": "9556439880641",
+    "name": "لكزس بسكويت بالخضروات",
+    "unit": "160 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/8d17bb5c-c3b9-4367-9bf9-ca7bef8806ee-1000x1000-XprmTiBwu4w69gMT4BJWezMatbwZt64yhswmAWXP.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/EZGPrG/8d9f814b-eb85-4390-acfb-7df9b29c1480-1000x1000-r7kQMBwxP8QfGESBeZU9Z6sRa55CD9EJA8dwEBNY.png",
+      "https://files.grocerjy.com/files/959466075.jpg"
+    ]
+  },
+  {
+    "id": "x9556439880825",
+    "bc": "9556439880825",
+    "name": "لكزس بسكويت",
+    "unit": "160 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/edc1d20e-d54f-453a-b238-372a96f21690-1000x1000-Xh6J5VAz7Ro2EtGMvjPzobXbgTdfwpIYQYRKpbqa.jpg",
+    "fallback_urls": [
+      "https://files.grocerjy.com/files/301564808.jpg"
+    ]
+  },
+  {
+    "id": "x9556439880832",
+    "bc": "9556439880832",
+    "name": "لكزس بسكويت جبنة",
+    "unit": "150 جم",
+    "rk": 35,
+    "sub": "biscuits",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/45c415f1-747b-4f07-9b39-bf24071290db-1000x1000-9mtILWbKzVsyXhTfQYzczlZ9dUfHQfhvK6f33BRx.jpg",
+    "fallback_urls": [
+      "https://files.grocerjy.com/files/566147187.jpg"
+    ]
+  },
+  {
+    "id": "x6281033000005",
+    "bc": "6281033000005",
+    "name": "أمريكانا كيك فانيليا",
+    "unit": "70 جم",
+    "rk": 25,
+    "sub": "cakes",
+    "white_packaging": true,
+    "primary_url": "https://www.alghoneim.com/Content/Images/20250922164033898_6281033000005.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281033000029",
+    "bc": "6281033000029",
+    "name": "امريكانا كيك شرائح بالفواكه 24 × 70 جم",
+    "unit": "حبة",
+    "rk": 25,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://www.alghoneim.com/Content/Images/20250922164154385_6281033000029.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281033130603",
+    "bc": "6281033130603",
+    "name": "أمريكانا كيت كات كيك بار 5 × 8 × 35 جم",
+    "unit": "حبة",
+    "rk": 25,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/80c3ed9a-f946-4c10-a2f3-c54f5eb46f19-500x333-ucTsa8k4L6ruBOX83mYbQAQyyY8XL7HJkHlm3okk.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281033167555",
+    "bc": "6281033167555",
+    "name": "أمريكانا كب كيك فراولة",
+    "unit": "28 جم",
+    "rk": 25,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://media.ansargallery.com/media/catalog/product/6/2/6281033167555_1.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281033442584",
+    "bc": "6281033442584",
+    "name": "أمريكانا كيك بار توت",
+    "unit": "35 جم",
+    "rk": 25,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/1176c581-4424-4c03-9b8e-b1f2af18def0-1000x1000-m53yICUuYY8xa6zTuwXFm0ByBE6TJGcUVOnx0UJe.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281033471652",
+    "bc": "6281033471652",
+    "name": "أمريكانا كيك بار فراولة مغطى",
+    "unit": "35 جم",
+    "rk": 25,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6970b53adce2336041cc529e.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285602000496",
+    "bc": "6285602000496",
+    "name": "ديمة كيك مفن شوكولاتة",
+    "unit": "حبة",
+    "rk": 25,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/bc3dd2bf-2475-4bfb-addd-7bd5a4dd76bc-995.51569506726x1000-HwwilvyvawVjMSJHkz8fdUz5mufKW0aBDH1vbWpF.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285835000799",
+    "bc": "6285835000799",
+    "name": "جالكسي كيك كراميل",
+    "unit": "27 جم",
+    "rk": 25,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wWpggR/70071245-d9f9-4f48-8819-50b753aa89c0-1000x1000-wvhwGRTiprXXgqHlFAyENcIo75mN0Ef24ifVlxDd.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x7622210785114",
+    "bc": "7622210785114",
+    "name": "أوريو كيك مغطى بالشوكولاتة",
+    "unit": "حبة",
+    "rk": 25,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/2c1cb417-34a9-4d89-8561-bf1f5f200bf8-1000x1000-mdDNdN15kRFVXcVB2OK6eo254kmZ44xNCP2G3Jfm.webp",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/685d1327e85118e9e57f14c3.png?width=1440&quality=75&webp=true",
+      "https://cdn.salla.sa/AzAbWD/X1Z7Ny1l5PAKV1QKF5owlYLiRuvgaxif8s9tPmyv.png",
+      "https://cdn.salla.sa/EZGPrG/fc3ab95e-a9c8-498c-af03-eb97de3d6927-1000x799-e1bBf8o9gfeoyvYv4X5cdq6viyY4CXXFwtaTOKo2.jpg",
+      "https://mudha.net/wp-content/uploads/2023/04/IKpayQkm2nD2yxULwTJFR0SB5Fmu39BPwHxLGHHg.jpeg"
+    ]
+  },
+  {
+    "id": "x6281102740085",
+    "bc": "6281102740085",
+    "name": "كاكو فطيرة زعتر",
+    "unit": "70 جم",
+    "rk": 11,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/j6asJg8FhBLUmssOpG37b2T6xikrGCKLNdc75rs7.jpg",
+    "fallback_urls": [
+      "https://mudha.net/wp-content/uploads/2024/08/%D9%84%D9%82%D8%B7%D8%A9-%D8%A7%D9%84%D8%B4%D8%A7%D8%B4%D8%A9-2024-10-29-114957-1.png"
+    ]
+  },
+  {
+    "id": "x6287042955046",
+    "bc": "6287042955046",
+    "name": "ريتا تشيز كيك علبة",
+    "unit": "240 مل",
+    "rk": 8,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/a29897ac-fcca-4616-bb80-977048207d20-1000x1000-oZZhnnWN0wojjkaj1aDneAY8oCoefHsHRVuWRJc2.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/BrBYGy/7746aced-871f-4558-bb45-50288da416ad-1000x1000-Cb7umX95zJilwUKkm3gLpTTEHcXG4JDgLAddBZYy.jpg",
+      "https://cdn.salla.sa/QdBRRa/NK9mjBMgvhgZacXQa8DDZpKnEUVNGgDXmlqsUyyi.png",
+      "https://cdn.salla.sa/zvXnEg/fd169ff3-3812-4706-9d2b-1b8add456bcb-562.22639149468x1000-gkPUZxaVVfvoFxCdsyG2SQTOWfwJj2LRNWNE5yeg.jpg"
+    ]
+  },
+  {
+    "id": "x6281102740337",
+    "bc": "6281102740337",
+    "name": "كاكو فطيرة تفاح",
+    "unit": "70 جم",
+    "rk": 7,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/xbHuGSfDPVTMIcwfzVCX0qtn50Ot3IcO9A4RH8nm.jpg",
+    "fallback_urls": [
+      "https://mudha.net/wp-content/uploads/2024/08/%D9%84%D9%82%D8%B7%D8%A9-%D8%A7%D9%84%D8%B4%D8%A7%D8%B4%D8%A9-2024-10-29-115643.png"
+    ]
+  },
+  {
+    "id": "x3017760015004",
+    "bc": "3017760015004",
+    "name": "كيك مشمش",
+    "unit": "165 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/4e287ae1-855b-48b7-b1a9-0aba4ab03d8b-1000x1000-HRrYZsO0UWMPpFhst37KSkQmaREMoAAIgHLEDbUz.jpg",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/6a71bb9ed5758be5c4849ea9.jpg?width=1440&quality=75&webp=true",
+      "https://cdn.salla.sa/jGbEB/XrP6AdePPWMKovOTf1M1tOcurTKly2xcUYxS4zfh.jpg",
+      "https://cdn.salla.sa/lvqEA/4a102c7b-f7ae-45fd-a481-7ffda43444c8-785.92375366569x1000-noPdjqL8588DaNo4lEeNQIDxhJH2nmeRvjw9R6Nb.jpg",
+      "https://cdn.salla.sa/onBjjB/0a9cee3c-f2ef-459d-99df-701336ada653-500x500-v2HNrZVg5WqAmh2WvFwcb7g2LtiAdU1LgeF5gupC.jpg"
+    ]
+  },
+  {
+    "id": "x6223011811227",
+    "bc": "6223011811227",
+    "name": "لينو بروتين بار براونيز شوفان",
+    "unit": "70 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/EZGPrG/8854ea37-4310-4dfe-84ca-fbd2cf9fd380-1000x1000-gpDHrwiZ1vDfRlVnx794uVh82kcp1tR4qW1xUEaw.jpg",
+    "fallback_urls": [
+      "https://media.zid.store/751db8d1-3667-408a-a61c-dae4a2d767a0/5f5e0d19-a656-4a53-bab8-3cd4d1d63bff.jpg"
+    ]
+  },
+  {
+    "id": "x6281004122125",
+    "bc": "6281004122125",
+    "name": "غندور يمامة كيك الماربل بالفانيليا والشوكولاتة 230",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": true,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/685d147ae85118e9e57f77e9.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvlWQP/50ed2fd9-fed4-44ea-8c30-c68c990f2716-500x500-oaAVQ2jVurypBQZd8kPWMf6nIHnbrO9Lq4gG3yy2.jpg"
+    ]
+  },
+  {
+    "id": "x6281004220838",
+    "bc": "6281004220838",
+    "name": "غندور يمامة كيك براوني شوكولاتة",
+    "unit": "50 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://www.sweetstore-kw.com/odoo-img/33177",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281004275531",
+    "bc": "6281004275531",
+    "name": "غندور تمرية كب كيك بالدخن",
+    "unit": "25 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69e89ff97d31abdd1de505d1.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281004292033",
+    "bc": "6281004292033",
+    "name": "غندور يمامة كيك بالموز",
+    "unit": "20 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/69d615bd9f9177a513eaacde.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281007041089",
+    "bc": "6281007041089",
+    "name": "لوزين سويس رول جامبو",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/5c508da1-b34e-49e2-a7e4-fdf760c363cf.jpeg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPNRyP/DecTkUsxSjEPxS2wL2ZHvWYwWhIDZx7TRIoaiJVl.png"
+    ]
+  },
+  {
+    "id": "x6281007042840",
+    "bc": "6281007042840",
+    "name": "لوزين رول أبيض",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/b0317017-fd7c-4621-9074-a8b3417c5104-1000x1000-g7fBDwWrfgw5O4WhHUrweNnlexzoTPxTGY6I5vTK.png",
+    "fallback_urls": [
+      "https://careem-catalog-media.media.careem.com/catalogs/88f65f39de4f1ef976b6c4a08685d541.png",
+      "https://mubarkiah.fra1.cdn.digitaloceanspaces.com/10304/1724938306312-%D9%84%D9%88%D8%B2%D9%8A%D9%86-%D8%AE%D8%A8%D8%B2-%D8%B3%D8%A7%D9%86%D8%AF%D9%88%D9%8A%D8%AA%D8%B4-%D8%A7%D8%A8%D9%8A%D8%B6-4-%D8%AD%D8%A8%D8%A9.webp",
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/f4fa7e89-a8af-4528-9bdc-4862d25338ed.jpg"
+    ]
+  },
+  {
+    "id": "x6281007042857",
+    "bc": "6281007042857",
+    "name": "لوزين رول بر",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/Zh5lXQkh3KsbRATOsjcfLBvUFzu3YeMfdZHGgQes.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onBjjB/coNBL37XEZX1cVGDPQhWgTKPyy8j3bp2L7yUQ0j4.png"
+    ]
+  },
+  {
+    "id": "x6281007044066",
+    "bc": "6281007044066",
+    "name": "لوزين كب كيك شوكولاتة علبة",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/40585d63-82b8-4826-842c-55c9c5bda1ae-1000x1000-dAgzqNY6fApxnhpy1FMSVBEoNg6RTEXO1umnKsrx.jpg",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/689dff538fefcf4041dc0a0f.png?width=1440&quality=75&webp=true",
+      "https://careem-catalog-media.media.careem.com/catalogs/bccdcd42dc44a82737172e9bd49f4e24.png",
+      "https://media.ansargallery.com/media/catalog/product/6/2/6281007044066_1.jpg",
+      "https://cdn.salla.sa/jROPm/V8UH3R0Sq2a55CwExDdcqF9ZlPncmKhxM765DYhr.jpg"
+    ]
+  },
+  {
+    "id": "x6281007044127",
+    "bc": "6281007044127",
+    "name": "لوزين كب كيك فانيليا",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/d8b4da25-e69b-4f12-8e7d-eddff57239bf-1000x1000-BcdKQxlR1v0EbR2nhxzTswFmN7R9IQFYRJKOiK0A.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/products/pcWDasTAeJBlZ0PDRUIUz3OGrGFzWEu3oxJgCjwA.png",
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/41779ca0-e5c3-415c-9bda-ca9b7e82e7f0.jpg",
+      "https://mudha.net/wp-content/uploads/2023/04/333724_1-20220323-140855.png"
+    ]
+  },
+  {
+    "id": "x6281007045841",
+    "bc": "6281007045841",
+    "name": "لوزين كب كيك بالشوكولاتة",
+    "unit": "30 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/813a2a39-3d89-492f-914b-3c1bd8120c16-1000x1000-GuNfkrN3ZQfnY84MpL1JSOOrde4eIRlA91PEYsAo.jpg",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/685d30f32c3f1fd36a79ea58.png",
+      "https://cdn.salla.sa/AzAbWD/y2131bhgq4h8VVbwUKAcOoFvOzm8mEAkuU9aUnuq.jpg",
+      "https://mudha.net/wp-content/uploads/2023/04/332873_1-20220323-140835-1.png"
+    ]
+  },
+  {
+    "id": "x6281007045858",
+    "bc": "6281007045858",
+    "name": "لوزين كب كيك فراولة",
+    "unit": "30 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/92e6264e-38a6-4e6b-9681-074c26993150-1000x1000-X2UWXFUbeelwUqpTIKDjoKpo5W0zHlyL0gNNTZvK.jpg",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/67c8f4c363025e21e6f3210d.jpg?width=1440&quality=75&webp=true",
+      "https://cdn.salla.sa/dPNRyP/emFck5DMdUyqOlHb9M7Qezmke6CAPHPN61CqZ1u1.png",
+      "https://mudha.net/wp-content/uploads/2023/04/333723_1-20220323-140155.png"
+    ]
+  },
+  {
+    "id": "x6281007046428",
+    "bc": "6281007046428",
+    "name": "فطيرة الأجبان الثلاثة",
+    "unit": "94 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/445428a1-0678-4885-b32f-23123521738f-1000x714-dJrJe0UNkhpySxTcThm8i8erN823iRZ88vD0dFSk.jpg",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/6a71bc0bd5758be5c484bcd4.jpg?width=1440&quality=75&webp=true",
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/f4702eda-cfa6-4c96-b820-306148fc367a.jpg"
+    ]
+  },
+  {
+    "id": "x6281007055703",
+    "bc": "6281007055703",
+    "name": "لوزين كرواسان الفراولة والفانيليا طبقتين",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/onBjjB/R4zUCSTnIxODTAqzhxMGY2ALAEKQatQ5OXgwjHoy.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281007059213",
+    "bc": "6281007059213",
+    "name": "سفن دايز كرواسان",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/S6aNs5TwD4xOpcLhtDxInkQlHpkx6Ud9LYvDLjKs.png",
+    "fallback_urls": [
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/a91d4d5a-f3c1-4879-8633-30b578dd7d4d.jpg",
+      "https://cdn.salla.sa/dPNRyP/fGC3YWrjZaeUN5BfxKofHtIHUFs7uFrGzH85v8xP.png"
+    ]
+  },
+  {
+    "id": "x6281007059848",
+    "bc": "6281007059848",
+    "name": "سويس رول بحشوة الفانيليا",
+    "unit": "20 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": true,
+    "primary_url": "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/b8a90e4d-79a1-4c72-ae9a-4dd5b934f0d7.jpeg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/mY9SsJWPlE68SPur4nHhMBna2rwgmRUxg2pCMhV7.jpg"
+    ]
+  },
+  {
+    "id": "x6281007060103",
+    "bc": "6281007060103",
+    "name": "لوزين كرواسان زبدة وزعتر",
+    "unit": "80 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/cf677c66-ea27-48fb-bfcd-bb32322bbae8-750x1000-ur1QfPtg3b859vukuMoQTuo10kKcg3cOETwvfdYC.jpg",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/690cb871bd0926dd48b79c17.png?width=1440&quality=75&webp=true",
+      "https://cdn.salla.sa/jROPm/078f2d99-a91f-4c2c-acb8-c3c09a65aa17-975.83081570997x1000-ygik7Vll5uW0Baq7XQzZWCGTWByXrnnxSVV7a9FC.jpg"
+    ]
+  },
+  {
+    "id": "x6281007061667",
+    "bc": "6281007061667",
+    "name": "سفن دايز كرواسان فانيليا وفراولة",
+    "unit": "55 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/e3c51e35-8ce2-46f9-8ca0-12f48e76966f-1000x707.86516853933-xF5VIfKXvdP2tbOrc6OILjF0iO8zDZ0Z1ZUZDeq6.jpg",
+    "fallback_urls": [
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/25796920-9fb2-4d07-83ed-0fe2bf7f406a.webp",
+      "https://cdn.salla.sa/AzAbWD/SOewRV0lRegPlLggRGAuMhshtQS544kestXRp9BS.jpg"
+    ]
+  },
+  {
+    "id": "x6281007066563",
+    "bc": "6281007066563",
+    "name": "لوزين فطيرة هشة بالزبدة جبنة فيتا",
+    "unit": "80 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://media.ansargallery.com/media/catalog/product/6/2/6281007066563_1.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281007066877",
+    "bc": "6281007066877",
+    "name": "لوزين فطيرة هشة بالزبدة كرز",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/d5466893-e4cd-4b40-b4f8-a45b6c90c3a9-667.05882352941x1000-Vm2nrnZh8AZ5R8wYm606a4i7tbNq0iTOiiM6xsTf.jpg",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/685d13d2e85118e9e57f46f2.png?width=1440&quality=75&webp=true",
+      "https://cdn.salla.sa/dPNRyP/J0ndg8v1GfBcZytPSSBq1h4PCnCfWjDPUQwgGJJg.png"
+    ]
+  },
+  {
+    "id": "x6281007070584",
+    "bc": "6281007070584",
+    "name": "لوزين فطيرة هشة بالزبدة فراولة",
+    "unit": "80 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/Rwzaq/1633448c-6038-47ff-9635-24499e0d9cb0-1000x1000-MF9vV2nZ6cwn0biVIUIb0M4BHlRZDPYFWoSP5V0z.jpg",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/69a03a65c7d9fe3534369acd.png?width=1440&quality=75&webp=true",
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/54c456a5-477f-47d0-b2e9-5ed517775057.webp",
+      "https://cdn.salla.sa/dPNRyP/ajD3g529SxTrgCeztnwt2FBQVVrmCwHzroswt0F5.png"
+    ]
+  },
+  {
+    "id": "x6281007070591",
+    "bc": "6281007070591",
+    "name": "لوزين كيك التمر",
+    "unit": "28 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/de133c44-b681-40d9-84c8-32c1f7a011bc-1000x1000-uKm1pUpZ4tDtU1HJBaJJivKqm36A2GvIakzsWCv0.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281007070607",
+    "bc": "6281007070607",
+    "name": "لوزين كيك الهيل",
+    "unit": "28 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/6e100d8a-836a-44aa-b8af-aa9bad6df9af-1000x1000-2WtM9UkAHkIuNUjp5hJgg6pcZKEZIr7dwSlLTfvY.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPNRyP/kt2utRM19cr2x31TuYIV1G4ENDokjFL9XjK5WnlX.png"
+    ]
+  },
+  {
+    "id": "x6281007070614",
+    "bc": "6281007070614",
+    "name": "لوزين كيك الزعفران",
+    "unit": "28 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/58940466-16b9-4743-aba7-9ad4e30dcf84-1000x1000-uSJx06z4Q8tGkvKGfnTppLK3hSuMruh3IuzWpGye.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPNRyP/wYN73jfXZcAw6AeageRVHhhVdCqAjTogRuhtN9Si.png"
+    ]
+  },
+  {
+    "id": "x6281007071154",
+    "bc": "6281007071154",
+    "name": "سفن دايز كيك بار شوكولاتة",
+    "unit": "40 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/301c786b-970d-4b9a-831d-01a789d7e90f-1000x706.55737704918-oh1R8oRbJ0Q49rKapWsOulRZoqtc83ltFhmz4zgR.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281016904290",
+    "bc": "6281016904290",
+    "name": "ميموريز دونات",
+    "unit": "40 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/68a18f70726e97ab0fd1409c.png?width=1440&quality=75&webp=true",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100084051",
+    "bc": "6281100084051",
+    "name": "لوزين تصبيرة تفاح",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/bf10674d-6faf-4b46-af04-1bf89e956acc-651.58371040724x1000-egRvotBZbRZtFdqhn5BfnEoDYej4pCykHGzvHml7.png",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/68deaff4e02071aa87598f42.png?width=1440&quality=75&webp=true",
+      "https://cdn.salla.sa/jROPm/z6xwAYWKNG9H2GuYkq4rYlL9HUH0nXMJQGoUDd56.jpg"
+    ]
+  },
+  {
+    "id": "x6281100086123",
+    "bc": "6281100086123",
+    "name": "لوزين كرواسان زعتر مع جبنة",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6a71bb92d5758be5c4849bad.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/f53fea41-c402-496b-b47e-5ce9c0321946-1000x714-qHXw0CpdYb7maww0EcBTIPsVpVdFu1ctbuACocTV.jpg",
+      "https://cdn.salla.sa/wpzly/TPrGKFtRkyBnk0EBlK7tmHo8CHfOHFzVj59DeIPp.png"
+    ]
+  },
+  {
+    "id": "x6281100174066",
+    "bc": "6281100174066",
+    "name": "فوشيه كب كيك",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/BErKw/b5e6124e-3566-47c9-b163-3a349e21a7cc-1000x1000-vj3AGq8eC2WlecoUHq6riJgQJ9TMlg4EpiFv1jix.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/849a3479-a1ec-4284-9217-497a18363aac-996x1000-w7z8lYaq2i8mWj1Dh6nEN76lYnOVv0ni6aTvwowi.png",
+      "https://hungerstation.dhmedia.io/image/product-information-management/68a17449b30deef16872a23b.jpg?width=1440&quality=75&webp=true"
+    ]
+  },
+  {
+    "id": "x6281100174752",
+    "bc": "6281100174752",
+    "name": "فوشيه سويس رول",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/7a35e47a-3cbc-4097-b29a-e02bcd72cc96-1000x877-WAtj6fTydNJWlZSAJIk7lvzjU9ajsxohjjg6MLGo.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281100175506",
+    "bc": "6281100175506",
+    "name": "فوشيه فطيرة بالجبنة",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/zvXnEg/16b0bde3-5ccd-43c2-8e1d-868ce62e4b4b-1000x1000-2BbJAJIk30BItLUhnn2dHwd7kr71f2Fcjuhmqp2p.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/XYVrGyjJeeIQbSp7U0o9lfDbi7kCD4llTYdXVHgm.jpg",
+      "https://cdn.salla.sa/wpzly/jq93yKJBp2g2uK1kCOUQ1e9tKVCDXHb6lYaHMKDX.jpg"
+    ]
+  },
+  {
+    "id": "x6281100177302",
+    "bc": "6281100177302",
+    "name": "فوشيه كب كيك فراولة حبتين",
+    "unit": "35 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/lLHMpbKKp6V45QTgALmoQI47dqvXSTIP9tqa8gIl.jpg",
+    "fallback_urls": [
+      "https://abyati-warehouse.valantica.com/storage/catalog/products/68557/8ASDCepmxBjygSbJDYf7Qad9wt3WY1idlb8axNXB.png"
+    ]
+  },
+  {
+    "id": "x6281102740054",
+    "bc": "6281102740054",
+    "name": "كاكو كرواسان سادة",
+    "unit": "55 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/68WqPFIxoKMcHPqRBSDQFxicP6ERwcj200CSKolp.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/GYaMp6AQb3uDDLY0zdDa8BOr0Aw9QCKEJxGpvqJE.jpg"
+    ]
+  },
+  {
+    "id": "x6281102740153",
+    "bc": "6281102740153",
+    "name": "كاكو كب كيك بحشوة الشوكولاتة",
+    "unit": "66 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/Gz0SnBQrdQFMFxKdEzjKLrur68GuuHG1nSQX6LfQ.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281102740313",
+    "bc": "6281102740313",
+    "name": "كاكو فطيرة كاسترد",
+    "unit": "70 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/PWEh4skYHsabYpSBDYHTFxcIAHzle8iGw52VDj7z.jpg",
+    "fallback_urls": [
+      "https://mudha.net/wp-content/uploads/2024/08/%D9%84%D9%82%D8%B7%D8%A9-%D8%A7%D9%84%D8%B4%D8%A7%D8%B4%D8%A9-2024-10-29-114537.png"
+    ]
+  },
+  {
+    "id": "x6281102740733",
+    "bc": "6281102740733",
+    "name": "كاكوبرونتو كورسان الكاكاو",
+    "unit": "55 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/tBwvMF2gBFIU1WyWg3JEF7Ji9GlvsvGsaehcCLxZ.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/Kgvrm5BD79g0QCdmdOUfEhQCAAHy0Z807HitZiDl.jpg"
+    ]
+  },
+  {
+    "id": "x6281102740900",
+    "bc": "6281102740900",
+    "name": "كاكو برونتو كيك الكاكاو والفانيليا الموكاتشينو",
+    "unit": "55 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": true,
+    "primary_url": "https://mudha.net/wp-content/uploads/2024/08/8409_pronto-6.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281102741624",
+    "bc": "6281102741624",
+    "name": "كاكو كرواسان بالزبدة",
+    "unit": "85 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/A2jC8QoOqBWtWGr7cX7Mocly0XOZ0ty8ioNl0bId.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/BrBYGy/vsfXjBBCoFPiNQ9mhgI8jhhw3UUYU0h6oQfijJ7I.jpg"
+    ]
+  },
+  {
+    "id": "x6281123033210",
+    "bc": "6281123033210",
+    "name": "سويتز كيك الحفلة مزدوجة فانيليا",
+    "unit": "64 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/wpzly/f4784e1c-8c74-446a-9c9c-8e105f9c73c4-1000x1000-KmKyqttZi0HSKqA2inEaAA8DUWiyMn1XeGercFCy.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6281123034262",
+    "bc": "6281123034262",
+    "name": "سويتز صباحو شريحة كيك بالشوكولاتة",
+    "unit": "90 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/7hhLW7NtxkYgPKDs5q8DPLKjZOjG3CFzoc7hZkXS.png",
+    "fallback_urls": [
+      "https://media.zid.store/3dfac062-0e10-4b87-af14-41b816f1152c/f1f89d6a-ce63-46d1-956d-c9ab1ac22ada.jpeg"
+    ]
+  },
+  {
+    "id": "x6281123036013",
+    "bc": "6281123036013",
+    "name": "كيك نحول",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/00ce7c03-4a57-4087-89f2-36cfdb5ff305.jpeg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPNRyP/e8cKz4Pv129fyHoW1H5zApy5o40GDeJgAwaW4fH1.png"
+    ]
+  },
+  {
+    "id": "x6281123036020",
+    "bc": "6281123036020",
+    "name": "نحول كيك بالزبيب",
+    "unit": "28 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/a48fc89a-e266-4b6b-8744-a3489a66db93.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPNRyP/LESZoPkwMXdfOZaOJlEzankOd45njEqGxWFTtpSF.png"
+    ]
+  },
+  {
+    "id": "x6281123036204",
+    "bc": "6281123036204",
+    "name": "نحول كيك بالفانيليا والشوكولاتة مخيف",
+    "unit": "28 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": true,
+    "primary_url": "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/75d4af93-dedb-4d17-809e-87a52387c313.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPNRyP/a5Zrhe90ar7kOsLknDzAvclFJ07bmxSb2vpEpadz.png"
+    ]
+  },
+  {
+    "id": "x6281123053140",
+    "bc": "6281123053140",
+    "name": "كيك سويتة فانيليا",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/ce5ce73b-80e4-48ad-8cde-e0bed312e508-748.4375x1000-cK1Yhp4epwdK6DAuPykqXTLM86KhacOzkFx1Y2fj.png",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/68deb03fe02071aa8759aa42.png?width=1440&quality=75&webp=true",
+      "https://cdn.salla.sa/jROPm/Hygs9GQCIP6ZxZbuASe0ZTfdj8u9mSL3KCDoQGQN.jpg"
+    ]
+  },
+  {
+    "id": "x6281123056028",
+    "bc": "6281123056028",
+    "name": "نحول كيك بالزبيب علبة",
+    "unit": "28 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/690cb72dbd0926dd48b720cc.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jGbEB/iDjGRTfL2mBvQpC7uzDRLwKwvObJiSSOtMiqA6Gp.jpg",
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/f7dc29c0-c2cd-470b-aff1-67f268f65ee8.png"
+    ]
+  },
+  {
+    "id": "x6281183000016",
+    "bc": "6281183000016",
+    "name": "سفن دايز فراولة",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6866ab9fd35f4cb21211a0b9.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/products/zLe0KeGENkhgoMJrxSJDVpHw9CDuYugFGIk04WsH.png",
+      "https://www.alghoneim.com/Content/Images/20240718143518336_6281183000016.jpg"
+    ]
+  },
+  {
+    "id": "x6281183000238",
+    "bc": "6281183000238",
+    "name": "كيك بار حشوة فانيليا",
+    "unit": "25 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/xiS2P3d52nKFcFNCJoTUyTb5nbsG8zXqltuElGsR.png",
+    "fallback_urls": [
+      "https://hungerstation.dhmedia.io/image/product-information-management/685d140fe85118e9e57f5848.png?width=1440&quality=75&webp=true",
+      "https://mubarkiah.fra1.cdn.digitaloceanspaces.com/10304/1718721971142-%D8%B3%D9%81%D9%86-%D8%AF%D8%A7%D9%8A%D8%B2-%D9%83%D9%8A%D9%83-%D8%A8%D8%A7%D8%B1-%D8%A8%D8%A7%D9%84%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7-25-%D8%AC%D8%B1%D8%A7%D9%85.jpg"
+    ]
+  },
+  {
+    "id": "x6281183000269",
+    "bc": "6281183000269",
+    "name": "لوزين كيك بار شوكولاتة",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/2490c8af-668d-41aa-a9f4-1215bc2ed57a-1000x1000-4hwrEEy41RdGq9QvCSIMKfTEaywHK8xzKp32NaFG.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPNRyP/IJRlKGklyKjO8g21OOOXxffC6JhA0m6gQDGRelJT.png",
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/4f049ccb-53fd-4020-97b9-c4322463cd07.jpg"
+    ]
+  },
+  {
+    "id": "x6281183000399",
+    "bc": "6281183000399",
+    "name": "سفن دايز كرواسان فانيليا",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/bc6374fe-c688-4d94-870a-6e41bfec5548-1000x707.8125-IJOnFkUT24G4W1PLTFdKAzEpJrPnQ54hfBSAk3hN.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/GYNEpb/02643633-b593-475f-8534-d767ddec2458-1000x707.07070707071-EPjtfpOXH8wEaZgCYK11zoYLvnDvJ8jUOuMv4zLK.png",
+      "https://cdn.salla.sa/AzAbWD/lTKpv8t3MxXREQHXaOnd8ezbQlds33Y9DCcuHhFQ.jpg"
+    ]
+  },
+  {
+    "id": "x6281183000771",
+    "bc": "6281183000771",
+    "name": "سفن دايز توفي",
+    "unit": "55 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/b45012e0-6884-4e0d-a7ff-cdbcf88653e8-1000x1000-EI8z5IARbQ9QQ4cukZ3aZ3HxoNGuJX4K5Rr8IsSm.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/dPKDdg/ea82fdb8-c706-4aa9-99a7-a022b66e85ac-1000x483.06332842415-uUEdAm8uqWdP0JOynqstOiHx44LPay6NXSMIh4vT.png",
+      "https://mudha.net/wp-content/uploads/2023/04/img_6061270942955886789_6281183000771_1_L.jpg"
+    ]
+  },
+  {
+    "id": "x6281183001211",
+    "bc": "6281183001211",
+    "name": "سفن ديز كيك بار شوكولاتة لوزين",
+    "unit": "25 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/685d140ce85118e9e57f572b.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://mubarkiah.fra1.cdn.digitaloceanspaces.com/10304/1718722040814-%D8%B3%D9%81%D9%86-%D8%AF%D8%A7%D9%8A%D8%B2-%D9%83%D9%8A%D9%83-%D8%A8%D8%A7%D8%B1-%D9%83%D8%A7%D9%83%D8%A7%D9%88--25-%D8%AC%D8%B1%D8%A7%D9%85.webp"
+    ]
+  },
+  {
+    "id": "x6285009000969",
+    "bc": "6285009000969",
+    "name": "فونتي شرائح كيك بالزبيب",
+    "unit": "80 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/xwZpe/76e7931d-3157-4654-bc7a-1fe430d20b20-1000x878.93462469734-EjfUBPI2raJNR0W1h3VWHfaBDZSqjxGcVlghuiol.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285009001065",
+    "bc": "6285009001065",
+    "name": "فونتي كيك الفواكه عائلي",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/14eb20c0-d811-487c-ad3b-e4e3d73096ff.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285009002086",
+    "bc": "6285009002086",
+    "name": "فونتي كيك العائلة بالهيل",
+    "unit": "300 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/QdydVV/0adeef7f-b18f-427a-ae37-33ac4b1d8800-1000x1000-hpqTgh1mpa6Hv9G2o4hsFn79jevpX4VzsD7a3hKE.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285009002215",
+    "bc": "6285009002215",
+    "name": "فونتي كيك العائلة فانيليا",
+    "unit": "300 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jROPm/8638b02a-817e-4b35-958f-e82358ee8f8f-1000x1000-95MixL9TNanJRE7OrmH1NWjF5peZmdKXraXQQje0.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/zvXnEg/2670f93a-7e7b-43f0-a589-41473e778d50-1000x1000-H02OiZLf90OlxyMrVBbQp5OEyML1zQvCtW38Uwh7.jpg",
+      "https://app-api.storeseco.com/storage/products/6285009002215.webp",
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/21591fc4-d711-4f84-bac2-9137db589275.jpg",
+      "https://homeutensils.com.sa/cdn/shop/files/kyk-alaaayl-bnkh-alfanylya-fonty-300-gram-6065019.jpg?v=1789935612&width=720"
+    ]
+  },
+  {
+    "id": "x6285009002239",
+    "bc": "6285009002239",
+    "name": "فونتي كيك العائلة ماربل",
+    "unit": "300 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://app-api.storeseco.com/storage/products/6285009002239.webp",
+    "fallback_urls": [
+      "https://cdn.salla.sa/xwZpe/8d320056-7967-43ad-980d-5070ee798531-1000x801.65289256198-lCOHhLSmtgCjXZIpAkr5oDeR7aztHLw1SLpWC8vM.jpg",
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/9bb14202-bf00-43e1-b16d-76978a4ef7da.jpg"
+    ]
+  },
+  {
+    "id": "x6285009002253",
+    "bc": "6285009002253",
+    "name": "فونتي كيك العائلة شوكولاتة",
+    "unit": "300 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/b9e231e4-8196-4a46-a1cf-a03c767667d9-1000x1000-C8vnWTTo2cPFGdGYGBd22jXQdkLxUWkPfO22BrSg.jpg",
+    "fallback_urls": [
+      "https://app-api.storeseco.com/storage/products/6285009002253.webp",
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/2e304a67-38ed-4f51-b76a-3dbe00d35227.jpg"
+    ]
+  },
+  {
+    "id": "x6285009003366",
+    "bc": "6285009003366",
+    "name": "فونتي كيك بار فراولة",
+    "unit": "25 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.files.salla.network/other/1142509219/8472e3ad-76ec-496c-a82a-d905e3fefb96-standard.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285009003588",
+    "bc": "6285009003588",
+    "name": "فونتي بان كيك بالفراولة",
+    "unit": "37 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/QdBRRa/s7ItK3nf5uxaTZ5iIvBXzDqNwnJe4uo8lX795mwf.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285009003595",
+    "bc": "6285009003595",
+    "name": "فونتي بان كيك بالتوت الأزرق",
+    "unit": "37 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/QdBRRa/PaEhFXB8yJV6zNoDZyynASIos857AF80Q0iEXKvt.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6285835000768",
+    "bc": "6285835000768",
+    "name": "جلاكسي كيك بالبندق",
+    "unit": "27 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6ad4bfd930fa8afde4575687.png?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/AzAbWD/xgsVNCN7Wo4WnaAeV0N6Jw8DE1Gebml9aPt2TCuC.png",
+      "https://cdn.salla.sa/wWpggR/5f1e7a50-092a-4fbc-b990-48d58c8e65c1-1000x1000-VMQsuxNlRHbB6LDz7lvIXRABThOld4vVYxLsJAeR.jpg",
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/87480765-1ba8-4a17-a6a7-92949ae0c1af.png"
+    ]
+  },
+  {
+    "id": "x6287003070207",
+    "bc": "6287003070207",
+    "name": "جونيرز كرواسان فطيرة",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://hungerstation.dhmedia.io/image/product-information-management/6af1c20e4400aaefb963aacd.jpg?width=1440&quality=75&webp=true",
+    "fallback_urls": [
+      "https://cdn.salla.sa/jROPm/c5709a84-d1b6-4956-a112-15809d844ea0-1000x714-JfWvx59cyTeD75b1PwQOoV6W0FyPGt9YodjinaLd.jpg"
+    ]
+  },
+  {
+    "id": "x6287006612008",
+    "bc": "6287006612008",
+    "name": "كيكنا كيك التمر بالزنجبيل",
+    "unit": "350 جم · 16 قطعة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/e2f2f8ef-b2ad-4aa5-a009-34dccaf68413-1000x1000-6cyRAJmwSunGanUY1uYkVmcDI75GVNrDZWz0kkhd.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onvrZQ/a4117618-b427-429a-b289-08c4b54ace12-1000x1000-ofENDZy8jFttQe9bATR1nSJUkmtLR5MI9fd95Pug.jpg",
+      "https://cdn.salla.sa/EZGPrG/463dc308-c543-4d88-895d-a63f79536f02-1000x1000-p098bQ6LwjwOmTkq9NjCAIQ15xrHTjJgxrvkicNK.jpg",
+      "https://files.grocerjy.com/files/665911419.jpg"
+    ]
+  },
+  {
+    "id": "x6287006612015",
+    "bc": "6287006612015",
+    "name": "كيكنا كيك التمر بالقرفة",
+    "unit": "350 جم · 16 قطعة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/92a0fbeb-12ec-4229-b7f6-dd86c280bab5-1000x1000-8VmFjYEmq3JqHnu4KDG8AxrksGvMxGnecuDzBAOB.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/onvrZQ/37a629d5-55c2-4ffb-91fc-f626ee109566-1000x1000-dYBjL1EJoQWXyx7BqLZu5mJ1UWg7kBDZKLDngAau.jpg",
+      "https://cdn.salla.sa/RdbRP/d3917326-e7a0-47bb-b110-2cfeaac14c34-1000x1000-uY8DvtuaQmzJaOmMPG5WdUUQyDV9jfSBt6Bmlhwn.jpg",
+      "https://files.grocerjy.com/files/718479426.jpg"
+    ]
+  },
+  {
+    "id": "x6287006612022",
+    "bc": "6287006612022",
+    "name": "الفاخرات ميني كيك تمر 350 جم",
+    "unit": "باكت",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lvqEA/58aa42bf-6534-4d6a-9cb7-9094cb5be768-470.625x500-PtZYPjZrfzR0j2sbXVzlsMb57rT9ebHim8CK4D3d.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287014260031",
+    "bc": "6287014260031",
+    "name": "مروج كرواسان بالجبنة فيتا",
+    "unit": "70 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wpzly/xsOeMafZKaFXj5wnWHvoY3StD5fpazK7vA5PDir3.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287014260239",
+    "bc": "6287014260239",
+    "name": "مروج الدولي كب كيك البرتقال",
+    "unit": "55 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/22806614-ba91-483b-bd45-3555a6de2a8a-1000x1000-diTGvzZdJSSVZI6v0cOLaFV3gh5Yh7bgJJZOEDst.webp",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287014261038",
+    "bc": "6287014261038",
+    "name": "مروج الدولي كب كيك كراميل",
+    "unit": "55 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/GYNEpb/63db330a-814e-4881-81bf-bbcbf280a8ef-1000x1000-MqyKEega166LejIj4t3FvHFFNExnVcdMhuSVElW5.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287014261120",
+    "bc": "6287014261120",
+    "name": "مروج فطيرة التمر",
+    "unit": "80 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/5a998efe-e49b-43a5-a329-68e4688bbd04.png",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287014261229",
+    "bc": "6287014261229",
+    "name": "مروج فطيرة اللبنة والزعتر والزيتون",
+    "unit": "80 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/10866b58-c6e1-46ac-828f-23a63e224166.jpeg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287014261519",
+    "bc": "6287014261519",
+    "name": "مروج الدولي بان كيك سادة فانيليا",
+    "unit": "50 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/jGbEB/4825d480-8e1c-4a14-8d95-abde989a33d9-1000x892.1568627451-jzuoElF9GChNXIzLSuueaZmnFbJOFyC2dNXCTl8s.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287014261533",
+    "bc": "6287014261533",
+    "name": "مروج الدولي بان كيك شوكولاتة",
+    "unit": "55 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jGbEB/07584c76-0972-4e82-b141-c859ceafc74b-500x433.00653594771-TlCn57JOXSc6ET6FmUeykYQZluNZg5LtWSPPnAcM.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287034340058",
+    "bc": "6287034340058",
+    "name": "سنابل أحد كب كيك فراولة توب",
+    "unit": "25 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wWZjln/7932aeb6-e6c8-4395-a456-d77ce745a66e-1000x563.04985337243-3sYhUdd0QDNGGYkwD5tYdwR5AGqEGsKUns6G6dZI.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287034340065",
+    "bc": "6287034340065",
+    "name": "سنابل أحد كب كيك فانيليا",
+    "unit": "28 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": true,
+    "primary_url": "https://cdn.salla.sa/wWZjln/26f268ef-d6e9-4609-beb9-3b49c2f9befb-1000x563.04985337243-7y0lxLQicgFdTXl1zw3Wiz0kzkTsmTnVqCAIGtdB.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x6287034340072",
+    "bc": "6287034340072",
+    "name": "سنابل أحد كب كيك شوكولاتة",
+    "unit": "28 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/wWZjln/fbce0abc-0afe-4032-bd97-c35075dc41c8-1000x1000-LrGqxqC17Q39vzd4Sy9lse9Wk9LLzO26RPvkw3YM.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8690504008002",
+    "bc": "8690504008002",
+    "name": "أولكر شوكو ساندويتش بايتس رول ميني",
+    "unit": "73 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/dPKDdg/5c98fdbf-a51d-408e-b7e0-8c2ae6ea422b-1000x1000-K6H1GmakHop5O4P8BWpuQn3QLhluKMWrV3SxRHqS.jpg",
+    "fallback_urls": [
+      "https://media.zid.store/871869d3-a34e-4dd2-9efd-80c109e01b5b/fb7068a3-118b-4ec5-adf1-2ee71d3aa47d.webp",
+      "https://cdn.salla.sa/jROPm/JM02ulpQ9WMLaCjpYbPsN8u5gTp6aJuVGJOOi0tY.jpg"
+    ]
+  },
+  {
+    "id": "x8690526871158",
+    "bc": "8690526871158",
+    "name": "بوب كيك شوكولاتة 45 جم",
+    "unit": "علبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/nEGAVD/9b3483d4-4895-4029-a8f1-f33d68b468e7-1000x1000-glX4qc7ZwLkmUxBz1A3XHeeGpycotDXEYXWtrLuu.png",
+    "fallback_urls": [
+      "https://cdn.salla.sa/EZGPrG/67249f5c-19ef-4fcd-8e4c-f6bc82784f58-1000x1000-003BSMpuCr1bL7CGo9mlK4xE81DQli2asqjXeH7W.jpg"
+    ]
+  },
+  {
+    "id": "x8691707059853",
+    "bc": "8691707059853",
+    "name": "لوبو ميني كيك بايت كاكو",
+    "unit": "55 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/AzAbWD/4BQL1dhoTSxGjJamZapbgdMF9cO3MohNseEJbSLT.jpg",
+    "fallback_urls": [
+      "https://cdn.salla.sa/EZGPrG/7c9ac6e5-0636-4101-92ec-bdce4c76b455-500x500-PNmHXIKiSWIVTlkc2xuZXxe8v9HocUNLsGKhDXBn.jpg"
+    ]
+  },
+  {
+    "id": "x8906159410627",
+    "bc": "8906159410627",
+    "name": "سويتز كرواسان باولي فراولة",
+    "unit": "50 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/jROPm/4a2d0ec6-d767-4f42-a254-e0f9584506ae-566.23376623377x1000-dqJObMiSlXxcSZqsDWxtHEaM3Ooyim333wb8G1Ey.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x8935006354937",
+    "bc": "8935006354937",
+    "name": "شوكو باي كبير",
+    "unit": "حبة",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/lvqEA/f7f8b35d-bb38-4c92-a3a2-cc16cb0b6e95-1000x772-WoMhFQnTL8WOcyeJgTHXbF22ZwR8Vog9FhKUtQUV.jpg",
+    "fallback_urls": []
+  },
+  {
+    "id": "x9551022731447",
+    "bc": "9551022731447",
+    "name": "ترينجل كيك ياباني ليتشي",
+    "unit": "100 جم",
+    "rk": 0,
+    "sub": "cakes",
+    "white_packaging": false,
+    "primary_url": "https://cdn.salla.sa/OZbXg/b161c2c4-6daf-418e-b76d-cb8edeb68910-1000x1000-6ZNQ5PywW9EQd4mEY63zyFhRDtf26KUCcEjiSAA9.png",
+    "fallback_urls": []
+  }
+]
