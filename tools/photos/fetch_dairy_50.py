@@ -14,6 +14,7 @@
   - icecream (المثلجات:         tools/photos/icecream_sources.json -> raw_icecream/)
   - grains (الأرز والدقيق:      tools/photos/grains_sources.json   -> raw_grains/)
   - biscuits (البسكويت:         tools/photos/biscuits_sources.json -> raw_biscuits/)
+  - care   (العناية الشخصية:    tools/photos/care_sources.json     -> raw_care/)
   - all    (جميع الأقسام المجهّزة معاً)
 
 الاستخدام:
@@ -82,6 +83,10 @@ SOURCE_CONFIGS = {
     "biscuits": {
         "sources": os.path.join(HERE, "biscuits_sources.json"),
         "raw_dir": os.path.join(HERE, "raw_biscuits"),
+    },
+    "care": {
+        "sources": os.path.join(HERE, "care_sources.json"),
+        "raw_dir": os.path.join(HERE, "raw_care"),
     },
 }
 
@@ -253,9 +258,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument(
         "--sources",
-        choices=["dairy", "cheese", "drinks", "juice", "snacks", "pantry", "sweets", "tea", "meat", "icecream", "grains", "biscuits", "all"],
+        choices=["dairy", "cheese", "drinks", "juice", "snacks", "pantry", "sweets", "tea", "meat", "icecream", "grains", "biscuits", "care", "all"],
         default="dairy",
-        help="القسم المستهدف: dairy (الألبان والبيض) أو cheese (الأجبان) أو drinks (المشروبات والمياه) أو juice (العصائر) أو snacks (المقرمشات والتسالي) أو pantry (المعلبات والمطبخ) أو sweets (الحلويات والشوكولاتة) أو tea (الشاي والقهوة) أو meat (اللحوم والدواجن) أو icecream (المثلجات) أو grains (الأرز والدقيق) أو biscuits (البسكويت) أو all (الكل)",
+        help="القسم المستهدف: dairy (الألبان والبيض) أو cheese (الأجبان) أو drinks (المشروبات والمياه) أو juice (العصائر) أو snacks (المقرمشات والتسالي) أو pantry (المعلبات والمطبخ) أو sweets (الحلويات والشوكولاتة) أو tea (الشاي والقهوة) أو meat (اللحوم والدواجن) أو icecream (المثلجات) أو grains (الأرز والدقيق) أو biscuits (البسكويت) أو care (العناية الشخصية) أو all (الكل)",
     )
     ap.add_argument("--download", action="store_true", help="تنزيل الصور الحقيقية وفحص الجودة وتجهيز لوحات المراجعة")
     ap.add_argument("--force-download", action="store_true", help="إعادة تنزيل الصور حتى لو كانت محفوظة مسبقاً")
